@@ -1,7 +1,47 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-11-27T10:09:30+09:00",
+  "generated_at_kst": "2026-11-30T09:24:37+09:00",
   "items": [
+    {
+      "id": "crypto-news-eb2d8d20417e0255",
+      "slug": "2026-11-30-crypto-news-eb2d8d2041",
+      "date_kst": "2026-11-30",
+      "title": "아세안+3, 국경 간 디지털 결제 실무그룹 신설 합의…디지털자산 규제도 논의",
+      "content": "아세안(ASEAN) 회원국과 한국·중국·일본의 재무차관·중앙은행 부총재들이 11월 26일 일본 교토 회의에서 국경 간 디지털 결제 협력 틀을 만들기로 합의했다. 아세안+3 거시경제조사기구(AMRO) 안에 국경 간 디지털 결제 프로그램과 전담 실무그룹을 두는 방식이다.\n아세안+3은 이 프로그램과 전담 실무그룹을 통해 국경 간 소매·도매 결제망 연결 방안과 디지털자산 규제 방식을 논의한다. 이번 합의는 5월 우즈베키스탄 사마르칸트 재무장관·중앙은행총재 회의의 지시를 이행한 것이다. 당시 공동성명은 국경 간 디지털 결제를 새 협력 분야로 정하고, 연말까지 전담 실무그룹 설치 같은 방식을 마련하라고 차관들에게 지시했다. 5월 성명은 토큰화 같은 결제 기술을 통화주권과 금융안정, 자본 흐름 관리에 미칠 영향을 신중히 평가하며 추진해야 한다고 적었다. \n2027년 아세안+3 재무 협력 과정의 공동의장은 싱가포르와 한국이 맡는다. 실무그룹 구성과 첫 회의 일정은 이번 성명에 제시되지 않았다. 회의 결과는 2027년 5월 일본 나고야 재무장관·중앙은행총재 회의에 보고된다.",
+      "metanomia_thought": "국경을 넘는 결제를 연결하려면 기술보다 먼저 각국 규제가 서로를 어떻게 받아들일지 정해야 합니다. 아세안+3은 AMRO 안에 프로그램을 두고 결제망 연결과 디지털자산 규제를 한 협의 틀에서 다루기로 했습니다. 역내 디지털 결제 논의가 양자 연결에서 다자 협의로 옮겨 가는 단계를 보여 줍니다.",
+      "sources": [
+        {
+          "title": "Co-chairs' Statement of the ASEAN+3 Finance and Central Bank Deputies' Meeting",
+          "url": "https://www.mof.go.jp/english/policy/international_policy/convention/others/CochairsStatement.pdf"
+        },
+        {
+          "title": "Joint Statement of the 29th ASEAN+3 Finance Ministers' and Central Bank Governors' Meeting (Samarkand, Uzbekistan, May 3, 2026)",
+          "url": "https://amro-asia.org/joint-statement-of-the-29th-asean3-finance-ministers-and-central-bank-governors-meeting-may-3-2026"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-71347a8fab1bb4b1",
+      "slug": "2026-11-30-crypto-news-71347a8fab",
+      "date_kst": "2026-11-30",
+      "title": "브라질 B3·금융사 6곳, 헤알화 스테이블코인 ‘오픈 BRL’ 개발 추진",
+      "content": "브라질 증권거래소 B3는 11월 27일 금융회사 6곳과 헤알화에 연동되는 스테이블코인 ‘오픈 BRL(Open BRL)’과 공동 결제 기반을 개발한다고 밝혔다. 서로 다른 시스템을 쓰는 금융회사들도 같은 기반에서 자금을 주고받고 거래 대금을 정산할 수 있게 하는 구상이다.\n초기에는 B3가 결제 기반의 기술 운영을, 자회사 방쿠 B3(Banco B3)가 토큰 발행을 맡는다. 브라데스쿠(Bradesco), BTG팍투알(BTG Pactual), 이타우우니방쿠(Itaú Unibanco), 사프라(Safra), 산탄데르(Santander), XP는 각자의 시스템을 연결하고 활용처를 검토한다.\nB3 부사장은 브로드캐스트 인터뷰에서 주식과 상장지수펀드(ETF)를 토큰으로 거래할 새 플랫폼에서 오픈 BRL을 결제 수단으로 쓸 계획이라고 밝혔다. 증권 토큰 이전과 대금 지급을 동시에 처리한다는 구상이다. 토큰 가치를 뒷받침할 준비자산은 브라질 단기 국채를 중심으로 구성하고 현금도 일부 둘 계획이다.\nB3는 새 플랫폼을 2027년 상반기에 가동하는 것을 목표로 한다. 폴랴(Folha)는 오픈 BRL 공급도 같은 기간 시작할 전망이라고 보도했다. 다만 거래소에서 스테이블코인으로 대금을 결제하려면 브라질 중앙은행 인가가 필요하고, 인가 시점은 알려지지 않았다. B3는 기존 거래소 시장의 결제와 담보에도 오픈 BRL을 쓰는 방안을 중앙은행과 협의 중이다.",
+      "metanomia_thought": "토큰으로 주식을 거래할 때도 매수 대금을 건넬 수 있어야 거래가 끝납니다. 금융회사들이 같은 헤알화 토큰으로 결제할 수 있다면 거래 상대가 달라질 때마다 결제망을 따로 연결하는 부담을 줄일 수 있습니다. B3가 자사 거래 플랫폼을 활용처로 제시한 건 여러 회사가 함께 쓸 결제 수단에 실제로 쓸 곳부터 마련하려는 시도로 읽힙니다.",
+      "sources": [
+        {
+          "title": "Bolsa e seis instituições financeiras se unem para criar stablecoin em reais",
+          "url": "https://www.b3.com.br/pt_br/noticias/bolsa-e-seis-instituicoes-financeiras-se-unem-para-criar-stablecoin-em-reais.htm"
+        },
+        {
+          "title": "Open BRL será nova stablecoin da B3 para liquidação de ações tokenizadas",
+          "url": "https://investalk.bb.com.br/radar/open-brl-sera-nova-stablecoin-da-b3-para-liquidacao-de-acoes-tokenizadas"
+        },
+        {
+          "title": "B3 quer usar criptoativo atrelado ao real em operações com ações; entenda",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/11/b3-quer-usar-criptoativo-atrelado-ao-real-em-operacoes-com-acoes-entenda.shtml"
+        }
+      ]
+    },
     {
       "id": "crypto-news-c5f4671056c75ce6",
       "slug": "2026-11-27-crypto-news-c5f4671056",

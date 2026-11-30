@@ -1,7 +1,45 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-11-27T10:09:30+09:00",
+  "generated_at_kst": "2026-11-30T09:24:37+09:00",
   "items": [
+    {
+      "slug": "2026-11-30-crypto-news-eb2d8d2041",
+      "date_kst": "2026-11-30",
+      "title": "ASEAN+3 Agrees to Set Up Cross-Border Digital Payments Working Group and Discuss Digital Asset Regulation",
+      "content": "Deputy finance ministers and deputy central bank governors from ASEAN member states, South Korea, China, and Japan agreed at a November 26 meeting in Kyoto to establish a framework for cooperation on cross-border digital payments. They agreed to set up a cross-border digital payments program and a dedicated working group within the ASEAN+3 Macroeconomic Research Office (AMRO).\nThrough the program and working group, ASEAN+3 will discuss how to connect cross-border retail and wholesale payment networks and how to regulate digital assets. The agreement follows a directive from the May meeting of finance ministers and central bank governors in Samarkand, Uzbekistan. That meeting’s joint statement identified cross-border digital payments as a new area of cooperation and instructed deputies to develop arrangements, such as a dedicated working group, by year-end. The May statement said payment technologies such as tokenization should be pursued with careful assessment of their effects on monetary sovereignty, financial stability, and capital flow management.\nSingapore and South Korea will co-chair the ASEAN+3 finance cooperation process in 2027. The latest statement did not specify who would serve on the working group or when it would first meet. The outcomes of the meeting will be reported to finance ministers and central bank governors at their May 2027 meeting in Nagoya, Japan.",
+      "metanomia_thought": "Connecting payments across borders requires countries to decide how their regulatory regimes will recognize one another before they can connect the technology. ASEAN+3 will house the program within AMRO and discuss payment network connectivity and digital asset regulation in the same forum. That marks a step from bilateral payment links toward multilateral coordination on digital payments in the region.",
+      "sources": [
+        {
+          "title": "Co-chairs' Statement of the ASEAN+3 Finance and Central Bank Deputies' Meeting",
+          "url": "https://www.mof.go.jp/english/policy/international_policy/convention/others/CochairsStatement.pdf"
+        },
+        {
+          "title": "Joint Statement of the 29th ASEAN+3 Finance Ministers' and Central Bank Governors' Meeting (Samarkand, Uzbekistan, May 3, 2026)",
+          "url": "https://amro-asia.org/joint-statement-of-the-29th-asean3-finance-ministers-and-central-bank-governors-meeting-may-3-2026"
+        }
+      ]
+    },
+    {
+      "slug": "2026-11-30-crypto-news-71347a8fab",
+      "date_kst": "2026-11-30",
+      "title": "Brazil’s B3 and Six Financial Firms Plan to Develop Real-Pegged Stablecoin Open BRL",
+      "content": "Brazilian stock exchange B3 said on November 27 that it would work with six financial firms to develop Open BRL, a stablecoin pegged to the Brazilian real, and shared payment infrastructure. The plan would allow financial firms using different systems to transfer funds and settle trades on the same infrastructure.\nInitially, B3 will handle technical operations for the payment infrastructure, and its subsidiary Banco B3 will issue the token. Bradesco, BTG Pactual, Itaú Unibanco, Safra, Santander, and XP will connect their own systems and assess potential uses.\nA B3 vice president told Broadcast Notícias that the exchange plans to use Open BRL for payments on a new platform for trading tokenized stocks and exchange-traded funds (ETFs). The platform would transfer the securities tokens and settle payment simultaneously. The reserves backing the token would consist mainly of short-term Brazilian government bonds, with some cash.\nB3 aims to launch the new platform in the first half of 2027. Folha de S.Paulo reported that Open BRL is expected to become available in the same period. Using a stablecoin to settle trades on the exchange requires authorization from the Central Bank of Brazil, and the timing of that approval is unknown. B3 is also discussing with the central bank whether Open BRL could be used for settlement and as collateral in its existing exchange markets.",
+      "metanomia_thought": "Trading shares as tokens still requires a way for the buyer to pay before the trade can be completed. If financial firms can settle in the same real-denominated token, they may have less need to connect separate payment networks each time they deal with a different counterparty. By proposing its own trading platform as a first use, B3 appears to be giving a payment instrument intended for multiple firms a place to be used in practice.",
+      "sources": [
+        {
+          "title": "Bolsa e seis instituições financeiras se unem para criar stablecoin em reais",
+          "url": "https://www.b3.com.br/pt_br/noticias/bolsa-e-seis-instituicoes-financeiras-se-unem-para-criar-stablecoin-em-reais.htm"
+        },
+        {
+          "title": "Open BRL será nova stablecoin da B3 para liquidação de ações tokenizadas",
+          "url": "https://investalk.bb.com.br/radar/open-brl-sera-nova-stablecoin-da-b3-para-liquidacao-de-acoes-tokenizadas"
+        },
+        {
+          "title": "B3 quer usar criptoativo atrelado ao real em operações com ações; entenda",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/11/b3-quer-usar-criptoativo-atrelado-ao-real-em-operacoes-com-acoes-entenda.shtml"
+        }
+      ]
+    },
     {
       "slug": "2026-11-27-crypto-news-c5f4671056",
       "date_kst": "2026-11-27",
