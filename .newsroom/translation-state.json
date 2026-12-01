@@ -804,6 +804,10 @@
     "2026-11-30-crypto-news-71347a8fab": {
       "source_hash": "4ebbeada951f584ee49e73f8bb1659b6f8b1aecc892a7982eca011a2ba87b289",
       "english_hash": "66275cf59035c9fd2369b8692db8c8e9388dab6dbe7f654899f4d299c465b6ae"
+    },
+    "2026-12-01-crypto-news-fd137f8b44": {
+      "source_hash": "0717bc9e4edd4a42b755156b3ad40c786b089b1765fe6307b7d4b61e5723b125",
+      "english_hash": "14d940eda2fb7852a459c6319b959011009e6b1fc31183d30a5ae51052016a66"
     }
   }
 }

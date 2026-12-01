@@ -1,7 +1,33 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-11-30T09:24:37+09:00",
+  "generated_at_kst": "2026-12-01T10:18:57+09:00",
   "items": [
+    {
+      "id": "crypto-news-fd137f8b440450b6",
+      "slug": "2026-12-01-crypto-news-fd137f8b44",
+      "date_kst": "2026-12-01",
+      "title": "갤럭시 주도 투자단, SKY 매입 완료…stUSDS 출금 여력 늘어",
+      "content": "스테이블코인 USDS를 발행하는 탈중앙화 금융 프로젝트 스카이(Sky)는 11월 30일 갤럭시 디지털(Galaxy Digital) 주도 투자단이 거버넌스 토큰 SKY 약 32억3,000만 개를 약 1억300만달러에 매입했다고 밝혔다. 대금 중 약 6,940만달러는 스카이 공동창업자 룬 크리스텐슨(Rune Christensen) 측 회사 칼테람(Calteram)이 stUSDS에서 빌린 돈 대부분을 갚는 데 쓰였다.\nstUSDS는 이용자가 맡긴 달러 연동 스테이블코인 USDS로 SKY 담보 대출을 내주는 상품이다. 상환 전 칼테람 한 곳이 전체 대출의 약 47%를 차지했고, 자금이 거의 모두 대출에 나가 예치자의 출금이 제한됐다. 더 디파이언트(The Defiant)는 상환 뒤 예치자가 USDS를 인출한 거래를 확인했다.",
+      "metanomia_thought": "담보가 있어도 예치자가 돈을 찾으려면 풀에 바로 돌려줄 USDS가 있어야 합니다. 대출이 한 차입자에게 몰리면 그 차입자가 언제 갚느냐가 다른 이용자의 출금 시점까지 좌우할 수 있습니다.",
+      "sources": [
+        {
+          "title": "Sky Frontier Foundation Announces Galaxy Digital-Led Investor Group Has Signed Agreement to Acquire ~3.2 Billion SKY Tokens to Enable Repayment of Largest stUSDS Borrowing Position",
+          "url": "https://insights.skyeco.com/insights/sky-frontier-foundation-announces-sky-token-sale-to-galaxy-digital"
+        },
+        {
+          "title": "SKY 매입 결제 완료 공지",
+          "url": "https://x.com/SkyEcosystem/status/2127506779772727365"
+        },
+        {
+          "title": "Galaxy-Led SKY Deal Closes, Easing stUSDS Squeeze",
+          "url": "https://thedefiant.io/news/defi/galaxy-led-sky-deal-closes-easing-stusds-squeeze"
+        },
+        {
+          "title": "Sky’s stUSDS Pool Shows $25.5M Available for Withdrawals",
+          "url": "https://thedefiant.io/news/defi/sky-s-stusds-pool-shows-25-5m-available-for-withdrawals"
+        }
+      ]
+    },
     {
       "id": "crypto-news-eb2d8d20417e0255",
       "slug": "2026-11-30-crypto-news-eb2d8d2041",

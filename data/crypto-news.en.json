@@ -1,7 +1,32 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-11-30T09:24:37+09:00",
+  "generated_at_kst": "2026-12-01T10:18:57+09:00",
   "items": [
+    {
+      "slug": "2026-12-01-crypto-news-fd137f8b44",
+      "date_kst": "2026-12-01",
+      "title": "Galaxy-Led Group Completes SKY Purchase, Easing stUSDS Withdrawals",
+      "content": "Sky, the decentralized finance project that issues the USDS stablecoin, said on November 30 that a group of investors led by Galaxy Digital had bought about 3.23 billion SKY governance tokens for about $103 million. About $69.4 million of the proceeds went toward repaying most of the debt that Calteram, a company associated with Sky co-founder Rune Christensen, had taken out from stUSDS.\nstUSDS uses the dollar-pegged USDS deposited by users to make loans backed by SKY. Before the repayment, Calteram alone accounted for about 47% of outstanding loans, and nearly all available funds had been lent out, limiting withdrawals for depositors. The Defiant confirmed a transaction in which a depositor withdrew USDS after the repayment.",
+      "metanomia_thought": "Even with collateral in place, the pool needs USDS on hand to pay depositors when they withdraw. When lending is concentrated in a single borrower, the timing of that borrower’s repayment can determine when other users are able to withdraw.",
+      "sources": [
+        {
+          "title": "Sky Frontier Foundation Announces Galaxy Digital-Led Investor Group Has Signed Agreement to Acquire ~3.2 Billion SKY Tokens to Enable Repayment of Largest stUSDS Borrowing Position",
+          "url": "https://insights.skyeco.com/insights/sky-frontier-foundation-announces-sky-token-sale-to-galaxy-digital"
+        },
+        {
+          "title": "SKY 매입 결제 완료 공지",
+          "url": "https://x.com/SkyEcosystem/status/2127506779772727365"
+        },
+        {
+          "title": "Galaxy-Led SKY Deal Closes, Easing stUSDS Squeeze",
+          "url": "https://thedefiant.io/news/defi/galaxy-led-sky-deal-closes-easing-stusds-squeeze"
+        },
+        {
+          "title": "Sky’s stUSDS Pool Shows $25.5M Available for Withdrawals",
+          "url": "https://thedefiant.io/news/defi/sky-s-stusds-pool-shows-25-5m-available-for-withdrawals"
+        }
+      ]
+    },
     {
       "slug": "2026-11-30-crypto-news-eb2d8d2041",
       "date_kst": "2026-11-30",
