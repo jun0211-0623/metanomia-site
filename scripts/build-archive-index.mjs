@@ -15,15 +15,16 @@ const pagefind = await import(pathToFileURL(join(prefix, "node_modules/pagefind/
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const norm = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 
-function page({ title, authors, venue, year, date, cites, abstract, oa, curated, lang, tab }) {
+function page({ title, authors, venue, year, date, cites, editorial, topics, oa, curated, type, lang, tab }) {
   const meta = (k, v) => (v === undefined || v === null || v === "" ? "" : `<span data-pagefind-meta="${k}:${esc(v)}"></span>`);
   return `<html lang="en"><body>
 <h1>${esc(title)}</h1>
 <p data-pagefind-weight="3">${esc(authors)}</p>
 <p data-pagefind-weight="2">${esc(venue)}</p>
-<p>${esc(abstract)}</p>
+${editorial ? `<p>${esc(editorial)}</p>` : ""}
+${topics ? `<p>${esc(topics)}</p>` : ""}
 <div data-pagefind-ignore>
-${meta("authors", authors)}${meta("venue", venue)}${meta("year", year)}${meta("cites", cites)}${meta("oa", oa)}${abstract ? meta("abs", "1") : ""}
+${meta("authors", authors)}${meta("venue", venue)}${meta("year", year)}${meta("cites", cites)}${meta("oa", oa)}${meta("topics", topics)}${meta("is_curated", curated ? "1" : "")}${meta("type", type)}
 <span data-pagefind-filter="year">${esc(year)}</span>
 <span data-pagefind-filter="lang">${esc(lang || "xx")}</span>
 ${tab ? `<span data-pagefind-filter="tab">${esc(tab)}</span>` : ""}
@@ -40,6 +41,15 @@ const authorLine = (w) => {
   return w.n_authors > 5 ? `${names} et al.` : names;
 };
 
+function subjectLine(work) {
+  const names = [...(work.keywords ?? []), ...(work.topics ?? []), work.oa_topic, work.oa_subfield];
+  const unique = new Map();
+  for (const name of names) {
+    if (name && !unique.has(name.toLowerCase())) unique.set(name.toLowerCase(), name);
+  }
+  return Array.from(unique.values()).slice(0, 5).join(", ");
+}
+
 const { index, errors } = await pagefind.createIndex({ forceLanguage: "en", maxFragments: 2000 });
 if (errors.length) throw new Error(errors.join("\n"));
 
@@ -50,10 +60,10 @@ const seenUrls = new Set(); // Pagefind keeps one record per URL, so skip repeat
 for (const p of archive.papers) {
   curatedTitles.add(norm(p.title));
   seenUrls.add(p.url);
-  const citeText = p.cite.replace(/<[^>]+>/g, "");
+  const editorial = [p.cite, p.ko, p.en].filter(Boolean).join(" ").replace(/<[^>]+>/g, " ");
   await index.addHTMLFile({
     url: p.url,
-    content: page({ title: p.title, authors: "", venue: "", year: p.year, cites: "", abstract: `${p.en} ${citeText}`, curated: true, lang: "en", tab: p.topic }),
+    content: page({ title: p.title, year: p.year, editorial, curated: true, type: p.type, lang: "en", tab: p.topic }),
   });
 }
 
@@ -63,11 +73,14 @@ const lines = readdirSync(dir).sort().filter((f) => /^works-\d+\.jsonl$/.test(f)
 for (const line of lines) {
   if (!line) continue;
   const w = JSON.parse(line);
+  if (Object.hasOwn(w, "abstract") || Object.hasOwn(w, "abstract_inverted_index")) {
+    throw new Error(`OpenAlex record ${w.id} contains an abstract field in the public dataset`);
+  }
   if (curatedTitles.has(norm(w.title)) || !w.url || seenUrls.has(w.url)) continue;
   seenUrls.add(w.url);
   const res = await index.addHTMLFile({
     url: w.url,
-    content: page({ title: w.title, authors: authorLine(w), venue: w.venue, year: w.year, date: w.date, cites: w.cites, abstract: w.abstract, lang: w.lang, tab: w.tab, oa: w.oa_url && w.oa_url !== w.url ? w.oa_url : "" }),
+    content: page({ title: w.title, authors: authorLine(w), venue: w.venue, year: w.year, date: w.date, cites: w.cites, topics: subjectLine(w), lang: w.lang, tab: w.tab, oa: w.oa_url && w.oa_url !== w.url ? w.oa_url : "" }),
   });
   if (res.errors.length) throw new Error(res.errors.join("\n"));
   n += 1;

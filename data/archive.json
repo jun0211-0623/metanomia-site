@@ -2,13 +2,8 @@
   "topics": [
     {
       "id": "foundations",
-      "en": "Foundations",
-      "ko": "비트코인 이전의 뿌리"
-    },
-    {
-      "id": "whitepapers",
-      "en": "Whitepapers",
-      "ko": "백서"
+      "en": "Origins",
+      "ko": "기원"
     },
     {
       "id": "protocol",
@@ -17,8 +12,18 @@
     },
     {
       "id": "economics",
-      "en": "Economics of Blockchains",
-      "ko": "블록체인의 경제학"
+      "en": "Blockchain Economics",
+      "ko": "블록체인 경제학"
+    },
+    {
+      "id": "monetary",
+      "en": "Money & Monetary Systems",
+      "ko": "화폐·통화제도"
+    },
+    {
+      "id": "defi",
+      "en": "DeFi & Tokenization",
+      "ko": "디파이·토큰화"
     },
     {
       "id": "markets",
@@ -26,13 +31,8 @@
       "ko": "시장·금융"
     },
     {
-      "id": "monetary",
-      "en": "Stablecoins, DeFi & the Monetary System",
-      "ko": "스테이블코인·디파이·통화제도"
-    },
-    {
       "id": "law",
-      "en": "Law, Regulation, and Crime",
+      "en": "Law, Regulation & Crime",
       "ko": "법·규제·범죄"
     }
   ],
@@ -44,7 +44,10 @@
       "url": "https://doi.org/10.1145/357172.357176",
       "cite": "Lamport, Leslie, Robert Shostak, and Marshall Pease. “The Byzantine Generals Problem.” <i>ACM Transactions on Programming Languages and Systems</i> 4, no. 3 (1982): 382–401. https://doi.org/10.1145/357172.357176.",
       "en": "Frames reliable computing as generals who must agree on a battle plan while some of them are traitors. With oral messages, agreement is possible only if more than two-thirds of the generals are loyal; with unforgeable written messages, it is possible for any number of traitors.",
-      "ko": "일부 구성원이 거짓 정보를 퍼뜨릴 때 나머지가 어떻게 하나의 결정에 합의할 수 있는지를 장군들의 비유로 정식화합니다. 구두 메시지만 쓰면 충성스러운 장군이 3분의 2를 넘어야 합의가 가능하고, 위조할 수 없는 서명 메시지를 쓰면 배신자 수와 관계없이 합의가 가능함을 보입니다."
+      "ko": "일부 구성원이 거짓 정보를 퍼뜨릴 때 나머지가 어떻게 하나의 결정에 합의할 수 있는지를 장군들의 비유로 정식화합니다. 구두 메시지만 쓰면 충성스러운 장군이 3분의 2를 넘어야 합의가 가능하고, 위조할 수 없는 서명 메시지를 쓰면 배신자 수와 관계없이 합의가 가능함을 보입니다.",
+      "relatedTopics": [
+        "protocol"
+      ]
     },
     {
       "topic": "foundations",
@@ -110,58 +113,70 @@
       "ko": "이메일처럼 비용 없이 쓰는 인터넷 자원의 남용을 막으려고 1997년 제안된 해시캐시의 5년간 응용과 개선을 정리합니다. 연산 비용을 치러야 만들 수 있는 토큰을 작업증명으로 씁니다. 비트코인 백서가 인용한 문헌입니다."
     },
     {
-      "topic": "whitepapers",
+      "topic": "foundations",
       "year": "2008",
       "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
       "url": "https://bitcoin.org/bitcoin.pdf",
       "cite": "Nakamoto, Satoshi. “Bitcoin: A Peer-to-Peer Electronic Cash System.” 2008. https://bitcoin.org/bitcoin.pdf.",
       "en": "Proposes a solution to the double-spending problem using a peer-to-peer network, so that online payments can be sent directly between parties without a financial institution. Transactions are time-stamped into a chain of hash-based proof-of-work that cannot be changed without redoing the work.",
-      "ko": "금융기관을 거치지 않고 당사자끼리 직접 온라인 지급을 주고받기 위해, P2P 네트워크로 이중 지불 문제를 푸는 방법을 제안합니다. 거래는 해시 기반 작업증명의 사슬에 시점이 기록되며, 작업을 다시 하지 않고는 이 기록을 바꿀 수 없습니다."
+      "ko": "금융기관을 거치지 않고 당사자끼리 직접 온라인 지급을 주고받기 위해, P2P 네트워크로 이중 지불 문제를 푸는 방법을 제안합니다. 거래는 해시 기반 작업증명의 사슬에 시점이 기록되며, 작업을 다시 하지 않고는 이 기록을 바꿀 수 없습니다.",
+      "type": "whitepaper"
     },
     {
-      "topic": "whitepapers",
+      "topic": "protocol",
       "year": "2014",
       "title": "Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform",
       "url": "https://ethereum.org/en/whitepaper/",
       "cite": "Buterin, Vitalik. “Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform.” 2014. https://ethereum.org/en/whitepaper/.",
       "en": "Argues that the blockchain behind Bitcoin matters as a tool of distributed consensus, and proposes a blockchain with a built-in Turing-complete programming language for writing contracts that encode arbitrary state transition functions.",
-      "ko": "비트코인의 핵심을 화폐보다 분산 합의 도구로서의 블록체인에서 찾고, 튜링 완전한 프로그래밍 언어를 내장해 누구나 임의의 규칙을 계약으로 작성할 수 있는 블록체인을 제안합니다."
+      "ko": "비트코인의 핵심을 화폐보다 분산 합의 도구로서의 블록체인에서 찾고, 튜링 완전한 프로그래밍 언어를 내장해 누구나 임의의 규칙을 계약으로 작성할 수 있는 블록체인을 제안합니다.",
+      "relatedTopics": [
+        "defi"
+      ],
+      "type": "whitepaper"
     },
     {
-      "topic": "whitepapers",
+      "topic": "protocol",
       "year": "2014",
       "title": "Ethereum: A Secure Decentralised Generalised Transaction Ledger",
       "url": "https://ethereum.github.io/yellowpaper/paper.pdf",
       "cite": "Wood, Gavin. “Ethereum: A Secure Decentralised Generalised Transaction Ledger.” Shanghai version efc5f9a, February 4, 2025. https://ethereum.github.io/yellowpaper/paper.pdf.",
       "en": "The formal specification of Ethereum, known as the Yellow Paper. It describes Ethereum as a generalised transactional singleton machine with shared state and sets out its design and implementation. First published in 2014 and revised with each network upgrade.",
-      "ko": "이더리움을 상태를 공유하는 범용 거래 기계로 정의하고 그 설계와 구현을 수식으로 명세한 문서로, 옐로페이퍼로 불립니다. 2014년 처음 나온 뒤 네트워크 업그레이드마다 개정되고 있습니다."
+      "ko": "이더리움을 상태를 공유하는 범용 거래 기계로 정의하고 그 설계와 구현을 수식으로 명세한 문서로, 옐로페이퍼로 불립니다. 2014년 처음 나온 뒤 네트워크 업그레이드마다 개정되고 있습니다.",
+      "type": "whitepaper"
     },
     {
-      "topic": "whitepapers",
+      "topic": "protocol",
       "year": "2016",
       "title": "The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments",
       "url": "https://lightning.network/lightning-network-paper.pdf",
       "cite": "Poon, Joseph, and Thaddeus Dryja. “The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments.” Draft version 0.5.9.2, January 14, 2016. https://lightning.network/lightning-network-paper.pdf.",
       "en": "Proposes a network of micropayment channels whose transfers of value occur off the blockchain. Contracts between untrusted parties remain enforceable on the Bitcoin blockchain through a series of decrementing timelocks.",
-      "ko": "가치 이전이 블록체인 밖에서 일어나는 소액 결제 채널의 네트워크를 제안합니다. 서로 믿지 않는 당사자 사이의 계약은 단계적으로 줄어드는 타임락을 통해 비트코인 블록체인에서 집행할 수 있게 남겨 둡니다."
+      "ko": "가치 이전이 블록체인 밖에서 일어나는 소액 결제 채널의 네트워크를 제안합니다. 서로 믿지 않는 당사자 사이의 계약은 단계적으로 줄어드는 타임락을 통해 비트코인 블록체인에서 집행할 수 있게 남겨 둡니다.",
+      "type": "whitepaper"
     },
     {
-      "topic": "whitepapers",
+      "topic": "defi",
       "year": "2020",
       "title": "The Maker Protocol: MakerDAO’s Multi-Collateral Dai (MCD) System",
       "url": "https://makerdao.com/whitepaper/White%20Paper%20-The%20Maker%20Protocol_%20MakerDAO%E2%80%99s%20Multi-Collateral%20Dai%20%28MCD%29%20System-FINAL-%20021720.pdf",
       "cite": "MakerDAO. “The Maker Protocol: MakerDAO’s Multi-Collateral Dai (MCD) System.” 2020. https://makerdao.com/whitepaper/White%20Paper%20-The%20Maker%20Protocol_%20MakerDAO%E2%80%99s%20Multi-Collateral%20Dai%20%28MCD%29%20System-FINAL-%20021720.pdf.",
       "en": "Describes how users generate Dai, a collateral-backed cryptocurrency soft-pegged to the US dollar, by leveraging collateral assets approved by Maker Governance, the community process through which MKR holders manage the protocol.",
-      "ko": "사용자가 메이커 거버넌스가 승인한 담보 자산을 맡기고 미국 달러에 느슨하게 연동된 담보형 암호화폐 다이(Dai)를 발행하는 구조를 설명합니다. MKR 보유자들이 투표로 프로토콜과 위험을 관리하는 방식도 함께 다룹니다."
+      "ko": "사용자가 메이커 거버넌스가 승인한 담보 자산을 맡기고 미국 달러에 느슨하게 연동된 담보형 암호화폐 다이(Dai)를 발행하는 구조를 설명합니다. MKR 보유자들이 투표로 프로토콜과 위험을 관리하는 방식도 함께 다룹니다.",
+      "relatedTopics": [
+        "monetary"
+      ],
+      "type": "whitepaper"
     },
     {
-      "topic": "whitepapers",
+      "topic": "defi",
       "year": "2021",
       "title": "Uniswap v3 Core",
       "url": "https://uniswap.org/whitepaper-v3.pdf",
       "cite": "Adams, Hayden, Noah Zinsmeister, Moody Salem, River Keefer, and Dan Robinson. “Uniswap v3 Core.” March 2021. https://uniswap.org/whitepaper-v3.pdf.",
       "en": "Presents Uniswap v3, an automated market maker that gives liquidity providers more control over the price ranges in which their capital is used, along with flexible fees and an improved price oracle.",
-      "ko": "유동성 공급자가 자기 자본이 쓰일 가격 구간을 직접 정할 수 있게 한 자동화 마켓 메이커 유니스왑 v3를 소개합니다. 집중 유동성, 유연한 수수료 구조, 개선된 가격 오라클이 핵심입니다."
+      "ko": "유동성 공급자가 자기 자본이 쓰일 가격 구간을 직접 정할 수 있게 한 자동화 마켓 메이커 유니스왑 v3를 소개합니다. 집중 유동성, 유연한 수수료 구조, 개선된 가격 오라클이 핵심입니다.",
+      "type": "whitepaper"
     },
     {
       "topic": "protocol",
@@ -200,22 +215,29 @@
       "ko": "비트코인에 견줄 만한 엄밀한 보안 보장을 갖춘 첫 지분증명 블록체인 프로토콜을 제시합니다. 정직하게 행동하는 것이 근사적 내시 균형이 되도록 하는 보상 구조도 함께 설계합니다."
     },
     {
-      "topic": "protocol",
+      "topic": "foundations",
       "year": "2017",
       "title": "Bitcoin’s Academic Pedigree",
       "url": "https://doi.org/10.1145/3132259",
       "cite": "Narayanan, Arvind, and Jeremy Clark. “Bitcoin’s Academic Pedigree.” <i>Communications of the ACM</i> 60, no. 12 (2017): 36–45. https://doi.org/10.1145/3132259.",
       "en": "Shows that the concept of cryptocurrencies is built from forgotten ideas in the research literature, tracing the academic origins of the components that Bitcoin brought together.",
-      "ko": "암호화폐라는 개념이 학계에서 잊혀 있던 아이디어들로 지어졌음을 보여 주며, 비트코인이 한데 엮은 구성 요소 각각의 학문적 기원을 추적합니다."
+      "ko": "암호화폐라는 개념이 학계에서 잊혀 있던 아이디어들로 지어졌음을 보여 주며, 비트코인이 한데 엮은 구성 요소 각각의 학문적 기원을 추적합니다.",
+      "relatedTopics": [
+        "protocol"
+      ]
     },
     {
       "topic": "protocol",
-      "year": "2018",
+      "year": "2014",
       "title": "Majority Is Not Enough: Bitcoin Mining Is Vulnerable",
-      "url": "https://doi.org/10.1145/3212998",
-      "cite": "Eyal, Ittay, and Emin Gün Sirer. “Majority Is Not Enough: Bitcoin Mining Is Vulnerable.” <i>Communications of the ACM</i> 61, no. 7 (2018): 95–102. https://doi.org/10.1145/3212998.",
+      "url": "https://doi.org/10.1007/978-3-662-45472-5_28",
+      "cite": "Eyal, Ittay, and Emin Gün Sirer. “Majority Is Not Enough: Bitcoin Mining Is Vulnerable.” In <i>Financial Cryptography and Data Security: FC 2014</i>, edited by Nicolas Christin and Reihaneh Safavi-Naini, 436–54. Lecture Notes in Computer Science 8437. Springer, 2014. https://doi.org/10.1007/978-3-662-45472-5_28.",
       "en": "Shows that the Bitcoin mining protocol is not incentive-compatible: colluding miners can earn more than their fair share through selfish mining, and rational miners would join them until the group becomes a majority.",
-      "ko": "비트코인 채굴 프로토콜이 유인 양립적이지 않다는 것을 보입니다. 담합한 채굴자들은 이기적 채굴로 몫보다 많은 수익을 얻을 수 있고, 합리적인 채굴자들이 여기에 합류하면서 담합 집단이 과반에 이를 수 있습니다."
+      "ko": "비트코인 채굴 프로토콜이 유인 양립적이지 않다는 것을 보입니다. 담합한 채굴자들은 이기적 채굴로 몫보다 많은 수익을 얻을 수 있고, 합리적인 채굴자들이 여기에 합류하면서 담합 집단이 과반에 이를 수 있습니다.",
+      "reprint": {
+        "en": "Republished in <i>Communications of the ACM</i> 61, no. 7 (2018).",
+        "ko": "<i>Communications of the ACM</i> 61권 7호(2018)에 재게재."
+      }
     },
     {
       "topic": "protocol",
@@ -224,7 +246,10 @@
       "url": "https://doi.org/10.1109/SP40000.2020.00040",
       "cite": "Daian, Philip, Steven Goldfeder, Tyler Kell, et al. “Flash Boys 2.0: Frontrunning in Decentralized Exchanges, Miner Extractable Value, and Consensus Instability.” In <i>2020 IEEE Symposium on Security and Privacy</i>, 910–27. IEEE, 2020. https://doi.org/10.1109/SP40000.2020.00040.",
       "en": "Documents and quantifies the rise of arbitrage bots in decentralized exchanges that, like high-frequency traders, pay high fees to frontrun ordinary users’ trades. Introduces miner extractable value and its risks to consensus stability.",
-      "ko": "탈중앙화 거래소에서 고빈도 매매자처럼 높은 수수료를 내고 일반 사용자의 거래를 앞질러 가는 차익거래 봇이 늘고 있음을 기록하고 측정합니다. 채굴자 추출 가능 가치(MEV) 개념과 그것이 합의 안정성에 주는 위험을 제시합니다."
+      "ko": "탈중앙화 거래소에서 고빈도 매매자처럼 높은 수수료를 내고 일반 사용자의 거래를 앞질러 가는 차익거래 봇이 늘고 있음을 기록하고 측정합니다. 채굴자 추출 가능 가치(MEV) 개념과 그것이 합의 안정성에 주는 위험을 제시합니다.",
+      "relatedTopics": [
+        "defi"
+      ]
     },
     {
       "topic": "economics",
@@ -299,22 +324,28 @@
       "ko": "나카모토가 만든 새로운 형태의 신뢰는 독창적이지만 경제적으로 깊은 한계를 가진다고 주장합니다. 블록체인을 지키는 데 드는 비용이 공격으로 얻을 이익보다 언제나 커야 하므로, 기존의 신뢰 수단에 비해 지극히 비싸다는 것입니다."
     },
     {
-      "topic": "markets",
+      "topic": "law",
       "year": "2018",
       "title": "Price Manipulation in the Bitcoin Ecosystem",
       "url": "https://doi.org/10.1016/j.jmoneco.2017.12.004",
       "cite": "Gandal, Neil, JT Hamrick, Tyler Moore, and Tali Oberman. “Price Manipulation in the Bitcoin Ecosystem.” <i>Journal of Monetary Economics</i> 95 (2018): 86–96. https://doi.org/10.1016/j.jmoneco.2017.12.004.",
       "en": "Analyzes suspicious trading on the Mt. Gox exchange, where about 600,000 bitcoins were fraudulently acquired, and shows it likely caused the spike in the USD-BTC exchange rate in late 2013 from about $150 to over $1,000.",
-      "ko": "약 60만 비트코인이 부정하게 취득된 마운트곡스 거래소의 의심 거래를 분석해, 2013년 말 비트코인 가격이 두 달 만에 150달러 안팎에서 1,000달러 이상으로 뛴 원인이 이 거래였을 가능성이 높음을 보입니다."
+      "ko": "약 60만 비트코인이 부정하게 취득된 마운트곡스 거래소의 의심 거래를 분석해, 2013년 말 비트코인 가격이 두 달 만에 150달러 안팎에서 1,000달러 이상으로 뛴 원인이 이 거래였을 가능성이 높음을 보입니다.",
+      "relatedTopics": [
+        "markets"
+      ]
     },
     {
-      "topic": "markets",
+      "topic": "law",
       "year": "2019",
       "title": "Sex, Drugs, and Bitcoin: How Much Illegal Activity Is Financed through Cryptocurrencies?",
       "url": "https://doi.org/10.1093/rfs/hhz015",
       "cite": "Foley, Sean, Jonathan R. Karlsen, and Tālis J. Putniņš. “Sex, Drugs, and Bitcoin: How Much Illegal Activity Is Financed through Cryptocurrencies?” <i>Review of Financial Studies</i> 32, no. 5 (2019): 1798–853. https://doi.org/10.1093/rfs/hhz015.",
       "en": "Estimates that about a quarter of bitcoin users were involved in illegal activity, around $76 billion a year, and that this share declines with mainstream interest in bitcoin and the emergence of more opaque cryptocurrencies.",
-      "ko": "비트코인 이용자의 약 4분의 1이 불법 활동에 관여했고 그 규모가 연간 약 760억 달러에 이른다고 추정합니다. 비트코인에 대한 대중의 관심이 커지고 더 불투명한 암호화폐가 등장하면서 그 비중은 줄어든다는 것도 보입니다."
+      "ko": "비트코인 이용자의 약 4분의 1이 불법 활동에 관여했고 그 규모가 연간 약 760억 달러에 이른다고 추정합니다. 비트코인에 대한 대중의 관심이 커지고 더 불투명한 암호화폐가 등장하면서 그 비중은 줄어든다는 것도 보입니다.",
+      "relatedTopics": [
+        "markets"
+      ]
     },
     {
       "topic": "markets",
@@ -332,7 +363,10 @@
       "url": "https://doi.org/10.1111/jofi.12903",
       "cite": "Griffin, John M., and Amin Shams. “Is Bitcoin Really Untethered?” <i>Journal of Finance</i> 75, no. 4 (2020): 1913–64. https://doi.org/10.1111/jofi.12903.",
       "en": "Investigates whether Tether influenced Bitcoin prices during the 2017 boom. Tether purchases timed after market downturns, attributable to one entity, were followed by sizable price increases, consistent with unbacked digital money inflating prices.",
-      "ko": "2017년 상승장에서 테더가 비트코인 가격에 영향을 주었는지 블록체인 데이터로 추적합니다. 한 주체에게서 나온 테더 매수가 하락장 직후에 집중되고 그 뒤 가격이 크게 올랐다는 점에서, 준비금 없는 디지털 화폐가 가격을 부풀렸다는 가설에 가장 부합한다고 결론짓습니다."
+      "ko": "2017년 상승장에서 테더가 비트코인 가격에 영향을 주었는지 블록체인 데이터로 추적합니다. 한 주체에게서 나온 테더 매수가 하락장 직후에 집중되고 그 뒤 가격이 크게 올랐다는 점에서, 준비금 없는 디지털 화폐가 가격을 부풀렸다는 가설에 가장 부합한다고 결론짓습니다.",
+      "relatedTopics": [
+        "law"
+      ]
     },
     {
       "topic": "markets",
@@ -353,7 +387,7 @@
       "ko": "암호화폐 선물과 현물의 가격 차이(캐리)가 연 40%를 넘을 만큼 커지고 크게 출렁인다는 것을 기록합니다. 레버리지를 원하는 추세 추종형 소액 투자자의 수요와, 규제와 증거금 부담으로 묶인 차익거래 자본이 맞물린 결과로 설명합니다."
     },
     {
-      "topic": "monetary",
+      "topic": "defi",
       "year": "2021",
       "title": "Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets",
       "url": "https://doi.org/10.20955/r.103.153-74",
@@ -368,7 +402,8 @@
       "url": "https://www.bis.org/publ/arpdf/ar2022e3.htm",
       "cite": "Bank for International Settlements. “The Future Monetary System.” Chap. 3 in <i>Annual Economic Report 2022</i>. Bank for International Settlements, 2022. https://www.bis.org/publ/arpdf/ar2022e3.htm.",
       "en": "Argues that structural flaws, the lack of a stable nominal anchor and limits to scalability, make crypto unsuitable as the basis for a monetary system, and that a system grounded in central bank money offers a sounder basis for innovation.",
-      "ko": "안정적인 명목 기준이 없고 확장성에 한계가 있다는 구조적 결함 때문에 크립토는 통화제도의 기반이 되기 어렵다고 보고, 중앙은행 화폐에 기반한 체계가 혁신의 더 튼튼한 토대라고 주장하는 국제결제은행의 보고서입니다."
+      "ko": "안정적인 명목 기준이 없고 확장성에 한계가 있다는 구조적 결함 때문에 크립토는 통화제도의 기반이 되기 어렵다고 보고, 중앙은행 화폐에 기반한 체계가 혁신의 더 튼튼한 토대라고 주장하는 국제결제은행의 보고서입니다.",
+      "type": "report"
     },
     {
       "topic": "monetary",
@@ -377,7 +412,8 @@
       "url": "https://www.bis.org/publ/arpdf/ar2023e3.htm",
       "cite": "Bank for International Settlements. “Blueprint for the Future Monetary System: Improving the Old, Enabling the New.” Chap. 3 in <i>Annual Economic Report 2023</i>. Bank for International Settlements, 2023. https://www.bis.org/publ/arpdf/ar2023e3.htm.",
       "en": "Proposes a unified ledger, a new type of financial market infrastructure that combines central bank money, tokenised deposits and tokenised assets on a programmable platform.",
-      "ko": "중앙은행 화폐, 토큰화된 예금, 토큰화된 자산을 하나의 프로그래밍 가능한 플랫폼에 올리는 통합 원장이라는 새로운 금융시장 인프라를 제안하는 국제결제은행의 보고서입니다."
+      "ko": "중앙은행 화폐, 토큰화된 예금, 토큰화된 자산을 하나의 프로그래밍 가능한 플랫폼에 올리는 통합 원장이라는 새로운 금융시장 인프라를 제안하는 국제결제은행의 보고서입니다.",
+      "type": "report"
     },
     {
       "topic": "monetary",
@@ -386,25 +422,34 @@
       "url": "https://lawreview.uchicago.edu/print-archive/taming-wildcat-stablecoins",
       "cite": "Gorton, Gary B., and Jeffery Y. Zhang. “Taming Wildcat Stablecoins.” <i>University of Chicago Law Review</i> 90, no. 3 (2023): 909–71. https://lawreview.uchicago.edu/print-archive/taming-wildcat-stablecoins.",
       "en": "Argues that stablecoins recreate the circulating private banknotes of the nineteenth century, making their issuers unregulated banks, and examines regulatory options such as bank issuance, one-for-one safe-asset backing and sovereign digital money.",
-      "ko": "스테이블코인은 19세기에 유통되던 민간 은행권을 되살린 것이고 그 발행자는 규제받지 않는 은행이라고 주장합니다. 은행을 통한 발행, 안전자산 일대일 보유, 국가 디지털 화폐 도입 등 금융 안정 위험을 줄이는 선택지의 장단점을 검토합니다."
+      "ko": "스테이블코인은 19세기에 유통되던 민간 은행권을 되살린 것이고 그 발행자는 규제받지 않는 은행이라고 주장합니다. 은행을 통한 발행, 안전자산 일대일 보유, 국가 디지털 화폐 도입 등 금융 안정 위험을 줄이는 선택지의 장단점을 검토합니다.",
+      "relatedTopics": [
+        "law"
+      ]
     },
     {
-      "topic": "monetary",
+      "topic": "defi",
       "year": "2025",
       "title": "Decentralized Exchange: The Uniswap Automated Market Maker",
       "url": "https://doi.org/10.1111/jofi.13405",
       "cite": "Lehar, Alfred, and Christine Parlour. “Decentralized Exchange: The Uniswap Automated Market Maker.” <i>Journal of Finance</i> 80, no. 1 (2025): 321–74. https://doi.org/10.1111/jofi.13405.",
       "en": "Characterizes equilibrium in Uniswap’s liquidity pools and compares this automated market maker with a centralized limit order book using all 95.8 million Uniswap interactions, showing when the AMM dominates.",
-      "ko": "유니스왑 유동성 풀의 균형을 분석하고, 9,580만 건에 이르는 유니스왑 거래 전체를 중앙화된 지정가 주문장과 비교해 자동화 마켓 메이커가 우위에 서는 조건을 밝힙니다."
+      "ko": "유니스왑 유동성 풀의 균형을 분석하고, 9,580만 건에 이르는 유니스왑 거래 전체를 중앙화된 지정가 주문장과 비교해 자동화 마켓 메이커가 우위에 서는 조건을 밝힙니다.",
+      "relatedTopics": [
+        "markets"
+      ]
     },
     {
-      "topic": "monetary",
+      "topic": "defi",
       "year": "2026",
       "title": "Anatomy of a Run: The Terra Luna Crash",
       "url": "https://doi.org/10.1016/j.jfineco.2026.104359",
       "cite": "Liu, Jiageng, Igor Makarov, and Antoinette Schoar. “Anatomy of a Run: The Terra Luna Crash.” <i>Journal of Financial Economics</i> 184 (2026): 104359. https://doi.org/10.1016/j.jfineco.2026.104359.",
       "en": "Traces the three-day collapse of Terra in May 2022 to a run on the Anchor protocol, precipitated by concerns about sustainability rather than third-party manipulation. Wealthier, more sophisticated investors ran first and lost less.",
-      "ko": "2022년 5월 사흘 만에 500억 달러가 사라진 테라 붕괴를 앵커 프로토콜에서 일어난 뱅크런으로 분석합니다. 외부의 시세 조작보다 체계의 지속 가능성에 대한 우려가 원인이었고, 부유하고 정보가 많은 투자자가 먼저 빠져나가 손실이 적었습니다."
+      "ko": "2022년 5월 사흘 만에 500억 달러가 사라진 테라 붕괴를 앵커 프로토콜에서 일어난 뱅크런으로 분석합니다. 외부의 시세 조작보다 체계의 지속 가능성에 대한 우려가 원인이었고, 부유하고 정보가 많은 투자자가 먼저 빠져나가 손실이 적었습니다.",
+      "relatedTopics": [
+        "monetary"
+      ]
     }
   ]
 }

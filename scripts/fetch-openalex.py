@@ -10,6 +10,8 @@ Zenodo uploads, and the ids listed in data/openalex/exclude.txt.
 The whole set is fetched again on every run so citation counts stay current.
 One file per publication year, one work per line, sorted by OpenAlex id, so
 files stay well under GitHub's size limits and weekly git diffs stay small.
+Abstracts are used in memory to check relevance and topic assignment. The
+published records contain bibliographic data and OpenAlex subject metadata.
 
 Needs a free OpenAlex API key in OPENALEX_API_KEY (cursor paging requires one).
 Run:  OPENALEX_API_KEY=... python3 scripts/fetch-openalex.py
@@ -38,7 +40,7 @@ FILTER = ",".join([
 SELECT = ",".join([
     "id", "doi", "title", "publication_year", "publication_date", "authorships",
     "primary_location", "best_oa_location", "cited_by_count", "abstract_inverted_index",
-    "biblio", "language", "primary_topic",
+    "biblio", "language", "primary_topic", "keywords", "topics",
 ])
 MAX_AUTHORS = 12
 
@@ -81,8 +83,8 @@ MONETARY_TERMS = re.compile(r'stable ?coin|\bdefi\b|decentrali[sz]ed financ|\bcb
 TOPIC_TAB = {t: k for k, v in TAB_BY_TOPIC.items() for t in v}
 
 
-def tab(r):
-    if MONETARY_TERMS.search(r["title"] + " " + r["abstract"]):
+def tab(r, abstract_text):
+    if MONETARY_TERMS.search(r["title"] + " " + abstract_text):
         return "monetary"
     return TOPIC_TAB.get(r["oa_topic"]) or TAB_BY_SUBFIELD.get(r["oa_subfield"])
 
@@ -106,8 +108,8 @@ def is_zenodo(r):
     return r["venue"].startswith("Zenodo") or (not r["venue"] and zenodo_link)
 
 
-def keep(r, exclude):
-    return r["id"] not in exclude and not is_zenodo(r) and bool(RELEVANT.search(r["title"] + " " + r["abstract"]))
+def keep(r, abstract_text, exclude):
+    return r["id"] not in exclude and not is_zenodo(r) and bool(RELEVANT.search(r["title"] + " " + abstract_text))
 
 
 def get(params):
@@ -149,6 +151,12 @@ def abstract(inv):
     return clean(" ".join(words[i] for i in sorted(words)))
 
 
+def subject_names(entries):
+    return list(dict.fromkeys(
+        name for entry in entries or [] if (name := clean(entry.get("display_name")))
+    ))[:5]
+
+
 def record(w):
     loc = w.get("primary_location") or {}
     src = loc.get("source") or {}
@@ -173,7 +181,8 @@ def record(w):
         "lang": w.get("language"),
         "oa_topic": ((w.get("primary_topic") or {}).get("display_name")),
         "oa_subfield": (((w.get("primary_topic") or {}).get("subfield") or {}).get("display_name")),
-        "abstract": abstract(w.get("abstract_inverted_index")),
+        "keywords": subject_names(w.get("keywords")),
+        "topics": subject_names(w.get("topics")),
     }
 
 
@@ -187,8 +196,9 @@ def main():
         for w in data["results"]:
             if w.get("title"):
                 r = record(w)
-                if keep(r, exclude):
-                    r["tab"] = tab(r)
+                abstract_text = abstract(w.get("abstract_inverted_index"))
+                if keep(r, abstract_text, exclude):
+                    r["tab"] = tab(r, abstract_text)
                     works[r["id"]] = r
                 else:
                     skipped += 1
