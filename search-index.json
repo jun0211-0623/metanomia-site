@@ -354,6 +354,14 @@
   {
     "lang": "en",
     "type": "People",
+    "title": "Tae Young Shin",
+    "sub": "",
+    "meta": "Member · Metanomia",
+    "url": "/people/tae-young-shin"
+  },
+  {
+    "lang": "en",
+    "type": "People",
     "title": "Taemin Oh",
     "sub": "",
     "meta": "Academic Advisor · Metanomia",
@@ -798,6 +806,14 @@
     "sub": "",
     "meta": "회원 · 메타노미아",
     "url": "/ko/people/sunwoo-hoon"
+  },
+  {
+    "lang": "ko",
+    "type": "사람",
+    "title": "신태영",
+    "sub": "",
+    "meta": "회원 · 메타노미아",
+    "url": "/ko/people/tae-young-shin"
   },
   {
     "lang": "ko",
