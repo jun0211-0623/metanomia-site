@@ -95,8 +95,8 @@
       "topic": "foundations",
       "year": "1998",
       "title": "b-money",
-      "url": "http://www.weidai.com/bmoney.txt",
-      "cite": "Dai, Wei. “b-money.” 1998. http://www.weidai.com/bmoney.txt.",
+      "url": "https://www.weidai.com/bmoney.txt",
+      "cite": "Dai, Wei. “b-money.” 1998. https://www.weidai.com/bmoney.txt.",
       "en": "Describes a protocol through which money and contract enforcement can be provided to and by untraceable entities identified only by digital pseudonyms, in a community that does not rely on government institutions. Cited in the Bitcoin whitepaper.",
       "ko": "디지털 가명으로만 식별되는 익명의 참여자들이 정부 기관에 기대지 않고 화폐와 계약 이행 수단을 스스로 제공하는 프로토콜을 구상합니다. 비트코인 백서가 인용한 문헌입니다."
     },
