@@ -43,7 +43,7 @@
   var pager = root.querySelector('[data-arc-pagination]');
   var tabs = Array.prototype.slice.call(root.querySelectorAll('[data-arc-tab]'));
   var curatedItems = Array.prototype.slice.call(root.querySelectorAll('[data-arc-list] .arc-item'));
-  var heading = root.querySelector('[data-arc-heading]');
+  var staticList = root.querySelector('[data-arc-static]');
   var topics = tabs.map(function (tab) { return tab.getAttribute('data-arc-tab'); });
   var names = {};
   tabs.forEach(function (tab) { names[tab.getAttribute('data-arc-tab')] = tab.querySelector('.arc-tab__name').textContent; });
@@ -147,14 +147,19 @@
   }
 
   // ---- curated view (topic tabs)
-  function renderCurated() {
-    curatedItems.forEach(function (item) { item.hidden = item.getAttribute('data-topic') !== state.topic; });
+  function renderTabs() {
     tabs.forEach(function (tab) {
       var active = tab.getAttribute('data-arc-tab') === state.topic;
       tab.classList.toggle('is-active', active);
       tab.setAttribute('aria-selected', active ? 'true' : 'false');
+      // On narrow screens the tab row scrolls sideways: keep the active tab in view
+      // without scrolling the page.
+      var strip = tab.closest('.arc-tabs');
+      if (active && strip && strip.scrollWidth > strip.clientWidth) {
+        var left = tab.offsetLeft - strip.offsetLeft;
+        if (left < strip.scrollLeft || left + tab.offsetWidth > strip.scrollLeft + strip.clientWidth) strip.scrollLeft = left - 16;
+      }
     });
-    heading.textContent = names[state.topic];
   }
 
   // ---- full archive (Pagefind)
@@ -225,7 +230,9 @@
     var q = state.q.trim();
     status.textContent = COPY.loading;
     resultsView.setAttribute('aria-busy', 'true');
+    var tabMode = !archiveMode();
     loadPagefind().then(function (pf) {
+      if (tabMode) return pf.search(null, { filters: { tab: state.topic }, sort: { rank: 'desc' } });
       var filters = { set: state.curated ? 'curated' : { any: ['curated', 'all'] } };
       var years = yearFilter();
       if (years) filters.year = { any: years };
@@ -262,7 +269,7 @@
     }).then(function (res) {
       if (!res || mine !== ticket) return;
       resultsList.replaceChildren.apply(resultsList, res.rows.map(resultItem));
-      status.textContent = q ? COPY.results(q, res.total) : (state.curated ? COPY.curatedBrowse(res.total) : COPY.browse(res.total));
+      status.textContent = tabMode ? names[state.topic] : q ? COPY.results(q, res.total) : (state.curated ? COPY.curatedBrowse(res.total) : COPY.browse(res.total));
       empty.hidden = res.total > 0;
       renderPager(res.total);
       resultsView.removeAttribute('aria-busy');
@@ -277,11 +284,13 @@
   }
 
   function render() {
-    var full = archiveMode();
-    curatedView.hidden = full;
-    resultsView.hidden = !full;
-    if (full) renderArchive();
-    else { renderCurated(); window.history.replaceState(null, '', pageUrl(1)); }
+    // Topic tabs and search both list from the Pagefind index; the static list of
+    // key papers in the HTML is the no-JavaScript fallback.
+    curatedView.hidden = archiveMode();
+    staticList.hidden = true;
+    resultsView.hidden = false;
+    renderTabs();
+    renderArchive();
   }
 
   // ---- events
@@ -323,8 +332,8 @@
     tab.addEventListener('click', function (event) {
       event.preventDefault();
       state.topic = tab.getAttribute('data-arc-tab');
+      state.page = 1;
       render();
-      tab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
     });
   });
 

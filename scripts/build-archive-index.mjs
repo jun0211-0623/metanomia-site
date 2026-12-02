@@ -15,7 +15,7 @@ const pagefind = await import(pathToFileURL(join(prefix, "node_modules/pagefind/
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const norm = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 
-function page({ title, authors, venue, year, date, cites, abstract, oa, curated, lang }) {
+function page({ title, authors, venue, year, date, cites, abstract, oa, curated, lang, tab }) {
   const meta = (k, v) => (v === undefined || v === null || v === "" ? "" : `<span data-pagefind-meta="${k}:${esc(v)}"></span>`);
   return `<html lang="en"><body>
 <h1>${esc(title)}</h1>
@@ -26,8 +26,10 @@ function page({ title, authors, venue, year, date, cites, abstract, oa, curated,
 ${meta("authors", authors)}${meta("venue", venue)}${meta("year", year)}${meta("cites", cites)}${meta("oa", oa)}${abstract ? meta("abs", "1") : ""}
 <span data-pagefind-filter="year">${esc(year)}</span>
 <span data-pagefind-filter="lang">${esc(lang || "xx")}</span>
+${tab ? `<span data-pagefind-filter="tab">${esc(tab)}</span>` : ""}
 <span data-pagefind-filter="set">${curated ? "curated" : "all"}</span>
 <span data-pagefind-sort="cites">${String(cites || 0).padStart(7, "0")}</span>
+<span data-pagefind-sort="rank">${curated ? "9999999" : String(cites || 0).padStart(7, "0")}</span>
 <span data-pagefind-sort="date">${esc(date || `${year}-01-01`)}</span>
 </div>
 </body></html>`;
@@ -49,7 +51,7 @@ for (const p of archive.papers) {
   const citeText = p.cite.replace(/<[^>]+>/g, "");
   await index.addHTMLFile({
     url: p.url,
-    content: page({ title: p.title, authors: "", venue: "", year: p.year, cites: "", abstract: `${p.en} ${citeText}`, curated: true, lang: "en" }),
+    content: page({ title: p.title, authors: "", venue: "", year: p.year, cites: "", abstract: `${p.en} ${citeText}`, curated: true, lang: "en", tab: p.topic }),
   });
 }
 
@@ -62,7 +64,7 @@ for (const line of lines) {
   if (curatedTitles.has(norm(w.title)) || !w.url) continue;
   const res = await index.addHTMLFile({
     url: w.url,
-    content: page({ title: w.title, authors: authorLine(w), venue: w.venue, year: w.year, date: w.date, cites: w.cites, abstract: w.abstract, lang: w.lang, oa: w.oa_url && w.oa_url !== w.url ? w.oa_url : "" }),
+    content: page({ title: w.title, authors: authorLine(w), venue: w.venue, year: w.year, date: w.date, cites: w.cites, abstract: w.abstract, lang: w.lang, tab: w.tab, oa: w.oa_url && w.oa_url !== w.url ? w.oa_url : "" }),
   });
   if (res.errors.length) throw new Error(res.errors.join("\n"));
   n += 1;

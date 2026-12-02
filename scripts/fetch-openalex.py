@@ -38,7 +38,7 @@ FILTER = ",".join([
 SELECT = ",".join([
     "id", "doi", "title", "publication_year", "publication_date", "authorships",
     "primary_location", "best_oa_location", "cited_by_count", "abstract_inverted_index",
-    "biblio", "language",
+    "biblio", "language", "primary_topic",
 ])
 MAX_AUTHORS = 12
 
@@ -61,6 +61,30 @@ RELEVANT = re.compile("|".join([
     r"بيتكوين", r"بتکوین", r"البتكوين", r"البتکوين", r"مشفرة", r"العملات الافتراضية", r"العملات الرقمية",
     r"رمزارز", r"ارز دیجیتال", r"بلاکچین", r"بلوكتشين",
 ]), re.I)
+
+
+# Archive tab for each work, from OpenAlex's primary topic (or its subfield when the
+# topic is not listed). Ids match the topics in data/archive.json. Works that mention
+# stablecoins, DeFi or CBDCs go to "monetary" whatever their OpenAlex topic.
+TAB_BY_TOPIC = {
+'markets':['Stock Market Forecasting Methods','Financial Risk and Volatility Modeling','Financial Markets and Investment Strategies','Market Dynamics and Volatility','Complex Systems and Time Series Analysis','Risk and Portfolio Optimization','Sentiment Analysis and Opinion Mining','Stochastic processes and financial applications','Sustainable Finance and Green Bonds','COVID-19 Pandemic Impacts','Complex Network Analysis Techniques'],
+'protocol':['Blockchain Technology Applications and Security','Cryptography and Data Security','Advanced Malware Detection Techniques','Information and Cyber Security','Network Security and Intrusion Detection','Cryptographic Implementations and Security','Distributed systems and fault tolerance','Privacy-Preserving Technologies in Data','Internet Traffic Analysis and Secure E-voting','User Authentication and Security Systems','Cryptography and Residue Arithmetic','Spam and Phishing Detection','Smart Grid Energy Management','Advanced Graph Neural Networks','Anomaly Detection Techniques and Applications'],
+'economics':['FinTech, Crowdfunding, Digital Finance','Technology Adoption and User Behaviour','Financial Literacy and Behavior','Economic theories and models','Economic Theory and Institutions','Decision-Making and Behavioral Economics','Political Economy and Marxism','Energy, Environment, Economic Growth','Digital Economy and Transformation','Accounting Theory and Financial Reporting','Green IT and Sustainability','Financial Literacy, Pension, Retirement Analysis','Gambling Behavior and Treatments'],
+'monetary':['Monetary Policy and Economic Impact','Islamic Finance and Banking Studies','Banking stability, regulation, efficiency','Global Financial Crisis and Policies','Digital Transformation in Financial Services'],
+'law':['Digital Transformation in Law','Cybercrime and Law Enforcement Studies','Crime, Illicit Activities, and Governance','Taxation and Legal Issues','Indonesian Legal and Regulatory Studies','Terrorism, Counterterrorism, and Political Violence','Taxation and Compliance Studies','Digital and Cyber Forensics','Digitalization, Law, and Regulation','Family and Matrimonial Law','Criminal Law and Policy','Ukrainian Legal and Forensic Studies','Education, Law, and Society','Securities Regulation and Market Practices','Corporate Insolvency and Governance','Economic Sanctions and International Relations','Conflict of Laws and Jurisdiction','Legal principles and applications','Cybersecurity and Cyber Warfare Studies'],
+}
+TAB_BY_SUBFIELD = {'Finance':'markets','Statistical and Nonlinear Physics':'markets','Statistics and Probability':'markets',
+'Information Systems':'protocol','Computer Networks and Communications':'protocol','Software':'protocol','Hardware and Architecture':'protocol','Artificial Intelligence':'protocol','Electrical and Electronic Engineering':'protocol','Computer Science Applications':'protocol','Signal Processing':'protocol','Computational Theory and Mathematics':'protocol',
+'Economics and Econometrics':'economics','General Economics, Econometrics and Finance':'economics','Accounting':'economics','Management Science and Operations Research':'economics','Management Information Systems':'economics','Information Systems and Management':'economics','Marketing':'economics','Strategy and Management':'economics','Management of Technology and Innovation':'economics','General Decision Sciences':'economics',
+'Law':'law','Sociology and Political Science':'law','Political Science and International Relations':'law'}
+MONETARY_TERMS = re.compile(r'stable ?coin|\bdefi\b|decentrali[sz]ed financ|\bcbdcs?\b|central bank digital|automated market maker|uniswap|lending protocol',re.I)
+TOPIC_TAB = {t: k for k, v in TAB_BY_TOPIC.items() for t in v}
+
+
+def tab(r):
+    if MONETARY_TERMS.search(r["title"] + " " + r["abstract"]):
+        return "monetary"
+    return TOPIC_TAB.get(r["oa_topic"]) or TAB_BY_SUBFIELD.get(r["oa_subfield"])
 
 
 EXCLUDE_FILE = ROOT / "data/openalex/exclude.txt"
@@ -147,6 +171,8 @@ def record(w):
         "oa_url": oa.get("pdf_url") or oa.get("landing_page_url"),
         "cites": w.get("cited_by_count", 0),
         "lang": w.get("language"),
+        "oa_topic": ((w.get("primary_topic") or {}).get("display_name")),
+        "oa_subfield": (((w.get("primary_topic") or {}).get("subfield") or {}).get("display_name")),
         "abstract": abstract(w.get("abstract_inverted_index")),
     }
 
@@ -162,6 +188,7 @@ def main():
             if w.get("title"):
                 r = record(w)
                 if keep(r, exclude):
+                    r["tab"] = tab(r)
                     works[r["id"]] = r
                 else:
                     skipped += 1

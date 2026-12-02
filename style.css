@@ -2819,15 +2819,16 @@ html[lang="en"] .article__body p {
 /* Archive (curated external papers) */
 .arc { background: var(--white); padding-bottom: clamp(72px, 8vw, 112px); scroll-margin-top: 88px; }
 .arc-tabs { border-bottom: 1px solid var(--ink); background: var(--white); }
-.arc-tabs__row { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border-left: 1px solid var(--line); }
+.arc-tabs__row { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); border-left: 1px solid var(--line); }
 .arc-tab {
   position: relative;
   display: flex;
+  flex-direction: column;
   justify-content: space-between;
   align-items: flex-start;
-  gap: 10px;
-  min-height: 104px;
-  padding: 26px 22px 24px;
+  gap: 12px;
+  min-height: 116px;
+  padding: 22px 18px 20px;
   border-right: 1px solid var(--line);
   color: var(--body);
   font-size: clamp(16px, 1.25vw, 19px);

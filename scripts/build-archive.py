@@ -85,14 +85,14 @@ TEXT = {
 }
 
 
-def main_html(data, lang, works_count, updated, langs):
+def main_html(data, lang, works_count, updated, langs, tab_counts):
     t = TEXT[lang]
     prefix = "/ko" if lang == "ko" else ""
     names = {tp["id"]: tp[lang] for tp in data["topics"]}
     tabs = "".join(
         f'<a class="arc-tab" href="?topic={tp["id"]}" data-arc-tab="{tp["id"]}" role="tab">'
         f'<span class="arc-tab__name">{html.escape(tp[lang])}</span>'
-        f'<span class="arc-tab__count">{sum(1 for p in data["papers"] if p["topic"] == tp["id"])}</span></a>'
+        f'<span class="arc-tab__count">{sum(1 for p in data["papers"] if p["topic"] == tp["id"]) + tab_counts.get(tp["id"], 0):,}</span></a>'
         for tp in data["topics"]
     )
     rows = []
@@ -151,10 +151,12 @@ def main_html(data, lang, works_count, updated, langs):
         f'          <div class="container"><nav class="arc-tabs__row" role="tablist" aria-label="{t["topics_label"]}">{tabs}</nav></div>\n'
         '        </div>\n'
         '        <div class="container">\n'
+        '          <div data-arc-static>\n'
         '          <div class="arc-head">\n'
         f'            <h2 class="arc-head__title" data-arc-heading>{t["all"]}</h2>\n'
         '          </div>\n'
         '          <div class="arc-list" data-arc-list>\n' + "\n".join(rows) + "\n"
+        '          </div>\n'
         '          </div>\n'
         '        </div>\n'
         '      </div>\n'
@@ -177,13 +179,14 @@ def build(lang):
     # (same rule as scripts/build-archive-index.mjs).
     norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
     curated = {norm(p["title"]) for p in data["papers"]}
-    counts = {}
+    counts, tab_counts = {}, {}
     for f in (ROOT / "data/openalex").glob("works-*.jsonl"):
         for line in f.open(encoding="utf-8"):
             if line.strip():
                 w = json.loads(line)
                 if not w.get("url") or norm(w["title"]) in curated:
                     continue
+                tab_counts[w.get("tab")] = tab_counts.get(w.get("tab"), 0) + 1
                 code = w.get("lang") or "xx"
                 counts[code] = counts.get(code, 0) + 1
     works_count = sum(counts.values())
@@ -206,10 +209,10 @@ def build(lang):
     else:
         page = re.sub(r'(<a class="nav__lang" href=")/papers(")', r"\1/archive\2", page)
         page = re.sub(r'(<a class="nav__drawer-link" href=")/papers(">EN)', r"\1/archive\2", page)
-    page = re.sub(r"<main id=\"main-content\">.*?</main>", lambda m: main_html(data, lang, works_count, updated, langs), page, flags=re.S)
-    page = page.replace('  <script src="/js/papers-filter.js" defer></script>\n', '  <script src="/js/archive.js?v=20261202c" defer></script>\n')
+    page = re.sub(r"<main id=\"main-content\">.*?</main>", lambda m: main_html(data, lang, works_count, updated, langs, tab_counts), page, flags=re.S)
+    page = page.replace('  <script src="/js/papers-filter.js" defer></script>\n', '  <script src="/js/archive.js?v=20261202d" defer></script>\n')
     page = re.sub(r'(<a class="nav__(?:link|drawer-link)" href="(?:/ko)?/archive")>(Archive|아카이브)<', r'\1 aria-current="page">\2<', page)
-    page = re.sub(r"/style\.css\?v=[0-9a-z-]+", "/style.css?v=20261202-archive", page)
+    page = re.sub(r"/style\.css\?v=[0-9a-z-]+", "/style.css?v=20261202-archive2", page)
     out.write_text(page, encoding="utf-8")
     print("wrote", out.relative_to(ROOT), len(data["papers"]), "papers")
 

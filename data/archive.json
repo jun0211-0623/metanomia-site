@@ -29,6 +29,11 @@
       "id": "monetary",
       "en": "Stablecoins, DeFi & the Monetary System",
       "ko": "스테이블코인·디파이·통화제도"
+    },
+    {
+      "id": "law",
+      "en": "Law, Regulation, and Crime",
+      "ko": "법·규제·범죄"
     }
   ],
   "papers": [
