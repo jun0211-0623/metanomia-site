@@ -42,6 +42,14 @@
   {
     "lang": "en",
     "type": "Page",
+    "title": "ARCHIVE",
+    "sub": "A curated archive of key papers on Bitcoin, blockchains and crypto, grouped by topic with Chicago-style citations.",
+    "meta": "",
+    "url": "/archive"
+  },
+  {
+    "lang": "en",
+    "type": "Page",
     "title": "Crypto Tutoring",
     "sub": "Explore Crypto Tutoring, a Metanomia media program.",
     "meta": "",
@@ -1078,6 +1086,14 @@
     "sub": "화폐·금융·크립토의 변화를 메타노미아의 관점으로 읽는 크립토 뉴스.",
     "meta": "",
     "url": "/ko/crypto-news"
+  },
+  {
+    "lang": "ko",
+    "type": "페이지",
+    "title": "ARCHIVE | 아카이브",
+    "sub": "비트코인, 블록체인, 크립토에 관한 주요 논문을 주제별로 모으고 시카고 양식 서지 정보를 붙였습니다.",
+    "meta": "",
+    "url": "/ko/archive"
   },
   {
     "lang": "ko",

@@ -14,7 +14,7 @@ PAGES = [
     'about.html', 'publications.html', 'media.html', 'members.html',
     'media/weekly-crypto.html', 'media/ask-the-author.html', 'media/crypto-tutoring.html',
     'media/crypto-issues.html', 'media/reading-crypto.html',
-    'crypto-news.html', 'contact.html', 'privacy.html', 'terms.html',
+    'crypto-news.html', 'archive.html', 'contact.html', 'privacy.html', 'terms.html',
 ]
 
 TYPES = {
