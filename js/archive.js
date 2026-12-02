@@ -29,6 +29,8 @@
   var input = root.querySelector('[data-arc-q]');
   var sortSel = root.querySelector('[data-arc-sort]');
   var yearSel = root.querySelector('[data-arc-years]');
+  var langSel = root.querySelector('[data-arc-lang]');
+  var listedLangs = Array.prototype.slice.call(langSel.options).map(function (o) { return o.value; }).filter(function (v) { return v && v !== 'other'; });
   var range = root.querySelector('[data-arc-range]');
   var fromIn = root.querySelector('[data-arc-from]');
   var toIn = root.querySelector('[data-arc-to]');
@@ -57,6 +59,7 @@
     sort: ['cites', 'date'].indexOf(params.get('sort')) >= 0 ? params.get('sort') : '',
     from: /^\d{4}$/.test(params.get('from') || '') ? Number(params.get('from')) : null,
     to: /^\d{4}$/.test(params.get('to') || '') ? Number(params.get('to')) : null,
+    lang: params.get('lang') === 'other' || listedLangs.indexOf(params.get('lang')) >= 0 ? params.get('lang') : '',
     curated: params.get('curated') === '1',
     page: /^\d+$/.test(params.get('page') || '') ? Math.max(1, Number(params.get('page'))) : 1
   };
@@ -69,21 +72,23 @@
     range.hidden = yearSel.value !== 'custom';
     fromIn.value = state.from || '';
     toIn.value = state.to || '';
+    langSel.value = state.lang;
     curatedBox.checked = state.curated;
   }
 
   function archiveMode() {
-    return Boolean(state.q.trim() || state.sort || state.from || state.to);
+    return Boolean(state.q.trim() || state.sort || state.from || state.to || state.lang);
   }
 
   function pageUrl(page) {
     var url = new URL(window.location.href);
-    ['topic', 'q', 'sort', 'from', 'to', 'curated', 'page'].forEach(function (k) { url.searchParams.delete(k); });
+    ['topic', 'q', 'sort', 'from', 'to', 'lang', 'curated', 'page'].forEach(function (k) { url.searchParams.delete(k); });
     if (archiveMode()) {
       if (state.q.trim()) url.searchParams.set('q', state.q.trim());
       if (state.sort) url.searchParams.set('sort', state.sort);
       if (state.from) url.searchParams.set('from', String(state.from));
       if (state.to) url.searchParams.set('to', String(state.to));
+      if (state.lang) url.searchParams.set('lang', state.lang);
       if (state.curated) url.searchParams.set('curated', '1');
     } else {
       url.searchParams.set('topic', state.topic);
@@ -224,6 +229,8 @@
       var filters = { set: state.curated ? 'curated' : { any: ['curated', 'all'] } };
       var years = yearFilter();
       if (years) filters.year = { any: years };
+      if (state.lang === 'other') filters.lang = { none: listedLangs };
+      else if (state.lang) filters.lang = state.lang;
       var opts = { filters: filters };
       if (state.sort) opts.sort = state.sort === 'cites' ? { cites: 'desc' } : { date: 'desc' };
       else if (!q) opts.sort = { cites: 'desc' };
@@ -309,6 +316,7 @@
       render();
     });
   });
+  langSel.addEventListener('change', function () { state.lang = langSel.value; state.page = 1; render(); });
   curatedBox.addEventListener('change', function () { state.curated = curatedBox.checked; state.page = 1; render(); });
 
   tabs.forEach(function (tab) {

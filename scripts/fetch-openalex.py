@@ -3,7 +3,8 @@
 
 Scope: journal articles (type:article) published 2008 or later whose title or
 abstract mentions bitcoin, cryptocurrency, stablecoin, or decentralized finance.
-Retracted works and paratext (covers, tables of contents) are left out.
+Retracted works and paratext (covers, tables of contents) are left out, and so
+are works whose title and abstract contain no crypto term (see RELEVANT).
 
 The whole set is fetched again on every run so citation counts stay current.
 One file per publication year, one work per line, sorted by OpenAlex id, so
@@ -39,6 +40,30 @@ SELECT = ",".join([
     "biblio", "language",
 ])
 MAX_AUTHORS = 12
+
+# OpenAlex's search also matches works whose visible title and abstract say
+# nothing about crypto (poetry, medicine, local-government finance). Keep a work
+# only if its title or abstract contains one of these terms, in any language.
+RELEVANT = re.compile("|".join([
+    r"bitcoin", r"bitcóin", r"\bbtc\b", r"crypto", r"krypto", r"kripto", r"cripto",
+    r"stable ?coin", r"decentrali[sz]ed financ", r"\bdefi\b", r"blockchain", r"block chain",
+    r"ethereum", r"distributed ledger", r"digital currenc", r"virtual currenc", r"\bcbdcs?\b",
+    r"non-fungible", r"\bnfts?\b", r"\btoken", r"initial coin offering", r"\bicos?\b", r"altcoin",
+    r"proof[- ]of[- ](?:work|stake)", r"smart contract", r"nakamoto", r"satoshi", r"lightning network",
+    r"monero", r"tether", r"binance", r"coinbase", r"web3", r"silk road", r"darknet market", r"virtuelle? währung", r"digitale? währung",
+    r"monnaie virtuelle", r"finanças descentralizadas", r"finanzas descentralizadas", r"finance décentralisée",
+    r"биткоин", r"биткойн", r"біткоїн", r"криптовал", r"блокчейн",
+    r"비트코인", r"암호화폐", r"가상화폐", r"가상자산", r"암호자산", r"스테이블", r"블록체인", r"디파이",
+    r"比特币", r"比特幣", r"加密", r"区块链", r"區塊鏈", r"虚拟货币", r"虛擬貨幣", r"数字货币", r"數位貨幣",
+    r"稳定币", r"穩定幣", r"ビットコイン", r"暗号資産", r"暗号通貨", r"仮想通貨", r"ブロックチェーン",
+    r"tiền mã hóa", r"tiền ảo", r"tiền điện tử",
+    r"بيتكوين", r"بتکوین", r"البتكوين", r"البتکوين", r"مشفرة", r"العملات الافتراضية", r"العملات الرقمية",
+    r"رمزارز", r"ارز دیجیتال", r"بلاکچین", r"بلوكتشين",
+]), re.I)
+
+
+def relevant(r):
+    return bool(RELEVANT.search(r["title"] + " " + r["abstract"]))
 
 
 def get(params):
@@ -108,19 +133,22 @@ def record(w):
 
 def main():
     params = {"filter": FILTER, "select": SELECT, "per_page": 200, "cursor": "*"}
-    works, total = {}, None
+    works, total, skipped = {}, None, 0
     while params["cursor"]:
         data = get(params)
         total = data["meta"]["count"]
         for w in data["results"]:
             if w.get("title"):
                 r = record(w)
-                works[r["id"]] = r
+                if relevant(r):
+                    works[r["id"]] = r
+                else:
+                    skipped += 1
         params["cursor"] = data["meta"].get("next_cursor")
         print(f"  {len(works)}/{total}", file=sys.stderr, end="\r")
         if not data["results"]:
             break
-    if total and len(works) < total * 0.95:
+    if total and len(works) + skipped < total * 0.95:
         raise SystemExit(f"Only {len(works)} of {total} works fetched; keeping the old file.")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     by_year = {}
@@ -136,7 +164,7 @@ def main():
                 f.write(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n")
         tmp.replace(OUT_DIR / f"works-{year}.jsonl")
     (OUT_DIR / "updated.txt").write_text(time.strftime("%Y-%m-%d") + "\n")
-    print(f"\nwrote data/openalex/works-*.jsonl: {len(works)} works in {len(by_year)} files (OpenAlex count {total})")
+    print(f"\nwrote data/openalex/works-*.jsonl: {len(works)} works in {len(by_year)} files, {skipped} without crypto terms left out (OpenAlex count {total})")
 
 
 if __name__ == "__main__":
