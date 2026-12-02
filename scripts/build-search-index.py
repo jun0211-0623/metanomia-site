@@ -11,9 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Pages that get a plain "Page" entry, in the order they should appear.
 PAGES = [
-    'about.html', 'publications.html', 'media.html', 'members.html',
-    'media/weekly-crypto.html', 'media/ask-the-author.html', 'media/crypto-tutoring.html',
-    'media/crypto-issues.html', 'media/reading-crypto.html',
+    'about.html', 'publications.html', 'members.html',
     'crypto-news.html', 'archive.html', 'contact.html', 'privacy.html', 'terms.html',
 ]
 

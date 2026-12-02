@@ -660,10 +660,6 @@ html[lang="ko"] .cat-tabs + .cat-hero--compact .cat-intro {
 .pub-research__h { color: var(--ink); font-size: clamp(28px, 3.4vw, 42px); font-weight: 600; letter-spacing: -0.3px; }
 
 /* Media page — cover tiles stand in for episode artwork (podcast pre-launch) */
-.media-cover { width: 100%; height: 100%; background: linear-gradient(155deg, #161616, #0a0a0a); display: flex; flex-direction: column; justify-content: space-between; padding: 22px; }
-.media-cover__num { font-size: clamp(44px, 6vw, 92px); font-weight: 800; line-height: 1; letter-spacing: -2px; color: rgba(255,255,255,.10); }
-.media-cover__cadence { align-self: flex-start; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); border: 1px solid rgba(200,255,52,.4); padding: 5px 10px; }
-.media-note { margin-top: 44px; font-size: 15px; line-height: 1.55; color: rgba(255,255,255,.55); }
 
 @media (max-width: 900px) {
   .pub-series { grid-template-columns: repeat(2, 1fr); }
@@ -1277,38 +1273,7 @@ html[lang="ko"] .crypto-news-thought__body {
   }
 }
 /* Media program pages and the future YouTube feed. */
-.nav__dropdown--media { min-width: 270px; }
-.pub-series--media .pub-series__box { justify-content: center; }
-.media-program__type { font-size: clamp(14px, .95vw, 16px); line-height: 1.25; font-weight: 750; letter-spacing: .05em; color: #fff; }
-.media-program__name { margin-top: 18px; font-size: clamp(20px, 1.65vw, 26px); line-height: 1.2; font-weight: 650; letter-spacing: -.25px; color: var(--accent); }
-.media-feed { background: var(--white); padding: 64px 0 88px; }
-.media-feed__title { color: var(--ink); font-size: clamp(28px, 3.4vw, 42px); font-weight: 600; letter-spacing: -.3px; margin-bottom: 36px; }
-.media-empty { padding: 72px 24px; border: 1px solid var(--line); text-align: center; }
-.media-empty__title { color: var(--ink); font-size: clamp(24px, 2.5vw, 34px); font-weight: 500; line-height: 1.25; }
-.media-empty__copy { margin-top: 14px; color: var(--body); font-size: 16px; line-height: 1.65; word-break: keep-all; }
-.media-video-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px 28px; }
-.media-video-grid[hidden], .media-empty[hidden] { display: none; }
-.media-video { display: flex; flex-direction: column; }
-.media-video__media { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #0d0d0d; }
-.media-video__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
-.media-video:hover .media-video__media img { transform: scale(1.02); }
-.media-video__play { position: absolute; left: 18px; bottom: 16px; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; color: #000; background: var(--accent); font-size: 14px; padding-left: 2px; }
-.media-video__type { margin-top: 18px; color: var(--body); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
-.media-video__title { margin-top: 9px; color: var(--ink); font-size: clamp(19px, 1.55vw, 24px); line-height: 1.28; font-weight: 500; word-break: keep-all; }
-.media-video__date { margin-top: 12px; color: var(--body); font-size: 14px; }
-.media-intro__body p { word-break: keep-all; }
-.media-tabs + .cat-hero .cat-intro {
-  grid-template-columns: minmax(320px, .82fr) minmax(0, 1.18fr);
-  gap: clamp(20px, 1.5vw, 24px);
-}
-@media (max-width: 991px) {
-  .media-tabs + .cat-hero .cat-intro {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
-}
-@media (max-width: 900px) { .media-video-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 600px) { .media-video-grid { grid-template-columns: 1fr; } }
+
 /* ===========================================================
    METANOMIA EDITORIAL SYSTEM
    Original asymmetric layouts for the home, publication archive,
@@ -1776,8 +1741,7 @@ html[lang="ko"] .cat-tabs + .cat-hero--compact .cat-intro__q {
   font-size: clamp(25px, 3vw, 40px);
   line-height: 1.38;
 }
-html[lang="ko"] .cat-tabs + .cat-hero--compact .cat-intro__q,
-html[lang="ko"] .media-tabs + .cat-hero--compact .cat-intro__q {
+html[lang="ko"] .cat-tabs + .cat-hero--compact .cat-intro__q {
   font-size: clamp(22px, 2.1vw, 31px);
   letter-spacing: -.015em;
   white-space: nowrap;
@@ -1972,8 +1936,7 @@ html[lang="ko"] .cat-tabs + .cat-hero--compact .cat-intro__body {
   .cat-tabs__row { justify-content: flex-start; }
   .cat-intro,
   html[lang="ko"] .cat-tabs + .cat-hero--compact .cat-intro { grid-template-columns: 1fr; gap: 30px; }
-  html[lang="ko"] .cat-tabs + .cat-hero--compact .cat-intro__q,
-  html[lang="ko"] .media-tabs + .cat-hero--compact .cat-intro__q {
+  html[lang="ko"] .cat-tabs + .cat-hero--compact .cat-intro__q {
     font-size: clamp(20px, 5.5vw, 23px);
     white-space: normal;
   }
@@ -2100,252 +2063,6 @@ html[lang="en"] .cat-title.cat-title--long { white-space: nowrap; }
    MEDIA INDEX
    A numbered editorial directory distinct from the report archive.
    =========================================================== */
-.media-index {
-  background: var(--editorial-paper);
-  color: var(--ink);
-  border-bottom: 1px solid #c7c8bf;
-}
-.media-index .pub-hero {
-  padding: clamp(38px, 4.2vw, 64px) 0 0;
-}
-.media-index .pub-hero > .container {
-  display: grid;
-  grid-template-columns: minmax(180px, .45fr) minmax(0, .55fr);
-  grid-template-areas:
-    "back label"
-    "title title";
-  align-items: end;
-  padding-bottom: clamp(34px, 4vw, 58px);
-  border-bottom: 1px solid var(--ink);
-}
-.media-index .pub-hero .cat-back {
-  grid-area: back;
-  width: max-content;
-  margin: 0;
-  color: var(--body);
-}
-.media-index .pub-hero > .container::after {
-  grid-area: label;
-  justify-self: end;
-  content: "METANOMIA MEDIA";
-  color: var(--body);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .16em;
-}
-.media-index .pub-title {
-  grid-area: title;
-  margin-top: clamp(34px, 4vw, 58px);
-  color: var(--ink);
-  font-size: clamp(34px, 3.7vw, 54px);
-  font-weight: 650;
-  line-height: .92;
-  letter-spacing: -.065em;
-}
-.media-index .media-index__programs {
-  padding: 0 0 clamp(58px, 7vw, 96px);
-}
-.media-index .pub-series--media {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 clamp(34px, 5vw, 72px);
-  margin: 0;
-  counter-reset: media-program;
-}
-.media-index .pub-series--media .pub-series__box {
-  counter-increment: media-program;
-  position: relative;
-  display: grid;
-  grid-template-columns: 52px minmax(0, 1fr) 28px;
-  grid-template-rows: auto auto;
-  align-items: center;
-  gap: 7px 18px;
-  min-height: 128px;
-  padding: 26px 2px 24px 0;
-  border: 0;
-  border-bottom: 1px solid #b8bab0;
-  background: transparent;
-  transition: border-color .2s ease, background-color .2s ease;
-}
-.media-index .media-latest {
-  position: relative;
-  display: grid;
-  align-content: center;
-  min-height: 150px;
-  padding: 26px 36px 24px 0;
-  border-top: 1px solid var(--ink);
-  border-bottom: 1px solid var(--ink);
-}
-.media-index .media-latest + .pub-series__box { border-top: 1px solid var(--ink); }
-.media-index .media-latest__label {
-  color: var(--ink);
-  font-size: clamp(24px, 2.2vw, 34px);
-  font-weight: 650;
-  line-height: 1.16;
-  letter-spacing: -.035em;
-}
-.media-index .media-latest__link {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 5px 18px;
-  margin-top: 13px;
-  color: var(--ink);
-}
-.media-index .media-latest__link[hidden] { display: none; }
-.media-index .media-latest__program {
-  grid-column: 1;
-  color: var(--body);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
-.media-index .media-latest__title {
-  grid-column: 1;
-  font-size: 18px;
-  line-height: 1.35;
-}
-.media-index .media-latest__date {
-  grid-column: 2;
-  grid-row: 1 / 3;
-  align-self: end;
-  color: var(--body);
-  font-size: 13px;
-}
-.media-index .media-latest__link::after {
-  position: absolute;
-  right: 2px;
-  top: 50%;
-  content: "\2197";
-  font-size: 21px;
-  transform: translateY(-50%);
-}
-.media-index .media-latest__empty {
-  margin-top: 13px;
-  color: var(--body);
-  font-size: 15px;
-}
-.media-index .pub-series--media .pub-series__box::before {
-  grid-column: 1;
-  grid-row: 1 / 3;
-  align-self: start;
-  content: "0" counter(media-program);
-  color: #85887e;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: .08em;
-  font-variant-numeric: tabular-nums;
-}
-.media-index .pub-series--media .pub-series__box::after {
-  grid-column: 3;
-  grid-row: 1 / 3;
-  justify-self: end;
-  content: "\2197";
-  color: var(--ink);
-  font-size: 21px;
-  transition: transform .2s ease, color .2s ease;
-}
-.media-index .media-program__type {
-  grid-column: 2;
-  grid-row: 1;
-  color: var(--body);
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.3;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-}
-.media-index .media-program__name {
-  grid-column: 2;
-  grid-row: 2;
-  margin: 0;
-  color: var(--ink);
-  font-size: clamp(24px, 2.2vw, 34px);
-  font-weight: 650;
-  line-height: 1.16;
-  letter-spacing: -.035em;
-  transition: transform .2s ease, color .2s ease;
-}
-.media-index .pub-series--media .pub-series__box:hover {
-  border-color: var(--ink);
-  background: linear-gradient(90deg, rgba(200,255,52,.2), transparent 72%);
-}
-.media-index .pub-series--media .pub-series__box:hover .media-program__name {
-  color: #3f5700;
-  transform: translateX(6px);
-}
-.media-index .pub-series--media .pub-series__box:hover::after {
-  color: #3f5700;
-  transform: translate(3px, -3px);
-}
-
-.media-index + .media-feed {
-  padding: clamp(70px, 7vw, 104px) 0 clamp(78px, 8vw, 116px);
-  background: #fff;
-}
-.media-index + .media-feed .media-feed__title {
-  display: flex;
-  align-items: baseline;
-  gap: 22px;
-  margin-bottom: 34px;
-  font-size: clamp(26px, 3.1vw, 41px);
-  line-height: 1.05;
-}
-.media-index + .media-feed .media-feed__title::before {
-  content: "VIDEO ARCHIVE";
-  color: var(--body);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .14em;
-}
-.media-index + .media-feed .media-empty {
-  position: relative;
-  isolation: isolate;
-  display: grid;
-  align-content: center;
-  min-height: clamp(280px, 26vw, 380px);
-  padding: clamp(42px, 6vw, 86px);
-  overflow: hidden;
-  border: 0;
-  background: var(--editorial-coal);
-  text-align: left;
-}
-.media-index + .media-feed .media-empty[hidden] { display: none; }
-.media-index + .media-feed .media-empty::before {
-  content: "CHANNEL OPENING SOON";
-  margin-bottom: 24px;
-  color: var(--accent);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .15em;
-}
-.media-index + .media-feed .media-empty::after {
-  position: absolute;
-  z-index: -1;
-  right: clamp(6px, 4vw, 60px);
-  bottom: -30px;
-  content: "00";
-  color: var(--accent);
-  font-size: clamp(150px, 22vw, 320px);
-  font-weight: 750;
-  line-height: .8;
-  letter-spacing: -.1em;
-  opacity: .12;
-}
-.media-index + .media-feed .media-empty__title {
-  max-width: 24ch;
-  color: #fff;
-  font-size: clamp(28px, 3.3vw, 46px);
-  font-weight: 600;
-  line-height: 1.18;
-  letter-spacing: -.035em;
-}
-.media-index + .media-feed .media-empty__copy {
-  max-width: 48ch;
-  margin-top: 18px;
-  color: #b7bbb3;
-  font-size: clamp(16px, 1.3vw, 19px);
-}
 
 .cta#newsletter {
   padding: clamp(30px, 2.8vw, 42px) 0;
@@ -2398,7 +2115,6 @@ html[lang="en"] .cat-title.cat-title--long { white-space: nowrap; }
 .cta#newsletter .signup__status { color: rgba(0,0,0,.68); }
 
 @media (max-width: 900px) {
-  .media-index .pub-title { font-size: clamp(34px, 6vw, 54px); }
   .cta#newsletter .cta__grid {
     grid-template-columns: 1fr;
     align-items: start;
@@ -2408,47 +2124,7 @@ html[lang="en"] .cat-title.cat-title--long { white-space: nowrap; }
   .cta#newsletter .signup { transform: none; }
 }
 
-@media (max-width: 720px) {
-  .media-index .pub-title { font-size: clamp(26px, 8vw, 36px); }
-  .media-index .pub-series--media { grid-template-columns: 1fr; }
-  .media-index .media-latest + .pub-series__box { border-top: 0; }
-  .media-index .pub-series--media .pub-series__box,
-  .media-index .pub-series--media .pub-series__box:first-child {
-    grid-column: 1;
-    grid-template-columns: 46px minmax(0, 1fr) 26px;
-    min-height: 112px;
-    padding: 22px 0;
-  }
-  .media-index + .media-feed .media-feed__title {
-    display: block;
-  }
-  .media-index + .media-feed .media-feed__title::before {
-    display: block;
-    margin-bottom: 14px;
-  }
-  .media-index + .media-feed .media-empty {
-    min-height: 270px;
-    padding: 36px 28px;
-  }
-  .media-index + .media-feed .media-empty::after {
-    right: -10px;
-    font-size: 150px;
-  }
-}
-
 @media (max-width: 480px) {
-  .media-index .pub-hero > .container { display: block; }
-  .media-index .pub-hero > .container::after {
-    display: block;
-    margin-top: 22px;
-  }
-  .media-index .pub-title { margin-top: 32px; font-size: 36px; }
-  .media-index .pub-series--media .pub-series__box,
-  .media-index .pub-series--media .pub-series__box:first-child {
-    grid-template-columns: 36px minmax(0, 1fr) 22px;
-    gap: 6px 12px;
-  }
-  .media-index .media-program__name { font-size: 23px; }
   .cta#newsletter .signup__form {
     display: grid;
     grid-template-columns: 1fr;
@@ -2456,15 +2132,6 @@ html[lang="en"] .cat-title.cat-title--long { white-space: nowrap; }
   }
   .cta#newsletter .signup__input { border-bottom: 2px solid var(--ink); }
   .cta#newsletter .signup__btn { min-height: 52px; }
-}
-
-/* Align media-program descriptions with the third item in the media tabs. */
-@media (min-width: 992px) {
-  .media-tabs + .cat-hero--compact .cat-intro,
-  html[lang="ko"] .media-tabs + .cat-hero--compact .cat-intro {
-    grid-template-columns: minmax(280px, .32fr) minmax(0, .68fr);
-    gap: clamp(24px, 2vw, 32px);
-  }
 }
 
 /* Align report-series descriptions with the Perspectives item in the tabs. */

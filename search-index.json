@@ -10,26 +10,10 @@
   {
     "lang": "en",
     "type": "Page",
-    "title": "Ask the Author",
-    "sub": "Explore Ask the Author, a Metanomia media program.",
-    "meta": "",
-    "url": "/media/ask-the-author"
-  },
-  {
-    "lang": "en",
-    "type": "Page",
     "title": "Contact",
     "sub": "Get in touch with Metanomia: research inquiries, media, and partnerships.",
     "meta": "",
     "url": "/contact"
-  },
-  {
-    "lang": "en",
-    "type": "Page",
-    "title": "Crypto Issues",
-    "sub": "Explore Crypto Issues, a Metanomia media program.",
-    "meta": "",
-    "url": "/media/crypto-issues"
   },
   {
     "lang": "en",
@@ -46,22 +30,6 @@
     "sub": "Key papers for understanding money, finance, and crypto, organized by topic.",
     "meta": "",
     "url": "/archive"
-  },
-  {
-    "lang": "en",
-    "type": "Page",
-    "title": "Crypto Tutoring",
-    "sub": "Explore Crypto Tutoring, a Metanomia media program.",
-    "meta": "",
-    "url": "/media/crypto-tutoring"
-  },
-  {
-    "lang": "en",
-    "type": "Page",
-    "title": "Media",
-    "sub": "Explore Metanomia’s video programs and YouTube content.",
-    "meta": "",
-    "url": "/media"
   },
   {
     "lang": "en",
@@ -90,26 +58,10 @@
   {
     "lang": "en",
     "type": "Page",
-    "title": "Reading Crypto",
-    "sub": "Explore Reading Crypto, a Metanomia media program.",
-    "meta": "",
-    "url": "/media/reading-crypto"
-  },
-  {
-    "lang": "en",
-    "type": "Page",
     "title": "Terms of Use",
     "sub": "Terms governing the use of the Metanomia website and its public content.",
     "meta": "",
     "url": "/terms"
-  },
-  {
-    "lang": "en",
-    "type": "Page",
-    "title": "This Week in Crypto",
-    "sub": "Explore This Week in Crypto, a Metanomia media program.",
-    "meta": "",
-    "url": "/media/weekly-crypto"
   },
   {
     "lang": "en",
@@ -1034,50 +986,10 @@
   {
     "lang": "ko",
     "type": "페이지",
-    "title": "영상",
-    "sub": "메타노미아의 영상 프로그램과 유튜브 콘텐츠를 소개합니다.",
-    "meta": "",
-    "url": "/ko/media"
-  },
-  {
-    "lang": "ko",
-    "type": "페이지",
-    "title": "이번 주 크립토",
-    "sub": "위클리 크립토 뉴스 ‘이번 주 크립토’ 프로그램을 소개합니다.",
-    "meta": "",
-    "url": "/ko/media/weekly-crypto"
-  },
-  {
-    "lang": "ko",
-    "type": "페이지",
     "title": "이용약관",
     "sub": "메타노미아 웹사이트와 공개 콘텐츠의 이용 조건을 안내합니다.",
     "meta": "",
     "url": "/ko/terms"
-  },
-  {
-    "lang": "ko",
-    "type": "페이지",
-    "title": "저자에게 묻다",
-    "sub": "연구원 인터뷰 ‘저자에게 묻다’ 프로그램을 소개합니다.",
-    "meta": "",
-    "url": "/ko/media/ask-the-author"
-  },
-  {
-    "lang": "ko",
-    "type": "페이지",
-    "title": "책으로 읽는 크립토",
-    "sub": "북토크 ‘책으로 읽는 크립토’ 프로그램을 소개합니다.",
-    "meta": "",
-    "url": "/ko/media/reading-crypto"
-  },
-  {
-    "lang": "ko",
-    "type": "페이지",
-    "title": "크립토 과외",
-    "sub": "크립토 핵심 개념 교육 ‘크립토 과외’ 프로그램을 소개합니다.",
-    "meta": "",
-    "url": "/ko/media/crypto-tutoring"
   },
   {
     "lang": "ko",
@@ -1094,13 +1006,5 @@
     "sub": "화폐 · 금융 · 크립토를 이해하는 데 바탕이 되는 주요 논문을 주제별로 정리합니다.",
     "meta": "",
     "url": "/ko/archive"
-  },
-  {
-    "lang": "ko",
-    "type": "페이지",
-    "title": "크립토 쟁점",
-    "sub": "주제 토론 ‘크립토 쟁점’ 프로그램을 소개합니다.",
-    "meta": "",
-    "url": "/ko/media/crypto-issues"
   }
 ]

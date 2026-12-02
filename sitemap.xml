@@ -178,22 +178,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/"/>
   </url>
   <url>
-    <loc>https://metanomia-site.vercel.app/media</loc>
-    <lastmod>2026-08-04</lastmod>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/media"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/media"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/media"/>
-  </url>
-  <url>
-    <loc>https://metanomia-site.vercel.app/ko/media</loc>
-    <lastmod>2026-08-04</lastmod>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/media"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/media"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/media"/>
-  </url>
-  <url>
     <loc>https://metanomia-site.vercel.app/people/boyoung-park</loc>
     <lastmod>2026-08-04</lastmod>
     <priority>0.6</priority>
@@ -610,96 +594,6 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/archive"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/archive"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/archive"/>
-  </url>
-  <url>
-    <loc>https://metanomia-site.vercel.app/ko/media/weekly-crypto</loc>
-    <lastmod>2026-08-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/media/weekly-crypto"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/media/weekly-crypto"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/media/weekly-crypto"/>
-  </url>
-  <url>
-    <loc>https://metanomia-site.vercel.app/media/weekly-crypto</loc>
-    <lastmod>2026-08-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/media/weekly-crypto"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/media/weekly-crypto"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/media/weekly-crypto"/>
-  </url>
-  <url>
-    <loc>https://metanomia-site.vercel.app/ko/media/ask-the-author</loc>
-    <lastmod>2026-08-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/media/ask-the-author"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/media/ask-the-author"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/media/ask-the-author"/>
-  </url>
-  <url>
-    <loc>https://metanomia-site.vercel.app/media/ask-the-author</loc>
-    <lastmod>2026-08-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/media/ask-the-author"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/media/ask-the-author"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/media/ask-the-author"/>
-  </url>
-  <url>
-    <loc>https://metanomia-site.vercel.app/ko/media/crypto-tutoring</loc>
-    <lastmod>2026-08-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/media/crypto-tutoring"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/media/crypto-tutoring"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/media/crypto-tutoring"/>
-  </url>
-  <url>
-    <loc>https://metanomia-site.vercel.app/media/crypto-tutoring</loc>
-    <lastmod>2026-08-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/media/crypto-tutoring"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/media/crypto-tutoring"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/media/crypto-tutoring"/>
-  </url>
-  <url>
-    <loc>https://metanomia-site.vercel.app/ko/media/crypto-issues</loc>
-    <lastmod>2026-08-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/media/crypto-issues"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/media/crypto-issues"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/media/crypto-issues"/>
-  </url>
-  <url>
-    <loc>https://metanomia-site.vercel.app/media/crypto-issues</loc>
-    <lastmod>2026-08-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/media/crypto-issues"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/media/crypto-issues"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/media/crypto-issues"/>
-  </url>
-  <url>
-    <loc>https://metanomia-site.vercel.app/ko/media/reading-crypto</loc>
-    <lastmod>2026-08-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/media/reading-crypto"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/media/reading-crypto"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/media/reading-crypto"/>
-  </url>
-  <url>
-    <loc>https://metanomia-site.vercel.app/media/reading-crypto</loc>
-    <lastmod>2026-08-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/media/reading-crypto"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/media/reading-crypto"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/media/reading-crypto"/>
   </url>
   <url><loc>https://metanomia-site.vercel.app/ko/terms</loc></url>
   <url><loc>https://metanomia-site.vercel.app/terms</loc></url>

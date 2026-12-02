@@ -31,6 +31,26 @@
       "source": "/:path(.*).ko",
       "destination": "/ko/:path(.*)",
       "permanent": true
+    },
+    {
+      "source": "/media",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/media/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/media",
+      "destination": "/ko",
+      "permanent": true
+    },
+    {
+      "source": "/ko/media/:path*",
+      "destination": "/ko",
+      "permanent": true
     }
   ],
   "headers": [
