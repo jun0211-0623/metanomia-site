@@ -43,7 +43,7 @@
     "lang": "en",
     "type": "Page",
     "title": "ARCHIVE",
-    "sub": "A curated archive of key papers on Bitcoin, blockchains and crypto, grouped by topic with Chicago-style citations.",
+    "sub": "Key papers for understanding money, finance, and crypto, organized by topic.",
     "meta": "",
     "url": "/archive"
   },
@@ -1091,7 +1091,7 @@
     "lang": "ko",
     "type": "페이지",
     "title": "ARCHIVE | 아카이브",
-    "sub": "비트코인, 블록체인, 크립토에 관한 주요 논문을 주제별로 모으고 시카고 양식 서지 정보를 붙였습니다.",
+    "sub": "화폐 · 금융 · 크립토를 이해하는 데 바탕이 되는 주요 논문을 주제별로 정리합니다.",
     "meta": "",
     "url": "/ko/archive"
   },

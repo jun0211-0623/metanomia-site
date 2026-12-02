@@ -2895,3 +2895,4 @@ html[lang="en"] .article__body p {
   .arc-item__year { font-size: 17px; }
 }
 @media (min-width: 1101px) and (max-width: 1240px) { .nav__menu { gap: 24px; } }
+.arc-title { word-break: keep-all; }

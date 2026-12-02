@@ -15,9 +15,9 @@ SITE = "https://metanomia-site.vercel.app"
 TEXT = {
     "en": {
         "title": "Archive | Metanomia",
-        "desc": "A curated archive of key papers on Bitcoin, blockchains and crypto, grouped by topic with Chicago-style citations.",
+        "desc": "Key papers for understanding money, finance, and crypto, organized by topic.",
         "h1": "ARCHIVE",
-        "lead": "Key papers on Bitcoin, blockchains and crypto, grouped by topic. Each entry links to the original source.",
+        "lead": "What research was crypto built on, and what is being debated now? Key papers for understanding money, finance, and crypto, organized by topic.",
         "topics_label": "Topics",
         "all": "All papers",
         "search_ph": "Search title, author, journal",
@@ -27,9 +27,9 @@ TEXT = {
     },
     "ko": {
         "title": "아카이브 | 메타노미아",
-        "desc": "비트코인, 블록체인, 크립토에 관한 주요 논문을 주제별로 모으고 시카고 양식 서지 정보를 붙였습니다.",
+        "desc": "화폐 · 금융 · 크립토를 이해하는 데 바탕이 되는 주요 논문을 주제별로 정리합니다.",
         "h1": 'ARCHIVE <span aria-hidden="true">|</span> 아카이브',
-        "lead": "비트코인, 블록체인, 크립토에 관한 주요 논문을 주제별로 모았습니다. 각 항목에서 원문으로 바로 이동할 수 있습니다.",
+        "lead": "크립토는 어떤 연구 위에서 만들어졌고, 지금 무엇이 논의되고 있는가? 화폐&nbsp;·&nbsp;금융&nbsp;·&nbsp;크립토를 이해하는 데 바탕이 되는 주요 논문을 주제별로 정리합니다.",
         "topics_label": "주제",
         "all": "전체 논문",
         "search_ph": "제목, 저자, 학술지로 검색",
@@ -69,7 +69,7 @@ def main_html(data, lang):
         '    <section class="cat-hero about-hero about-hero--paper">\n'
         '      <div class="container cat-hero__title">\n'
         f'        <a class="cat-back" href="{prefix}/publications">{back}</a>\n'
-        f'        <h1 class="cat-title">{t["h1"]}</h1>\n'
+        f'        <h1 class="cat-title arc-title">{t["h1"]}</h1>\n'
         f'        <p class="about-hero__lead">{t["lead"]}</p>\n'
         '      </div>\n'
         '    </section>\n'
