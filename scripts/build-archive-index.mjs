@@ -1,0 +1,73 @@
+// Build the archive search index (Pagefind) from data/openalex/works-*.jsonl
+// plus the curated papers in data/archive.json.
+//
+// Runs on Vercel at deploy time (see vercel.json buildCommand), so the index
+// itself is never committed. Locally:
+//   npm install --prefix /tmp/pf pagefind@1.6.0 && PAGEFIND_PREFIX=/tmp/pf node scripts/build-archive-index.mjs
+import { readFileSync, readdirSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath, pathToFileURL } from "node:url";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const prefix = process.env.PAGEFIND_PREFIX || "/tmp/pf";
+const pagefind = await import(pathToFileURL(join(prefix, "node_modules/pagefind/lib/index.js")).href);
+
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const norm = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+
+function page({ title, authors, venue, year, date, cites, abstract, oa, curated }) {
+  const meta = (k, v) => (v === undefined || v === null || v === "" ? "" : `<span data-pagefind-meta="${k}:${esc(v)}"></span>`);
+  return `<html lang="en"><body>
+<h1>${esc(title)}</h1>
+<p data-pagefind-weight="3">${esc(authors)}</p>
+<p data-pagefind-weight="2">${esc(venue)}</p>
+<p>${esc(abstract)}</p>
+<div data-pagefind-ignore>
+${meta("authors", authors)}${meta("venue", venue)}${meta("year", year)}${meta("cites", cites)}${meta("oa", oa)}${abstract ? meta("abs", "1") : ""}
+<span data-pagefind-filter="year">${esc(year)}</span>
+<span data-pagefind-filter="set">${curated ? "curated" : "all"}</span>
+<span data-pagefind-sort="cites">${String(cites || 0).padStart(7, "0")}</span>
+<span data-pagefind-sort="date">${esc(date || `${year}-01-01`)}</span>
+</div>
+</body></html>`;
+}
+
+const authorLine = (w) => {
+  const names = w.authors.slice(0, 5).join(", ");
+  return w.n_authors > 5 ? `${names} et al.` : names;
+};
+
+const { index, errors } = await pagefind.createIndex({ forceLanguage: "en", maxFragments: 2000 });
+if (errors.length) throw new Error(errors.join("\n"));
+
+// Curated papers first: they replace any OpenAlex duplicate with the same title.
+const archive = JSON.parse(readFileSync(join(ROOT, "data/archive.json"), "utf8"));
+const curatedTitles = new Set();
+for (const p of archive.papers) {
+  curatedTitles.add(norm(p.title));
+  const citeText = p.cite.replace(/<[^>]+>/g, "");
+  await index.addHTMLFile({
+    url: p.url,
+    content: page({ title: p.title, authors: "", venue: "", year: p.year, cites: "", abstract: `${p.en} ${citeText}`, curated: true }),
+  });
+}
+
+let n = 0;
+const dir = join(ROOT, "data/openalex");
+const lines = readdirSync(dir).filter((f) => /^works-\d+\.jsonl$/.test(f)).flatMap((f) => readFileSync(join(dir, f), "utf8").split("\n"));
+for (const line of lines) {
+  if (!line) continue;
+  const w = JSON.parse(line);
+  if (curatedTitles.has(norm(w.title)) || !w.url) continue;
+  const res = await index.addHTMLFile({
+    url: w.url,
+    content: page({ title: w.title, authors: authorLine(w), venue: w.venue, year: w.year, date: w.date, cites: w.cites, abstract: w.abstract, oa: w.oa_url && w.oa_url !== w.url ? w.oa_url : "" }),
+  });
+  if (res.errors.length) throw new Error(res.errors.join("\n"));
+  n += 1;
+}
+
+const out = await index.writeFiles({ outputPath: join(ROOT, "pagefind-archive") });
+if (out.errors.length) throw new Error(out.errors.join("\n"));
+console.log(`archive index: ${archive.papers.length} curated + ${n} OpenAlex works -> pagefind-archive/`);
+await pagefind.close();

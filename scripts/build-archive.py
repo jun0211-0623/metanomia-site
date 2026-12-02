@@ -4,6 +4,7 @@
 The page shell (head, header, footer) is taken from papers.html / ko/papers.html.
 Run from anywhere:  python3 scripts/build-archive.py
 """
+import datetime
 import html
 import json
 import re
@@ -20,8 +21,22 @@ TEXT = {
         "lead": "What research was crypto built on, and what is being debated now? Key papers for understanding money, finance, and crypto, organized by topic.",
         "topics_label": "Topics",
         "all": "All papers",
-        "search_ph": "Search title, author, journal",
+        "search_ph": "Search {n} papers by title, author, journal, abstract",
         "search_label": "Search the archive",
+        "search_btn": "Search",
+        "sort": "Sort",
+        "sort_rel": "Relevance",
+        "sort_cites": "Most cited",
+        "sort_date": "Newest",
+        "period": "Period",
+        "any_time": "Any time",
+        "since": "Since {y}",
+        "custom": "Custom range",
+        "from": "From year",
+        "to": "To year",
+        "curated_only": "Key papers only",
+        "curated": "Key paper",
+        "note": "Source: OpenAlex · updated weekly · last updated {date}",
         "empty": "No papers match your search.",
         "pages_label": "Archive pages",
     },
@@ -32,15 +47,29 @@ TEXT = {
         "lead": "크립토는 어떤 연구 위에서 만들어졌고, 지금 무엇이 논의되고 있는가? 화폐&nbsp;·&nbsp;금융&nbsp;·&nbsp;크립토를 이해하는 데 바탕이 되는 주요 논문을 주제별로 정리합니다.",
         "topics_label": "주제",
         "all": "전체 논문",
-        "search_ph": "제목, 저자, 학술지로 검색",
+        "search_ph": "논문 {n}편에서 검색: 제목, 저자, 학술지, 초록",
         "search_label": "아카이브 검색",
+        "search_btn": "검색",
+        "sort": "정렬",
+        "sort_rel": "관련도순",
+        "sort_cites": "인용 많은 순",
+        "sort_date": "최신순",
+        "period": "기간",
+        "any_time": "전체 기간",
+        "since": "{y}년부터",
+        "custom": "기간 지정",
+        "from": "시작 연도",
+        "to": "끝 연도",
+        "curated_only": "핵심 논문만",
+        "curated": "핵심 논문",
+        "note": "출처: OpenAlex · 매주 업데이트 · 최근 업데이트 {date}",
         "empty": "검색 결과가 없습니다.",
         "pages_label": "아카이브 페이지",
     },
 }
 
 
-def main_html(data, lang):
+def main_html(data, lang, works_count, updated):
     t = TEXT[lang]
     prefix = "/ko" if lang == "ko" else ""
     names = {tp["id"]: tp[lang] for tp in data["topics"]}
@@ -53,16 +82,20 @@ def main_html(data, lang):
     rows = []
     for p in data["papers"]:
         rows.append(
-            f'          <article class="arc-item" data-topic="{p["topic"]}">\n'
+            f'          <article class="arc-item" data-topic="{p["topic"]}" data-url="{html.escape(p["url"])}">\n'
             f'            <span class="arc-item__year">{p["year"]}</span>\n'
             f'            <div class="arc-item__body">\n'
-            f'              <span class="arc-item__topic">{html.escape(names[p["topic"]])}</span>\n'
+            f'              <span class="arc-item__topic">{html.escape(t["curated"])} · {html.escape(names[p["topic"]])}</span>\n'
             f'              <h3 class="arc-item__title"><a href="{html.escape(p["url"])}" target="_blank" rel="noopener">{html.escape(p["title"])}</a></h3>\n'
             f'              <p class="arc-item__desc">{html.escape(p[lang])}</p>\n'
             f'              <p class="arc-item__cite">{p["cite"]}</p>\n'
             f'            </div>\n'
             f'          </article>'
         )
+    year = updated.year
+    year_opts = "".join(f'<option value="{y}">{t["since"].format(y=y)}</option>' for y in (year, year - 1, year - 4))
+    count = f"{works_count + len(data['papers']):,}"
+    stamp = f"{updated.year}년 {updated.month}월 {updated.day}일" if lang == "ko" else updated.strftime("%B %-d, %Y")
     back = "← 연구·간행물로" if lang == "ko" else "← Back to Publications"
     return (
         '<main id="main-content">\n'
@@ -74,19 +107,41 @@ def main_html(data, lang):
         '      </div>\n'
         '    </section>\n'
         '    <section class="arc" data-archive>\n'
-        '      <div class="arc-tabs">\n'
-        f'        <div class="container"><nav class="arc-tabs__row" role="tablist" aria-label="{t["topics_label"]}">{tabs}</nav></div>\n'
+        '      <div class="arc-find">\n'
+        '        <div class="container">\n'
+        '          <form class="arc-find__form" role="search" data-arc-form>\n'
+        '            <label class="arc-find__box">\n'
+        '              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>\n'
+        f'              <input type="search" name="q" data-arc-q placeholder="{t["search_ph"].format(n=count)}" aria-label="{t["search_label"]}" autocomplete="off" />\n'
+        '            </label>\n'
+        f'            <button class="arc-find__btn" type="submit">{t["search_btn"]}</button>\n'
+        '          </form>\n'
+        '          <div class="arc-find__opts">\n'
+        f'            <label class="arc-find__opt"><span>{t["sort"]}</span><select data-arc-sort><option value="">{t["sort_rel"]}</option><option value="cites">{t["sort_cites"]}</option><option value="date">{t["sort_date"]}</option></select></label>\n'
+        f'            <label class="arc-find__opt"><span>{t["period"]}</span><select data-arc-years><option value="">{t["any_time"]}</option>{year_opts}<option value="custom">{t["custom"]}</option></select></label>\n'
+        f'            <span class="arc-find__range" data-arc-range hidden><input type="number" inputmode="numeric" min="2008" max="{year}" placeholder="2008" aria-label="{t["from"]}" data-arc-from /><span aria-hidden="true">–</span><input type="number" inputmode="numeric" min="2008" max="{year}" placeholder="{year}" aria-label="{t["to"]}" data-arc-to /></span>\n'
+        f'            <label class="arc-find__check"><input type="checkbox" data-arc-curated /><span>{t["curated_only"]}</span></label>\n'
+        f'            <span class="arc-find__note">{t["note"].format(date=stamp)}</span>\n'
+        '          </div>\n'
+        '        </div>\n'
         '      </div>\n'
-        '      <div class="container">\n'
+        '      <div data-arc-curated-view>\n'
+        '        <div class="arc-tabs">\n'
+        f'          <div class="container"><nav class="arc-tabs__row" role="tablist" aria-label="{t["topics_label"]}">{tabs}</nav></div>\n'
+        '        </div>\n'
+        '        <div class="container">\n'
+        '          <div class="arc-head">\n'
+        f'            <h2 class="arc-head__title" data-arc-heading>{t["all"]}</h2>\n'
+        '          </div>\n'
+        '          <div class="arc-list" data-arc-list>\n' + "\n".join(rows) + "\n"
+        '          </div>\n'
+        '        </div>\n'
+        '      </div>\n'
+        '      <div class="container" data-arc-results-view hidden>\n'
         '        <div class="arc-head">\n'
-        f'          <h2 class="arc-head__title" data-arc-heading>{t["all"]}</h2>\n'
-        '          <label class="arc-search">\n'
-        '            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>\n'
-        f'            <input type="search" data-arc-search placeholder="{t["search_ph"]}" aria-label="{t["search_label"]}" autocomplete="off" />\n'
-        '          </label>\n'
+        '          <h2 class="arc-head__title" data-arc-status aria-live="polite"></h2>\n'
         '        </div>\n'
-        '        <div class="arc-list" data-arc-list>\n' + "\n".join(rows) + "\n"
-        '        </div>\n'
+        '        <div class="arc-list" data-arc-results></div>\n'
         f'        <p class="arc-empty" data-arc-empty hidden>{t["empty"]}</p>\n'
         f'        <nav class="crypto-news-list-pagination" data-arc-pagination aria-label="{t["pages_label"]}" hidden></nav>\n'
         '      </div>\n'
@@ -97,6 +152,10 @@ def main_html(data, lang):
 
 def build(lang):
     data = json.loads((ROOT / "data/archive.json").read_text(encoding="utf-8"))
+    works_count = sum(
+        1 for f in (ROOT / "data/openalex").glob("works-*.jsonl") for line in f.open(encoding="utf-8") if line.strip()
+    )
+    updated = datetime.date.fromisoformat((ROOT / "data/openalex/updated.txt").read_text().strip())
     src = ROOT / ("ko/papers.html" if lang == "ko" else "papers.html")
     out = ROOT / ("ko/archive.html" if lang == "ko" else "archive.html")
     page = src.read_text(encoding="utf-8")
@@ -114,8 +173,8 @@ def build(lang):
     else:
         page = re.sub(r'(<a class="nav__lang" href=")/papers(")', r"\1/archive\2", page)
         page = re.sub(r'(<a class="nav__drawer-link" href=")/papers(">EN)', r"\1/archive\2", page)
-    page = re.sub(r"<main id=\"main-content\">.*?</main>", lambda m: main_html(data, lang), page, flags=re.S)
-    page = page.replace('  <script src="/js/papers-filter.js" defer></script>\n', '  <script src="/js/archive.js?v=20261202" defer></script>\n')
+    page = re.sub(r"<main id=\"main-content\">.*?</main>", lambda m: main_html(data, lang, works_count, updated), page, flags=re.S)
+    page = page.replace('  <script src="/js/papers-filter.js" defer></script>\n', '  <script src="/js/archive.js?v=20261202b" defer></script>\n')
     page = re.sub(r'(<a class="nav__(?:link|drawer-link)" href="(?:/ko)?/archive")>(Archive|아카이브)<', r'\1 aria-current="page">\2<', page)
     page = re.sub(r"/style\.css\?v=[0-9a-z-]+", "/style.css?v=20261202-archive", page)
     out.write_text(page, encoding="utf-8")

@@ -1,0 +1,45 @@
+name: Update paper archive
+
+# Every Monday 09:00 KST: fetch the crypto papers from OpenAlex again (new papers
+# and fresh citation counts), rebuild the archive pages, and push to main.
+# Vercel then builds the search index (scripts/build-archive-index.mjs) on deploy.
+on:
+  schedule:
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: homepage-publish
+  queue: max
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch papers from OpenAlex
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python scripts/fetch-openalex.py
+      - name: Rebuild archive pages
+        run: python scripts/build-archive.py
+      - name: Audit
+        run: python scripts/audit-site.py
+      - name: Commit and push
+        run: |
+          git add data/openalex archive.html ko/archive.html
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "metanomia-archive-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update paper archive from OpenAlex ($(date -u +%Y-%m-%d))"
+          git pull --rebase origin main
+          git push origin main
