@@ -46,8 +46,10 @@ if (errors.length) throw new Error(errors.join("\n"));
 // Curated papers first: they replace any OpenAlex duplicate with the same title.
 const archive = JSON.parse(readFileSync(join(ROOT, "data/archive.json"), "utf8"));
 const curatedTitles = new Set();
+const seenUrls = new Set(); // Pagefind keeps one record per URL, so skip repeats ourselves
 for (const p of archive.papers) {
   curatedTitles.add(norm(p.title));
+  seenUrls.add(p.url);
   const citeText = p.cite.replace(/<[^>]+>/g, "");
   await index.addHTMLFile({
     url: p.url,
@@ -57,11 +59,12 @@ for (const p of archive.papers) {
 
 let n = 0;
 const dir = join(ROOT, "data/openalex");
-const lines = readdirSync(dir).filter((f) => /^works-\d+\.jsonl$/.test(f)).flatMap((f) => readFileSync(join(dir, f), "utf8").split("\n"));
+const lines = readdirSync(dir).sort().filter((f) => /^works-\d+\.jsonl$/.test(f)).flatMap((f) => readFileSync(join(dir, f), "utf8").split("\n"));
 for (const line of lines) {
   if (!line) continue;
   const w = JSON.parse(line);
-  if (curatedTitles.has(norm(w.title)) || !w.url) continue;
+  if (curatedTitles.has(norm(w.title)) || !w.url || seenUrls.has(w.url)) continue;
+  seenUrls.add(w.url);
   const res = await index.addHTMLFile({
     url: w.url,
     content: page({ title: w.title, authors: authorLine(w), venue: w.venue, year: w.year, date: w.date, cites: w.cites, abstract: w.abstract, lang: w.lang, tab: w.tab, oa: w.oa_url && w.oa_url !== w.url ? w.oa_url : "" }),

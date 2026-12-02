@@ -176,16 +176,18 @@ def main_html(data, lang, works_count, updated, langs, tab_counts):
 def build(lang):
     data = json.loads((ROOT / "data/archive.json").read_text(encoding="utf-8"))
     # Count what the search index holds: works with a link that are not already curated
-    # (same rule as scripts/build-archive-index.mjs).
+    # and not a repeat of a link already counted (same rule as scripts/build-archive-index.mjs).
     norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
     curated = {norm(p["title"]) for p in data["papers"]}
+    seen_urls = {p["url"] for p in data["papers"]}
     counts, tab_counts = {}, {}
-    for f in (ROOT / "data/openalex").glob("works-*.jsonl"):
+    for f in sorted((ROOT / "data/openalex").glob("works-*.jsonl")):
         for line in f.open(encoding="utf-8"):
             if line.strip():
                 w = json.loads(line)
-                if not w.get("url") or norm(w["title"]) in curated:
+                if not w.get("url") or norm(w["title"]) in curated or w["url"] in seen_urls:
                     continue
+                seen_urls.add(w["url"])
                 tab_counts[w.get("tab")] = tab_counts.get(w.get("tab"), 0) + 1
                 code = w.get("lang") or "xx"
                 counts[code] = counts.get(code, 0) + 1
