@@ -1,7 +1,49 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-01T10:18:57+09:00",
+  "generated_at_kst": "2026-12-02T09:47:27+09:00",
   "items": [
+    {
+      "slug": "2026-12-02-crypto-news-da4bb358d6",
+      "date_kst": "2026-12-02",
+      "title": "Two Russian Exchanges Launch Crypto Trading as Six-Month Purchase Freeze Takes Effect for Nonresidents from “Unfriendly” Countries",
+      "content": "Russia’s Moscow Exchange and SPB Exchange began trading crypto assets on December 1. Both exchanges listed bitcoin, ether and the dollar-pegged stablecoin Tether (USDT). A six-month suspension also took effect that day, barring nonresidents from countries Russia designates as “unfriendly” from buying crypto assets through Russian intermediaries.\nA Russian law that took effect on September 1 allowed existing exchanges and intermediaries to handle crypto asset transactions. On Moscow Exchange, investors place orders through brokers, and a digital depository holds the crypto assets. Individuals who qualify as residents under Russian law must pass a test before buying crypto assets, regardless of whether they are qualified investors. Non-qualified investors can buy up to 300,000 rubles’ worth across the three listed assets annually through each intermediary. The asset and purchase limits do not apply to qualified investors.\nThe six-month restriction also covers purchases of foreign digital financial instruments and transfers of digital rights abroad. The Bank of Russia said the measure was intended to prevent circumvention of existing restrictions on cross-border money transfers. During the suspension, affected nonresident individuals working in Russia can still buy crypto assets and foreign digital financial instruments up to the amount of wages paid into an account at a bank or other credit institution.",
+      "metanomia_thought": "When established brokers handle crypto orders, they can also check investor eligibility and enforce purchase limits. Russia’s case shows how regulated intermediaries can determine who is allowed to trade and which digital rights can be transferred abroad.",
+      "sources": [
+        {
+          "title": "Московская биржа начала торги цифровыми валютами",
+          "url": "https://www.moex.com/n106525"
+        },
+        {
+          "title": "СПБ Биржа начала торги криптовалютами",
+          "url": "https://spbexchange.ru/about/news/b40c255b-8858-4a16-b380-44ebc703c84d/"
+        },
+        {
+          "title": "Федеральный закон от 04.08.2026 № 282-ФЗ «О цифровых валютах и цифровых правах»",
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_540983/"
+        },
+        {
+          "title": "Bank of Russia suspends transactions in digital currencies and digital rights for non-residents from unfriendly countries",
+          "url": "https://www.cbr.ru/eng/press/event/?id=33034"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-02-crypto-news-51b0cba3fe",
+      "date_kst": "2026-12-02",
+      "title": "Korea’s FIU Plans Clearer Crypto Business Registration Criteria for Messaging Apps, Gift Cards and Referral Links",
+      "content": "At a December 1 roundtable, South Korea’s Financial Intelligence Unit (FIU) discussed registration requirements for crypto businesses that use messaging apps, gift cards or referral links. The FIU plans to add criteria and examples for each model to its registration manual for virtual asset service providers (VASPs).\nParticipants said that when a messaging platform and a trading service are operated by different companies, determining who must register requires examining who collects fees, who controls assets or private keys (secret keys used to sign crypto transfers), and who is involved in recruiting users and running the service. Participants also said that repeatedly providing a service that effectively cashes out crypto through gift cards could amount to buying, selling or exchanging crypto, or brokering, arranging or acting as an agent for such transactions.\nRecruiting users for overseas exchanges through referral links could amount to brokering or arranging transactions, depending on whether compensation is tied to trading activity, how often the activity occurs and how closely the referrer is involved in completing trades. Participants also said referrers could face criminal liability as accomplices, depending on their involvement in an unregistered business.\nThe Act on Reporting and Using Specified Financial Transaction Information applies to transactions conducted abroad by VASPs when their effects reach South Korea. Overseas VASPs that target customers in South Korea are also required to register. The FIU identified Korean-language services, support for payments in Korean won and marketing to domestic users as indicators that a provider is targeting customers in South Korea. The FIU has responded to identified cases of unregistered operations by notifying investigative authorities and requesting that domestic access be blocked. As of December, the FIU said it had referred 47 unregistered firms to investigators. The Broadcasting, Media and Communications Standards Commission decided to block access in South Korea to the 29 that were operating websites.",
+      "metanomia_thought": "The service that attracts users to a crypto transaction may differ from the one with the authority to move their assets. When a transaction spans multiple services, identifying who collects the fees and who controls the assets helps determine each provider’s registration obligations and responsibilities.",
+      "sources": [
+        {
+          "title": "온라인을 통한 신종 미신고 가상자산 영업에 적극 대응하겠습니다. - FIU, 12.1(화) 「신종 가상자산 영업행위 대응 관련 민간 전문가 간담회」 개최",
+          "url": "https://www.fsc.go.kr/no010101/88280"
+        },
+        {
+          "title": "특정 금융거래정보의 보고 및 이용 등에 관한 법률",
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20261002&lsiSeq=290725"
+        }
+      ]
+    },
     {
       "slug": "2026-12-01-crypto-news-fd137f8b44",
       "date_kst": "2026-12-01",
