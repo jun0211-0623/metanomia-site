@@ -596,6 +596,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/crypto-news"/>
   </url>
   <url>
+    <loc>https://metanomia-site.vercel.app/archive</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/archive"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/archive"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/archive"/>
+  </url>
+  <url>
+    <loc>https://metanomia-site.vercel.app/ko/archive</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/archive"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/archive"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/archive"/>
+  </url>
+  <url>
     <loc>https://metanomia-site.vercel.app/ko/media/weekly-crypto</loc>
     <lastmod>2026-08-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -4408,20 +4424,4 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/crypto-news-2026-08-12-crypto-news-a26f81e305" />
   </url>
   <!-- GENERATED CRYPTO NEWS END -->
-  <url>
-    <loc>https://metanomia-site.vercel.app/archive</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/archive"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/archive"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/archive"/>
-  </url>
-  <url>
-    <loc>https://metanomia-site.vercel.app/ko/archive</loc>
-    <lastmod>2026-12-02</lastmod>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko/archive"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/archive"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/archive"/>
-  </url>
 </urlset>
