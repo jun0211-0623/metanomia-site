@@ -4,7 +4,8 @@
 Scope: journal articles (type:article) published 2008 or later whose title or
 abstract mentions bitcoin, cryptocurrency, stablecoin, or decentralized finance.
 Retracted works and paratext (covers, tables of contents) are left out, and so
-are works whose title and abstract contain no crypto term (see RELEVANT).
+are works whose title and abstract contain no crypto term (see RELEVANT),
+Zenodo uploads, and the ids listed in data/openalex/exclude.txt.
 
 The whole set is fetched again on every run so citation counts stay current.
 One file per publication year, one work per line, sorted by OpenAlex id, so
@@ -62,8 +63,27 @@ RELEVANT = re.compile("|".join([
 ]), re.I)
 
 
-def relevant(r):
-    return bool(RELEVANT.search(r["title"] + " " + r["abstract"]))
+EXCLUDE_FILE = ROOT / "data/openalex/exclude.txt"
+
+
+def excluded_ids():
+    ids = set()
+    for line in EXCLUDE_FILE.read_text(encoding="utf-8").splitlines():
+        line = line.split("#", 1)[0].strip()
+        if line:
+            ids.add(line)
+    return ids
+
+
+def is_zenodo(r):
+    # Zenodo is an open upload repository, not a reviewed venue. Journal articles that
+    # merely host a copy there keep their journal as venue and are not affected.
+    zenodo_link = (r["doi"] or "").lower().startswith("10.5281/zenodo") or "zenodo.org" in (r["url"] or "")
+    return r["venue"].startswith("Zenodo") or (not r["venue"] and zenodo_link)
+
+
+def keep(r, exclude):
+    return r["id"] not in exclude and not is_zenodo(r) and bool(RELEVANT.search(r["title"] + " " + r["abstract"]))
 
 
 def get(params):
@@ -134,13 +154,14 @@ def record(w):
 def main():
     params = {"filter": FILTER, "select": SELECT, "per_page": 200, "cursor": "*"}
     works, total, skipped = {}, None, 0
+    exclude = excluded_ids()
     while params["cursor"]:
         data = get(params)
         total = data["meta"]["count"]
         for w in data["results"]:
             if w.get("title"):
                 r = record(w)
-                if relevant(r):
+                if keep(r, exclude):
                     works[r["id"]] = r
                 else:
                     skipped += 1
@@ -164,7 +185,7 @@ def main():
                 f.write(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n")
         tmp.replace(OUT_DIR / f"works-{year}.jsonl")
     (OUT_DIR / "updated.txt").write_text(time.strftime("%Y-%m-%d") + "\n")
-    print(f"\nwrote data/openalex/works-*.jsonl: {len(works)} works in {len(by_year)} files, {skipped} without crypto terms left out (OpenAlex count {total})")
+    print(f"\nwrote data/openalex/works-*.jsonl: {len(works)} works in {len(by_year)} files, {skipped} left out (no crypto terms, Zenodo, or exclude.txt) (OpenAlex count {total})")
 
 
 if __name__ == "__main__":

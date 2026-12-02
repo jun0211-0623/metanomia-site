@@ -1,0 +1,3 @@
+# OpenAlex works to leave out of the archive, one id per line (text after # is a note).
+# Use this for works that pass the keyword rule only because OpenAlex has wrong metadata.
+W2089052887  # Primo Levi poetry review: OpenAlex attached an unrelated fintech abstract
