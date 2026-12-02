@@ -30,7 +30,9 @@ class MemberProfileTests(unittest.TestCase):
         for page, prefix in ((ROOT / "members.html", "/people/"), (ROOT / "ko" / "members.html", "/ko/people/")):
             html = page.read_text(encoding="utf-8")
             links = re.findall(r'class="person__profile" href="([^"]+)"', html)
-            self.assertEqual(36, len(links), page)
+            cards = re.findall(r'<article class="person"[ >]', html)
+            self.assertGreater(len(cards), 0, page)
+            self.assertEqual(len(cards), len(links), page)
             for link in links:
                 self.assertTrue(link.startswith(prefix), link)
                 relative = link.removeprefix("/") + ".html"
