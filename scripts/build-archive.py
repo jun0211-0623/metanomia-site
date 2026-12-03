@@ -256,6 +256,8 @@ def main_html(data, lang, works_count, updated, langs, tab_counts):
 
 def build(lang):
     data = json.loads((ROOT / "data/archive.json").read_text(encoding="utf-8"))
+    # Editorial topic decisions take precedence over the refreshed OpenAlex snapshot.
+    overrides = json.loads((ROOT / "data/openalex/topic-overrides.json").read_text(encoding="utf-8"))
     # Count what the search index holds: works with a link that are not already curated
     # and not a repeat of a link already counted (same rule as scripts/build-archive-index.mjs).
     norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
@@ -269,7 +271,8 @@ def build(lang):
                 if not w.get("url") or norm(w["title"]) in curated or w["url"] in seen_urls:
                     continue
                 seen_urls.add(w["url"])
-                tab_counts[w.get("tab")] = tab_counts.get(w.get("tab"), 0) + 1
+                tab = overrides.get(w["id"], w.get("tab"))
+                tab_counts[tab] = tab_counts.get(tab, 0) + 1
                 code = w.get("lang") or "xx"
                 counts[code] = counts.get(code, 0) + 1
     works_count = sum(counts.values())
@@ -293,7 +296,7 @@ def build(lang):
         page = re.sub(r'(<a class="nav__lang" href=")/papers(")', r"\1/archive\2", page)
         page = re.sub(r'(<a class="nav__drawer-link" href=")/papers(">EN)', r"\1/archive\2", page)
     page = re.sub(r"<main id=\"main-content\">.*?</main>", lambda m: main_html(data, lang, works_count, updated, langs, tab_counts), page, flags=re.S)
-    page = page.replace('  <script src="/js/papers-filter.js" defer></script>\n', '  <script src="/js/archive.js?v=20261203-archive5" defer></script>\n')
+    page = page.replace('  <script src="/js/papers-filter.js" defer></script>\n', '  <script src="/js/archive.js?v=20261203-archive6" defer></script>\n')
     page = re.sub(r'(<a class="nav__(?:link|drawer-link)" href="(?:/ko)?/archive")>(Archive|아카이브)<', r'\1 aria-current="page">\2<', page)
     page = re.sub(r"/style\.css\?v=[0-9a-z-]+", "/style.css?v=20261203-archive4", page)
     out.write_text(page, encoding="utf-8")

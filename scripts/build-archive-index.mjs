@@ -73,6 +73,8 @@ for (const p of archive.papers) {
 
 let n = 0;
 const dir = join(ROOT, "data/openalex");
+// Use the same editorial topic decisions as the archive page counts.
+const overrides = JSON.parse(readFileSync(join(dir, "topic-overrides.json"), "utf8"));
 const lines = readdirSync(dir).sort().filter((f) => /^works-\d+\.jsonl$/.test(f)).flatMap((f) => readFileSync(join(dir, f), "utf8").split("\n"));
 for (const line of lines) {
   if (!line) continue;
@@ -84,7 +86,7 @@ for (const line of lines) {
   seenUrls.add(w.url);
   const res = await index.addHTMLFile({
     url: w.url,
-    content: page({ title: w.title, authors: authorLine(w), venue: w.venue, year: w.year, date: w.date, cites: w.cites, topics: subjectLine(w), lang: w.lang, tab: w.tab, oa: w.oa_url && w.oa_url !== w.url ? w.oa_url : "" }),
+    content: page({ title: w.title, authors: authorLine(w), venue: w.venue, year: w.year, date: w.date, cites: w.cites, topics: subjectLine(w), lang: w.lang, tab: overrides[w.id] ?? w.tab, oa: w.oa_url && w.oa_url !== w.url ? w.oa_url : "" }),
   });
   if (res.errors.length) throw new Error(res.errors.join("\n"));
   n += 1;
