@@ -262,7 +262,7 @@
   var pagefindPromise;
   function loadPagefind() {
     if (!pagefindPromise) {
-      pagefindPromise = import('/pagefind-archive/pagefind.js?v=20261203-archive4').catch(function (error) {
+      pagefindPromise = import('/pagefind-archive/pagefind.js?v=20261203-archive5').catch(function (error) {
         pagefindPromise = null;
         throw error;
       });
@@ -398,6 +398,27 @@
       .map(function (record) { return record.hit; });
   }
 
+  function normalizeSearchText(value) {
+    return (value || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  }
+
+  async function coreRows(hits, start, stop, queries) {
+    if (start === stop || !queries) return pageRows(hits, start, stop, false);
+    var terms = queries.map(normalizeSearchText).filter(Boolean);
+    var ranked = await Promise.all(hits.map(async function (hit) {
+      var data = await hit.data();
+      var title = ' ' + normalizeSearchText(data.meta.title) + ' ';
+      var aliases = (data.meta.aliases || '').split('|').map(normalizeSearchText);
+      var keywords = (data.meta.keywords || '').split('|').map(normalizeSearchText);
+      var priority = terms.some(function (term) {
+        return title.includes(' ' + term + ' ') || aliases.includes(term);
+      }) ? 2 : terms.some(function (term) { return keywords.includes(term); }) ? 1 : 0;
+      return { data: data, priority: priority };
+    }));
+    return ranked.sort(function (a, b) { return b.priority - a.priority; })
+      .slice(start, stop).map(function (row) { return row.data; });
+  }
+
   async function pageRows(hits, start, stop, rerank) {
     var ranked = [];
     if (rerank && start < RERANK) {
@@ -456,7 +477,7 @@
       var indexStart = Math.max(0, start - coreCount);
       var indexStop = Math.max(0, stop - coreCount);
       var rows = await Promise.all([
-        pageRows(groups[0], coreStart, coreStop, false),
+        coreRows(groups[0], coreStart, coreStop, useRelevance ? expansion.queries : null),
         indexStart < indexStop
           ? pageRows(groups[1], indexStart, indexStop, useRelevance && expansion.queries.length === 1) : []
       ]);
