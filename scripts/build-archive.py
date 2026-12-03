@@ -306,7 +306,7 @@ def build(lang):
         page = re.sub(r'(<a class="nav__lang" href=")/papers(")', r"\1/archive\2", page)
         page = re.sub(r'(<a class="nav__drawer-link" href=")/papers(">EN)', r"\1/archive\2", page)
     page = re.sub(r"<main id=\"main-content\">.*?</main>", lambda m: main_html(data, lang, works_count, updated, langs, tab_counts), page, flags=re.S)
-    page = page.replace('  <script src="/js/papers-filter.js" defer></script>\n', '  <script src="/js/archive.js?v=20261203-archive8" defer></script>\n')
+    page = page.replace('  <script src="/js/papers-filter.js" defer></script>\n', '  <script src="/js/archive.js?v=20261203-archive9" defer></script>\n')
     page = re.sub(r'(<a class="nav__(?:link|drawer-link)" href="(?:/ko)?/archive")>(Archive|아카이브)<', r'\1 aria-current="page">\2<', page)
     page = re.sub(r"/style\.css\?v=[0-9a-z-]+", "/style.css?v=20261203-archive4", page)
     out.write_text(page, encoding="utf-8")

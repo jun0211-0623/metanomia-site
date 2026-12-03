@@ -7,3 +7,14 @@ W2783535300  # Supply-chain transparency and blockchain adoption
 W2805930283  # Applications of blockchain to the Internet of Things
 W2898238616  # Supply-chain resilience applications
 W2907683311  # Blockchain applications for AI
+W3180237089  # General fintech research and policy survey
+W3003033094  # Self-sovereign identity and verifiable credentials
+W3135282176  # General financial technology from an Islamic economics perspective
+W2904351506  # Applications of blockchains in the Internet of Things
+W2781869656  # General blockchain applications for education
+W2605157201  # Automotive security and privacy application
+W2795321837  # General fintech transformation in financial services
+W2789981453  # Supply-chain inventory signaling and financing
+W2899766515  # Organizational blockchain implementation case study
+W2464632266  # Conceptual analysis of doxing
+W3201168013  # General anti-corruption effects of information technologies
