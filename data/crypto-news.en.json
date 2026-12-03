@@ -1,7 +1,49 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-02T09:47:27+09:00",
+  "generated_at_kst": "2026-12-03T10:42:11+09:00",
   "items": [
+    {
+      "slug": "2026-12-03-crypto-news-e2a6942c4f",
+      "date_kst": "2026-12-03",
+      "title": "Alpaca Wins FINRA Approval for Tokenized Stock Custody and Clearing, Can Hold Underlying Shares Alongside Tokens",
+      "content": "Alpaca Clearing, a U.S. broker-dealer, said on December 2 that the Financial Industry Regulatory Authority (FINRA) had approved its application to change its business activities to hold, clear and trade digital asset securities, including tokenized stocks.\nPreviously, brokerages and token issuers working with Alpaca relied on it to clear and hold the shares underlying tokenized stocks and kept the tokens separately. The approval allows Alpaca Clearing to hold both the underlying shares and the tokens in one place.\nAlpaca plans to let partner brokerages that meet regulatory requirements offer tokenized stocks to customers through the infrastructure they already use for stock and options trading. The announcement gave no date for the customer launch, and availability may vary by region. Whether token holders directly own the underlying shares, have voting rights or receive dividends depends on the product structure and the terms of issuance.",
+      "metanomia_thought": "A tokenized stock derives its value from the shares behind it. Alpaca is a brokerage that has held those shares and can now hold the tokens as well. The case suggests that custody at established brokerages could become more central to tokenization than trading on new exchanges.",
+      "sources": [
+        {
+          "title": "Alpaca Secures FINRA Approval to Custody and Clear Digital Asset Securities",
+          "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/"
+        },
+        {
+          "title": "BrokerCheck Report – Alpaca Securities LLC",
+          "url": "https://files.brokercheck.finra.org/firm/firm_288202.pdf#page=14"
+        },
+        {
+          "title": "Statement on Tokenized Securities",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-03-crypto-news-1927058f91",
+      "date_kst": "2026-12-03",
+      "title": "South Korea’s National Assembly Passes Bill to Defer Crypto Income Tax Until January 2029",
+      "content": "At a plenary session on December 2, South Korea’s National Assembly passed an amendment to the Income Tax Act that would postpone taxation of income from virtual assets until January 1, 2029. The bill would move the start date back by two years, marking the fourth deferral since the tax framework was enacted in 2020.\nTransaction data needed to prepare for the tax will still be collected during the deferral. The bill requires virtual asset service providers, including exchanges, to submit pseudonymized transaction records for 2027 and 2028 to the tax authorities. Providers must submit the data in a form that allows records from different providers to be linked for analysis. The authorities may use the data solely to prepare for the tax and must destroy it by June 30, 2029.\nOnce the tax takes effect, taxpayers can report annual net losses from virtual assets and carry them forward for three years to offset income from virtual assets. For example, net losses in 2029 could be deducted from virtual asset income in 2030 through 2032. The bill still awaits promulgation.",
+      "metanomia_thought": "If someone buys a virtual asset on one exchange and sells it on another, calculating the actual gain or loss requires records from both platforms. The bill calls for exchanges to submit pseudonymized records that can be linked for analysis, giving tax authorities two years to test those calculations with actual transaction data before the tax starts.",
+      "sources": [
+        {
+          "title": "[2223414] 소득세법 일부개정법률안(대안)(재정경제기획위원장)",
+          "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_947B313C51A749D7A6E736ABB483DD"
+        },
+        {
+          "title": "가상자산 과세 2029년으로 2년 더 유예…네 번째 연기 확정",
+          "url": "https://www.kmib.co.kr/article/20261202502475"
+        },
+        {
+          "title": "‘가상자산 과세 2년 유예’ 소득세법, 본회의 통과",
+          "url": "https://m.ytn.co.kr/news_view.php?key=202612022202306409"
+        }
+      ]
+    },
     {
       "slug": "2026-12-02-crypto-news-da4bb358d6",
       "date_kst": "2026-12-02",

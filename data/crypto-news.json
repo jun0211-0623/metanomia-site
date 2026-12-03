@@ -1,7 +1,51 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-02T09:47:27+09:00",
+  "generated_at_kst": "2026-12-03T10:42:11+09:00",
   "items": [
+    {
+      "id": "crypto-news-e2a6942c4f20bbb1",
+      "slug": "2026-12-03-crypto-news-e2a6942c4f",
+      "date_kst": "2026-12-03",
+      "title": "알파카, FINRA서 토큰화 주식 수탁·청산 승인받아…기초 주식도 함께 보관 가능",
+      "content": "미국 증권사 알파카 클리어링(Alpaca Clearing)은 12월 2일 금융산업규제기구(FINRA)가 토큰화 주식 등 디지털자산 증권의 수탁·청산·거래를 위한 사업 변경 신청을 승인했다고 밝혔다.\n그동안 알파카와 제휴한 증권사와 토큰 발행사들은 토큰화 주식의 바탕이 되는 실제 주식의 청산과 보관을 알파카에 맡기고, 토큰은 다른 곳에 따로 두었다. 이번 승인으로 알파카 클리어링이 실제 주식과 토큰을 한곳에서 함께 보관할 수 있게 됐다.\n알파카는 제휴 증권사가 규제 요건을 충족하면 주식·옵션 거래에 쓰는 인프라로 토큰화 주식도 고객에게 제공할 수 있게 할 계획이다. 발표에는 고객 서비스 개시일이 제시되지 않았으며, 지역별로 이용이 제한될 수 있다. 토큰 보유자가 기초 주식을 직접 소유하는지, 의결권이나 배당을 받을 수 있는지는 상품 구조와 발행 조건에 따라 달라진다.",
+      "metanomia_thought": "토큰화 주식의 값은 토큰이 아니라 그 뒤에 있는 실제 주식에서 나옵니다. 알파카는 그 실제 주식을 맡아 온 증권사가 이제 토큰까지 함께 쥐게 된 경우입니다. 토큰화의 중심이 새 거래소보다 기존 증권사의 금고 쪽으로 옮겨 갈 수 있음을 보여 주는 사례입니다.",
+      "sources": [
+        {
+          "title": "Alpaca Secures FINRA Approval to Custody and Clear Digital Asset Securities",
+          "url": "https://alpaca.markets/blog/alpaca-secures-finra-custody-approval-for-digital-asset-securities/"
+        },
+        {
+          "title": "BrokerCheck Report – Alpaca Securities LLC",
+          "url": "https://files.brokercheck.finra.org/firm/firm_288202.pdf#page=14"
+        },
+        {
+          "title": "Statement on Tokenized Securities",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-1927058f912f7fdc",
+      "slug": "2026-12-03-crypto-news-1927058f91",
+      "date_kst": "2026-12-03",
+      "title": "가상자산 소득 과세 2029년 1월로 유예…소득세법 개정안 본회의 통과",
+      "content": "국회는 12월 2일 본회의에서 가상자산 소득에 세금을 매기는 시점을 2029년 1월 1일로 미루는 소득세법 개정안을 가결했다. 기존 시행일보다 2년 늦춘 것으로, 2020년 과세 근거를 마련한 뒤 네 번째 유예다.\n유예 기간에도 과세 준비에 필요한 거래자료는 모은다. 거래소 등 가상자산사업자는 2027~2028년 거래자료를 가명 처리해 과세당국에 제출해야 한다. 여러 사업자의 기록을 서로 연결해 분석할 수 있도록 자료를 내며, 과세당국은 이를 과세 준비에만 쓰고 2029년 6월 30일까지 파기해야 한다.\n과세가 시작된 뒤에는 한 해에 난 가상자산 순손실을 신고해 이듬해부터 3년간 가상자산 소득에서 뺄 수 있다. 예를 들어 2029년 순손실은 2030~2032년 가상자산 소득에서 공제할 수 있다. 개정안은 공포 절차를 남겨 두고 있다.",
+      "metanomia_thought": "한 거래소에서 산 가상자산을 다른 거래소에서 팔았다면, 두 곳의 기록을 맞춰야 실제 손익을 계산할 수 있습니다. 개정안은 거래소별로 가명 처리한 자료를 서로 연결해 분석할 수 있게 하라고 정해, 과세가 시작되기 전 2년 동안 이런 계산을 실제 자료로 해 볼 수 있게 했습니다.",
+      "sources": [
+        {
+          "title": "[2223414] 소득세법 일부개정법률안(대안)(재정경제기획위원장)",
+          "url": "https://likms.assembly.go.kr/bill/bi/billDetailPage.do?billId=PRC_947B313C51A749D7A6E736ABB483DD"
+        },
+        {
+          "title": "가상자산 과세 2029년으로 2년 더 유예…네 번째 연기 확정",
+          "url": "https://www.kmib.co.kr/article/20261202502475"
+        },
+        {
+          "title": "‘가상자산 과세 2년 유예’ 소득세법, 본회의 통과",
+          "url": "https://m.ytn.co.kr/news_view.php?key=202612022202306409"
+        }
+      ]
+    },
     {
       "id": "crypto-news-da4bb358d61f4d5f",
       "slug": "2026-12-02-crypto-news-da4bb358d6",
