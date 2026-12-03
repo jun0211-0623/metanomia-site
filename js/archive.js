@@ -4,6 +4,7 @@
 
   var PAGE_SIZE = 20;
   var RERANK = 40;
+  var MAX_EXPANSIONS = 4;
   var WHITEPAPERS = 'whitepapers';
   var isKo = document.documentElement.lang === 'ko';
   var number = new Intl.NumberFormat(isKo ? 'ko-KR' : 'en-US');
@@ -12,6 +13,9 @@
     results: function (q, n) { return '“' + q + '” 검색 결과 ' + number.format(n) + '건'; },
     browse: function (n) { return '문헌 검색 결과 ' + number.format(n) + '건'; },
     indexed: function (n) { return '색인 논문 ' + number.format(n) + '편'; },
+    core: function (n) { return '핵심 문헌 ' + number.format(n) + '편'; },
+    expansions: function (terms) { return terms + ' 포함'; },
+    unclassified: '주제 미분류',
     cites: function (n) { return '인용 ' + number.format(n) + '회'; },
     relevance: '관련도순', defaultCites: '인용 많은 순 (기본)', whitepapers: '백서 모아보기',
     keywords: '주제어', oa: '공개 원문', loading: '검색 중…',
@@ -21,6 +25,9 @@
     results: function (q, n) { return number.format(n) + (n === 1 ? ' result' : ' results') + ' for “' + q + '”'; },
     browse: function (n) { return 'Search results: ' + number.format(n); },
     indexed: function (n) { return number.format(n) + (n === 1 ? ' indexed paper' : ' indexed papers'); },
+    core: function (n) { return 'Key works · ' + number.format(n); },
+    expansions: function (terms) { return 'Includes ' + terms; },
+    unclassified: 'No topic assigned',
     cites: function (n) { return 'Cited by ' + number.format(n); },
     relevance: 'Relevance', defaultCites: 'Most cited (default)', whitepapers: 'Browse whitepapers',
     keywords: 'Topics', oa: 'Open-access full text', loading: 'Searching…',
@@ -217,6 +224,7 @@
   }
 
   function sortCurated(items, chronological) {
+    // Origins is a reading timeline; all other topics and whitepapers default to newest first.
     return items.sort(function (a, b) {
       return (Number(a.dataset.year) - Number(b.dataset.year)) * (chronological ? 1 : -1);
     });
@@ -254,7 +262,7 @@
   var pagefindPromise;
   function loadPagefind() {
     if (!pagefindPromise) {
-      pagefindPromise = import('/pagefind-archive/pagefind.js').catch(function (error) {
+      pagefindPromise = import('/pagefind-archive/pagefind.js?v=20261203-archive4').catch(function (error) {
         pagefindPromise = null;
         throw error;
       });
@@ -288,6 +296,7 @@
     body.appendChild(heading);
     var byline = [meta.authors, meta.venue].filter(Boolean).join(' · ');
     if (byline) body.appendChild(make('p', 'arc-item__by', byline));
+    if (meta.unclassified === '1') body.appendChild(make('span', 'arc-item__unclassified', copy.unclassified));
     if (meta.topics) body.appendChild(make('p', 'arc-item__topics', copy.keywords + ' · ' + meta.topics));
     var links = make('p', 'arc-item__links');
     if (meta.cites) links.appendChild(make('span', 'arc-item__cites', copy.cites(Number(meta.cites))));
@@ -297,11 +306,8 @@
     return item;
   }
 
-  function searchOptions(q, fullSearch) {
-    if (!fullSearch) {
-      return { filters: { set: 'all', tab: state.topic }, sort: { [state.indexSort]: 'desc' } };
-    }
-    var filters = { set: state.curated ? 'curated' : { any: ['curated', 'all'] } };
+  function searchOptions(q, set) {
+    var filters = { set: set };
     if (state.from || state.to) {
       var start = state.from || firstYear;
       var end = state.to || lastYear;
@@ -315,10 +321,114 @@
     return options;
   }
 
+  var synonymPromise;
+  function loadSynonyms() {
+    if (!synonymPromise) {
+      synonymPromise = fetch('/js/archive-synonyms.json?v=20261203-archive4').then(function (response) {
+        if (!response.ok) throw new Error('Could not load archive synonyms');
+        return response.json();
+      }).catch(function () {
+        synonymPromise = null;
+        return {};
+      });
+    }
+    return synonymPromise;
+  }
+
+  async function expandQuery(query) {
+    var expansion = { queries: [query], terms: [] };
+    if (!/[가-힣]/.test(query)) return expansion;
+    var synonyms = await loadSynonyms();
+    var keys = Object.keys(synonyms).filter(function (key) {
+      return key && Array.isArray(synonyms[key]) && synonyms[key].some(Boolean);
+    }).sort(function (a, b) { return b.length - a.length; });
+    if (!keys.length) return expansion;
+    // Match whole dictionary phrases before shorter terms, once per part of the original query.
+    var pattern = new RegExp(keys.map(function (key) {
+      return key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }).join('|'), 'g');
+    var text = query.normalize('NFKC').replace(/\s+/g, ' ');
+    var matches = Array.from(text.matchAll(pattern));
+    if (!matches.length) return expansion;
+    var variants = [{ query: '', terms: [] }];
+    var start = 0;
+    matches.forEach(function (match) {
+      var before = text.slice(start, match.index);
+      variants = variants.flatMap(function (variant) {
+        return synonyms[match[0]].filter(Boolean).map(function (term) {
+          return { query: variant.query + before + term, terms: variant.terms.concat(term) };
+        });
+      }).slice(0, MAX_EXPANSIONS);
+      start = match.index + match[0].length;
+    });
+    variants.forEach(function (variant) {
+      var alternative = variant.query + text.slice(start);
+      if (expansion.queries.includes(alternative)) return;
+      expansion.queries.push(alternative);
+      expansion.terms.push.apply(expansion.terms, variant.terms);
+    });
+    expansion.terms = Array.from(new Set(expansion.terms));
+    return expansion;
+  }
+
+  async function searchGroup(engine, queries, options) {
+    var matches = await Promise.all(queries.map(function (query) {
+      return engine.search(query || null, options);
+    }));
+    if (matches.length === 1) return matches[0].results;
+    if (options.sort) {
+      // The index provides one consistent order for the merged hits without fetching every record.
+      var ids = new Set(matches.flatMap(function (match) {
+        return match.results.map(function (result) { return result.id; });
+      }));
+      if (!ids.size) return [];
+      var ordered = await engine.search(null, options);
+      return ordered.results.filter(function (hit) { return ids.has(hit.id); });
+    }
+    var results = new Map();
+    // Rankings from different queries are combined by position, with preference for the original.
+    matches.forEach(function (match, source) {
+      match.results.forEach(function (hit, rank) {
+        var record = results.get(hit.id) || { hit: hit, score: 0 };
+        record.score += (source === 0 ? 1.2 : 1) / (60 + rank);
+        results.set(hit.id, record);
+      });
+    });
+    return Array.from(results.values()).sort(function (a, b) { return b.score - a.score; })
+      .map(function (record) { return record.hit; });
+  }
+
+  async function pageRows(hits, start, stop, rerank) {
+    var ranked = [];
+    if (rerank && start < RERANK) {
+      ranked = await Promise.all(hits.slice(0, RERANK).map(async function (hit) {
+        var data = await hit.data();
+        return { data: data, score: hit.score * (1 + Math.log10(1 + Number(data.meta.cites || 0)) / 3) };
+      }));
+      ranked.sort(function (a, b) { return b.score - a.score; });
+    }
+    return Promise.all(hits.slice(start, stop).map(function (hit, i) {
+      return ranked[start + i] ? ranked[start + i].data : hit.data();
+    }));
+  }
+
+  function appendGroup(list, title, rows) {
+    if (!rows.length) return;
+    var group = make('section', 'arc-search-group');
+    group.appendChild(make('h3', 'arc-search-group__title', title));
+    var cards = make('div', 'arc-list');
+    cards.append.apply(cards, rows.map(resultItem));
+    group.appendChild(cards);
+    list.appendChild(group);
+  }
+
   async function renderResults(view, fullSearch, focusStatus) {
     var mine = ++request;
     var q = fullSearch ? state.q.trim() : '';
-    var options = searchOptions(q, fullSearch);
+    var coreOptions = fullSearch ? searchOptions(q, 'curated') : null;
+    var indexedOptions = fullSearch
+      ? (state.curated ? null : searchOptions(q, 'all'))
+      : { filters: { set: 'all', tab: state.topic }, sort: { [state.indexSort]: 'desc' } };
     var page = state.page;
     var useRelevance = Boolean(q && !state.sort);
     view.status.textContent = copy.loading;
@@ -327,30 +437,40 @@
     view.pager.hidden = true;
     if (view.empty) view.empty.hidden = true;
     try {
-      var engine = await loadPagefind();
-      var response = await engine.search(q || null, options);
+      var resources = await Promise.all([loadPagefind(), expandQuery(q)]);
       if (mine !== request) return;
-      var results = response.results;
-      var total = results.length;
+      var engine = resources[0];
+      var expansion = resources[1];
+      var groups = await Promise.all([coreOptions, indexedOptions].map(function (options) {
+        return options ? searchGroup(engine, expansion.queries, options) : [];
+      }));
+      if (mine !== request) return;
+      var coreCount = groups[0].length;
+      var indexedCount = groups[1].length;
+      var total = coreCount + indexedCount;
       state.page = Math.min(page, Math.max(1, Math.ceil(total / PAGE_SIZE)));
       var start = (state.page - 1) * PAGE_SIZE;
       var stop = Math.min(start + PAGE_SIZE, total);
-      var ranked = [];
-      // Keep the current citation tie-break for the strongest text matches only.
-      if (useRelevance && start < RERANK) {
-        ranked = await Promise.all(results.slice(0, RERANK).map(async function (hit) {
-          var data = await hit.data();
-          return { data: data, score: hit.score * (1 + Math.log10(1 + Number(data.meta.cites || 0)) / 3) };
-        }));
-        ranked.sort(function (a, b) { return b.score - a.score; });
+      var coreStart = Math.min(coreCount, start);
+      var coreStop = Math.min(coreCount, stop);
+      var indexStart = Math.max(0, start - coreCount);
+      var indexStop = Math.max(0, stop - coreCount);
+      var rows = await Promise.all([
+        pageRows(groups[0], coreStart, coreStop, false),
+        indexStart < indexStop
+          ? pageRows(groups[1], indexStart, indexStop, useRelevance && expansion.queries.length === 1) : []
+      ]);
+      if (mine !== request) return;
+      if (fullSearch && coreCount) {
+        appendGroup(view.list, copy.core(coreCount), rows[0]);
+        appendGroup(view.list, copy.indexed(indexedCount), rows[1]);
+      } else {
+        view.list.replaceChildren.apply(view.list, rows[1].map(resultItem));
       }
-      if (mine !== request) return;
-      var rows = await Promise.all(results.slice(start, stop).map(function (hit, i) {
-        return ranked[start + i] ? ranked[start + i].data : hit.data();
-      }));
-      if (mine !== request) return;
-      view.list.replaceChildren.apply(view.list, rows.map(resultItem));
       view.status.textContent = fullSearch ? (q ? copy.results(q, total) : copy.browse(total)) : copy.indexed(total);
+      if (expansion.terms.length) {
+        view.status.appendChild(make('span', 'arc-results__expanded', copy.expansions(expansion.terms.join(', '))));
+      }
       if (view.empty) view.empty.hidden = total > 0;
       renderPager(view.pager, total);
       if (state.page !== page) saveHistory('replaceState');

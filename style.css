@@ -2655,6 +2655,11 @@ html[lang="en"] .article__body p {
 .arc-indexed__controls { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .arc-indexed__controls .arc-find__note { margin-inline-start: auto; }
 .arc-indexed__status:not(:empty) { padding: 12px 0; color: var(--arc-muted); font-size: 14px; }
+.arc-search-group { min-width: 0; }
+.arc-search-group + .arc-search-group { margin-top: 28px; }
+.arc-search-group__title { margin: 0; padding: 12px 0; border-bottom: 1px solid var(--ink); color: var(--ink); font-size: clamp(15px, 1.8vw, 20px); font-weight: 700; }
+.arc-results__expanded { display: block; margin-top: 4px; color: var(--arc-muted); font-size: 14px; font-weight: 500; overflow-wrap: anywhere; }
+.arc-item__unclassified { display: inline-block; margin-top: 6px; padding: 2px 6px; border: 1px solid var(--line); color: var(--arc-muted); font-size: 12px; }
 .arc-indexed .arc-list > .arc-item:last-child { border-bottom: 0; }
 .arc-item__by { margin-top: 5px; font-size: 14px; line-height: 1.55; color: var(--body); }
 .arc-item__topics { margin-top: 5px; color: var(--arc-muted); font-size: 13px; line-height: 1.55; }

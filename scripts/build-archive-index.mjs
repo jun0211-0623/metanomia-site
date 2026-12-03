@@ -15,16 +15,18 @@ const pagefind = await import(pathToFileURL(join(prefix, "node_modules/pagefind/
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const norm = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 
-function page({ title, authors, venue, year, date, cites, editorial, topics, oa, curated, type, lang, tab }) {
+function page({ title, authors, venue, year, date, cites, editorial, keywords, topics, oa, curated, type, lang, tab }) {
   const meta = (k, v) => (v === undefined || v === null || v === "" ? "" : `<span data-pagefind-meta="${k}:${esc(v)}"></span>`);
   return `<html lang="en"><body>
 <h1>${esc(title)}</h1>
 <p data-pagefind-weight="3">${esc(authors)}</p>
 <p data-pagefind-weight="2">${esc(venue)}</p>
 ${editorial ? `<p>${esc(editorial)}</p>` : ""}
+${keywords ? `<p data-pagefind-weight="3">${esc(keywords)}</p>` : ""}
 ${topics ? `<p>${esc(topics)}</p>` : ""}
 <div data-pagefind-ignore>
 ${meta("authors", authors)}${meta("venue", venue)}${meta("year", year)}${meta("cites", cites)}${meta("oa", oa)}${meta("topics", topics)}${meta("is_curated", curated ? "1" : "")}${meta("type", type)}
+${meta("unclassified", !curated && !tab ? "1" : "")}
 <span data-pagefind-filter="year">${esc(year)}</span>
 <span data-pagefind-filter="lang">${esc(lang || "xx")}</span>
 ${tab ? `<span data-pagefind-filter="tab">${esc(tab)}</span>` : ""}
@@ -63,7 +65,7 @@ for (const p of archive.papers) {
   const editorial = [p.cite, p.ko, p.en].filter(Boolean).join(" ").replace(/<[^>]+>/g, " ");
   await index.addHTMLFile({
     url: p.url,
-    content: page({ title: p.title, year: p.year, editorial, curated: true, type: p.type, lang: "en", tab: p.topic }),
+    content: page({ title: p.title, year: p.year, editorial, keywords: p.keywords?.join(", "), curated: true, type: p.type, lang: "en", tab: p.topic }),
   });
 }
 

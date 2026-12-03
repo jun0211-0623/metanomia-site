@@ -1,0 +1,136 @@
+{
+  "비트코인": [
+    "bitcoin"
+  ],
+  "이더리움": [
+    "ethereum"
+  ],
+  "블록체인": [
+    "blockchain"
+  ],
+  "암호화폐": [
+    "cryptocurrency",
+    "crypto asset"
+  ],
+  "가상자산": [
+    "cryptocurrency",
+    "crypto asset"
+  ],
+  "가상화폐": [
+    "cryptocurrency",
+    "crypto asset"
+  ],
+  "디지털자산": [
+    "cryptocurrency",
+    "crypto asset"
+  ],
+  "디지털 자산": [
+    "cryptocurrency",
+    "crypto asset"
+  ],
+  "스테이블코인": [
+    "stablecoin"
+  ],
+  "테더": [
+    "Tether"
+  ],
+  "디파이": [
+    "DeFi",
+    "decentralized finance"
+  ],
+  "탈중앙화 금융": [
+    "DeFi",
+    "decentralized finance"
+  ],
+  "탈중앙화 거래소": [
+    "decentralized exchange",
+    "DEX"
+  ],
+  "자동화 마켓 메이커": [
+    "automated market maker",
+    "AMM"
+  ],
+  "토큰화": [
+    "tokenization"
+  ],
+  "실물자산": [
+    "real-world asset",
+    "RWA"
+  ],
+  "실물 자산": [
+    "real-world asset",
+    "RWA"
+  ],
+  "스마트 계약": [
+    "smart contract"
+  ],
+  "스마트 컨트랙트": [
+    "smart contract"
+  ],
+  "채굴": [
+    "mining"
+  ],
+  "이기적 채굴": [
+    "selfish mining"
+  ],
+  "작업증명": [
+    "proof of work"
+  ],
+  "지분증명": [
+    "proof of stake"
+  ],
+  "합의": [
+    "consensus"
+  ],
+  "비잔틴 장군": [
+    "Byzantine generals"
+  ],
+  "라이트닝": [
+    "Lightning Network"
+  ],
+  "레이어2": [
+    "layer 2",
+    "rollup"
+  ],
+  "레이어 2": [
+    "layer 2",
+    "rollup"
+  ],
+  "영지식 증명": [
+    "zero-knowledge proof"
+  ],
+  "중앙은행 디지털화폐": [
+    "CBDC",
+    "central bank digital currency"
+  ],
+  "통화정책": [
+    "monetary policy"
+  ],
+  "화폐": [
+    "money"
+  ],
+  "차익거래": [
+    "arbitrage"
+  ],
+  "가격 조작": [
+    "price manipulation"
+  ],
+  "시세 조종": [
+    "price manipulation"
+  ],
+  "자금세탁": [
+    "money laundering"
+  ],
+  "규제": [
+    "regulation"
+  ],
+  "뱅크런": [
+    "bank run"
+  ],
+  "토크노믹스": [
+    "tokenomics"
+  ],
+  "백서": [
+    "whitepaper"
+  ]
+}
