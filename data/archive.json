@@ -835,8 +835,8 @@
       "title": "Stablecoin Runs and the Centralization of Arbitrage",
       "url": "https://doi.org/10.1093/rfs/hhag072",
       "cite": "Ma, Yiming, Yao Zeng, and Anthony Lee Zhang. “Stablecoin Runs and the Centralization of Arbitrage.” <i>The Review of Financial Studies</i>, advance online publication, September 3, 2026. https://doi.org/10.1093/rfs/hhag072.",
-      "en": "Studies why stablecoin issuers limit direct redemption to a small group of arbitrageurs. More efficient arbitrage keeps prices closer to the dollar in secondary markets, while smaller price declines from selling can amplify the risk of a run.",
-      "ko": "스테이블코인 발행사가 직접 상환을 소수의 차익거래자에게 맡기는 이유를 분석합니다. 차익거래가 원활하면 유통가격이 달러에 가까워지지만, 매도 시 가격 하락폭도 줄어 대량 상환 위험이 커질 수 있습니다.",
+      "en": "More efficient arbitrage keeps a stablecoin’s secondary-market price closer to one dollar. It also reduces the price impact of selling, which can give investors a greater incentive to sell early and raise the risk of a run. The paper explains why issuers restrict direct redemption to a limited set of arbitrageurs as a trade-off between price stability and run risk.",
+      "ko": "차익거래가 원활하면 스테이블코인의 유통가격은 1달러에 가까워집니다. 동시에 매도에 따른 가격 하락폭이 줄어 투자자가 먼저 팔 유인이 커지고, 대량 상환 위험도 높아질 수 있습니다. 논문은 발행사가 직접 상환을 요청할 수 있는 차익거래자 수를 제한하는 이유를 가격 안정과 대량 상환 위험 사이의 절충으로 설명합니다.",
       "keywords": [
         "stablecoin",
         "redemption",

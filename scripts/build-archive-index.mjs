@@ -77,6 +77,8 @@ let n = 0;
 const dir = join(ROOT, "data/openalex");
 // Use the same editorial topic decisions as the archive page counts.
 const overrides = JSON.parse(readFileSync(join(dir, "topic-overrides.json"), "utf8"));
+const excluded = new Set(readFileSync(join(dir, "exclude.txt"), "utf8").split("\n")
+  .map((line) => line.split("#", 1)[0].trim()).filter(Boolean));
 const lines = readdirSync(dir).sort().filter((f) => /^works-\d+\.jsonl$/.test(f)).flatMap((f) => readFileSync(join(dir, f), "utf8").split("\n"));
 for (const line of lines) {
   if (!line) continue;
@@ -84,7 +86,7 @@ for (const line of lines) {
   if (Object.hasOwn(w, "abstract") || Object.hasOwn(w, "abstract_inverted_index")) {
     throw new Error(`OpenAlex record ${w.id} contains an abstract field in the public dataset`);
   }
-  if (curatedTitles.has(norm(w.title)) || !w.url || seenUrls.has(w.url)) continue;
+  if (excluded.has(w.id) || curatedTitles.has(norm(w.title)) || !w.url || seenUrls.has(w.url)) continue;
   seenUrls.add(w.url);
   const res = await index.addHTMLFile({
     url: w.url,

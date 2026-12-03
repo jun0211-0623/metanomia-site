@@ -262,7 +262,7 @@
   var pagefindPromise;
   function loadPagefind() {
     if (!pagefindPromise) {
-      pagefindPromise = import('/pagefind-archive/pagefind.js?v=20261203-archive7').catch(function (error) {
+      pagefindPromise = import('/pagefind-archive/pagefind.js?v=20261203-archive8').catch(function (error) {
         pagefindPromise = null;
         throw error;
       });
@@ -403,7 +403,7 @@
   }
 
   async function coreRows(hits, start, stop, queries) {
-    if (start === stop || !queries) return pageRows(hits, start, stop, false);
+    if (start === stop || !queries) return pageRows(hits, start, stop);
     var terms = queries.map(normalizeSearchText).filter(Boolean);
     var ranked = await Promise.all(hits.map(async function (hit) {
       var data = await hit.data();
@@ -419,14 +419,22 @@
       .slice(start, stop).map(function (row) { return row.data; });
   }
 
-  async function pageRows(hits, start, stop, rerank) {
+  async function pageRows(hits, start, stop, queries) {
     var ranked = [];
-    if (rerank && start < RERANK) {
+    if (queries && start < RERANK) {
+      var terms = queries.map(normalizeSearchText).filter(Boolean);
       ranked = await Promise.all(hits.slice(0, RERANK).map(async function (hit) {
         var data = await hit.data();
-        return { data: data, score: hit.score * (1 + Math.log10(1 + Number(data.meta.cites || 0)) / 3) };
+        // Keep stemmed hits, but favor a direct title or topic match over a similar word.
+        var direct = [data.meta.title, data.meta.topics].some(function (field) {
+          var normalized = ' ' + normalizeSearchText(field) + ' ';
+          return terms.some(function (term) { return normalized.includes(' ' + term + ' '); });
+        });
+        // Results merged from several queries already have a combined relevance order.
+        var score = queries.length === 1 ? hit.score * (1 + Math.log10(1 + Number(data.meta.cites || 0)) / 3) : 0;
+        return { data: data, direct: direct, score: score };
       }));
-      ranked.sort(function (a, b) { return b.score - a.score; });
+      ranked.sort(function (a, b) { return Number(b.direct) - Number(a.direct) || b.score - a.score; });
     }
     return Promise.all(hits.slice(start, stop).map(function (hit, i) {
       return ranked[start + i] ? ranked[start + i].data : hit.data();
@@ -479,7 +487,7 @@
       var rows = await Promise.all([
         coreRows(groups[0], coreStart, coreStop, useRelevance ? expansion.queries : null),
         indexStart < indexStop
-          ? pageRows(groups[1], indexStart, indexStop, useRelevance && expansion.queries.length === 1) : []
+          ? pageRows(groups[1], indexStart, indexStop, useRelevance ? expansion.queries : null) : []
       ]);
       if (mine !== request) return;
       if (fullSearch && coreCount) {
