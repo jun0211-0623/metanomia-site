@@ -262,7 +262,7 @@
   var pagefindPromise;
   function loadPagefind() {
     if (!pagefindPromise) {
-      pagefindPromise = import('/pagefind-archive/pagefind.js?v=20261203-archive6').catch(function (error) {
+      pagefindPromise = import('/pagefind-archive/pagefind.js?v=20261203-archive7').catch(function (error) {
         pagefindPromise = null;
         throw error;
       });

@@ -8,6 +8,7 @@ import datetime
 import html
 import json
 import re
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -29,7 +30,7 @@ TEXT = {
         "title": "Archive | Metanomia",
         "desc": "Key works on money, finance, and crypto curated by Metanomia, with further research indexed by OpenAlex.",
         "h1": "ARCHIVE",
-        "lead": "Explore the research behind crypto and the debates shaping it today. Browse papers, whitepapers, and reports on money, finance, and crypto selected by Metanomia.",
+        "lead": "Explore the research behind crypto and the debates shaping it today. Browse papers, whitepapers, reports, and legal texts on money, finance, and crypto selected by Metanomia.",
         "topics_label": "Topics",
         "key_works": "Key works selected by Metanomia",
         "tab_count": "{topic} · {n} key works",
@@ -60,6 +61,7 @@ TEXT = {
         "curated": "Key work",
         "whitepaper": "Whitepaper",
         "report": "Report",
+        "legislation": "Legislation",
         "note": "Source: OpenAlex · updated weekly · last updated {date}",
         "empty": "No papers match your search.",
         "pages_label": "Archive pages",
@@ -68,7 +70,7 @@ TEXT = {
         "title": "아카이브 | 메타노미아",
         "desc": "메타노미아가 고른 화폐·금융·크립토 핵심 문헌과 OpenAlex 색인 논문을 살펴봅니다.",
         "h1": 'ARCHIVE <span aria-hidden="true">|</span> 아카이브',
-        "lead": "크립토는 어떤 연구 위에서 만들어졌고, 지금 무엇이 논의되고 있을까요? 메타노미아가 고른 화폐·금융·크립토 분야의 논문, 백서, 보고서를 주제별로 살펴봅니다.",
+        "lead": "크립토는 어떤 연구 위에서 만들어졌고, 지금 무엇이 논의되고 있을까요? 메타노미아가 고른 화폐·금융·크립토 분야의 논문, 백서, 보고서, 법령을 주제별로 살펴봅니다.",
         "topics_label": "주제",
         "key_works": "메타노미아가 고른 핵심 문헌",
         "tab_count": "{topic} · 핵심 문헌 {n}편",
@@ -99,6 +101,7 @@ TEXT = {
         "curated": "핵심 문헌",
         "whitepaper": "백서",
         "report": "보고서",
+        "legislation": "법령",
         "note": "출처: OpenAlex · 매주 업데이트 · 최근 업데이트 {date}",
         "empty": "검색 결과가 없습니다.",
         "pages_label": "아카이브 페이지",
@@ -134,6 +137,7 @@ def main_html(data, lang, works_count, updated, langs, tab_counts):
         topic = p["topic"]
         related = p.get("relatedTopics", [])
         kind = p.get("type")
+        title = p.get("titleEn", p["title"]) if lang == "en" else p["title"]
         href = html.escape(p["url"])
         hidden = " hidden" if topic != "foundations" else ""
         related_attr = f' data-related-topics="{" ".join(related)}"' if related else ""
@@ -153,7 +157,7 @@ def main_html(data, lang, works_count, updated, langs, tab_counts):
             f'            <div class="arc-item__body">\n'
             f'              <div class="arc-item__labels"><span class="arc-item__topic">{t["curated"]} · {html.escape(names[topic])}</span>'
             f'{type_badge}{tags}</div>\n'
-            f'              <h3 class="arc-item__title"><a href="{href}" target="_blank" rel="noopener">{html.escape(p["title"])}</a></h3>\n'
+            f'              <h3 class="arc-item__title"><a href="{href}" target="_blank" rel="noopener">{html.escape(title)}</a></h3>\n'
             f'              <p class="arc-item__desc">{html.escape(p[lang])}</p>\n'
             f'              <p class="arc-item__cite">{cite}</p>\n'
             f'            </div>\n'
@@ -260,8 +264,10 @@ def build(lang):
     overrides = json.loads((ROOT / "data/openalex/topic-overrides.json").read_text(encoding="utf-8"))
     # Count what the search index holds: works with a link that are not already curated
     # and not a repeat of a link already counted (same rule as scripts/build-archive-index.mjs).
-    norm = lambda t: re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
-    curated = {norm(p["title"]) for p in data["papers"]}
+    def norm(title):
+        return re.sub(r"[\W_]+", " ", unicodedata.normalize("NFKC", title).lower()).strip()
+
+    curated = {norm(p[key]) for p in data["papers"] for key in ("title", "titleEn") if p.get(key)}
     seen_urls = {p["url"] for p in data["papers"]}
     counts, tab_counts = {}, {}
     for f in sorted((ROOT / "data/openalex").glob("works-*.jsonl")):
@@ -296,7 +302,7 @@ def build(lang):
         page = re.sub(r'(<a class="nav__lang" href=")/papers(")', r"\1/archive\2", page)
         page = re.sub(r'(<a class="nav__drawer-link" href=")/papers(">EN)', r"\1/archive\2", page)
     page = re.sub(r"<main id=\"main-content\">.*?</main>", lambda m: main_html(data, lang, works_count, updated, langs, tab_counts), page, flags=re.S)
-    page = page.replace('  <script src="/js/papers-filter.js" defer></script>\n', '  <script src="/js/archive.js?v=20261203-archive6" defer></script>\n')
+    page = page.replace('  <script src="/js/papers-filter.js" defer></script>\n', '  <script src="/js/archive.js?v=20261203-archive7" defer></script>\n')
     page = re.sub(r'(<a class="nav__(?:link|drawer-link)" href="(?:/ko)?/archive")>(Archive|아카이브)<', r'\1 aria-current="page">\2<', page)
     page = re.sub(r"/style\.css\?v=[0-9a-z-]+", "/style.css?v=20261203-archive4", page)
     out.write_text(page, encoding="utf-8")

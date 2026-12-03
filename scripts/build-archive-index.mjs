@@ -13,7 +13,7 @@ const prefix = process.env.PAGEFIND_PREFIX || "/tmp/pf";
 const pagefind = await import(pathToFileURL(join(prefix, "node_modules/pagefind/lib/index.js")).href);
 
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const norm = (s) => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const norm = (s) => String(s ?? "").normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 
 function page({ title, authors, venue, year, date, cites, editorial, keywords = [], aliases = [], topics, oa, curated, type, lang, tab }) {
   const meta = (k, v) => (v === undefined || v === null || v === "" ? "" : `<span data-pagefind-meta="${k}:${esc(v)}"></span>`);
@@ -63,11 +63,13 @@ const curatedTitles = new Set();
 const seenUrls = new Set(); // Pagefind keeps one record per URL, so skip repeats ourselves
 for (const p of archive.papers) {
   curatedTitles.add(norm(p.title));
+  if (p.titleEn) curatedTitles.add(norm(p.titleEn));
   seenUrls.add(p.url);
+  const aliases = [...(p.searchAliases ?? []), p.titleEn].filter(Boolean);
   const editorial = [p.cite, p.ko, p.en].filter(Boolean).join(" ").replace(/<[^>]+>/g, " ");
   await index.addHTMLFile({
     url: p.url,
-    content: page({ title: p.title, year: p.year, editorial, keywords: p.keywords, aliases: p.searchAliases, curated: true, type: p.type, lang: "en", tab: p.topic }),
+    content: page({ title: p.title, year: p.year, editorial, keywords: p.keywords, aliases, curated: true, type: p.type, lang: p.language || "en", tab: p.topic }),
   });
 }
 
