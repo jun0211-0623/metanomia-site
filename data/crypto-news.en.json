@@ -1,7 +1,49 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-03T10:42:11+09:00",
+  "generated_at_kst": "2026-12-04T12:05:39+09:00",
   "items": [
+    {
+      "slug": "2026-12-04-crypto-news-3ce38aa352",
+      "date_kst": "2026-12-04",
+      "title": "South Korea Requires Bank of Korea Reporting for Cross-Border Crypto Transfers as 26 Providers Register",
+      "content": "South Korea’s amended Foreign Exchange Transactions Act took effect on December 3. Businesses that facilitate virtual asset transfers between South Korea and other countries must register in advance with the Ministry of Finance and Economy and report transfer details to the Bank of Korea. The reporting requirement also covers transfers between exchanges and self-custody wallets. The ministry said 26 virtual asset transfer service providers had registered by the time the law took effect.\n\nTo register, businesses must first complete their filing under the Act on Reporting and Using Specified Financial Transaction Information. They must also meet requirements for network connectivity and qualified staff. The Bank of Korea designated the Digital Asset eXchange Alliance (DAXA) as a reporting intermediary. Participating providers submit reports through the shared network DAXA built.\n\nThe enforcement decree includes transfers between self-custody wallets and service providers within the scope of covered transfer services. Crypto exchange INEX said it reports customer identification information, wallet addresses and transaction details when customers transfer virtual assets to or from an overseas exchange or their own self-custody wallet.\n\nThe government plans to share the data collected by the Bank of Korea with relevant agencies, including the National Tax Service, the Korea Customs Service, the Financial Supervisory Service and the Korea Financial Intelligence Unit.",
+      "metanomia_thought": "When wallet addresses are reported alongside customer information, as INEX describes, regulators have a way to trace where virtual assets moved and who took part in the transfer. Collecting records from domestic exchanges and other providers at the Bank of Korea brings cross-border virtual asset transfers within the view of foreign exchange supervisors.",
+      "sources": [
+        {
+          "title": "「외국환거래법」 일부개정법률 등 시행",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792077"
+        },
+        {
+          "title": "외국환거래법 시행령 제9조의3·제39조 (대통령령 제36902호)",
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292449"
+        },
+        {
+          "title": "DAXA, 가상자산사업자 외환 보고 공동 지원…외환전산망 중계시스템 가동",
+          "url": "https://www.kdaxa.org/support/press.php?boardid=news&category=&idx=95&mode=view&offset=&sk=&sw="
+        },
+        {
+          "title": "개정 외국환거래법 시행에 따른 개인(신용)정보 제공 안내",
+          "url": "https://support.inexcoin.com/hc/ko/articles/64955423746457--%EC%95%88%EB%82%B4-%EA%B0%9C%EC%A0%95-%EC%99%B8%EA%B5%AD%ED%99%98%EA%B1%B0%EB%9E%98%EB%B2%95-%EC%8B%9C%ED%96%89%EC%97%90-%EB%94%B0%EB%A5%B8-%EA%B0%9C%EC%9D%B8-%EC%8B%A0%EC%9A%A9-%EC%A0%95%EB%B3%B4-%EC%A0%9C%EA%B3%B5-%EC%95%88%EB%82%B4"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-04-crypto-news-2d8a1ae3e0",
+      "date_kst": "2026-12-04",
+      "title": "CFTC Proposes Retail Protections for Prediction Markets, Including Broker-Routed Orders for Direct Clearing Members",
+      "content": "The U.S. Commodity Futures Trading Commission (CFTC) released a proposal on December 3 to protect retail participants who trade derivatives on prediction markets and similar platforms. It would set rules for how direct clearing members place orders and establish standards for promotions and rewards programs run by exchanges and clearinghouses.\n\nPrediction markets generally require users to post collateral upfront equal to the most they could lose on a contract. The proposal would require even direct clearing members to place exchange orders through a registered intermediary designated by the clearinghouse, such as a futures commission merchant. The intermediary would verify customers’ identities and disclose trading risks, while the clearinghouse would collect full collateral and clear the trades.\n\nThe proposal would also require exchanges and clearinghouses to oversee outside promoters. The CFTC said promotions that make trading look like casino gambling or conceal a promoter’s relationship with a platform are likely to raise concerns under rules against deceptive practices. Exchanges, clearinghouses and swap execution facilities that offer sign-up or trading rewards would have to disclose who qualifies and the conditions for receiving them.\n\nClearinghouses would have to segregate funds posted by clearing members from their own funds. They also could not use direct clearing members’ collateral to cover losses from another member’s default. The public comment period would run for 60 days after publication in the Federal Register.",
+      "metanomia_thought": "Full collateralization covers the maximum possible loss on a trade. As prediction markets attract more users, explaining those risks before an order is placed becomes more important. The proposal makes intermediaries that take orders responsible for explaining the risks and clearinghouses that hold collateral responsible for safeguarding the funds.",
+      "sources": [
+        {
+          "title": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants (Release No. 9333-26)",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26"
+        },
+        {
+          "title": "Regulation Customer Protection & Identification (Notice of Proposed Rulemaking, RIN 3038-AF84)",
+          "url": "https://www.cftc.gov/media/15106/NPRM_CustomerProtectionIdentification120326/download"
+        }
+      ]
+    },
     {
       "slug": "2026-12-03-crypto-news-e2a6942c4f",
       "date_kst": "2026-12-03",
