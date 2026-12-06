@@ -2681,3 +2681,6 @@ html[lang="en"] .article__body p {
 @media (prefers-reduced-motion: reduce) {
   .arc-tab::after, .arc :is(.arc-tab, .arc-item, .arc-find__form, .arc-find__btn, .arc-find__opt select, .arc-find__range input) { transition: none; }
 }
+
+/* Keep the summit in view when the December report image fills a card. */
+img[src="/images/reports/dec2026-hero.webp"] { object-position: 82% 16%; }
