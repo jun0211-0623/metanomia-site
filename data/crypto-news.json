@@ -1,7 +1,43 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-04T12:05:39+09:00",
+  "generated_at_kst": "2026-12-07T09:21:46+09:00",
   "items": [
+    {
+      "id": "crypto-news-ba8fa829af55085b",
+      "slug": "2026-12-07-crypto-news-ba8fa829af",
+      "date_kst": "2026-12-07",
+      "title": "이더리움 재단, 토네이도 캐시 이용자에 출금 권고…검증 암호 안전성 경고",
+      "content": "이더리움 재단(Ethereum Foundation)은 12월 6일 토네이도 캐시(Tornado Cash) 이용자에게 이 서비스가 쓰는 암호 기술 BN254가 일반 컴퓨터를 이용한 공격에도 안전하지 않은 것으로 봐야 한다고 설명하며, 서두르지 말고 앞으로 몇 주에 걸쳐 자금을 출금하라고 권고했다. 재단은 이더리움 메인넷과 일반 지갑에 든 ETH·토큰은 영향을 받지 않는다고 밝혔다.\n토네이도 캐시는 어느 입금에서 나온 돈인지 밝히지 않고, 출금을 요청한 사람에게 실제로 권한이 있는지만 수학적 증명으로 확인하는데, 이 확인에 BN254를 쓴다. 재단 연구원 저스틴 드레이크(Justin Drake)는 위조한 증명 하나로 토네이도 캐시의 자금을 빼낼 수 있을 가능성이 상당하다고 설명했다. 예치금을 보관하는 계약은 코드를 고칠 수 없게 만들어져 운영 조직(DAO)의 투표로도 확인 방식을 바꿀 수 없다.\n재단은 이용자가 직접 관리하는 지갑으로 자금을 옮기고 입금 증서를 누구에게도 공유하지 말라고 당부했다. 또한 가짜 사이트와 복구 서비스를 경계하고, 같은 검증 기술을 쓰는 다른 서비스의 이용자는 해당 서비스의 안내를 따르라고 권고했다.",
+      "metanomia_thought": "운영자도 출금 규칙을 마음대로 바꿀 수 없다는 건 이용자를 보호하는 장치입니다. 토네이도 캐시에서는 그 규칙을 지키는 암호가 약해져도 계약을 고칠 수 없습니다. 그래서 이번에는 이용자가 직접 자금을 옮기는 것이 예치금을 지키는 방법이 됐습니다.",
+      "sources": [
+        {
+          "title": "A security warning about the BN254 curve",
+          "url": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning"
+        },
+        {
+          "title": "Van Loon v. Department of the Treasury (No. 23-50669, 9쪽)",
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca5-23-50669/pdf/USCOURTS-ca5-23-50669-0.pdf#page=9"
+        },
+        {
+          "title": "Dear Ethereum community… (2026년 12월 6일 X 게시물)",
+          "url": "https://x.com/drakefjustin/status/2129579814008893844"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-55c63eaa234bc48b",
+      "slug": "2026-12-07-crypto-news-55c63eaa23",
+      "date_kst": "2026-12-07",
+      "title": "바이낸스, 콜드월렛 자산 새 주소로 이전 계획…양자내성 연구 지원",
+      "content": "가상자산 거래소 바이낸스(Binance)는 12월 5일 콜드월렛에 보관한 자산을 공개키가 블록체인에 한 번도 드러나지 않은 새 주소로 나눠 옮기겠다고 밝혔다. 바이낸스는 현재 컴퓨팅 능력으로는 블록체인에 드러난 공개키에서 개인키를 알아낼 수 없다고 설명했다. 그럼에도 불구하고 새 주소로 옮기는 것은 양자내성암호 전환 계획에 따라 장기적인 보안을 위해 미리 하는 예방 조치라고 밝혔다.\n바이낸스는 이전 과정에서 자체 콜드월렛 주소 사이의 대규모 이체가 블록체인에 기록될 것이라고 밝혔다. 작업이 끝나면 준비금 증명을 갱신하겠다고 했다. 거래소 이용자는 따로 자산을 옮길 필요가 없다. 바이낸스는 지갑 이전을 내세워 송금이나 복구 문구, 개인키를 요구하는 연락을 경계하라고 안내했다.\n바이낸스는 비트코인 전체가 양자컴퓨터에 견디려면 네트워크 자체에 양자내성 서명이 도입돼야 한다고 설명했다. 양자내성 기술 연구와 이전 도구 개발 등을 지원하는 사업에는 초기 최소 1,000만달러를 약정했다. 각 작업의 일정은 검토 중이다.",
+      "metanomia_thought": "바이낸스는 고객이 맡긴 비트코인을 새 보관 주소로 옮겨 비트코인 네트워크에 새 서명 방식이 도입되기 전부터 양자 위협에 대비할 수 있습니다.",
+      "sources": [
+        {
+          "title": "Advancing Security Together: Binance’s Initial Post-Quantum Actions and Industry Support Plan",
+          "url": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a"
+        }
+      ]
+    },
     {
       "id": "crypto-news-3ce38aa352262fb5",
       "slug": "2026-12-04-crypto-news-3ce38aa352",

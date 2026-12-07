@@ -1,7 +1,41 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-04T12:05:39+09:00",
+  "generated_at_kst": "2026-12-07T09:21:46+09:00",
   "items": [
+    {
+      "slug": "2026-12-07-crypto-news-ba8fa829af",
+      "date_kst": "2026-12-07",
+      "title": "Ethereum Foundation Urges Tornado Cash Users to Withdraw Funds After Cryptography Warning",
+      "content": "On December 6, the Ethereum Foundation advised Tornado Cash users to withdraw their funds over the coming weeks without rushing. The foundation said BN254, a cryptographic curve used by the service, should now be treated as insecure even against attacks using conventional computers. It said the Ethereum mainnet and ETH and tokens held in ordinary wallets were unaffected.\n\nTornado Cash uses a mathematical proof to verify that a person is entitled to withdraw without revealing which deposit the funds came from. The service relies on BN254 for that verification. Ethereum Foundation researcher Justin Drake said there was a significant possibility that a single forged proof could be used to drain funds from Tornado Cash. The contracts holding deposits cannot be modified, so even a vote by the decentralized autonomous organization (DAO) cannot change the way withdrawals are verified.\n\nThe foundation advised users to move their funds to a wallet they control and to keep their deposit notes private. It also warned users to watch out for fake websites and recovery services. People who use other services relying on the same verification technology should follow those services’ guidance.",
+      "metanomia_thought": "Preventing operators from changing withdrawal rules at will protects users. In Tornado Cash, the contracts remain fixed even if the cryptography enforcing those rules weakens. Moving funds themselves is how users can protect their deposits in this case.",
+      "sources": [
+        {
+          "title": "A security warning about the BN254 curve",
+          "url": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning"
+        },
+        {
+          "title": "Van Loon v. Department of the Treasury (No. 23-50669, 9쪽)",
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca5-23-50669/pdf/USCOURTS-ca5-23-50669-0.pdf#page=9"
+        },
+        {
+          "title": "Dear Ethereum community… (2026년 12월 6일 X 게시물)",
+          "url": "https://x.com/drakefjustin/status/2129579814008893844"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-07-crypto-news-55c63eaa23",
+      "date_kst": "2026-12-07",
+      "title": "Binance Plans to Move Cold-Wallet Funds to Fresh Addresses and Support Post-Quantum Research",
+      "content": "Cryptocurrency exchange Binance said on December 5 that it would move assets in cold storage across fresh addresses whose public keys had never been exposed on-chain. Binance said current computing capabilities could not recover private keys from public keys visible on the blockchain. It described the move as a precaution to strengthen long-term security as it prepares to transition to post-quantum cryptography.\n\nBinance said large transfers between its own cold-wallet addresses would be visible on the blockchain during the migration. It plans to update its proof of reserves once the work is complete. Exchange users do not need to move any funds. Binance warned users to be wary of messages citing the wallet migration and asking them to send funds or share recovery phrases or private keys.\n\nBinance said Bitcoin as a whole would need to adopt quantum-resistant signatures at the network level to withstand quantum computing. The exchange committed at least $10 million initially to support work such as post-quantum research and the development of migration tools. It is still reviewing the timeline for each part of the plan.",
+      "metanomia_thought": "Moving customers’ Bitcoin to fresh custody addresses gives Binance a way to prepare for quantum threats ahead of any network-wide adoption of a new signature scheme.",
+      "sources": [
+        {
+          "title": "Advancing Security Together: Binance’s Initial Post-Quantum Actions and Industry Support Plan",
+          "url": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a"
+        }
+      ]
+    },
     {
       "slug": "2026-12-04-crypto-news-3ce38aa352",
       "date_kst": "2026-12-04",
