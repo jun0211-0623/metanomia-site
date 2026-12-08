@@ -1,7 +1,45 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-07T09:21:46+09:00",
+  "generated_at_kst": "2026-12-08T09:31:50+09:00",
   "items": [
+    {
+      "slug": "2026-12-08-crypto-news-2d0813d54d",
+      "date_kst": "2026-12-08",
+      "title": "UK FCA and Bank of England Target 2029 for Tokenised Securities Settlement Regime",
+      "content": "The UK Financial Conduct Authority (FCA) and the Bank of England published a roadmap for tokenisation in wholesale financial markets on December 7. It sets out 18 actions to support issuing shares and bonds on digital ledgers, using those securities as collateral and settling trades.\n\nUnder the Digital Securities Sandbox, firms with the necessary approvals can already issue, trade and settle live securities. The authorities aim to publish near-final settlement rules in mid-2028 and bring the permanent regime into force in 2029, subject to the necessary legislation. Firms’ experience in the sandbox will be taken into account when their applications for full authorisation are assessed. HM Treasury plans to ask Parliament to extend the sandbox until January 2032 to allow time for the transition.\n\nHM Treasury plans to pilot the issuance of a digital government bond, known as DIGIT, in the sandbox in the first quarter of 2027. The Bank of England is developing a service to connect external asset ledgers to its own settlement system, with a target launch in 2028. The service would allow the transfer of tokenised assets to take place alongside payment in central bank money.",
+      "metanomia_thought": "If the Bank of England connects digital ledgers to its existing settlement system as planned, financial institutions could deliver tokenised securities and pay for them at the same time using the central bank money they already use. This could also make it less burdensome to arrange a separate settlement asset for trades in tokenised securities.",
+      "sources": [
+        {
+          "title": "Tokenisation Roadmap: our plan for wholesale markets (PDF)",
+          "url": "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf"
+        },
+        {
+          "title": "A pathway to the UK’s future settlement regime",
+          "url": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-08-crypto-news-276e0464d1",
+      "date_kst": "2026-12-08",
+      "title": "ICE Futures U.S. Seeks to Allow USDC as Margin for Crypto Futures",
+      "content": "ICE Futures U.S., a U.S. futures exchange owned by Intercontinental Exchange (ICE), filed a self-certified rule amendment on December 6 with the U.S. Commodity Futures Trading Commission (CFTC) to allow the dollar-pegged stablecoin USDC as customer margin. The CFTC is reviewing the amendment. The exchange proposed December 21 as the effective date.\n\nIf the rule takes effect, member firms that carry customer futures positions would be able to accept USDC as collateral. It would apply to contracts designated by the exchange and cleared by ICE Clear U.S., starting with crypto futures. The exchange said USDC can be transferred on a blockchain outside banking hours, allowing members to issue margin calls promptly overnight and, in the future, on weekends.\n\nThe amount credited as margin would be the lower of two values: the dollar value of the USDC at deposit less a 2% haircut, or the member firm’s valuation after any haircut of its own. The exchange can change the 2% haircut. Before accepting USDC, member firms would have to notify the exchange and clearinghouse in writing of the custodian they use. They would have to hold customers’ USDC with a regulated custodian, segregated from the custodian’s own assets.\n\nUSDC must continue to meet the payment stablecoin criteria established by CFTC staff. It will be subject to the requirements of the GENIUS Act, the U.S. stablecoin law, once those requirements take effect.",
+      "metanomia_thought": "When prices move sharply overnight, a margin shortfall can grow while a bank transfer is pending. If member firms accept USDC as margin overnight, customers can top up collateral before banks open.",
+      "sources": [
+        {
+          "title": "ICE Futures U.S. Submission No. 26-172: Amendment to Rule 5.03(j) (USDC as margin)",
+          "url": "https://www.cftc.gov/filings/orgrules/rules12062665031.pdf"
+        },
+        {
+          "title": "Designated Contract Market Rules: ICE US 5.03(j) (No. 69419)",
+          "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizationRules/69419"
+        },
+        {
+          "title": "CFTC Letter No. 26-05: Reissuance of Staff Letter No. 25-40",
+          "url": "https://www.cftc.gov/csl/26-05/download"
+        }
+      ]
+    },
     {
       "slug": "2026-12-07-crypto-news-ba8fa829af",
       "date_kst": "2026-12-07",

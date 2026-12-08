@@ -1,7 +1,47 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-07T09:21:46+09:00",
+  "generated_at_kst": "2026-12-08T09:31:50+09:00",
   "items": [
+    {
+      "id": "crypto-news-2d0813d54d7df7f0",
+      "slug": "2026-12-08-crypto-news-2d0813d54d",
+      "date_kst": "2026-12-08",
+      "title": "영국 FCA·영란은행, 토큰화 증권 결제 제도 2029년 시행 목표",
+      "content": "영국 금융행위감독청(FCA)과 영란은행은 12월 7일 도매 금융시장의 토큰화 로드맵을 발표했다. 주식·채권을 디지털 장부에서 발행하고, 이를 담보로 쓰거나 거래를 결제하는 데 필요한 18개 과제를 담았다.\n현재 디지털증권 샌드박스라는 시험 제도에서 필요한 승인을 받은 기업은 실제 증권을 발행·거래·결제할 수 있다. 당국은 2028년 중반 최종안에 가까운 결제 규정을 공개하고, 필요한 입법을 거쳐 2029년 정식 제도를 시행하는 것을 목표로 한다. 정식 인가 심사에는 기업의 샌드박스 참여 이력을 반영한다. 영국 재무부는 전환 기간을 확보하기 위해 샌드박스를 2032년 1월까지 연장하는 방안을 의회에 요청할 계획이다.\n영국 재무부는 2027년 1분기에 샌드박스에서 디지털 국채(DIGIT)를 시범 발행할 예정이다. 영란은행은 2028년 가동을 목표로 외부의 자산 장부와 자체 결제망을 연결하는 서비스를 개발 중이다. 토큰화 자산 이전과 중앙은행 화폐를 통한 대금 지급이 함께 이뤄지도록 하는 방식이다.",
+      "metanomia_thought": "영란은행의 계획대로 디지털 장부와 기존 결제망이 연결되면, 금융기관은 토큰화 증권을 넘기는 동시에 평소 쓰던 중앙은행 화폐로 대금을 치를 수 있습니다. 토큰화 증권을 거래하기 위해별도의 결제용 자산을 마련해야 하는 부담도 줄어들 수 있습니다.",
+      "sources": [
+        {
+          "title": "Tokenisation Roadmap: our plan for wholesale markets (PDF)",
+          "url": "https://www.fca.org.uk/publication/corporate/tokenisation-roadmap-our-plan-wholesale-markets.pdf"
+        },
+        {
+          "title": "A pathway to the UK’s future settlement regime",
+          "url": "https://www.bankofengland.co.uk/payments/payments-innovation/innovation-in-wholesale-markets/a-pathway-to-the-uks-future-settlement-regime"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-276e0464d1f20e2e",
+      "slug": "2026-12-08-crypto-news-276e0464d1",
+      "date_kst": "2026-12-08",
+      "title": "ICE 미국 선물거래소, 가상자산 선물에 USDC 증거금 허용 추진",
+      "content": "인터컨티넨탈거래소(ICE) 산하 미국 선물거래소 ICE 퓨처스 US(ICE Futures U.S.)가 12월 6일 달러 연동 스테이블코인 USDC를 고객 증거금으로 허용하는 규정 개정안을 미국 상품선물거래위원회(CFTC)에 자체 인증 방식으로 제출했다. CFTC는 개정안을 검토 중이며, 거래소가 제시한 시행일은 12월 21일이다.\n규정이 시행되면 고객의 선물 포지션을 관리하는 회원사는 고객에게서 USDC를 담보로 받을 수 있다. ICE 클리어 US가 청산하는 계약 중 거래소가 지정한 계약에 적용되며, 초기 대상은 가상자산 선물이다. 거래소는 USDC를 은행 영업시간 외에도 블록체인으로 보낼 수 있어 회원사가 야간에, 향후에는 주말에도 추가 증거금을 신속히 요구할 수 있다고 설명했다.\n증거금 인정액은 입금 당시 USDC의 달러 환산액에서 2%를 뺀 금액과 회원사 평가액 중 낮은 쪽이다. 회원사가 자체 할인율을 적용하면 할인 후 평가액으로 비교한다. 거래소는 이 할인율을 바꿀 수 있다. 회원사는 USDC를 받기 전에 거래소와 청산소에 수탁기관을 서면으로 알리고, 금융당국의 감독을 받는 수탁기관에 고객 USDC를 수탁기관 자체 자산과 분리해 보관해야 한다.\nUSDC는 CFTC 실무진이 정한 지급 스테이블코인 요건을 계속 충족해야 한다. 미국의 스테이블코인 규제법인 지니어스법이 시행되면 그 법의 요건을 따른다.",
+      "metanomia_thought": "밤사이 가격이 급변하면 은행 송금을 기다리는 동안 증거금 부족분이 더 커질 수 있습니다. 회원사가 야간에도 USDC를 증거금으로 받아 주면, 고객은 은행이 문을 열기 전에 담보를 보충할 수 있습니다.",
+      "sources": [
+        {
+          "title": "ICE Futures U.S. Submission No. 26-172: Amendment to Rule 5.03(j) (USDC as margin)",
+          "url": "https://www.cftc.gov/filings/orgrules/rules12062665031.pdf"
+        },
+        {
+          "title": "Designated Contract Market Rules: ICE US 5.03(j) (No. 69419)",
+          "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizationRules/69419"
+        },
+        {
+          "title": "CFTC Letter No. 26-05: Reissuance of Staff Letter No. 25-40",
+          "url": "https://www.cftc.gov/csl/26-05/download"
+        }
+      ]
+    },
     {
       "id": "crypto-news-ba8fa829af55085b",
       "slug": "2026-12-07-crypto-news-ba8fa829af",
