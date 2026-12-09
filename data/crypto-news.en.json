@@ -1,7 +1,70 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-08T09:31:50+09:00",
+  "generated_at_kst": "2026-12-09T10:02:25+09:00",
   "items": [
+    {
+      "slug": "2026-12-09-crypto-news-d82729eeb6",
+      "date_kst": "2026-12-09",
+      "title": "UBS and Galaxy Plan Referral Program for Bitcoin Loans Repaid in Spot ETP Shares",
+      "content": "Digital asset financial services firm Galaxy Digital announced a collaboration with Swiss bank UBS on December 8 for U.S. wealth management clients. Eligible UBS clients can lend bitcoin or other crypto assets they hold to a Galaxy affiliate and receive shares in spot crypto exchange-traded products (ETPs) as repayment.\n\nUBS will provide clients with educational materials on digital assets and refer those interested in the conversion to a Galaxy affiliate. Galaxy will coordinate the creation of new ETP shares with an authorized participant. In this in-kind creation process, the authorized participant delivers the underlying asset in exchange for shares. Clients receive the newly created shares in an account of their choice.\n\nSeparately, UBS engaged another Galaxy affiliate to advise on digital assets and related infrastructure strategy. Galaxy announced a similar referral arrangement with Morgan Stanley Wealth Management in June. No launch date was disclosed for the service for UBS clients.",
+      "metanomia_thought": "Spot ETP shares let customers manage exposure to bitcoin and similar assets alongside stocks and bonds in a brokerage account. Until the shares reach the account, customers have lent out their crypto assets and rely on the Galaxy affiliate to repay them as agreed.",
+      "sources": [
+        {
+          "title": "Galaxy Announces Digital Asset Referral Program for UBS Clients and a Corporate Advisory Engagement",
+          "url": "https://www.galaxy.com/newsroom/galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-advisory-engagement"
+        },
+        {
+          "title": "Morgan Stanley Wealth Management and Galaxy Digital Announce Referral Capability for In Kind Creation of Spot Crypto ETP Shares",
+          "url": "https://www.morganstanley.com/press-releases/spot-crypto-etp-shares"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-09-crypto-news-773b037c6b",
+      "date_kst": "2026-12-09",
+      "title": "U.S. SEC Proposes Crypto Custody and Net Capital Rules for Broker-Dealers",
+      "content": "The U.S. Securities and Exchange Commission (SEC) on December 8 released proposed rules on crypto custody and net capital for broker-dealers. The proposal sets out how much of the value of crypto assets held for a firm’s own account would count toward net capital and how firms would have to protect customer crypto assets and related funds.\n\nNet capital is a measure of a broker-dealer’s financial soundness. Firms deduct a percentage of the value of their holdings when calculating net capital. The proposal would apply a 2% haircut to payment stablecoins that meet the requirements of the GENIUS Act, the U.S. stablecoin law. Spot non-security crypto assets that meet ready-market criteria would be subject to the existing 20% haircut for spot commodities. SEC staff previously said they would not object to firms applying a 20% haircut to bitcoin and ether held for their own accounts.\n\nIf adopted, the proposal would let a single broker-dealer hold traditional securities, tokenized securities and non-security crypto assets. A firm that takes custody of non-security crypto assets would have to maintain possession or control of those customer assets and set aside a separate reserve for related customer funds. The SEC will accept comments for 60 days after publication in the Federal Register.",
+      "metanomia_thought": "If a broker-dealer fails, shares it holds for customers may be covered by the Securities Investor Protection Act under certain conditions. Non-security crypto assets held at the same firm fall outside the law’s protection. How firms hold customer assets and set aside reserves for related customer funds matters for customers who entrust their assets to them.",
+      "sources": [
+        {
+          "title": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets (File No. S7-2026-41)",
+          "url": "https://www.sec.gov/rules-regulations/2026/12/s7-2026-41"
+        },
+        {
+          "title": "Fact Sheet: Release No. 34-107081",
+          "url": "https://www.sec.gov/files/34-107081-fact-sheet.pdf"
+        },
+        {
+          "title": "Statement on Proposed Amendments to Broker-Dealer Financial Responsibility Rules as Applied to Crypto Assets",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-120826-statement-proposed-amendments-broker-dealer-financial-responsibility-rules-applied-crypto-assets"
+        },
+        {
+          "title": "Frequently Asked Questions Relating to Crypto Asset Activities and Distributed Ledger Technology",
+          "url": "https://www.sec.gov/rules-regulations/staff-guidance/trading-markets-frequently-asked-questions/frequently-asked-questions-relating-crypto-asset-activities-distributed-ledger-technology"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-09-crypto-news-4bafeda5e4",
+      "date_kst": "2026-12-09",
+      "title": "U.S. Labor Department Finalizes 401(k) Investment Selection Rule, Leaving Digital Asset Fund Decisions to Fiduciaries",
+      "content": "The U.S. Department of Labor announced a final rule on December 8 for selecting investment options for workplace retirement plans such as 401(k)s. The department cited funds that invest in digital assets and are run by professional managers as one example fiduciaries may consider. If fiduciaries add such a fund to a plan’s investment menu, participants can use their retirement savings to gain indirect exposure to digital assets.\n\nThe rule identifies six factors for fiduciaries to consider when choosing investments: performance, fees, liquidity, valuation methods, performance benchmarks and the complexity of the investment’s structure. Fiduciaries who adequately evaluate those factors and make a reasonable selection based on their assessment are deemed to have met their duty of prudence under the rule’s optional safe harbor.\n\nIn 2025 the department withdrew its 2022 guidance calling for particular caution when adding digital asset-related investments to a 401(k). The new selection standards exclude investments that participants choose on their own through a brokerage account outside the plan’s investment menu. The rule takes effect 65 days after publication in the Federal Register.",
+      "metanomia_thought": "For a digital asset fund to join a 401(k) investment menu, the plan fiduciary has to decide whether it suits participants’ needs. Whether participants can redeem promptly when they need to move or withdraw their savings matters to day-to-day plan operations as much as returns and costs.",
+      "sources": [
+        {
+          "title": "US Department of Labor finalizes landmark investment selection rule for 401(k) plan fiduciaries",
+          "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261208"
+        },
+        {
+          "title": "Fiduciary Duties in Selecting Designated Investment Alternatives (final rule)",
+          "url": "https://www.dol.gov/sites/dolgov/files/EBSA/laws-and-regulations/laws/erisa/selecting-designated-investment-alternatives/investment-final-rule.pdf"
+        },
+        {
+          "title": "Compliance Assistance Release No. 2025-01: 401(k) Plan Investments in “Cryptocurrencies”",
+          "url": "https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/compliance-assistance-releases/2025-01"
+        }
+      ]
+    },
     {
       "slug": "2026-12-08-crypto-news-2d0813d54d",
       "date_kst": "2026-12-08",

@@ -1,7 +1,73 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-08T09:31:50+09:00",
+  "generated_at_kst": "2026-12-09T10:02:25+09:00",
   "items": [
+    {
+      "id": "crypto-news-d82729eeb6f16f42",
+      "slug": "2026-12-09-crypto-news-d82729eeb6",
+      "date_kst": "2026-12-09",
+      "title": "UBS·갤럭시 협력…고객이 빌려준 비트코인, 현물 ETP 지분으로 상환",
+      "content": "가상자산 금융회사 갤럭시 디지털(Galaxy Digital)은 12월 8일 스위스 은행 UBS와 미국 자산관리 고객을 위한 협력 계획을 발표했다. 자격을 갖춘 UBS 고객은 보유한 비트코인 등을 갤럭시 계열사에 빌려주고, 현물 가상자산 상장지수상품(ETP) 지분으로 상환받을 수 있다.\nUBS는 고객에게 가상자산 교육 자료를 제공하고, 전환을 원하는 고객을 갤럭시 계열사에 소개한다. 갤럭시는 지정참가회사와 ETP의 새 지분을 발행하는 절차를 조율한다. 지정참가회사가 현금 대신 기초자산을 납입해 지분을 받는 ‘현물 설정’ 방식이다. 고객은 이렇게 발행된 지분을 자신이 선택한 계좌로 받는다.\nUBS는 별도로 갤럭시의 다른 계열사에 가상자산과 관련 인프라 전략 자문을 맡겼다. 갤럭시는 지난 6월 모건스탠리 자산관리와도 비슷한 고객 소개 협력을 발표했다. UBS 고객 대상 서비스 개시일은 공개되지 않았다.",
+      "metanomia_thought": "현물 ETP 지분을 받으면 비트코인 등에 연동되는 투자를 주식·채권과 함께 증권계좌에서 관리할 수 있습니다. 지분이 계좌에 들어오기 전까지는 고객이 가상자산을 빌려준 상태라, 갤럭시 계열사가 약속대로 상환하는지가 중요합니다.",
+      "sources": [
+        {
+          "title": "Galaxy Announces Digital Asset Referral Program for UBS Clients and a Corporate Advisory Engagement",
+          "url": "https://www.galaxy.com/newsroom/galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-advisory-engagement"
+        },
+        {
+          "title": "Morgan Stanley Wealth Management and Galaxy Digital Announce Referral Capability for In Kind Creation of Spot Crypto ETP Shares",
+          "url": "https://www.morganstanley.com/press-releases/spot-crypto-etp-shares"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-773b037c6b5a0560",
+      "slug": "2026-12-09-crypto-news-773b037c6b",
+      "date_kst": "2026-12-09",
+      "title": "미 SEC, 증권사 가상자산 수탁·순자본 규칙안 공개",
+      "content": "미국 증권거래위원회(SEC)는 12월 8일 증권사(브로커딜러)의 가상자산 수탁과 순자본에 관한 규칙안을 공개했다. 증권사가 자체 보유한 가상자산을 순자본에 얼마나 반영할지 정하고, 고객에게서 맡은 가상자산과 관련 자금을 보호할 요건을 마련하는 내용이다.\n순자본은 증권사의 재무 건전성을 판단하는 지표다. 증권사는 순자본을 계산할 때 보유 자산 가치에서 일정 비율을 뺀다. 규칙안은 미국 스테이블코인 규제법인 지니어스법 요건을 충족하는 지급 스테이블코인에 2%를 적용한다. 증권에 해당하지 않는 가상자산(비증권 가상자산) 현물이 시장성 기준을 충족하면 기존 현물 상품의 차감률인 20%를 적용한다. SEC 실무진은 앞서 비트코인과 이더의 자기 보유분에 20%를 적용해도 이의를 제기하지 않는다는 입장을 밝혔다.\n규칙안이 확정되면 한 증권사가 기존 증권과 토큰화 증권, 비증권 가상자산을 함께 보관할 수 있게 된다. 비증권 가상자산을 맡는 증권사는 고객 자산을 보유하거나 통제해야 하며, 관련 고객 자금에 대해 별도 준비금을 마련해야 한다. SEC는 연방관보 게재 뒤 60일간 의견을 받는다.",
+      "metanomia_thought": "증권사가 파산하면 고객이 맡긴 주식은 일정 요건 아래 증권투자자보호법의 보호를 받을 수 있습니다. 같은 증권사에 맡긴 비증권 가상자산은 이 법의 보호 범위 밖에 있습니다. 그래서 증권사가 평소 고객 자산을 어떻게 보관하고, 관련 고객 자금의 준비금을 어떻게 따로 확보해 두는지가 중요합니다.",
+      "sources": [
+        {
+          "title": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets (File No. S7-2026-41)",
+          "url": "https://www.sec.gov/rules-regulations/2026/12/s7-2026-41"
+        },
+        {
+          "title": "Fact Sheet: Release No. 34-107081",
+          "url": "https://www.sec.gov/files/34-107081-fact-sheet.pdf"
+        },
+        {
+          "title": "Statement on Proposed Amendments to Broker-Dealer Financial Responsibility Rules as Applied to Crypto Assets",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-120826-statement-proposed-amendments-broker-dealer-financial-responsibility-rules-applied-crypto-assets"
+        },
+        {
+          "title": "Frequently Asked Questions Relating to Crypto Asset Activities and Distributed Ledger Technology",
+          "url": "https://www.sec.gov/rules-regulations/staff-guidance/trading-markets-frequently-asked-questions/frequently-asked-questions-relating-crypto-asset-activities-distributed-ledger-technology"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-4bafeda5e4fa6d25",
+      "slug": "2026-12-09-crypto-news-4bafeda5e4",
+      "date_kst": "2026-12-09",
+      "title": "미 노동부, 401(k) 상품 선정 기준 확정…디지털자산 펀드 편입은 수탁자 판단",
+      "content": "미국 노동부는 12월 8일 직장 퇴직연금인 401(k) 등의 투자상품 선정에 관한 최종규칙을 발표했다. 노동부는 전문 운용사가 디지털자산에 투자하는 펀드도 수탁자가 검토할 수 있는 상품의 예로 들었다. 수탁자가 이런 펀드를 투자 목록에 올리면 가입자는 퇴직연금 적립금으로 디지털자산에 간접 투자할 수 있다.\n규칙은 수탁자가 상품을 고를 때 살펴볼 요소로 성과, 수수료, 현금화 가능성, 가치평가 방식, 성과 비교 기준, 상품 구조의 복잡성을 제시한다. 수탁자가 이 요소들을 충분히 검토하고 그 결과에 따라 합리적으로 상품을 고르면 신중 의무를 이행한 것으로 본다. 이 기준을 따를지는 수탁자가 선택한다.\n노동부는 401(k)에 디지털자산 관련 투자상품을 편입하기 전 각별한 주의를 요구했던 2022년 지침을 2025년 철회했다. 가입자가 중개계좌를 통해 투자 목록 밖에서 직접 고르는 상품은 이번 선정 기준의 적용 대상에서 제외된다. 규칙은 연방관보 게재 65일 뒤 시행된다.",
+      "metanomia_thought": "디지털자산 펀드가 401(k)에 들어가려면 연금 수탁자가 가입자의 필요에 맞는 상품인지 판단해야 합니다. 가입자가 적립금을 옮기거나 찾아야 할 때 펀드를 제때 환매할 수 있는지도 수익과 비용만큼 실제 운용에 중요한 조건입니다.",
+      "sources": [
+        {
+          "title": "US Department of Labor finalizes landmark investment selection rule for 401(k) plan fiduciaries",
+          "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261208"
+        },
+        {
+          "title": "Fiduciary Duties in Selecting Designated Investment Alternatives (final rule)",
+          "url": "https://www.dol.gov/sites/dolgov/files/EBSA/laws-and-regulations/laws/erisa/selecting-designated-investment-alternatives/investment-final-rule.pdf"
+        },
+        {
+          "title": "Compliance Assistance Release No. 2025-01: 401(k) Plan Investments in “Cryptocurrencies”",
+          "url": "https://www.dol.gov/agencies/ebsa/employers-and-advisers/plan-administration-and-compliance/compliance-assistance-releases/2025-01"
+        }
+      ]
+    },
     {
       "id": "crypto-news-2d0813d54d7df7f0",
       "slug": "2026-12-08-crypto-news-2d0813d54d",
