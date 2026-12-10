@@ -1,7 +1,24 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-09T10:02:25+09:00",
+  "generated_at_kst": "2026-12-10T10:26:21+09:00",
   "items": [
+    {
+      "slug": "2026-12-10-crypto-news-4161d7b2f5",
+      "date_kst": "2026-12-10",
+      "title": "U.S. CFTC Finalizes Public Interest Review Rules for Prediction Markets, Effective February 2027",
+      "content": "On December 4, the U.S. Commodity Futures Trading Commission (CFTC) approved a final rule setting out when it can prohibit the listing and clearing of prediction-market contracts on public interest grounds. Event contracts pay out according to the outcome of a particular event, such as which team wins a game. The rule was published in the Federal Register on December 9 and takes effect on February 8, 2027.\n\nUnder the previous rule, the CFTC could start a public interest review if a contract merely referred to an activity such as war. The new rule looks at whether something that occurs as part of that activity determines the contract’s payout. For example, a contract paying out based on whether a military attack occurs could be reviewed. A contract paying out based on oil prices would not be subject to this review solely because war can affect oil prices.\n\nThe CFTC will consider whether a contract helps reduce risk or provides useful information, whether reliable sources can verify its outcome, and whether it creates a risk of manipulation or trading on nonpublic information. For sports contracts, the CFTC views settlement based on the final score or outcome of a professional or college game as a factor in favor of listing. It views settlement based solely on a referee’s decision as a factor against listing.\n\nTo begin a review, the CFTC must decide in writing within 10 days of listing. The standard review period is 90 days from the date the exchange receives notice. It can be extended at the exchange’s request or with its agreement. If the CFTC issues no prohibition order by the deadline, the contract may continue trading.",
+      "metanomia_thought": "Even within a single game, the people who can influence a final result are different from those who can influence a single referee’s call. By making that distinction part of its review, the CFTC has made the outcome a contract asks people to bet on a factor in whether it can trade.",
+      "sources": [
+        {
+          "title": "Prediction Markets; Public Interest Determinations (Final rule, FR Doc. 2026-25000, 91 FR 80646)",
+          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations"
+        },
+        {
+          "title": "CFTC Approves Final Rule Concerning Event Contracts Involving Enumerated Activities (Release Number 9334-26)",
+          "url": "https://www.cftc.gov/pressroom/pressreleases/9334-26"
+        }
+      ]
+    },
     {
       "slug": "2026-12-09-crypto-news-d82729eeb6",
       "date_kst": "2026-12-09",
