@@ -1,7 +1,95 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-10T10:26:21+09:00",
+  "generated_at_kst": "2026-12-11T10:41:49+09:00",
   "items": [
+    {
+      "id": "crypto-news-b2ebe15e5629994e",
+      "slug": "2026-12-11-crypto-news-b2ebe15e56",
+      "date_kst": "2026-12-11",
+      "title": "업비트, 비트코인 콜드월렛 이전 완료…송금 요구 사칭 주의",
+      "content": "가상자산 거래소 업비트는 12월 10일 보관 중인 비트코인을 새 콜드월렛 주소로 옮겼다고 밝혔다. 콜드월렛은 인터넷과 분리해 가상자산을 보관하는 지갑이다. 업비트는 암호 기술 변화에 대비해 자체 지갑끼리 자산을 옮겼으며, 회원 잔고와 서비스 이용에는 영향이 없다고 설명했다.\n전자신문에 따르면 블록체인 거래 추적 서비스는 오후 4시 6~7분 대량 이동을 감지했다. 업비트는 오후 4시 40분에 내부 이전 사실을 공지했다. 업비트는 이전 계획을 미리 공개하면 보안 위험이 커질 수 있다고 전자신문에 설명했다.\n업비트는 이번 이전에 회원이 할 일은 없으며 송금, 지갑 주소 변경, 인증번호 입력, 앱 설치 등을 요청하지 않는다고 밝혔다. ‘양자 안전 지갑’으로 옮기라며 송금을 요구하는 연락에 응하지 말고 고객센터에 신고하라고 안내했다.",
+      "metanomia_thought": "블록체인에는 거래소의 설명보다 자산 이동 기록이 먼저 뜰 수 있습니다. 사칭범은 실제로 있었던 이전을 빌미로 회원도 자기 돈을 옮겨야 한다고 속일 수 있습니다. 이때 ‘회원은 돈을 옮길 필요가 없다’는 공식 안내가 송금 요청의 진위를 가리는 기준이 됩니다.",
+      "sources": [
+        {
+          "title": "비트코인(BTC) 콜드월렛 자산 이동 관련 사실 안내",
+          "url": "https://www.upbit.com/service_center/notice?id=1b4b0aa5-1c27-4eaf-92b9-bd349e3b8c38"
+        },
+        {
+          "title": "업비트, 1조원대 비트코인 지갑 이전…사후 공지에 투자자 한때 불안",
+          "url": "https://www.etnews.com/20261210000469"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-6e38290870f2c6e7",
+      "slug": "2026-12-11-crypto-news-6e38290870",
+      "date_kst": "2026-12-11",
+      "title": "홍콩, 펀드의 디지털자산 투자 이익 면세 확대…개정안 통과",
+      "content": "홍콩 입법회는 12월 9일 사모펀드와 가족 투자기구의 이익세 혜택을 넓히는 내국세법 개정안을 통과시켰다. 요건을 갖춘 사모펀드와 단일 패밀리오피스가 운용하는 적격 가족 투자기구는 디지털자산 거래 이익에도 세제 혜택을 받을 수 있다. 면세 확대는 2025년 4월 1일에 시작한 2025/26 과세연도부터 소급 적용된다.\n개정안은 홍콩 자금세탁방지법상 가상자산 등을 적격 디지털자산에 포함한다. 토큰이 기초자산에 대한 권리를 주는 경우에는 그 자산이 홍콩달러 또는 법이 정한 적격 투자자산이어야 한다.\n펀드 면세 제도에는 세무 신고 절차가 신설된다. 홍콩 내 운용 인력과 지출 등 실질 활동 요건은 2027/28 과세연도부터 적용된다. 홍콩 국세청은 세부 적용 방법을 담은 지침을 내놓을 예정이다.",
+      "metanomia_thought": "같은 디지털자산에 투자해도 세금을 얼마나 내느냐에 따라 펀드에 남는 수익은 달라집니다. 홍콩은 면세 범위를 넓히고 현지 운용 인력과 지출 요건을 두어, 디지털자산에 투자하는 자금과 그 자금을 운용하는 일을 함께 유치하려 합니다.",
+      "sources": [
+        {
+          "title": "Government welcomes passage of Inland Revenue (Amendment) (Preferential Tax Regimes for Funds, Family-owned Investment Holding Vehicles and Carried Interest) Bill 2026",
+          "url": "https://www.ird.gov.hk/eng/ppr/archives/26120905.htm"
+        },
+        {
+          "title": "立法會：財經事務及庫務局局長就《2026年稅務（修訂）（關於基金、家族投資控權工具及附帶權益的優惠稅制）條例草案》動議修正案發言全文（只有中文）",
+          "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900573.htm"
+        },
+        {
+          "title": "New Tax Regimes for Hong Kong Funds, Family Offices and Carried Interest",
+          "url": "https://www.charltonslaw.com/new-tax-regimes-for-hong-kong-funds-family-offices-and-carried-interest/"
+        },
+        {
+          "title": "Hong Kong’s Enhanced Fund Tax Reforms Passed by the Legislative Council",
+          "url": "https://www.alvarezandmarsal.com/thought-leadership/hong-kong-s-enhanced-fund-tax-reforms-passed-by-the-legislative-council"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-2d93ab212901b7d2",
+      "slug": "2026-12-11-crypto-news-2d93ab2129",
+      "date_kst": "2026-12-11",
+      "title": "EU, 일상 결제용 CBDC ‘디지털 유로’ 도입 법안 잠정 합의",
+      "content": "유럽연합(EU) 이사회와 유럽의회는 12월 10일 디지털 유로 도입과 현금 사용 보장을 담은 법안에 잠정 합의했다. 디지털 유로는 유로 지역에서 일상 결제에 쓰도록 설계된 중앙은행 디지털화폐(CBDC)다. 발행되면 온라인과 매장에서 쓸 수 있고, 인터넷 연결 없이도 결제할 수 있다.\n이용자는 은행 계좌에서 디지털 유로 지갑을 충전할 수 있다. 은행·전자화폐업체·우체국 등 결제서비스 사업자가 디지털 유로를 배포할 수 있으며, 소비자의 보유·송금·수령 등 기본 서비스는 무료다.\n개인 보유 한도는 유럽중앙은행(ECB)이 정한다. 이 한도는 EU 이사회가 ECB의 권고를 받아 정하는 상한을 넘을 수 없다. 은행 계좌를 연결하면 온라인 결제 때 지갑에 모자란 돈을 그 계좌에서 바로 채울 수 있다. 디지털 유로 결제를 받아야 하는 사업자는 일반 이용이 시작된 뒤 18개월 안에 매장 결제를 도입해야 한다.\n법안은 이사회와 의회의 공식 채택을 거쳐야 한다. ECB는 법안이 발효된 뒤 발행 여부와 일정을 결정한다. 시범 운영은 2027년 하반기에 시작해 12개월간 진행할 계획이다.",
+      "metanomia_thought": "디지털 유로가 발행되면, 은행이 불안할 때 예금자는 휴대전화로 예금을 중앙은행 돈으로 옮겨 둘 수 있습니다. 각자 돈을 지키려는 선택이 한꺼번에 겹치면 은행에서는 예금이 빠르게 빠져나갈 수 있습니다. 지갑에 보유할 수 있는 금액을 제한해 이런 예금 유출을 줄이고, 온라인 결제에 모자란 돈은 연결한 은행 계좌에서 바로 채울 수 있게 한 이유입니다.",
+      "sources": [
+        {
+          "title": "Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+        },
+        {
+          "title": "Digital euro deal: innovation to secure sovereignty, privacy and stability",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability"
+        },
+        {
+          "title": "FAQs on the digital euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-274c38ff2a061d3a",
+      "slug": "2026-12-11-crypto-news-274c38ff2a",
+      "date_kst": "2026-12-11",
+      "title": "미 FDIC, 은행 자회사 스테이블코인 발행·상환 규칙 확정",
+      "content": "미국 연방예금보험공사(FDIC) 이사회는 12월 10일 지니어스법(GENIUS Act)에 따른 결제용 스테이블코인 최종규칙을 의결했다. FDIC의 감독을 받는 은행이 자회사를 통해 발행하려면 FDIC의 승인을 받아야 한다.\n발행사가 상환에 대비해 예금보험에 가입한 은행에 맡긴 돈은 발행사의 법인 예금으로 취급한다. 그 은행이 파산해도 예금보험은 스테이블코인 보유자 개인에게까지 적용되지 않는다. 은행 예금을 디지털 토큰으로 기록한 토큰화 예금이 법상 예금 요건을 충족하면 일반 예금과 같은 보험 기준이 적용된다.\n발행사는 유통 중인 스테이블코인 총액 이상의 준비금을 유지해야 한다. 고객 확인 등 법적 요건을 충족한 상환 요청은 2영업일 안에 처리해야 한다. 정해진 요건에 해당하면 FDIC가 기한을 연장할 수 있다. 지니어스법은 발행사가 도산하면 보유자의 청구가 법정 준비금에서 다른 채권자보다 우선하고, 보유자끼리는 각자의 청구액에 비례해 나누도록 했다.\n최종규칙은 지니어스법과 같은 2027년 1월 18일 시행된다.",
+      "metanomia_thought": "은행 예금을 토큰으로 기록해도 고객은 은행의 예금자로 남습니다. 은행 자회사가 낸 스테이블코인은 그 자회사가 달러로 돌려줄 책임을 집니다. 같은 은행 이름이 붙어도, 상환 요청이 몰릴 때 스테이블코인 보유자에게 중요한 건 발행사가 준비금을 얼마나 빨리 현금으로 바꿀 수 있느냐입니다.",
+      "sources": [
+        {
+          "title": "FDIC Board Approves Final Rule Implementing the GENIUS Act",
+          "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act"
+        },
+        {
+          "title": "Final Rulemaking to Establish GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions (FIL-79-2026)",
+          "url": "https://www.fdic.gov/news/financial-institution-letters/2026/final-rulemaking-establish-genius-act-requirements-and"
+        },
+        {
+          "title": "Guiding and Establishing National Innovation for U.S. Stablecoins Act (Public Law 119-27)",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm"
+        }
+      ]
+    },
     {
       "id": "crypto-news-4161d7b2f5f1d2bf",
       "slug": "2026-12-10-crypto-news-4161d7b2f5",

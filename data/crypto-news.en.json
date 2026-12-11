@@ -1,7 +1,91 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-10T10:26:21+09:00",
+  "generated_at_kst": "2026-12-11T10:41:49+09:00",
   "items": [
+    {
+      "slug": "2026-12-11-crypto-news-b2ebe15e56",
+      "date_kst": "2026-12-11",
+      "title": "Upbit Completes Bitcoin Cold Wallet Migration and Warns Users About Transfer Scams",
+      "content": "Crypto exchange Upbit said on December 10 that it had moved the bitcoin it holds to new cold wallet addresses. A cold wallet keeps crypto assets offline. Upbit said it moved funds between its own wallets to prepare for changes in cryptographic technology and that member balances and access to services were unaffected.\n\nAccording to ETNews, a blockchain transaction tracking service detected large transfers between 4:06 and 4:07 p.m. Upbit announced at 4:40 p.m. that it had moved the funds internally. The exchange told ETNews that announcing the migration in advance could have increased security risks.\n\nUpbit said users did not need to take any action. It would not ask them to transfer funds, change wallet addresses, enter verification codes or install apps as part of the migration. It advised users to ignore messages asking them to send funds to a “quantum-safe wallet” and to report them to customer support.",
+      "metanomia_thought": "A blockchain can show a transfer before the exchange explains it. Impersonators can use a real migration as a pretext to make users think they have to move their own money. In this case, Upbit’s statement that users do not need to move funds gives customers a way to judge whether a transfer request is genuine.",
+      "sources": [
+        {
+          "title": "비트코인(BTC) 콜드월렛 자산 이동 관련 사실 안내",
+          "url": "https://www.upbit.com/service_center/notice?id=1b4b0aa5-1c27-4eaf-92b9-bd349e3b8c38"
+        },
+        {
+          "title": "업비트, 1조원대 비트코인 지갑 이전…사후 공지에 투자자 한때 불안",
+          "url": "https://www.etnews.com/20261210000469"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-11-crypto-news-6e38290870",
+      "date_kst": "2026-12-11",
+      "title": "Hong Kong Passes Bill Extending Funds’ Profits Tax Exemption to Digital Asset Gains",
+      "content": "Hong Kong’s Legislative Council passed an Inland Revenue amendment bill on December 9 expanding profits tax concessions for private funds and family investment vehicles. Qualifying private funds and eligible family-owned investment holding vehicles managed by a single family office can receive tax relief on profits from digital asset transactions. The expanded exemption applies retroactively from the 2025/26 year of assessment, which began on April 1, 2025.\n\nThe bill includes virtual assets as defined under Hong Kong’s anti-money laundering law among qualifying digital assets. If a token confers rights to an underlying asset, that asset must be Hong Kong dollars or an eligible investment asset specified by law.\n\nThe fund exemption regime introduces a new tax filing procedure. Economic substance requirements covering matters such as investment management staff and expenditure in Hong Kong will apply from the 2027/28 year of assessment. Hong Kong’s Inland Revenue Department plans to publish guidance on how the rules will apply.",
+      "metanomia_thought": "Two funds can invest in the same digital asset and keep different returns after tax. By extending the exemption and setting requirements for local staff and spending, Hong Kong is seeking to attract both capital for digital asset investments and the work of managing that capital.",
+      "sources": [
+        {
+          "title": "Government welcomes passage of Inland Revenue (Amendment) (Preferential Tax Regimes for Funds, Family-owned Investment Holding Vehicles and Carried Interest) Bill 2026",
+          "url": "https://www.ird.gov.hk/eng/ppr/archives/26120905.htm"
+        },
+        {
+          "title": "立法會：財經事務及庫務局局長就《2026年稅務（修訂）（關於基金、家族投資控權工具及附帶權益的優惠稅制）條例草案》動議修正案發言全文（只有中文）",
+          "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900573.htm"
+        },
+        {
+          "title": "New Tax Regimes for Hong Kong Funds, Family Offices and Carried Interest",
+          "url": "https://www.charltonslaw.com/new-tax-regimes-for-hong-kong-funds-family-offices-and-carried-interest/"
+        },
+        {
+          "title": "Hong Kong’s Enhanced Fund Tax Reforms Passed by the Legislative Council",
+          "url": "https://www.alvarezandmarsal.com/thought-leadership/hong-kong-s-enhanced-fund-tax-reforms-passed-by-the-legislative-council"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-11-crypto-news-2d93ab2129",
+      "date_kst": "2026-12-11",
+      "title": "EU Reaches Provisional Agreement on Legislation for a Digital Euro for Everyday Payments",
+      "content": "On December 10, the Council of the European Union and the European Parliament reached a provisional agreement on legislation to introduce a digital euro and safeguard the use of cash. The digital euro is a central bank digital currency (CBDC) designed for everyday payments in the euro area. If issued, it could be used online, in stores and without an internet connection.\n\nUsers could fund their digital euro wallets from their bank accounts. Payment service providers such as banks, electronic money institutions and post offices could distribute the digital euro. Basic services such as holding, sending and receiving digital euros would be free for consumers.\n\nThe European Central Bank (ECB) would set the limit on how much a person can hold. The limit could not exceed a ceiling set by the Council on the ECB’s recommendation. If users link a bank account, it can cover any shortfall in their wallet during an online payment. Businesses required to accept the digital euro would have 18 months from its public launch to start accepting it in stores.\n\nThe Council and Parliament must formally adopt the legislation. Once it enters into force, the ECB will decide whether and when to issue the digital euro. A 12-month pilot is planned to start in the second half of 2027.",
+      "metanomia_thought": "If a digital euro is issued, depositors worried about their banks could use their phones to move savings into central bank money. When many depositors try to protect their money at once, bank deposits can drain rapidly. A cap on wallet balances is designed to curb those outflows, while a linked bank account can cover any shortfall when users pay online.",
+      "sources": [
+        {
+          "title": "Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+        },
+        {
+          "title": "Digital euro deal: innovation to secure sovereignty, privacy and stability",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/digital-euro-deal-innovation-to-secure-sovereignty-privacy-and-stability"
+        },
+        {
+          "title": "FAQs on the digital euro",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-11-crypto-news-274c38ff2a",
+      "date_kst": "2026-12-11",
+      "title": "U.S. FDIC Finalizes Stablecoin Issuance and Redemption Rules for Bank Subsidiaries",
+      "content": "On December 10, the board of the U.S. Federal Deposit Insurance Corporation (FDIC) approved a final payment stablecoin rule under the GENIUS Act. Banks supervised by the FDIC must obtain its approval to issue payment stablecoins through a subsidiary.\n\nFunds an issuer places with an insured bank to meet redemptions are treated as the issuer’s corporate deposits. If the bank fails, deposit insurance does not pass through to individual stablecoin holders. Tokenized deposits that meet the legal definition of a deposit are subject to the same deposit insurance rules as ordinary deposits.\n\nIssuers must maintain reserves at least equal to the value of their outstanding stablecoins. They must process redemption requests that meet legal requirements, including customer verification, within two business days. The FDIC may extend that period in specified circumstances. Under the GENIUS Act, if an issuer becomes insolvent, stablecoin holders have priority over other creditors with respect to the required reserves. Holders share those reserves in proportion to their claims.\n\nThe final rule takes effect on January 18, 2027, the same day as the GENIUS Act.",
+      "metanomia_thought": "Recording a bank deposit as a token leaves the customer a depositor at the bank. When a bank subsidiary issues a stablecoin, the subsidiary is responsible for redeeming it in dollars. Even when both carry the same bank’s name, what matters to stablecoin holders when redemption requests surge is how quickly the issuer can turn its reserves into cash.",
+      "sources": [
+        {
+          "title": "FDIC Board Approves Final Rule Implementing the GENIUS Act",
+          "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act"
+        },
+        {
+          "title": "Final Rulemaking to Establish GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions (FIL-79-2026)",
+          "url": "https://www.fdic.gov/news/financial-institution-letters/2026/final-rulemaking-establish-genius-act-requirements-and"
+        },
+        {
+          "title": "Guiding and Establishing National Innovation for U.S. Stablecoins Act (Public Law 119-27)",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm"
+        }
+      ]
+    },
     {
       "slug": "2026-12-10-crypto-news-4161d7b2f5",
       "date_kst": "2026-12-10",
