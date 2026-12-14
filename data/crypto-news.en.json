@@ -1,7 +1,49 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-11T10:41:49+09:00",
+  "generated_at_kst": "2026-12-14T09:47:29+09:00",
   "items": [
+    {
+      "slug": "2026-12-14-crypto-news-caba79b465",
+      "date_kst": "2026-12-14",
+      "title": "Ledger Confirms Flaw in Older Bitcoin App Versions and Urges Some Taproot Users to Move Funds",
+      "content": "Hardware wallet maker Ledger confirmed a signing flaw in older versions of its Bitcoin app on December 11 and advised some Taproot users to move their funds. An entire Taproot account may be at risk if bitcoin was ever sent from it using a version of the app earlier than 2.6.0. Swaps or sales that sent bitcoin out of the account also count. Taproot addresses start with bc1p. Taproot accounts that have only received bitcoin, SegWit and legacy accounts, and wallet recovery phrases are unaffected.\n\nLedger said version 2.6.0 of the Bitcoin app, released in November as a general security update, also fixed this flaw. On devices including the Nano S Plus and Nano X, Ledger advised users to update the Bitcoin app to 2.6.0 through Ledger Wallet before moving their funds. It recommended moving funds to an account created with a new recovery phrase. Users who keep their existing recovery phrase should move funds to a separate Bitcoin account or a native SegWit address beginning with bc1q. Moving funds to a different address within the same Taproot account is insufficient.\n\nVersion 2.6.0 is unavailable for the Nano S. Ledger advised anyone who used that device to send bitcoin from a Taproot account to move the funds to a native SegWit account immediately. For users who also hold Ordinals or Runes at a Taproot address, Ledger recommended creating an account with a new recovery phrase in a wallet that supports those assets. Users should send the Ordinals or Runes to the new account first, then move their remaining bitcoin.\n\nLedger identified the same issue in apps used to manage other crypto assets, including Kaspa and Qtum, on its devices. It advised users to update the device operating system and the affected apps.",
+      "metanomia_thought": "Taproot users should check their past transactions even after updating the app. If funds remain in an account that sent bitcoin using an older version, moving those funds is the final step in securing them.",
+      "sources": [
+        {
+          "title": "Ledger security update: Bitcoin Taproot",
+          "url": "https://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot"
+        },
+        {
+          "title": "Security Update about Bitcoin Taproot Accounts: How To Update Your Ledger Device And Secure Your Funds",
+          "url": "https://x.com/Ledger_Support/status/2131453694759891117"
+        },
+        {
+          "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+          "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november"
+        },
+        {
+          "title": "Do I have a Taproot account? How to check.",
+          "url": "https://support.ledger.com/article/Do-I-have-a-Taproot-account-How-to-check"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-14-crypto-news-aeda69aeaa",
+      "date_kst": "2026-12-14",
+      "title": "South Korea’s FIU Decides to Accept KDAC’s Filing to Broker OTC Trades for Existing Custody Clients",
+      "content": "South Korea’s Financial Intelligence Unit (FIU), under the Financial Services Commission, decided to accept an amended filing from Korea Digital Asset Custody (KDAC) to broker virtual asset exchanges between existing custody clients. The FIU reviewed the filing on December 8 at a meeting of its committee for reviewing virtual asset service provider filings.\n\nKDAC’s filing describes two channels: an over-the-counter (OTC) desk and a brokerage bulletin board. At the desk, KDAC would find a counterparty at a client’s request and help negotiate the terms. On the bulletin board, one client would post terms, including the type and quantity of assets, and the trade would go through if another client accepted them. KDAC and its officers and employees cannot act as counterparties.\n\nThe FIU explained that a business must file if it matches trading counterparties or operates a platform on which trades take place, even when it has no system that pools and matches orders as an exchange does. In its review, the authorities examined customer verification, transaction monitoring and segregation of client assets. Existing custodians must file an amendment in advance before adding brokerage services.",
+      "metanomia_thought": "KDAC’s custody clients can ask the custodian to find trading counterparties for them. Counterparties are limited to other existing custody clients. If none accepts the proposed terms, a client may be unable to trade the asset or quantity they want.",
+      "sources": [
+        {
+          "title": "가상자산사업자 변경신고 심사결과 및 유의사항 안내",
+          "url": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?menuNo=200218&nttId=250480"
+        },
+        {
+          "title": "특정 금융거래정보의 보고 및 이용 등에 관한 법률 제7조",
+          "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1031460955"
+        }
+      ]
+    },
     {
       "slug": "2026-12-11-crypto-news-b2ebe15e56",
       "date_kst": "2026-12-11",
