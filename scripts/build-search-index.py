@@ -17,6 +17,7 @@ PAGES = [
 
 TYPES = {
     'report': ('Report', '보고서'),
+    'paper': ('Paper', '논문'),
     'people': ('People', '사람'),
     'page': ('Page', '페이지'),
     'series': ('Series', '시리즈'),
@@ -90,6 +91,31 @@ REPORT_TOPICS = {
 }
 
 
+def journal_entries():
+    for lang, path in (('ko', 'ko/papers.html'), ('en', 'papers.html')):
+        for tag, body in re.findall(r'<article\b([^>]+)>(.*?)</article>', read(path), re.S):
+            attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', tag))
+            if attrs.get('data-paper-type') != 'journal':
+                continue
+            author = clean(attrs['data-author'])
+            alias = grab(body, r'class="journal-profile-note">\((.*?)\)</span>')
+            source = grab(body, r'class="journal-source">(.*?)</span>')
+            date = attrs['data-published']
+            paper = entry('paper', lang, clean(attrs['data-title']),
+                          grab(body, r'class="journal-question">(.*?)</p>'),
+                          ' · '.join((author, source, date)), path)
+            paper['published'] = date
+            paper['url'] += '?type=journal#' + attrs['id']
+            paper['keywords'] = (('학술지 게재논문' if lang == 'ko' else 'Journal Article') + ' ' + alias).strip()
+            if alias:
+                paper['profileName'] = alias
+            yield paper
+
+
+def director_meta(lang):
+    return '연구책임자 · 원장 · 메타노미아' if lang == 'ko' else 'Research Director · Director of Metanomia'
+
+
 def report_search_fields(row, article, block):
     body = re.search(r'<div class="article__body"[^>]*>(.*?)</div>', article, re.S)
     paragraphs = re.findall(r'<p\b[^>]*>(.*?)</p>', body.group(1), re.S) if body else []
@@ -142,6 +168,8 @@ def build():
                 report,
             ), html, block))
 
+    index.extend(journal_entries())
+
     # Member profiles, alphabetical by file name.
     for name in sorted(os.listdir(os.path.join(ROOT, 'people'))):
         if not name.endswith('.html') or name.endswith('.ko.html'):
@@ -155,6 +183,7 @@ def build():
                 'people', lang,
                 grab(html, r'class="profile__name"[^>]*>(.*?)</h1>'),
                 '',
+                director_meta(lang) if name == 'taemin-oh.html' else
                 ' · '.join(part for part in (role, org) if part),
                 target,
             ))

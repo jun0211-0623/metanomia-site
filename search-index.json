@@ -65,6 +65,27 @@
   },
   {
     "lang": "en",
+    "type": "Paper",
+    "title": "The Emergence of Bitcoin’s Value and Competition for Legitimacy among Hard-Fork Chains — A Study of the Social Construction of Reality",
+    "sub": "Why did chains that inherited Bitcoin’s transaction history fail to inherit its value and legitimacy?",
+    "meta": "Sang-Hyun Park · Philosophy·Thought·Culture, No. 52, pp. 171–205 · 2026-09",
+    "url": "/papers?type=journal#paper-ART003387562",
+    "published": "2026-09",
+    "keywords": "Journal Article Sanghyeon Park",
+    "profileName": "Sanghyeon Park"
+  },
+  {
+    "lang": "en",
+    "type": "Paper",
+    "title": "Demarcating Payment Instruments and Integrating Stablecoins into Clearing and Settlement Infrastructure: Lessons from the U.S. CLARITY Act and CFTC Guidance",
+    "sub": "What criteria should won-denominated stablecoins meet to serve as a means of payment and as collateral for clearing?",
+    "meta": "Sunghoon Jin · Journal of Payment and Settlement, Vol. 18, No. 1, pp. 129–155 · 2026-06",
+    "url": "/papers?type=journal#paper-ART003359209",
+    "published": "2026-06",
+    "keywords": "Journal Article"
+  },
+  {
+    "lang": "en",
     "type": "People",
     "title": "Boyoung Park",
     "sub": "",
@@ -324,7 +345,7 @@
     "type": "People",
     "title": "Taemin Oh",
     "sub": "",
-    "meta": "Director · Metanomia",
+    "meta": "Research Director · Director of Metanomia",
     "url": "/people/taemin-oh"
   },
   {
@@ -552,6 +573,26 @@
     "sub": "Policy & Strategy, what to change or build, and which option to pursue, and how. Metanomia report series.",
     "meta": "",
     "url": "/series/policy-strategy"
+  },
+  {
+    "lang": "ko",
+    "type": "논문",
+    "title": "비트코인의 가치 출현과 하드포크 체인의 정당성 경쟁 — 사회적 실재의 구성 과정을 중심으로",
+    "sub": "비트코인의 거래 기록을 물려받은 체인들은 왜 그 가치와 정당성까지 이어받지 못했을까?",
+    "meta": "박상현 · 『철학·사상·문화』 제52호, 171–205쪽 · 2026-09",
+    "url": "/ko/papers?type=journal#paper-ART003387562",
+    "published": "2026-09",
+    "keywords": "학술지 게재논문"
+  },
+  {
+    "lang": "ko",
+    "type": "논문",
+    "title": "스테이블코인 결제수단 경계와 청산결제 인프라 편입 — 미국 CLARITY 법안과 CFTC 가이던스를 중심으로",
+    "sub": "원화 스테이블코인을 결제수단으로 쓰고 청산 담보로 인정하려면 어떤 기준이 필요할까?",
+    "meta": "진성훈 · 『지급결제학회지』 제18권 제1호, 129–155쪽 · 2026-06",
+    "url": "/ko/papers?type=journal#paper-ART003359209",
+    "published": "2026-06",
+    "keywords": "학술지 게재논문"
   },
   {
     "lang": "ko",
@@ -888,7 +929,7 @@
     "type": "사람",
     "title": "오태민",
     "sub": "",
-    "meta": "원장 · 메타노미아",
+    "meta": "연구책임자 · 원장 · 메타노미아",
     "url": "/ko/people/taemin-oh"
   },
   {

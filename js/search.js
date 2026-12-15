@@ -9,7 +9,7 @@
       : 'Metanomia is a think tank that studies how Bitcoin and digital assets are reshaping money, finance, and the broader social order.';
   }
   var url = location.pathname.replace(/\.html$|\/$/g, '').replace(/^\/ko\//, '/');
-  var role = ko ? '원장' : 'Director';
+  var role = ko ? '연구책임자 · 원장' : 'Research Director · Director of Metanomia';
   if (url === '/members') {
     var link = document.querySelector('.person__profile[href$="/people/taemin-oh"]');
     var card = link && link.closest('.person');
@@ -241,6 +241,7 @@
       var papers = data.filter(function (row) { return row.type === paperType; });
       var authorNames = new Set();
       reports.concat(papers).forEach(function (book) {
+        if (book.profileName) authorNames.add(book.profileName);
         String(book.meta || '').split('·')[0].split(',').forEach(function (name) {
           authorNames.add(name.trim());
         });
