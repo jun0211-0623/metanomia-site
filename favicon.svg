@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
-  <title id="title">Metanomia Meta Path symbol</title>
-  <desc id="desc">A continuous circuit path forms an M and exits at a higher level, representing movement beyond existing orders.</desc>
-  <path d="M6 54H16V18H24L32 34L40 8H48V54H58" fill="none" stroke="#C8FF34" stroke-width="9" stroke-linecap="square" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-label="Metanomia"><title>Metanomia · B-1 · icon</title>
+<rect width="640" height="640" fill="#000000"/>
+<g fill="#C8FF34" fill-rule="evenodd">
+<g transform="translate(20 45)"><path d="M0 470H102V135Q102 95 142 95H216Q243 95 255 122L294 212L361 31Q373 0 402 0H457Q498 0 498 41V470H600V550H460Q416 550 416 508V104L337 324Q327 356 299 356Q272 356 260 328L184 160V508Q184 550 141 550H0Z"/></g>
+
+</g></svg>

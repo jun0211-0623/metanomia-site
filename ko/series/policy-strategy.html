@@ -19,11 +19,11 @@
   <meta property="og:title" content="Policy &amp;amp; Strategy | 메타노미아 보고서 시리즈" />
   <meta property="og:description" content="POLICY &amp; STRATEGY는 제도와 산업이 마주한 선택지를 비교하고, 실행 가능한 권고안과 추진 경로를 제시합니다." />
   <meta property="og:url" content="https://metanomia-site.vercel.app/ko/series/policy-strategy" />
-  <meta property="og:image" content="https://metanomia-site.vercel.app/images/brand/og-default.png" />
+  <meta property="og:image" content="https://metanomia-site.vercel.app/images/brand/og-default-ko.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Policy &amp;amp; Strategy | 메타노미아 보고서 시리즈" />
   <meta name="twitter:description" content="POLICY &amp; STRATEGY는 제도와 산업이 마주한 선택지를 비교하고, 실행 가능한 권고안과 추진 경로를 제시합니다." />
-  <meta name="twitter:image" content="https://metanomia-site.vercel.app/images/brand/og-default.png" />
+  <meta name="twitter:image" content="https://metanomia-site.vercel.app/images/brand/og-default-ko.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
@@ -132,7 +132,7 @@
     <div class="container">
       <h2 class="cat-featured__label">최신 보고서</h2>
       <a class="cat-featured__link" href="/ko/articles/p2p-payments-and-crypto-cards">
-        <div class="cat-featured__media"><img src="/images/reports/sep2-2026-hero.webp?v=20261215-covers" alt="P2P 결제의 이상, 크립토 카드의 현실" loading="lazy" decoding="async"></div>
+        <div class="cat-featured__media"><img src="/images/reports/sep2-2026-hero.webp?v=20261215-covers" alt="한 사람이 금융가와 상점을 이어 주는 붉은 결제 카드 위를 건넌다." loading="lazy" decoding="async"></div>
         <span class="cat-featured__tag">POLICY &amp; STRATEGY</span>
         <h3 class="cat-featured__title">P2P 결제의 이상, 크립토 카드의 현실</h3>
         <div class="cat-featured__rule"></div>
@@ -154,14 +154,14 @@
 
       <div class="cat-grid">
         <a class="cat-card" data-date="202609" data-published="2026-09-25" href="/ko/articles/p2p-payments-and-crypto-cards">
-          <div class="cat-card__media"><img src="/images/reports/sep2-2026-hero.webp?v=20261215-covers" alt="P2P 결제의 이상, 크립토 카드의 현실" loading="lazy" decoding="async"></div>
+          <div class="cat-card__media"><picture><source srcset="/images/reports/sep2-2026-portrait.webp?v=20261215-editorial"><img src="/images/reports/sep2-2026-hero.webp?v=20261215-covers" alt="한 사람이 금융가와 상점을 이어 주는 붉은 결제 카드 위를 건넌다." loading="lazy" decoding="async"></picture></div>
           <span class="cat-card__tag">POLICY &amp; STRATEGY</span>
           <h3 class="cat-card__title">P2P 결제의 이상, 크립토 카드의 현실</h3>
           <span class="cat-card__authors">박민구</span>
           <span class="cat-card__date">2026년 9월</span>
         </a>
         <a class="cat-card" data-date="202604" href="/ko/articles/tokenizing-gangnam-apartments">
-          <div class="cat-card__media"><img src="/images/reports/apr2026-hero.webp?v=20261215-covers" alt="토큰화" loading="lazy" decoding="async"></div>
+          <div class="cat-card__media"><img src="/images/reports/apr2026-hero.webp?v=20261215-editorial" alt="서로 다른 손에 들린 증서 세 장이 불이 켜진 아파트 한 세대에 연결돼 있다." loading="lazy" decoding="async"></div>
           <span class="cat-card__tag">POLICY &amp; STRATEGY</span>
           <h3 class="cat-card__title">토큰화</h3>
           <span class="cat-card__authors">박수훈</span>
@@ -197,7 +197,7 @@
           <a class="brand" href="/ko">
             <img class="brand__logo" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" />
           </a>
-          <p class="footer__tagline">메타노미아는 화폐·금융 질서와<br />크립토 생태계의 변화를 탐구하고,<br />그 결과를 누구나 읽고 이해할 수 있는<br /><span class="footer__tagline-last">글로 풀어내는 연구 공동체입니다.</span></p>
+          <p class="footer__tagline">메타노미아는 비트코인과 디지털 자산이 화폐와 금융, 나아가 사회의 질서를 어떻게 변화시키는지 연구하는 싱크탱크입니다.</p>
         </div>
         <div class="footer__col">
           <h4>보고서 시리즈</h4>
@@ -256,46 +256,7 @@
     })();
 
     // Sort by date + text search
-    (function () {
-      var grid = document.querySelector('.cat-grid');
-      if (!grid) return;
-      var cards = Array.prototype.slice.call(grid.querySelectorAll('.cat-card'));
-      var sortBtn = document.getElementById('sortBtn');
-      var search = document.getElementById('catSearch');
-
-      function apply() {
-        var q = (search && search.value ? search.value : '').trim().toLowerCase();
-        var visible = 0;
-        cards.forEach(function (c) {
-          var t = (c.querySelector('.cat-card__title') || {}).textContent || '';
-          var hit = !q || t.toLowerCase().indexOf(q) !== -1;
-          c.classList.toggle('is-hidden', !hit);
-          if (hit) visible++;
-        });
-        var nr = grid.querySelector('.cat-noresults');
-        if (visible === 0) {
-          if (!nr) { nr = document.createElement('p'); nr.className = 'cat-noresults'; nr.textContent = 'No reports match your search.'; grid.appendChild(nr); }
-        } else if (nr) { nr.remove(); }
-      }
-      function sortCards(order) {
-        cards.sort(function (a, b) {
-          var da = a.getAttribute('data-date') || '0', db = b.getAttribute('data-date') || '0';
-          return order === 'asc' ? (da < db ? -1 : da > db ? 1 : 0) : (da > db ? -1 : da < db ? 1 : 0);
-        });
-        cards.forEach(function (c) { grid.appendChild(c); });
-      }
-      if (sortBtn) {
-        sortCards('desc');
-        sortBtn.addEventListener('click', function () {
-          var order = sortBtn.getAttribute('data-order') === 'desc' ? 'asc' : 'desc';
-          sortBtn.setAttribute('data-order', order);
-          var dir = sortBtn.querySelector('.cat-filter__dir');
-          if (dir) dir.textContent = order === 'desc' ? '(최신순)' : '(Oldest)';
-          sortCards(order);
-        });
-      }
-      if (search) search.addEventListener('input', apply);
-    })();
+    // Report search and sorting use the shared index in js/search.js.
   </script>
   <script src="/js/subscribe.js" defer></script>
   <script src="/js/search.js" defer></script>

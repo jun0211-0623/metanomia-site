@@ -30,7 +30,7 @@
   feature.href = latest.getAttribute('href') || '#';
   if (sourceImage && featureImage) {
     featureImage.src = sourceImage.getAttribute('src') || '';
-    featureImage.alt = text(latest, '.cat-card__title');
+    featureImage.alt = sourceImage.alt || text(latest, '.cat-card__title');
   }
   if (tag) tag.textContent = text(latest, '.cat-card__tag');
   if (title) title.textContent = text(latest, '.cat-card__title');

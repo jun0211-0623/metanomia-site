@@ -70,6 +70,46 @@ def entry(kind, lang, title, sub, meta, path):
     }
 
 
+# Search aliases are supplementary. Article titles, authors, descriptions and
+# introductions are read from the current publication, never from related cards.
+REPORT_TOPICS = {
+    'bitcoin-quantum-computing': '양자컴퓨팅 양자컴퓨터 quantum computing',
+    'can-superintelligence-flatten-the-energy-slope': '양자컴퓨팅 양자컴퓨터 quantum computing 초지능 superintelligence',
+    'what-decentralization-depends-on': '탈중앙화 코어위브 GPU CoreWeave decentralization',
+    'p2p-payments-and-crypto-cards': '크립토 카드 과세 P2P crypto cards taxation',
+    'bitcoin-self-custody-guide': '자기보관 셀프 커스터디 self-custody wallet',
+    'crypto-prediction-markets': '예측시장 prediction markets',
+    'legibility-exit-and-staying': '디파이 거버넌스 DeFi governance',
+    'how-resistance-money-is-chosen': '저항의 화폐 resistance money',
+    'where-is-ethereum-going': '이더리움 월드컴퓨터 Ethereum',
+    'traceable-money': '블록체인 분석 blockchain analytics',
+    'age-of-machine-payments': '기계 경제 x402 machine payments',
+    'tokenizing-gangnam-apartments': '부동산 토큰화 real estate tokenization',
+    'tokenization-attention-economy': '토큰화 관심경제 tokenization attention economy',
+    'commuting-into-online-games': '메타버스 게임 metaverse games',
+}
+
+
+def report_search_fields(row, article, block):
+    body = re.search(r'<div class="article__body"[^>]*>(.*?)</div>', article, re.S)
+    paragraphs = re.findall(r'<p\b[^>]*>(.*?)</p>', body.group(1), re.S) if body else []
+    slug = row['url'].rsplit('/', 1)[-1]
+    # Nested spans in a manually wrapped heading must not join adjacent words.
+    row['title'] = grab(article, r'<h1[^>]*aria-label="([^"]+)"') or row['title']
+    row['intro'] = ' '.join(filter(None, [
+        grab(block, r'data-excerpt="([^"]*)"'), description(article),
+        *(clean(p) for p in paragraphs),
+    ]))
+    row['keywords'] = ' '.join(filter(None, [
+        grab(block, r'class="cat-card__tag"[^>]*>(.*?)</'),
+        grab(block, r'data-keywords="([^"]*)"'),
+        grab(article, r'<meta name="keywords" content="([^"]*)"'),
+        REPORT_TOPICS.get(slug, ''),
+    ]))
+    row['published'] = grab(block, r'data-published="([^"]+)"') or grab(block, r'data-date="([^"]+)"')
+    return row
+
+
 def report_catalog(path):
     """Authors and date for each report, taken from the publications catalog."""
     html = read(path)
@@ -81,7 +121,7 @@ def report_catalog(path):
             continue
         authors = grab(block, r'class="cat-card__authors"[^>]*>(.*?)</')
         date = grab(block, r'class="cat-card__date"[^>]*>(.*?)</')
-        out[href.group(1)] = (authors.replace(' · ', ', '), date)
+        out[href.group(1)] = (authors.replace(' · ', ', '), date, block)
     return out
 
 
@@ -91,16 +131,16 @@ def build():
 
     # Reports, newest first, mirroring the catalog order.
     for lang, source in (('en', 'publications.html'), ('ko', 'ko/publications.html')):
-        for href, (authors, date) in catalog[lang].items():
+        for href, (authors, date, block) in catalog[lang].items():
             report = to_file(href)
             html = read(report)
-            index.append(entry(
+            index.append(report_search_fields(entry(
                 'report', lang,
                 grab(html, r'class="article__title[^"]*"[^>]*>(.*?)</h1>') or grab(html, r'<h1[^>]*>(.*?)</h1>'),
                 grab(html, r'class="article__sub"[^>]*>(.*?)</p>'),
                 ' · '.join(part for part in (authors, date) if part),
                 report,
-            ))
+            ), html, block))
 
     # Member profiles, alphabetical by file name.
     for name in sorted(os.listdir(os.path.join(ROOT, 'people'))):

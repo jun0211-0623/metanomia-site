@@ -2,21 +2,42 @@
   "$schema": "https://design-tokens.github.io/community-group/format/",
   "meta": {
     "brand": "Metanomia",
-    "version": "1.0.0",
-    "updated": "2026-07-22",
-    "notes": "Use #C8FF34 as the authoritative web Lime value. Support colors are tonal derivatives, not additional ratio buckets."
+    "version": "1.1.0",
+    "updated": "2026-12-15",
+    "notes": "B-1 logo and approved color standards. General pages use lime as an accent. Covers and thumbnails may differ."
   },
   "color": {
     "core": {
-      "white": { "value": "#FFFFFF", "role": "Primary reading surface" },
-      "black": { "value": "#000000", "role": "Hero, header, footer, display type" },
-      "lime": { "value": "#C8FF34", "role": "Actions, categories, links, section indices" }
+      "white": {
+        "value": "#FFFFFF",
+        "role": "Primary reading surface"
+      },
+      "black": {
+        "value": "#000000",
+        "role": "Hero, header, footer, display type"
+      },
+      "lime": {
+        "value": "#C8FF34",
+        "role": "Logo on black, highlights, number underlines, button surfaces"
+      }
     },
     "support": {
-      "paper": { "value": "#F5F5F2", "role": "Alternate surface and card background" },
-      "ink": { "value": "#151515", "role": "Long-form text on light surfaces" },
-      "muted": { "value": "#73757A", "role": "Metadata and secondary text" },
-      "line": { "value": "#D8D9D4", "role": "Borders, rules, and section dividers" }
+      "paper": {
+        "value": "#F5F5F2",
+        "role": "Alternate surface and card background"
+      },
+      "ink": {
+        "value": "#151515",
+        "role": "Long-form text on light surfaces"
+      },
+      "muted": {
+        "value": "#666A72",
+        "role": "Metadata and secondary text"
+      },
+      "line": {
+        "value": "#D8D9D4",
+        "role": "Borders, rules, and section dividers"
+      }
     },
     "semantic": {
       "background": "{color.core.white}",
@@ -33,20 +54,31 @@
     }
   },
   "usageRatio": {
-    "whiteAndPaper": "60-65%",
-    "blackAndInk": "20-25%",
-    "limeMaximum": "10%"
+    "whiteAndPaper": "~65%",
+    "blackAndInk": "25-30%",
+    "limeMaximum": "10%",
+    "scope": "Guidance for general pages and publicity materials"
   },
   "accessibilityRules": [
-    "Use Black or Ink text on Lime backgrounds.",
-    "Do not use White text on Lime backgrounds.",
-    "Do not use small Lime text on White or Paper backgrounds.",
-    "Use Ink for long-form reading on White or Paper."
+    "On white or paper, use ink numerals with a lime underline.",
+    "Use ink or black on lime surfaces.",
+    "Use ink for report introductions and muted for secondary text on light surfaces."
   ],
   "logo": {
     "darkBackground": "./metanomia-lockup-meta-path-dark.svg",
     "lightBackground": "./metanomia-lockup-meta-path-light.svg",
     "limeSymbol": "./metanomia-symbol-meta-path-lime.svg",
     "blackSymbol": "./metanomia-symbol-meta-path-black.svg"
+  },
+  "typography": {
+    "reportIntroduction": {
+      "fontSize": "19px",
+      "lineHeight": 1.8,
+      "color": "{color.support.ink}"
+    },
+    "sectionNumber": {
+      "color": "{color.support.ink}",
+      "underline": "{color.core.lime}"
+    }
   }
 }

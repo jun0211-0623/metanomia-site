@@ -43,9 +43,9 @@ def add_home_schema(text: str, lang: str) -> str:
         return text
     name = "메타노미아" if lang == "ko" else "Metanomia"
     description = (
-        "화폐·금융 질서와 크립토 생태계의 변화를 탐구하는 연구 공동체"
+        "메타노미아는 비트코인과 디지털 자산이 화폐와 금융, 나아가 사회의 질서를 어떻게 변화시키는지 연구하는 싱크탱크입니다."
         if lang == "ko"
-        else "A research community exploring monetary and financial order and the crypto ecosystem"
+        else "Metanomia is a think tank that studies how Bitcoin and digital assets are reshaping money, finance, and the broader social order."
     )
     payload = {
         "@context": "https://schema.org",

@@ -20,6 +20,7 @@
     var image = card.querySelector('.cat-card__media img');
     return {
       href: card.getAttribute('href') || '#',
+      imageAlt: image ? image.getAttribute('alt') || '' : '',
       image: image ? image.getAttribute('src') || '' : '',
       title: getText(card, '.cat-card__title'),
       series: getText(card, '.cat-card__tag'),
@@ -87,7 +88,7 @@
 
     var image = make('img', 'lead__img');
     image.src = report.image;
-    image.alt = report.title;
+    image.alt = report.imageAlt || report.title;
     image.decoding = 'async';
     image.loading = index === 0 ? 'eager' : 'lazy';
     if (index === 0) image.fetchPriority = 'high';

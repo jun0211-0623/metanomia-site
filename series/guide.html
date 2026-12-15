@@ -139,7 +139,7 @@
 
       <div class="cat-grid">
         <a class="cat-card" data-date="202609" data-published="2026-09-15" data-excerpt="Drawing on self-custody incidents and institutional and government key management practices, this guide sets out security principles for individuals and practical steps for key generation, backup, storage, signing, and recovery." href="/articles/bitcoin-self-custody-guide">
-          <div class="cat-card__media"><img src="/images/reports/sep1-2026-hero.webp?v=20261215-covers" alt="Bitcoin Self-Custody Guide" loading="lazy" decoding="async"></div>
+          <div class="cat-card__media"><img src="/images/reports/sep1-2026-hero.webp?v=20261215-editorial" alt="A key rests against the clasp of a small wallet in an open palm." loading="lazy" decoding="async"></div>
           <span class="cat-card__tag">GUIDE</span>
           <h3 class="cat-card__title">Bitcoin Self-Custody Guide</h3>
           <span class="cat-card__authors">Jeehwan Lee</span>
@@ -175,7 +175,7 @@
           <a class="brand" href="/">
             <img class="brand__logo" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" />
           </a>
-          <p class="footer__tagline">Metanomia is a research community that explores changes in the monetary and financial order and the crypto ecosystem, and turns its findings into clear, accessible writing.</p>
+          <p class="footer__tagline">Metanomia is a think tank that studies how Bitcoin and digital assets are reshaping money, finance, and the broader social order.</p>
         </div>
         <div class="footer__col">
           <h4>REPORT SERIES</h4>
@@ -234,46 +234,7 @@
     })();
 
     // Sort by date + text search
-    (function () {
-      var grid = document.querySelector('.cat-grid');
-      if (!grid) return;
-      var cards = Array.prototype.slice.call(grid.querySelectorAll('.cat-card'));
-      var sortBtn = document.getElementById('sortBtn');
-      var search = document.getElementById('catSearch');
-
-      function apply() {
-        var q = (search && search.value ? search.value : '').trim().toLowerCase();
-        var visible = 0;
-        cards.forEach(function (c) {
-          var t = (c.querySelector('.cat-card__title') || {}).textContent || '';
-          var hit = !q || t.toLowerCase().indexOf(q) !== -1;
-          c.classList.toggle('is-hidden', !hit);
-          if (hit) visible++;
-        });
-        var nr = grid.querySelector('.cat-noresults');
-        if (visible === 0) {
-          if (!nr) { nr = document.createElement('p'); nr.className = 'cat-noresults'; nr.textContent = 'No reports match your search.'; grid.appendChild(nr); }
-        } else if (nr) { nr.remove(); }
-      }
-      function sortCards(order) {
-        cards.sort(function (a, b) {
-          var da = a.getAttribute('data-date') || '0', db = b.getAttribute('data-date') || '0';
-          return order === 'asc' ? (da < db ? -1 : da > db ? 1 : 0) : (da > db ? -1 : da < db ? 1 : 0);
-        });
-        cards.forEach(function (c) { grid.appendChild(c); });
-      }
-      if (sortBtn) {
-        sortCards('desc');
-        sortBtn.addEventListener('click', function () {
-          var order = sortBtn.getAttribute('data-order') === 'desc' ? 'asc' : 'desc';
-          sortBtn.setAttribute('data-order', order);
-          var dir = sortBtn.querySelector('.cat-filter__dir');
-          if (dir) dir.textContent = order === 'desc' ? '(Newest)' : '(Oldest)';
-          sortCards(order);
-        });
-      }
-      if (search) search.addEventListener('input', apply);
-    })();
+    // Report search and sorting use the shared index in js/search.js.
   </script>
   <script src="/js/subscribe.js" defer></script>
   <script src="/js/search.js" defer></script>
