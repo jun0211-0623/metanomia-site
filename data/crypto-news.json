@@ -1,7 +1,29 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-14T09:47:29+09:00",
+  "generated_at_kst": "2026-12-15T10:11:13+09:00",
   "items": [
+    {
+      "id": "crypto-news-057b0e31ddca1054",
+      "slug": "2026-12-15-crypto-news-057b0e31dd",
+      "date_kst": "2026-12-15",
+      "title": "미 OCC, 결제용 스테이블코인 발행 인가 접수…기존 발행사 한시 면제 가능",
+      "content": "미국 통화감독청(OCC)이 12월 14일 지니어스법(GENIUS Act)에 따른 결제용 스테이블코인 발행 인가 신청과 요건 면제 요청을 받기 시작했다. 같은 날 인가 절차와 심사 기준을 담은 매뉴얼도 공개했다.\n법이 시행되는 2027년 1월 18일부터 미국에서 결제용 스테이블코인을 발행하려면 원칙적으로 사전 승인을 받아야 한다. 면제를 받으려면 시행일에 요건을 갖춘 인가 신청이 심사 중이어야 한다. 면제 기간은 시행일부터 최장 12개월이다.\nOCC는 미국에서 발행 사업을 정상적으로 운영하고 준법·위험관리 체계를 갖춘 업체에 사전 승인 요건을 대체로 면제할 방침이다. 이 면제를 받으면 인가 심사 중에도 미국에서 발행을 이어 갈 수 있다. 준비금·상환 요건도 면제를 요청할 수 있고, OCC는 요청을 건별로 심사한다. OCC는 사전 승인 외 요건을 폭넓게 면제할 사유는 찾지 못했다고 밝혔다. 별도 면제를 받지 않은 준비금·상환 요건은 시행일부터 적용된다.\nOCC는 면제 요청을 대체로 시행일까지 처리할 계획이다. 면제는 통상 인가가 나면 끝나고, 인가 신청이 거부되거나 결정 없이 반환되면 90일 뒤 끝난다.",
+      "metanomia_thought": "법 시행일까지 인가가 나오지 않아도 사전 승인 요건을 면제받은 발행사는 미국에서 발행을 이어 갈 수 있습니다. 이 발행사는 인가를 기다리는 동안에도 이용자가 돈을 돌려받는 절차와 그때 내는 수수료를 공개해야 합니다. OCC가 이 의무까지 따로 면제한 경우에만 그 적용이 미뤄집니다.",
+      "sources": [
+        {
+          "title": "GENIUS Act: OCC Signals Readiness to Accept Applications and Waiver Requests (Bulletin 2026-65)",
+          "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html"
+        },
+        {
+          "title": "OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers (News Release 2026-115)",
+          "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
+        },
+        {
+          "title": "GENIUS Act (Public Law 119-27)",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm"
+        }
+      ]
+    },
     {
       "id": "crypto-news-caba79b465f810fa",
       "slug": "2026-12-14-crypto-news-caba79b465",

@@ -1,7 +1,28 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-14T09:47:29+09:00",
+  "generated_at_kst": "2026-12-15T10:11:13+09:00",
   "items": [
+    {
+      "slug": "2026-12-15-crypto-news-057b0e31dd",
+      "date_kst": "2026-12-15",
+      "title": "U.S. OCC Opens Applications for Payment Stablecoin Issuers, With Temporary Waivers Possible for Existing Issuers",
+      "content": "On December 14, the U.S. Office of the Comptroller of the Currency (OCC) began accepting applications to become a permitted payment stablecoin issuer and requests for waivers under the GENIUS Act. The OCC also released a manual that day outlining the application process and review criteria.\nStarting January 18, 2027, when the Act takes effect, issuers generally must obtain approval before issuing payment stablecoins in the United States. To qualify for a waiver, an issuer must have a substantially complete application pending on the effective date. The waiver can last up to 12 months from that date.\nThe OCC generally expects to waive the prior approval requirement for existing issuers with bona fide issuance operations in the United States and appropriate compliance and risk management systems. Issuers that receive this waiver may continue issuing stablecoins in the United States while their applications are under review. They may also request waivers of the reserve and redemption requirements, which the OCC will consider case by case. The OCC said it found no basis for broadly waiving requirements other than prior approval. Reserve and redemption requirements take effect on the effective date unless separately waived.\nThe OCC generally plans to decide waiver requests by the effective date. A waiver typically ends when the application is approved, or 90 days after the application is denied or returned without a decision.",
+      "metanomia_thought": "Issuers that receive a waiver of the prior approval requirement can continue issuing payment stablecoins in the United States while they await approval, even if their applications are still pending when the Act takes effect. During that time, they must disclose how users can redeem their stablecoins and what fees apply. Those disclosures remain mandatory unless the OCC separately waives them.",
+      "sources": [
+        {
+          "title": "GENIUS Act: OCC Signals Readiness to Accept Applications and Waiver Requests (Bulletin 2026-65)",
+          "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html"
+        },
+        {
+          "title": "OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers (News Release 2026-115)",
+          "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html"
+        },
+        {
+          "title": "GENIUS Act (Public Law 119-27)",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm"
+        }
+      ]
+    },
     {
       "slug": "2026-12-14-crypto-news-caba79b465",
       "date_kst": "2026-12-14",
