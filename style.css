@@ -2683,4 +2683,4 @@ html[lang="en"] .article__body p {
 }
 
 /* Keep the summit in view when the December report image fills a card. */
-img[src="/images/reports/dec2026-hero.webp"] { object-position: 82% 16%; }
+img[src^="/images/reports/dec2026-hero.webp"] { object-position: 62% 16%; }
