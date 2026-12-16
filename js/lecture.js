@@ -84,7 +84,9 @@ async function openPayment(order) {
   }
   const pay = $('evPay');
   pay.textContent = won(order.amount) + ' 결제하기';
-  pay.disabled = false;
+  const agree = $('evAgree');
+  pay.disabled = !agree.checked;
+  agree.onchange = () => { pay.disabled = !agree.checked; };
   pay.onclick = () => {
     const meta = session.user.user_metadata || {};
     widgets.requestPayment({

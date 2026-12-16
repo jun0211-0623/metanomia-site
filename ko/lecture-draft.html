@@ -75,6 +75,13 @@
     .ev-modal__title { font-size:22px; font-weight:700; margin:6px 0 8px; }
     .ev-modal__hold { font-size:14px; color:var(--muted); margin-bottom:8px; }
     .ev-modal .btn { width:100%; justify-content:center; margin-top:8px; }
+    .ev-refund { width:100%; border-collapse:collapse; margin-bottom:20px; font-size:16px; color:var(--ink); }
+    .ev-refund th { text-align:left; font-size:12px; letter-spacing:.08em; color:var(--muted); padding:10px 0; border-bottom:1px solid var(--ink); }
+    .ev-refund td { padding:12px 0; border-bottom:1px solid var(--line); }
+    .ev-refund td:last-child { text-align:right; font-weight:600; }
+    .ev-refund th:last-child { text-align:right; }
+    .ev-agree { display:flex; gap:10px; align-items:flex-start; font-size:14px; color:var(--ink); margin:8px 0 4px; line-height:1.5; cursor:pointer; }
+    .ev-agree input { margin-top:3px; width:16px; height:16px; accent-color:#000; }
   </style>
 </head>
 <body>
@@ -180,7 +187,22 @@
         </div>
         <div class="ev-sec">
           <h2>취소·환불 규정</h2>
-          <p class="ev-todo">관련 규정 확인 후 안을 드리고, 확정되면 게시합니다.</p>
+          <table class="ev-refund">
+            <thead><tr><th>취소 시점</th><th>환불</th></tr></thead>
+            <tbody>
+              <tr><td>강연 7일 전까지</td><td>전액</td></tr>
+              <tr><td>강연 6일 전부터 3일 전까지</td><td>참가비의 80%</td></tr>
+              <tr><td>강연 2일 전부터 1일 전까지</td><td>참가비의 70%</td></tr>
+              <tr><td>강연 당일, 시작 전</td><td>참가비의 10%</td></tr>
+              <tr><td>강연 시작 후</td><td>환불 불가</td></tr>
+            </tbody>
+          </table>
+          <ul>
+            <li>결제 후 24시간 안에 취소하면 강연 3일 전까지는 전액 환불합니다.</li>
+            <li>메타노미아 사정으로 강연이 취소되거나 일시·장소가 바뀌면 전액 환불합니다.</li>
+            <li>강연 전날까지 참석자 변경을 신청할 수 있습니다.</li>
+            <li>환불은 요청일부터 3영업일 안에 결제 취소로 처리합니다. 카드사 반영에는 며칠이 더 걸릴 수 있습니다.</li>
+          </ul>
         </div>
         <div class="ev-sec">
           <h2>신청 안내</h2>
@@ -223,6 +245,7 @@
       <p class="ev-modal__hold">좌석을 15분 동안 잡아 두었어요. 그 안에 결제를 마쳐 주세요.</p>
       <div id="payment-method"></div>
       <div id="agreement"></div>
+      <label class="ev-agree"><input type="checkbox" id="evAgree" /> 취소·환불 규정을 확인했고 이에 동의합니다. (필수)</label>
       <button type="button" class="btn" id="evPay" disabled>60,000원 결제하기</button>
     </div>
   </div>
