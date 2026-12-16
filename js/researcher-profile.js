@@ -22,6 +22,14 @@
     });
   }
 
+  // Keep the icon when a bookseller image fails to load.
+  profile.querySelectorAll('.bkimg img').forEach(img => {
+    const update = () => img.parentElement.classList.toggle('loaded', img.naturalWidth > 5);
+    img.addEventListener('load', update);
+    img.addEventListener('error', update);
+    if (img.complete) update();
+  });
+
   const books = profile.querySelector('.booklist');
   const trigger = profile.querySelector('.openlist');
   if (books && trigger) {

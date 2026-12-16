@@ -114,6 +114,24 @@
           "value": "no-store"
         }
       ]
+    },
+    {
+      "source": "/ko/people/taemin-oh",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://*.googletagmanager.com https://cdn.jsdelivr.net https://*.tosspayments.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net data:; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://www.google.com https://*.tosspayments.com https://*.googleusercontent.com https://image.yes24.com/goods/111686616/xl https://image.yes24.com/goods/118534572/xl https://image.yes24.com/goods/196285972/xl; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://egaivnpofqzbecahgpjk.supabase.co https://cdn.jsdelivr.net https://*.tosspayments.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://*.tosspayments.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+        }
+      ]
+    },
+    {
+      "source": "/people/taemin-oh",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://*.googletagmanager.com https://cdn.jsdelivr.net https://*.tosspayments.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net data:; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://www.google.com https://*.tosspayments.com https://*.googleusercontent.com https://image.yes24.com/goods/111686616/xl https://image.yes24.com/goods/118534572/xl https://image.yes24.com/goods/196285972/xl; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://egaivnpofqzbecahgpjk.supabase.co https://cdn.jsdelivr.net https://*.tosspayments.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com https://*.tosspayments.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+        }
+      ]
     }
   ]
 }
