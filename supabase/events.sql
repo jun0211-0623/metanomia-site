@@ -114,3 +114,6 @@ grant select on public.events to anon, authenticated; grant select on public.reg
 -- Refunds (done by staff from the admin page).
 alter table public.registrations add column if not exists refunded_amount integer not null default 0;
 alter table public.registrations add column if not exists cancel_reason text;
+
+-- Venue shown on the page and in the confirmation email.
+alter table public.events add column if not exists venue text;

@@ -1,9 +1,28 @@
 /* Charges the held seat through Toss and marks the registration paid.
    If the charge succeeds but recording fails, the charge is cancelled. */
 const { getUser, rpc, configured, readBody } = require('../_lib/supa');
+const { sendConfirmation } = require('../_lib/mail');
 
 const TOSS = 'https://api.tosspayments.com/v1/payments';
 const tossAuth = () => 'Basic ' + Buffer.from(process.env.TOSS_SECRET_KEY + ':').toString('base64');
+
+async function mailInfo(orderId, req) {
+  try {
+    const res = await fetch(process.env.SUPABASE_URL + '/rest/v1/registrations?order_id=eq.' + encodeURIComponent(orderId) +
+      '&select=buyer_email,buyer_name,amount,events(title,starts_at,venue)', { headers: { apikey: process.env.SUPABASE_SECRET_KEY } });
+    const r = (await res.json())[0];
+    const host = req.headers['x-forwarded-host'] || req.headers.host;
+    const proto = req.headers['x-forwarded-proto'] || (String(host).startsWith('localhost') ? 'http' : 'https');
+    return {
+      to: r.buyer_email, name: r.buyer_name, amount: r.amount, orderId,
+      title: r.events.title, startsAt: r.events.starts_at, venue: r.events.venue,
+      pageUrl: proto + '://' + host + '/ko/lecture-draft'
+    };
+  } catch (error) {
+    console.error('[events/confirm] mail info failed', error);
+    return {};
+  }
+}
 
 module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
@@ -49,5 +68,6 @@ module.exports = async function handler(req, res) {
     return res.status(500).json({ ok: false, error: 'record_failed_cancelled' });
   }
 
+  await sendConfirmation(await mailInfo(orderId, req));
   return res.status(200).json({ ok: true, orderId, amount: payment.totalAmount, method: payment.method, title: claim.title });
 };
