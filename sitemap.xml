@@ -162,20 +162,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/contact"/>
   </url>
   <url>
-    <loc>https://metanomia-site.vercel.app/</loc>
+    <loc>https://metanomia.org/en</loc>
     <lastmod>2026-08-04</lastmod>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia.org/ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia.org/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia.org/ko"/>
   </url>
   <url>
-    <loc>https://metanomia-site.vercel.app/ko</loc>
+    <loc>https://metanomia.org/ko</loc>
     <lastmod>2026-08-04</lastmod>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app/ko"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia-site.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia.org/ko"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia.org/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia.org/ko"/>
   </url>
   <url>
     <loc>https://metanomia-site.vercel.app/people/boyoung-park</loc>

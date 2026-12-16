@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm install --prefix /tmp/pf pagefind@1.6.0 --no-save --no-audit --no-fund && PAGEFIND_PREFIX=/tmp/pf node scripts/build-archive-index.mjs",
+  "buildCommand": "npm install --prefix /tmp/pf pagefind@1.6.0 --no-save --no-audit --no-fund && PAGEFIND_PREFIX=/tmp/pf node scripts/build-archive-index.mjs && node scripts/prepare-home-routes.mjs",
   "outputDirectory": ".",
   "cleanUrls": true,
   "trailingSlash": false,
@@ -13,7 +13,7 @@
           "value": "metanomia-site.vercel.app"
         }
       ],
-      "destination": "https://metanomia.org/",
+      "destination": "https://metanomia.org/ko",
       "permanent": true
     },
     {
@@ -28,18 +28,23 @@
       "permanent": true
     },
     {
+      "source": "/",
+      "destination": "/ko",
+      "permanent": false
+    },
+    {
       "source": "/:path(.*).ko",
       "destination": "/ko/:path(.*)",
       "permanent": true
     },
     {
       "source": "/media",
-      "destination": "/",
+      "destination": "/en",
       "permanent": true
     },
     {
       "source": "/media/:path*",
-      "destination": "/",
+      "destination": "/en",
       "permanent": true
     },
     {
