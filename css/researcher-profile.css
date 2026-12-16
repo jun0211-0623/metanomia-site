@@ -194,3 +194,49 @@
 .researcher-bio dialog button:focus-visible { outline-color: var(--acid); }
 .researcher-bio .bkimg { color: #373b32; }
 .researcher-bio .bkimg svg { width: 28px; height: 28px; }
+
+/* Taemin Oh's channels share the profile introduction. */
+.researcher-bio .channel-pair {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px;
+  margin:24px 0 0; max-width:640px;
+}
+.researcher-bio .channel-pair a {
+  display:flex; flex-direction:column; gap:6px; padding:14px 18px 15px;
+  background:var(--paper); border:1px solid #dfe0da;
+}
+.researcher-bio .channel-pair .yt-label {
+  display:flex; align-items:center; gap:5px;
+  font:700 13px/1.25 Arial,sans-serif; letter-spacing:-.045em;
+}
+.researcher-bio .channel-pair .yt-icon { width:22px; height:16px }
+.researcher-bio .channel-pair .yt-arrow { margin-left:auto; width:17px; height:17px }
+.researcher-bio .channel-pair strong {
+  font-weight:690; font-size:clamp(17px,1.35vw,20px); line-height:1.32; letter-spacing:-.035em;
+}
+.researcher-bio .channel-pair strong:lang(en) { font-size:clamp(16px,1.25vw,18px); text-wrap:balance }
+.researcher-bio .channel-pair a:is(:hover,:focus-visible) { border-color:var(--ink); background:#f3ffce }
+.researcher-bio .hero .act { margin-top:23px }
+@media (max-width:1100px) {
+  .researcher-bio .channel-pair { gap:10px; margin-top:19px }
+  .researcher-bio .channel-pair a { padding:12px }
+}
+@media (max-width:930px) {
+  .researcher-bio .channel-pair strong:lang(en) span { display:block }
+  .researcher-bio .channel-pair strong { font-size:16px }
+}
+@media (max-width:680px) {
+  .researcher-bio .hero>div { display:flex; flex-direction:column }
+  .researcher-bio .hero .name { order:-3 }
+  .researcher-bio .hero .profile__role { order:-2 }
+  .researcher-bio .channel-pair { order:-1; gap:9px; margin-top:18px }
+  .researcher-bio .hero .intro { border:0; padding:0; margin-top:18px }
+  .researcher-bio .channel-pair strong { font-size:clamp(14px,4.1vw,17px) }
+  .researcher-bio .channel-pair strong:lang(en) { font-size:clamp(14px,3.85vw,16px) }
+  .researcher-bio .channel-pair a { padding:11px clamp(9px,2.6vw,14px) 12px }
+  .researcher-bio .channel-pair .yt-icon { width:20px; height:15px }
+}
+@media (max-width:350px) {
+  .researcher-bio .channel-pair { grid-template-columns:1fr; gap:7px }
+  .researcher-bio .channel-pair a { display:grid; grid-template-columns:auto 1fr; align-items:center; gap:12px; position:relative; padding:11px 31px 11px 12px; min-height:48px }
+  .researcher-bio .channel-pair .yt-arrow { position:absolute; right:10px }
+}
