@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7MVYFCZX5H"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7MVYFCZX5H');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>강연 신청 (시안) | 메타노미아</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/favicon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="/style.css?v=20261005-1" />
+  <style>
+    .ev-hero { background:#0d0d0d; color:#fff; padding:56px 0 72px; }
+    .ev-hero .cat-back { color:#fff; margin-bottom:40px; }
+    .ev-eyebrow { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.12em; color:#000; background:var(--accent); padding:5px 10px; }
+    .ev-title { color:#fff; font-size:clamp(34px,4.6vw,60px); font-weight:700; line-height:1.1; letter-spacing:-.5px; margin:20px 0 16px; max-width:880px; }
+    .ev-lead { color:rgba(255,255,255,.7); font-size:18px; line-height:1.6; max-width:680px; }
+    .ev-meta { display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid #262626; margin-top:48px; }
+    .ev-meta div { padding:20px 20px 0 0; }
+    .ev-meta dt { font-size:12px; font-weight:700; letter-spacing:.1em; color:rgba(255,255,255,.5); margin-bottom:8px; }
+    .ev-meta dd { font-size:18px; color:#fff; font-weight:500; }
+    .ev-body { padding:72px 0 120px; }
+    .ev-grid { display:grid; grid-template-columns:minmax(0,1fr) 360px; gap:72px; align-items:start; }
+    .ev-sec { padding:0 0 48px; margin-bottom:48px; border-bottom:1px solid var(--line); }
+    .ev-sec:last-child { border-bottom:0; }
+    .ev-sec h2 { font-size:26px; font-weight:700; margin-bottom:20px; }
+    .ev-sec p, .ev-sec li { color:var(--ink); font-size:17px; line-height:1.75; }
+    .ev-sec ul { padding-left:20px; }
+    .ev-todo { border:1px dashed #b9bbb4; background:var(--soft); color:var(--muted) !important; font-size:15px !important; padding:18px 20px; }
+    .ev-speaker { display:flex; gap:20px; align-items:center; }
+    .ev-speaker__img { width:88px; height:88px; background:#e6e7e2; flex:none; }
+    .ev-ticket { position:sticky; top:96px; border:1px solid var(--ink); background:#fff; padding:28px; }
+    .ev-ticket__label { font-size:12px; font-weight:700; letter-spacing:.12em; color:var(--tag-fg); }
+    .ev-ticket__price { font-size:34px; font-weight:700; color:var(--ink); margin:8px 0 20px; font-variant-numeric:tabular-nums; }
+    .ev-ticket__rows { border-top:1px solid var(--line); margin-bottom:24px; }
+    .ev-ticket__rows div { display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--line); font-size:15px; color:var(--ink); }
+    .ev-ticket__rows span:first-child { color:var(--muted); }
+    .ev-seats { height:6px; background:#eceee8; margin:-8px 0 24px; }
+    .ev-seats i { display:block; height:100%; width:0; background:var(--accent); }
+    .ev-ticket .btn { width:100%; justify-content:center; }
+    .ev-ticket__fine { font-size:13px; color:var(--muted); margin-top:14px; line-height:1.6; }
+    .ev-bar { display:none; }
+    @media (max-width:900px) {
+      .ev-grid { grid-template-columns:1fr; gap:0; }
+      .ev-aside { display:none; }
+      .ev-meta { grid-template-columns:1fr 1fr; }
+      .ev-bar { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:50; background:#fff; border-top:1px solid var(--ink); padding:12px 20px; align-items:center; justify-content:space-between; gap:16px; }
+      .ev-bar strong { font-size:20px; color:var(--ink); }
+      .ev-bar small { display:block; font-size:12px; color:var(--muted); }
+      .ev-body { padding-bottom:140px; }
+    }
+    .ev-status { font-size:14px; color:var(--ink); padding:12px 14px; background:var(--soft); border-left:4px solid var(--accent); margin-bottom:16px; line-height:1.55; }
+    .ev-status.is-error { border-left-color:#d92d20; }
+    .ev-status.is-done { border-left-color:var(--tag-fg); }
+    .btn[disabled] { opacity:.45; cursor:not-allowed; }
+    .ev-modal { position:fixed; inset:0; z-index:100; background:rgba(0,0,0,.6); display:flex; align-items:center; justify-content:center; padding:20px; }
+    .ev-modal[hidden] { display:none; }
+    .ev-modal__panel { position:relative; background:#fff; width:100%; max-width:560px; max-height:calc(100vh - 40px); overflow:auto; padding:28px; animation:evIn .22s ease-out; }
+    @keyframes evIn { from { opacity:0; transform:scale(.96); } to { opacity:1; transform:none; } }
+    .ev-modal__close { position:absolute; top:12px; right:14px; background:none; border:0; font-size:28px; line-height:1; cursor:pointer; color:var(--ink); }
+    .ev-modal__title { font-size:22px; font-weight:700; margin:6px 0 8px; }
+    .ev-modal__hold { font-size:14px; color:var(--muted); margin-bottom:8px; }
+    .ev-modal .btn { width:100%; justify-content:center; margin-top:8px; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="siteNav">
+    <div class="container nav__inner">
+      <a class="brand" href="/ko">
+        <img class="brand__logo" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" />
+      </a>
+      <nav class="nav__menu">
+        <div class="nav__item nav__item--menu">
+          <a class="nav__link" href="/ko/about">소개 <svg class="nav__caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
+          <div class="nav__dropdown">
+            <a href="/ko/about">메타노미아 소개</a>
+            <a href="/ko/members">구성원</a>
+            <a href="/ko/contact">문의하기</a>
+          </div>
+        </div>
+        <div class="nav__item nav__item--menu">
+          <a class="nav__link" href="/ko/publications">연구·간행물 <svg class="nav__caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
+          <div class="nav__dropdown nav__dropdown--publications">
+            <a href="/ko/publications">전체</a>
+            <a href="/ko/papers">PAPERS | 논문</a>
+            <a href="/ko/series/outlook">OUTLOOK | 전망</a>
+            <a href="/ko/series/research">FINDINGS | 규명</a>
+            <a href="/ko/series/perspectives">PERSPECTIVES | 관점</a>
+            <a href="/ko/series/policy-strategy">POLICY &amp; STRATEGY | 정책 · 전략</a>
+            <a href="/ko/series/guide">GUIDE | 가이드</a>
+          </div>
+        </div>
+        <a class="nav__link" href="/ko/crypto-news">크립토 뉴스</a><a class="nav__link" href="/ko/archive">아카이브</a>
+      </nav>
+      <div class="nav__right">
+        <a class="nav__social" href="https://www.instagram.com/metanomia2026/" target="_blank" rel="noopener" aria-label="인스타그램"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+        <a class="nav__social" href="https://www.threads.com/@metanomia2026" target="_blank" rel="noopener" aria-label="스레드"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
+        <a class="nav__social" href="https://www.youtube.com/@metanomia_research" target="_blank" rel="noopener" aria-label="유튜브"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.75-1.75C19.35 5.1 12 5.1 12 5.1s-7.35 0-8.85.45A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.75 1.75c1.5.45 8.85.45 8.85.45s7.35 0 8.85-.45A2.5 2.5 0 0 0 22.6 16.7C23 15.2 23 12 23 12ZM9.75 15.05v-6.1L15.5 12l-5.75 3.05Z"/></svg></a>
+        <a class="nav__lang" href="/privacy" aria-label="English">EN</a>
+        <button type="button" class="nav__search" aria-label="검색">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="nav__toggle" id="navToggle" aria-label="메뉴" aria-expanded="false" aria-controls="navDrawer">
+          <svg class="nav__toggle-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          <svg class="nav__toggle-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="container nav__drawer" id="navDrawer">
+      <a class="nav__drawer-link" href="/ko/about">메타노미아 소개</a>
+      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/members">구성원</a>
+      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/contact">문의하기</a>
+      <a class="nav__drawer-link" href="/ko/publications">연구·간행물</a>
+      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/publications">전체</a>
+      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/papers">PAPERS | 논문</a>
+      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/outlook">OUTLOOK | 전망</a>
+      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/research">FINDINGS | 규명</a>
+      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/perspectives">PERSPECTIVES | 관점</a>
+      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/policy-strategy">POLICY &amp; STRATEGY | 정책 · 전략</a>
+      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/guide">GUIDE | 가이드</a>
+      <a class="nav__drawer-link" href="/ko/crypto-news">크립토 뉴스</a><a class="nav__drawer-link" href="/ko/archive">아카이브</a>
+      <a class="nav__drawer-link" href="/privacy">EN</a>
+    </div>
+  </header>
+
+  <main id="main-content" data-event="lecture-2027-01">
+  <section class="ev-hero">
+    <div class="container">
+      <a class="cat-back" href="/ko">← 홈으로</a>
+      <span class="ev-eyebrow">LECTURE</span>
+      <h1 class="ev-title">강연 제목 (미정)</h1>
+      <p class="ev-lead">강연을 한두 줄로 소개하는 문장이 들어갑니다. (미정)</p>
+      <dl class="ev-meta">
+        <div><dt>일시</dt><dd>2027년 1월 초 (미정)</dd></div>
+        <div><dt>장소</dt><dd>미정</dd></div>
+        <div><dt>정원</dt><dd>미정</dd></div>
+        <div><dt>참가비</dt><dd>60,000원</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="ev-body">
+    <div class="container ev-grid">
+      <div>
+        <div class="ev-sec">
+          <h2>강연 소개</h2>
+          <p class="ev-todo">강연 내용, 다루는 주제, 이런 분께 맞는 강연인지 등이 들어갑니다. 내용 확정 후 작성합니다.</p>
+        </div>
+        <div class="ev-sec">
+          <h2>연사</h2>
+          <div class="ev-speaker">
+            <div class="ev-speaker__img" aria-hidden="true"></div>
+            <p class="ev-todo" style="flex:1">연사 이름, 소속, 약력 (미정)</p>
+          </div>
+        </div>
+        <div class="ev-sec">
+          <h2>진행 순서</h2>
+          <p class="ev-todo">시간대별 순서 (미정)</p>
+        </div>
+        <div class="ev-sec">
+          <h2>장소 안내</h2>
+          <p class="ev-todo">주소, 찾아오는 길, 주차 여부 (미정)</p>
+        </div>
+        <div class="ev-sec">
+          <h2>취소·환불 규정</h2>
+          <p class="ev-todo">관련 규정 확인 후 안을 드리고, 확정되면 게시합니다.</p>
+        </div>
+        <div class="ev-sec">
+          <h2>신청 안내</h2>
+          <ul>
+            <li>구글 계정으로 로그인한 뒤 결제하면 신청이 완료됩니다.</li>
+            <li>신청 내역은 로그인 후 이 페이지에서 다시 확인할 수 있습니다.</li>
+            <li>정원이 차면 신청이 자동으로 마감됩니다.</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="ev-aside">
+        <div class="ev-ticket">
+          <p class="ev-ticket__label">참가 신청</p>
+          <p class="ev-ticket__price">60,000원</p>
+          <div class="ev-ticket__rows">
+            <div><span>일시</span><span>1월 초 (미정)</span></div>
+            <div><span>장소</span><span>미정</span></div>
+            <div><span>남은 자리</span><span id="evSeatsText">불러오는 중</span></div>
+          </div>
+          <div class="ev-seats" aria-hidden="true"><i id="evSeatsBar"></i></div>
+          <div class="ev-status" id="evStatus" hidden></div>
+          <button type="button" class="btn js-ev-apply" disabled>신청하기</button>
+          <p class="ev-ticket__fine">결제는 토스페이먼츠로 진행됩니다. 취소·환불 규정은 본문을 확인해 주세요.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="ev-bar">
+    <div><small>참가비</small><strong>60,000원</strong></div>
+    <button type="button" class="btn js-ev-apply" disabled>신청하기</button>
+  </div>
+
+  <div class="ev-modal" id="evModal" hidden>
+    <div class="ev-modal__panel" role="dialog" aria-modal="true" aria-labelledby="evModalTitle">
+      <button type="button" class="ev-modal__close" id="evModalClose" aria-label="닫기">×</button>
+      <p class="ev-ticket__label">결제</p>
+      <h2 class="ev-modal__title" id="evModalTitle">강연 참가 신청</h2>
+      <p class="ev-modal__hold">좌석을 15분 동안 잡아 두었어요. 그 안에 결제를 마쳐 주세요.</p>
+      <div id="payment-method"></div>
+      <div id="agreement"></div>
+      <button type="button" class="btn" id="evPay" disabled>60,000원 결제하기</button>
+    </div>
+  </div>
+</main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="/ko">
+            <img class="brand__logo" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" />
+          </a>
+          <p class="footer__tagline">메타노미아는 화폐·금융 질서와<br />크립토 생태계의 변화를 탐구하고,<br />그 결과를 누구나 읽고 이해할 수 있는<br /><span class="footer__tagline-last">글로 풀어내는 연구 공동체입니다.</span></p>
+        </div>
+        <div class="footer__col">
+          <h4>보고서 시리즈</h4>
+          <a href="/ko/series/outlook">OUTLOOK | 전망</a>
+          <a href="/ko/series/research">FINDINGS | 규명</a>
+          <a href="/ko/series/perspectives">PERSPECTIVES | 관점</a>
+          <a href="/ko/series/policy-strategy">POLICY &amp; STRATEGY | 정책 · 전략</a>
+          <a href="/ko/series/guide">GUIDE | 가이드</a>
+        </div>
+        <div class="footer__col">
+          <h4>메타노미아</h4>
+          <a href="/ko/about">메타노미아 소개</a>
+          <a href="/ko/members">구성원</a>
+          <a href="/ko/contact">문의하기</a>
+        </div>
+        <div class="footer__col">
+          <h4>콘텐츠</h4>
+          <a href="/ko/publications">연구·간행물</a>
+          <a href="/ko/papers">논문</a>
+          <a href="/ko/crypto-news">크립토 뉴스</a>
+          <a href="/ko/archive">아카이브</a>
+        </div>
+        <div class="footer__col">
+          <h4>팔로우</h4>
+          <a href="https://www.instagram.com/metanomia2026/" target="_blank" rel="noopener">인스타그램</a>
+          <a href="https://www.threads.com/@metanomia2026" target="_blank" rel="noopener">스레드</a>
+          <a href="https://www.linkedin.com/company/metanomia/" target="_blank" rel="noopener">링크드인</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Metanomia</span>
+        <div class="footer__legal">
+          <a href="/ko/privacy">개인정보 처리방침</a>
+          <a href="/ko/terms">이용약관</a>
+          <a href="/ko/contact">문의하기</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var nav = document.getElementById('siteNav');
+      var toggle = document.getElementById('navToggle');
+      if (!nav || !toggle) return;
+      toggle.addEventListener('click', function () {
+        var open = nav.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      nav.querySelectorAll('.nav__drawer a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          nav.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
+  <script src="/js/search.js" defer></script>
+  <script src="https://js.tosspayments.com/v2/standard"></script>
+  <script type="module" src="/js/lecture.js"></script>
+</body>
+</html>
