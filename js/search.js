@@ -1,5 +1,4 @@
-// Shared masthead and public role labels for the legacy profile and news templates.
-// Existing author credits and the underlying profile records are retained.
+// Shared footer for legacy profile and news templates.
 (function () {
   var ko = document.documentElement.lang === 'ko';
   var description = document.querySelector('.footer__tagline');
@@ -8,26 +7,6 @@
       ? '메타노미아는 비트코인과 디지털 자산이 화폐와 금융, 나아가 사회의 질서를 어떻게 변화시키는지 연구하는 싱크탱크입니다.'
       : 'Metanomia is a think tank that studies how Bitcoin and digital assets are reshaping money, finance, and the broader social order.';
   }
-  var url = location.pathname.replace(/\.html$|\/$/g, '').replace(/^\/ko\//, '/');
-  var role = ko ? '연구책임자 · 원장' : 'Research Director · Director of Metanomia';
-  if (url === '/members') {
-    var link = document.querySelector('.person__profile[href$="/people/taemin-oh"]');
-    var card = link && link.closest('.person');
-    var label = card && card.querySelector('.person__role');
-    if (label) label.textContent = role;
-  }
-  if (url !== '/people/taemin-oh') return;
-  var heading = document.querySelector('.profile__role');
-  if (heading) heading.textContent = role;
-  document.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]').forEach(function (tag) {
-    tag.content = tag.content.replace(/( · )(연구책임자|Academic Advisor)$/, '$1' + role);
-  });
-  document.querySelectorAll('.profile span').forEach(function (entry) {
-    if (!/^(\(現\) 한양대학교 .*겸임교수|Current Adjunct Professor, .*Hanyang University)$/.test(entry.textContent)) return;
-    entry.textContent = entry.textContent.replace(/^\(現\)/, '(前)').replace(/^Current /, 'Former ');
-    var next = entry.nextElementSibling;
-    if (next && next.tagName === 'SPAN' && /^(\(現\)|Current )/.test(next.textContent)) next.after(entry);
-  });
 })();
 
 /* Metanomia site search — nav dropdown, client-side over search-index.json */

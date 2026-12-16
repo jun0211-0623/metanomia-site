@@ -112,10 +112,6 @@ def journal_entries():
             yield paper
 
 
-def director_meta(lang):
-    return '연구책임자 · 원장 · 메타노미아' if lang == 'ko' else 'Research Director · Director of Metanomia'
-
-
 def report_search_fields(row, article, block):
     body = re.search(r'<div class="article__body"[^>]*>(.*?)</div>', article, re.S)
     paragraphs = re.findall(r'<p\b[^>]*>(.*?)</p>', body.group(1), re.S) if body else []
@@ -183,7 +179,6 @@ def build():
                 'people', lang,
                 grab(html, r'class="profile__name"[^>]*>(.*?)</h1>'),
                 '',
-                director_meta(lang) if name == 'taemin-oh.html' else
                 ' · '.join(part for part in (role, org) if part),
                 target,
             ))

@@ -186,7 +186,7 @@ $taeminCards = @{
         <article class="person" id="main-content">
           <div class="person__photo"><img src="/images/people/oh-taemin.webp" alt="오태민" loading="lazy" decoding="async"></div>
           <h2 class="person__name">오태민</h2>
-          <p class="person__role">연구책임자</p>
+          <p class="person__role">연구책임자 · 원장</p>
           <a class="person__profile" href="/ko/people/taemin-oh">프로필</a>
         </article>
 "@
@@ -194,7 +194,7 @@ $taeminCards = @{
         <article class="person" id="main-content">
           <div class="person__photo"><img src="/images/people/oh-taemin.webp" alt="Taemin Oh" loading="lazy" decoding="async"></div>
           <h2 class="person__name">Taemin Oh</h2>
-          <p class="person__role">Research Lead</p>
+          <p class="person__role">Research Director &amp; President</p>
           <a class="person__profile" href="/people/taemin-oh">Profile</a>
         </article>
 "@
