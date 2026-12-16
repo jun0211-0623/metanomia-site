@@ -42,6 +42,8 @@
   <link rel="stylesheet" href="/style.css?v=20261005-1" />
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Bitcoin Self-Custody Guide", "description": "A Metanomia GUIDE report by Jeehwan Lee on personal security principles and practices drawn from self-custody incidents and institutional and government key management, September 2026.", "url": "https://metanomia.org/articles/bitcoin-self-custody-guide", "mainEntityOfPage": "https://metanomia.org/articles/bitcoin-self-custody-guide", "publisher": {"@type": "Organization", "name": "Metanomia", "url": "https://metanomia.org/"}, "inLanguage": "en", "image": "https://metanomia.org/images/reports/sep1-2026-hero.webp?v=20261215-editorial", "datePublished": "2026-09-15", "author": [{"@type": "Person", "name": "Jeehwan Lee"}]}</script>
+  <link rel="stylesheet" href="/css/report-film.css" />
+  <script src="/js/report-film.js?v=f6fb57fd542a" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -128,9 +130,28 @@
           </div>
         </div>
 
-        <div class="article__hero">
-          <img src="/images/reports/sep1-2026-hero.webp?v=20261215-editorial" alt="A key rests against the clasp of a small wallet in an open palm." loading="lazy" decoding="async">
-        </div>
+        <figure class="report-film" id="report-video" aria-label="Report preview">
+          <div class="article__hero">
+            <img src="/images/reports/sep1-2026-hero.webp?v=20261215-editorial" alt="A key rests against the clasp of a small wallet in an open palm." loading="lazy" decoding="async">
+            <video width="1920" height="1080" controls playsinline preload="none" data-duration="19.667" poster="/images/reports/sep1-2026-hero.webp?v=20261215-editorial" aria-label="Bitcoin Self-Custody Guide · Report preview" aria-describedby="report-film-caption">
+              <source src="/videos/sep1-2026-4dafbbd11d43-ko.mp4" type="video/mp4">
+              <track kind="subtitles" label="English" srclang="en" src="/videos/sep1-2026-cb05777e4787-en.vtt" default>
+              <a href="/videos/sep1-2026-4dafbbd11d43-ko.mp4">Open video (MP4)</a>
+            </video>
+            <button class="report-film__play" type="button" hidden aria-label="Play report preview, 20 seconds">
+              <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true" focusable="false"><circle cx="36" cy="36" r="35" fill="currentColor"/><path d="M29 22L51 36 29 50Z" fill="#132749"/></svg>
+            </button>
+          </div>
+          <figcaption id="report-film-caption">
+            <span><strong>Report preview</strong> <time datetime="PT20S">0:20</time></span>
+            <span>Korean AI voice · Sangseon · English subtitles</span>
+          </figcaption>
+          <details>
+            <summary>Read the English transcript</summary>
+            <p>Imagine keeping your bitcoin in your own wallet. You’ve even written down your recovery phrase.</p>
+            <p>But could you recover your bitcoin if you lost your wallet? We walk through setting up and backing up a wallet, then testing recovery with a small amount.</p>
+          </details>
+        </figure>
 
         <div class="article__body">
           <h2>About the Report</h2>

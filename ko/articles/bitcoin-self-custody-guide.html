@@ -42,6 +42,8 @@
   <link rel="stylesheet" href="/style.css?v=20261005-1" />
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "비트코인 셀프 커스터디 가이드", "description": "셀프 커스터디 사고와 기관·국가의 키 관리 사례를 바탕으로 개인의 보안 원칙과 실천 방안을 정리한 이지환의 메타노미아 GUIDE 보고서, 2026년 9월.", "url": "https://metanomia.org/ko/articles/bitcoin-self-custody-guide", "mainEntityOfPage": "https://metanomia.org/ko/articles/bitcoin-self-custody-guide", "publisher": {"@type": "Organization", "name": "Metanomia", "url": "https://metanomia.org/"}, "inLanguage": "ko", "image": "https://metanomia.org/images/reports/sep1-2026-hero.webp?v=20261215-editorial", "datePublished": "2026-09-15", "author": [{"@type": "Person", "name": "이지환"}]}</script>
+  <link rel="stylesheet" href="/css/report-film.css" />
+  <script src="/js/report-film.js?v=f6fb57fd542a" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
@@ -128,9 +130,28 @@
           </div>
         </div>
 
-        <div class="article__hero">
-          <img src="/images/reports/sep1-2026-hero.webp?v=20261215-editorial" alt="펼친 손바닥 위에서 열쇠 끝이 작은 지갑의 잠금쇠에 닿아 있다." loading="lazy" decoding="async">
-        </div>
+        <figure class="report-film" id="report-video" aria-label="보고서 예고편">
+          <div class="article__hero">
+            <img src="/images/reports/sep1-2026-hero.webp?v=20261215-editorial" alt="펼친 손바닥 위에서 열쇠 끝이 작은 지갑의 잠금쇠에 닿아 있다." loading="lazy" decoding="async">
+            <video width="1920" height="1080" controls playsinline preload="none" data-duration="19.667" poster="/images/reports/sep1-2026-hero.webp?v=20261215-editorial" aria-label="비트코인 셀프 커스터디 가이드 · 보고서 예고편" aria-describedby="report-film-caption">
+              <source src="/videos/sep1-2026-4dafbbd11d43-ko.mp4" type="video/mp4">
+              <track kind="subtitles" label="English" srclang="en" src="/videos/sep1-2026-cb05777e4787-en.vtt">
+              <a href="/videos/sep1-2026-4dafbbd11d43-ko.mp4">영상 열기 (MP4)</a>
+            </video>
+            <button class="report-film__play" type="button" hidden aria-label="보고서 예고편 재생, 20초">
+              <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true" focusable="false"><circle cx="36" cy="36" r="35" fill="currentColor"/><path d="M29 22L51 36 29 50Z" fill="#132749"/></svg>
+            </button>
+          </div>
+          <figcaption id="report-film-caption">
+            <span><strong>보고서 예고편</strong> <time datetime="PT20S">0:20</time></span>
+            <span>한국어 AI 음성 · Sangseon</span>
+          </figcaption>
+          <details>
+            <summary>예고편 대본 읽기</summary>
+            <p>비트코인을 내 지갑에 직접 보관한다고 해 보죠. 복구 문구도 따로 적어 뒀습니다.</p>
+            <p>그런데 지갑을 잃어버려도 내 비트코인을 되찾을 수 있을까요? 이번 보고서에서는 지갑을 만들고 백업한 뒤, 소액으로 복구까지 시험하는 법을 알아봅니다.</p>
+          </details>
+        </figure>
 
         <div class="article__body">
           <h2>본문 발췌</h2>

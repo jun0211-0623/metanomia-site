@@ -42,7 +42,7 @@ document.querySelectorAll('.report-film').forEach(function (figure) {
   const seek = make('input');
   seek.type = 'range';
   seek.min = '0';
-  seek.max = '22.2';
+  seek.max = video.dataset.duration || '0';
   seek.step = '0.1';
   seek.value = '0';
   seek.setAttribute('aria-label', tr('재생 위치', 'Seek'));
@@ -64,7 +64,7 @@ document.querySelectorAll('.report-film').forEach(function (figure) {
   function syncTime() {
     if (Number.isFinite(video.duration)) seek.max = String(video.duration);
     seek.value = String(video.currentTime);
-    clock.textContent = format(video.currentTime) + ' / ' + format(+seek.max);
+    clock.textContent = format(video.currentTime) + ' / ' + format(Math.round(+seek.max));
     seek.setAttribute('aria-valuetext', clock.textContent);
   }
   function sync() {
