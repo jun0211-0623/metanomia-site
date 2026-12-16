@@ -2984,3 +2984,44 @@ html[lang="en"] .paper-index .journal-source { order: 3; flex-basis: 100%; borde
   html[lang="en"] .paper-index .journal-source { order: 0; }
 }
 html[lang="ko"] .paper-index .journal-title, html[lang="ko"] .paper-index .journal-subtitle { word-break: keep-all; }
+
+/* ===========================================================
+   ACCOUNT (Google sign-in) - js/auth.js
+   =========================================================== */
+.nav__account { position: relative; display: flex; align-items: center; }
+.nav__signin {
+  font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: .04em;
+  color: #000; background: var(--accent); border: 1px solid var(--accent);
+  padding: 7px 14px; cursor: pointer; transition: background .2s ease, color .2s ease;
+}
+.nav__signin:hover { background: #000; color: var(--accent); }
+.nav__avatar {
+  width: 34px; height: 34px; border-radius: 50%; cursor: pointer;
+  font-family: var(--sans); font-size: 14px; font-weight: 700;
+  color: #000; background: var(--accent); border: 0;
+}
+.nav__account-menu {
+  display: none; position: absolute; top: calc(100% + 10px); right: 0; min-width: 220px;
+  background: #000; border: 1px solid #262626; padding: 8px 0; z-index: 60;
+}
+.nav__account.is-open .nav__account-menu { display: block; }
+.nav__account-email { font-size: 12px; color: rgba(255,255,255,.55); padding: 8px 16px 10px; border-bottom: 1px solid #262626; margin-bottom: 4px; word-break: break-all; }
+.nav__account-menu a, .nav__account-menu button {
+  display: block; width: 100%; text-align: left; padding: 9px 16px;
+  font-family: var(--sans); font-size: 14px; color: #fff; background: none; border: 0; cursor: pointer;
+}
+.nav__account-menu a:hover, .nav__account-menu button:hover { color: var(--accent); background: #1a1a1a; }
+
+/* ===========================================================
+   STORE (payment test page) - store-test.html
+   =========================================================== */
+.store { padding: 64px 0 96px; }
+.store__card { max-width: 640px; border: 1px solid var(--line); padding: 32px; background: #fff; }
+.store__eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .12em; color: var(--tag-fg); }
+.store__title { font-size: 26px; font-weight: 700; color: var(--ink); margin: 8px 0 4px; }
+.store__price { font-size: 20px; font-weight: 700; color: var(--ink); margin-bottom: 20px; font-variant-numeric: tabular-nums; }
+.store__note { font-size: 14px; color: var(--body); margin-bottom: 20px; }
+.store__status { font-size: 15px; color: var(--ink); padding: 14px 16px; background: var(--soft); border-left: 4px solid var(--accent); margin-bottom: 20px; }
+.store__status.is-error { border-left-color: #d92d20; }
+.store__list { list-style: none; margin-top: 28px; border-top: 1px solid var(--line); }
+.store__list li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 14px; color: var(--ink); }
