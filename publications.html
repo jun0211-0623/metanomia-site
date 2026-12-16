@@ -38,393 +38,164 @@
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="/style.css?v=20261215-covers" />
+  <link rel="stylesheet" href="/css/front.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <!-- ================= NAV ================= -->
-  <header class="nav" id="siteNav">
-    <div class="container nav__inner">
-      <a class="brand" href="/">
-        <img class="brand__logo" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" />
-      </a>
-      <nav class="nav__menu">
-        <div class="nav__item nav__item--menu">
-        <a class="nav__link" href="/about">About <svg class="nav__caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
-        <div class="nav__dropdown">
-          <a href="/about">About Metanomia</a>
-          <a href="/members">Members</a>
-          <a href="/contact">Contact</a>
-        </div>
-      </div>
-        <div class="nav__item nav__item--menu">
-          <a class="nav__link" href="/publications">Publications <svg class="nav__caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
-          <div class="nav__dropdown nav__dropdown--publications">
-            <a href="/publications">All</a>
-            <a href="/papers">PAPERS</a>
-            <a href="/series/outlook">OUTLOOK</a>
-            <a href="/series/research">FINDINGS</a>
-            <a href="/series/perspectives">PERSPECTIVES</a>
-            <a href="/series/policy-strategy">POLICY &amp; STRATEGY</a>
-            <a href="/series/guide">GUIDE</a>
-          </div>
-        </div>
-        <a class="nav__link" href="/crypto-news">Crypto News</a><a class="nav__link" href="/archive">Archive</a>
-      </nav>
-      <div class="nav__right">
-        <a class="nav__social" href="https://www.instagram.com/metanomia_en2026/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
-        <a class="nav__social" href="https://x.com/metanomia2026" target="_blank" rel="noopener" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
-        <a class="nav__social" href="https://www.youtube.com/@metanomia_research" target="_blank" rel="noopener" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.75-1.75C19.35 5.1 12 5.1 12 5.1s-7.35 0-8.85.45A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.75 1.75c1.5.45 8.85.45 8.85.45s7.35 0 8.85-.45A2.5 2.5 0 0 0 22.6 16.7C23 15.2 23 12 23 12ZM9.75 15.05v-6.1L15.5 12l-5.75 3.05Z"/></svg></a>
-        <a class="nav__lang" href="/ko/publications" aria-label="한국어">KO</a>
-        <button type="button" class="nav__search" aria-label="Search">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        </button>
-        <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navDrawer">
-          <svg class="nav__toggle-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-          <svg class="nav__toggle-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
-        </button>
-      </div>
+<header id="siteNav" class="nav c3-nav">
+  <div class="c3-width c3-bar">
+    <a class="c3-brand" href="/" aria-label="Metanomia home"><img width="190" height="38" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" loading="lazy" decoding="async"></a>
+    <nav class="desktop-links" aria-label="Main menu"><div class="desktop-set"><a class="section-entry" href="/about">About</a><button type="button" aria-label="About submenu" aria-expanded="false" aria-controls="c3-drop0" class="reveal"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="section-links" id="c3-drop0" hidden><a class="c3-sub-link" href="/about">About Metanomia</a><a class="c3-sub-link" href="/people/taemin-oh">President</a><a class="c3-sub-link" href="/members">Members</a></div></div><div class="desktop-set"><a class="section-entry" href="/publications" aria-current="page">Publications</a><button type="button" aria-label="Publications submenu" aria-expanded="false" aria-controls="c3-drop1" class="reveal"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="section-links" id="c3-drop1" hidden><a class="c3-sub-link" href="/publications" aria-current="page">All reports</a><a class="c3-sub-link" href="/papers">Academic papers</a><a class="c3-sub-link" href="#newsletter">Report alerts</a></div></div><a class="section-entry" href="/crypto-news">Crypto news</a><a class="section-entry" href="/archive">Archive</a></nav>
+    <div class="nav__right">
+      <a class="nav__lang" href="/ko/publications" aria-label="한국어">KO</a>
+      <button type="button" class="nav__search open-search" aria-label="Search site"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg></button>
+      <a class="topct" href="/contact">Contact<svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      <button type="button" id="navToggle" class="open-menu" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span class="bars"><svg width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg></span><span class="cross"><svg width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></span></button>
     </div>
-    <div class="container nav__drawer" id="navDrawer">
-      <a class="nav__drawer-link" href="/about">About</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/members">Members</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/contact">Contact</a>
-      <a class="nav__drawer-link" href="/publications">Publications</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/publications">All</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/papers">PAPERS</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/series/outlook">OUTLOOK</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/series/research">FINDINGS</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/series/perspectives">PERSPECTIVES</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/series/policy-strategy">POLICY &amp; STRATEGY</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/series/guide">GUIDE</a>
-      <a class="nav__drawer-link" href="/crypto-news">Crypto News</a><a class="nav__drawer-link" href="/archive">Archive</a>
-      <a class="nav__drawer-link" href="/ko/publications">한국어</a>
-    </div>
-  </header>
-
-  <main id="main-content">
-
-  <!-- ================= EDITORIAL ARCHIVE ================= -->
-  <div class="pub-dark pub-editorial">
-
-    <!-- Hero -->
-    <section class="pub-hero">
-      <div class="container">
-        <a class="cat-back" href="/">← Back to Home</a>
-        <h1 class="pub-title pub-title--primary">Publications</h1>
-      </div>
-    </section>
-
-    <!-- Report Series (Focus-areas style boxes) -->
-    <section class="pub-sec">
-      <div class="container">
-        <div class="pub-series pub-series--en">
-          <a class="pub-series__box" href="/series/outlook">
-            <span class="pub-series__title">OUTLOOK</span>
-          </a>
-          <a class="pub-series__box" href="/series/research">
-            <span class="pub-series__title">FINDINGS</span>
-          </a>
-          <a class="pub-series__box" href="/series/perspectives">
-            <span class="pub-series__title">PERSPECTIVES</span>
-          </a>
-          <a class="pub-series__box" href="/series/policy-strategy">
-            <span class="pub-series__title">POLICY &amp; STRATEGY</span>
-          </a>
-          <a class="pub-series__box" href="/series/guide">
-            <span class="pub-series__title">GUIDE</span>
-          </a>
-        </div>
-        <div class="pub-papers-entry">
-          <span class="pub-papers-entry__label">Separate collection</span>
-          <a class="pub-papers-entry__link" href="/papers">
-            <span><strong class="pub-papers-entry__title">PAPERS</strong><span class="pub-papers-entry__desc">Journal articles · Conference papers</span></span>
-            <span class="pub-papers-entry__arrow" aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Post -->
-    <section class="pub-featured">
-      <div class="container">
-        <h2 class="pub-sec__h">Latest Report</h2>
-
-        <a class="pub-featured__link" href="/articles/can-superintelligence-flatten-the-energy-slope">
-          <div class="pub-featured__media"><img src="/images/reports/dec2026-hero.webp?v=20261215-covers" alt="Two hikers climb a snowy ridge towards a white cube on the summit." loading="lazy" decoding="async"></div>
-          <div class="pub-featured__card">
-            <span class="pub-featured__tag">PERSPECTIVES</span>
-            <h3 class="pub-featured__title">Can Superintelligence Eliminate the Energy Slope?</h3>
-            <div class="pub-featured__rule"></div>
-            <div class="pub-featured__byline"><span>Taemin Oh</span><span class="dot"></span><span>December 2026</span></div>
-            <div class="pub-featured__rule"></div>
-            <p class="pub-featured__excerpt">The cost of breaking a cryptographic scheme differs from the cost of verifying the answer. This report examines what that difference means for Bitcoin mining and signatures in the age of superintelligence and quantum computers.</p>
-          </div>
-        </a>
-      </div>
-    </section>
-
   </div>
-  <!-- ================= /DARK TOP REGION ================= -->
+  <div class="drawer" id="drawer" hidden>
+    <nav class="c3-width" aria-label="All sections"><div class="nav-groups"><section class="nav-set" aria-labelledby="c3-group0"><h2 id="c3-group0">Metanomia</h2><ul><li><a class="c3-sub-link" href="/about">About Metanomia</a></li><li><a class="c3-sub-link" href="/people/taemin-oh">President</a></li><li><a class="c3-sub-link" href="/members">Members</a></li></ul></section><section class="nav-set" aria-labelledby="c3-group1"><h2 id="c3-group1">Research</h2><ul><li><a class="c3-sub-link" href="/publications" aria-current="page">All reports</a></li><li><a class="c3-sub-link" href="/papers">Academic papers</a></li></ul></section><section class="nav-set" aria-labelledby="c3-group2"><h2 id="c3-group2">News &amp; archive</h2><ul><li><a class="c3-sub-link" href="/crypto-news">Crypto news</a></li><li><a class="c3-sub-link" href="/archive">Archive</a></li></ul></section></div>
+      <div class="nav-actions"><a class="nav-alert" href="#newsletter"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Report alerts</a><a class="nav-contact" href="/contact">Speaking &amp; research<svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+    </nav>
+  </div>
+</header>
+<main id="main-content" tabindex="-1">
+<section id="reports" class="collection wrap">
+<a class="backlink" href="/"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>Home</a>
+<div class="archive-title"><h1>Publications</h1><a class="papers" href="/papers">Papers<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+<div class="filterline"><div class="codes" role="group" aria-label="Report series"><button type="button" data-code="" aria-pressed="true">All</button><button type="button" data-code="Outlook" aria-pressed="false">Outlook</button><button type="button" data-code="Findings" aria-pressed="false">Findings</button><button type="button" data-code="Perspectives" aria-pressed="false">Perspectives</button><button type="button" data-code="Policy &amp; Strategy" aria-pressed="false">Policy &amp; Strategy</button><button type="button" data-code="Guide" aria-pressed="false">Guide</button></div>
+<div class="cattools"><label class="catfind"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg><input type="search" id="findcat" placeholder="Title, author or topic" aria-label="Search reports" autocomplete="off"></label>
+<div class="order"><select id="arrange" aria-label="Publication date"><option value="new">Newest</option><option value="old">Oldest</option></select><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></div></div></div>
+<div class="libstats" role="status" aria-live="polite" aria-atomic="true"><b id="result-category">All reports</b><span id="match-count">14</span></div>
+<div class="cat-grid itemgrid librarygrid">
+<a class="cat-card" data-date="202612" data-published="2026-12-06" data-excerpt="The cost of breaking a cryptographic scheme differs from the cost of verifying the answer. This report examines what that difference means for Bitcoin mining and signatures in the age of superintelligence and quantum computers." href="/articles/can-superintelligence-flatten-the-energy-slope" data-type="Perspectives">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/dec2026-hero.webp?v=20261215-covers" alt="Two hikers climb a snowy ridge towards a white cube on the summit." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>PERSPECTIVES</span><span class="rtype">Perspectives</span>
+    <h2 class="cat-card__title">Can Superintelligence Eliminate the Energy Slope?</h2>
+    <div class="meta"><span class="cat-card__authors">Taemin Oh</span><time datetime="2026-12-06">6 Dec 2026</time></div>
+    <span class="cat-card__date" hidden>December 2026</span>
+  </div>
+</a>
+<a class="cat-card" data-date="202611" data-published="2026-11-25" data-excerpt="The report follows CoreWeave’s shift from Ethereum mining to AI data centers to examine how decentralization changes dependence on hardware, software, and power suppliers." href="/articles/what-decentralization-depends-on" data-type="Perspectives">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/nov2026-hero.webp?v=20261215-covers" alt="A small figure stands beside a giant chip supporting a city." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>PERSPECTIVES</span><span class="rtype">Perspectives</span>
+    <h2 class="cat-card__title">What Does Decentralization Depend On?</h2>
+    <div class="meta"><span class="cat-card__authors">Boyoung Park</span><time datetime="2026-11-25">25 Nov 2026</time></div>
+    <span class="cat-card__date" hidden>November 2026</span>
+  </div>
+</a>
+<a class="cat-card" data-date="202609" data-published="2026-09-25" data-excerpt="Overseas-issued crypto cards connect on-chain assets to everyday spending through existing card networks while transaction and income data remain fragmented across borders. This report examines the market structure, tax-information gaps, and policy responses Korea should consider before virtual-asset taxation begins in 2027." href="/articles/p2p-payments-and-crypto-cards" data-type="Policy &amp; Strategy">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/sep2-2026-hero.webp?v=20261215-covers" alt="A shopper crosses a canal on a red payment card linking office towers and shops." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>POLICY &amp; STRATEGY</span><span class="rtype">Policy &amp; Strategy</span>
+    <h2 class="cat-card__title">The Ideal of P2P Payments, and the Reality of Crypto Cards</h2>
+    <div class="meta"><span class="cat-card__authors">Mingu Park</span><time datetime="2026-09-25">25 Sept 2026</time></div>
+    <span class="cat-card__date" hidden>September 2026</span>
+  </div>
+</a>
+<a class="cat-card" data-date="202609" data-published="2026-09-15" data-excerpt="Drawing on self-custody incidents and institutional and government key management practices, this guide sets out security principles for individuals and practical steps for key generation, backup, storage, signing, and recovery." href="/articles/bitcoin-self-custody-guide" data-type="Guide">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/sep1-2026-hero.webp?v=20261215-editorial" alt="A key rests against the clasp of a small wallet in an open palm." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>GUIDE</span><span class="rtype">Guide</span>
+    <h2 class="cat-card__title">Bitcoin Self-Custody Guide</h2>
+    <div class="meta"><span class="cat-card__authors">Jeehwan Lee</span><time datetime="2026-09-15">15 Sept 2026</time></div>
+    <span class="cat-card__date" hidden>September 2026</span>
+  </div>
+</a>
+<a class="cat-card" data-date="202608" data-published="2026-08-31" data-excerpt="Prediction markets can aggregate dispersed information into accurate prices while concentrating profits among a small group. This report examines that paradox and asks what makes these markets fair and trustworthy information institutions." href="/articles/crypto-prediction-markets" data-type="Findings">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/aug2-2026-hero.webp?v=20261215-covers" alt="A fisher in a small red boat draws a net around a school of fish in deep blue water." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>FINDINGS</span><span class="rtype">Findings</span>
+    <h2 class="cat-card__title">Crypto Prediction Markets: Collective Wisdom or a Hunting Ground for the Few?</h2>
+    <div class="meta"><span class="cat-card__authors">Seyeon Jo</span><time datetime="2026-08-31">31 Aug 2026</time></div>
+    <span class="cat-card__date" hidden>August 2026</span>
+  </div>
+</a>
+<a class="cat-card" data-date="202608" data-published="2026-08-01" data-excerpt="How do DeFi protocols give participants and capital reasons to stay when exit is always available? Following the trials of MakerDAO, Uniswap, Yearn, and others, this report examines the evolution of governance that institutionalized crisis response and collective judgment beyond code and rules." href="/articles/legibility-exit-and-staying" data-type="Perspectives">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/aug1-2026-hero.webp?v=20261215-covers" alt="One person waters a fruit tree in a greenhouse while another walks away along a winding path." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>PERSPECTIVES</span><span class="rtype">Perspectives</span>
+    <h2 class="cat-card__title">Legibility, Exit, and Retention</h2>
+    <div class="meta"><span class="cat-card__authors">Eunmi Kim</span><time datetime="2026-08-01">1 Aug 2026</time></div>
+    <span class="cat-card__date" hidden>August 2026</span>
+  </div>
+</a>
+<a class="cat-card" data-date="202607" data-published="2026-07-02" data-excerpt="When people face financial controls, what makes them choose gold, bitcoin or stablecoins?" href="/articles/how-resistance-money-is-chosen" data-type="Perspectives">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/jul2-2026-hero.webp?v=20261215-covers" alt="A crane folded from a banknote flies over a red wall, casting a shadow." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>PERSPECTIVES</span><span class="rtype">Perspectives</span>
+    <h2 class="cat-card__title">How Resistance Money Is Chosen</h2>
+    <div class="meta"><span class="cat-card__authors">Changjun Lee</span><time datetime="2026-07-02">2 Jul 2026</time></div>
+    <span class="cat-card__date" hidden>July 2026</span>
+  </div>
+</a>
+<a class="cat-card" data-date="202607" data-published="2026-07-01" data-excerpt="Who tends Ethereum’s “Infinite Garden”, and how?" href="/articles/where-is-ethereum-going" data-type="Perspectives">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/jul1-2026-hero.webp?v=20261215-covers" alt="Two gardeners tend a plant shaped like the Ethereum symbol in a city garden." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>PERSPECTIVES</span><span class="rtype">Perspectives</span>
+    <h2 class="cat-card__title">Where Is Ethereum Headed in 2026?</h2>
+    <div class="meta"><span class="cat-card__authors">Zooa Yoo</span><time datetime="2026-07-01">1 Jul 2026</time></div>
+    <span class="cat-card__date" hidden>July 2026</span>
+  </div>
+</a>
+<a class="cat-card" data-date="202606" data-published="2026-06-01" data-excerpt="Blockchain Analytics and the Conditions for Crypto Institutionalization" href="/articles/traceable-money" data-type="Findings">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/jun2026-hero.webp?v=20261215-covers" alt="A long receipt trails behind a person in an orange coat climbing a staircase." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>FINDINGS</span><span class="rtype">Findings</span>
+    <h2 class="cat-card__title">Traceable Money</h2>
+    <div class="meta"><span class="cat-card__authors">Sanghyeon Park</span><time datetime="2026-06-01">1 Jun 2026</time></div>
+    <span class="cat-card__date" hidden>June 2026</span>
+  </div>
+</a>
+<a class="cat-card" data-date="202605" data-published="2026-05-02" data-excerpt="Which assumptions behind Bitcoin’s security could quantum computers challenge?" href="/articles/bitcoin-quantum-computing" data-type="Findings">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/may2-2026-hero.webp?v=20261215-covers" alt="Waves and fine oscillating lines approach a lighthouse bearing the Bitcoin symbol." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>FINDINGS</span><span class="rtype">Findings</span>
+    <h2 class="cat-card__title">Can Bitcoin Survive the Age of Quantum Computing?</h2>
+    <div class="meta"><span class="cat-card__authors">Yonkyung Kim · Hyemin Son</span><time datetime="2026-05-02">2 May 2026</time></div>
+    <span class="cat-card__date" hidden>May 2026</span>
+  </div>
+</a>
+<a class="cat-card" data-date="202605" data-published="2026-05-01" data-excerpt="The race to build payment infrastructure for the machine economy: x402 and its rivals." href="/articles/age-of-machine-payments" data-type="Outlook">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/may1-2026-hero.webp?v=20261215-covers" alt="A blue robot offers a coin to a charging station connected by a cable." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>OUTLOOK</span><span class="rtype">Outlook</span>
+    <h2 class="cat-card__title">The Age of Machine Payments</h2>
+    <div class="meta"><span class="cat-card__authors">Jeehwan Lee · Hyemin Son</span><time datetime="2026-05-01">1 May 2026</time></div>
+    <span class="cat-card__date" hidden>May 2026</span>
+  </div>
+</a>
+<a class="cat-card" data-date="202604" data-published="2026-04-01" data-excerpt="A new path to real estate ownership through tradable digital shares in Gangnam apartments." href="/articles/tokenizing-gangnam-apartments" data-type="Policy &amp; Strategy">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/apr2026-hero.webp?v=20261215-editorial" alt="Three certificates held by different hands are linked to the same lit apartment." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>POLICY &amp; STRATEGY</span><span class="rtype">Policy &amp; Strategy</span>
+    <h2 class="cat-card__title">Tokenizing Gangnam Apartments</h2>
+    <div class="meta"><span class="cat-card__authors">Suhoon Park</span><time datetime="2026-04-01">1 Apr 2026</time></div>
+    <span class="cat-card__date" hidden>April 2026</span>
+  </div>
+</a>
+<a class="cat-card" data-date="202603" data-published="2026-03-01" data-excerpt="A structural shift in valuation driven by the mediatization of assets." href="/articles/tokenization-attention-economy" data-type="Perspectives">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/mar2026-hero.webp?v=20261215-covers" alt="Spotlights converge on a golden token in front of a theatre audience." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>PERSPECTIVES</span><span class="rtype">Perspectives</span>
+    <h2 class="cat-card__title">Tokenization and the Attention Economy</h2>
+    <div class="meta"><span class="cat-card__authors">Sunghoon Jin</span><time datetime="2026-03-01">1 Mar 2026</time></div>
+    <span class="cat-card__date" hidden>March 2026</span>
+  </div>
+</a>
+<a class="cat-card" data-date="202601" data-published="2026-01-01" data-excerpt="Survival strategies in the age of AI and the future of the metaverse." href="/articles/commuting-into-online-games" data-type="Outlook">
+  <div class="cover cat-card__media"><img class="art" src="/images/reports/jan2026-hero.webp?v=20261215-covers" alt="A commuter with a bag steps out of a subway car towards a pixelated castle." loading="lazy" decoding="async"></div>
+  <div class="details"><span class="cat-card__tag" hidden>OUTLOOK</span><span class="rtype">Outlook</span>
+    <h2 class="cat-card__title">People Commuting into Online Games</h2>
+    <div class="meta"><span class="cat-card__authors">Hyemin Son · Minguk Seok · Daehan Seok</span><time datetime="2026-01-01">1 Jan 2026</time></div>
+    <span class="cat-card__date" hidden>January 2026</span>
+  </div>
+</a>
+</div>
+<div class="noresults" id="empty" hidden><p>No reports match your search.</p><button class="btn lime" type="button" id="resetcat">Show all reports</button></div>
+</section>
+<section id="newsletter"><div class="wrap follow"><div><h2>Get new reports by email.</h2><p>All Metanomia reports are free to read.</p></div>
+<div class="signup"><form class="signup__form" onsubmit="return false;"><input class="signup__input" type="email" placeholder="Email address" required><button class="signup__btn" type="submit">Subscribe</button></form></div></div></section>
+</main>
+<footer id="events"><div class="wrap"><div class="footrow"><a href="/"><img class="logo" width="190" height="38" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" loading="lazy" decoding="async"></a><div class="fmenu"><a href="/about">About</a><a href="/publications">Publications</a><a href="/crypto-news">Crypto news</a><a href="/archive">Archive</a><a href="/members">Members</a><a href="/people/taemin-oh">President</a><a href="/papers">Papers</a><a href="/contact">Speaking &amp; research</a></div></div>
+<div class="footlinks"><div class="fmenu"><b>Report series</b><a href="/series/outlook">Outlook</a><a href="/series/research">Findings</a><a href="/series/perspectives">Perspectives</a><a href="/series/policy-strategy">Policy &amp; Strategy</a><a href="/series/guide">Guide</a></div><div class="fmenu social"><a href="https://www.youtube.com/@metanomia_research" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/metanomia2026/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@metanomia2026" target="_blank" rel="noopener">Threads</a><a href="https://www.linkedin.com/company/metanomia/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+<div class="legal"><span>© 2026 Metanomia</span><a href="/privacy">Privacy policy</a><a href="/terms">Terms of use</a></div></div></footer>
 
-  <!-- ================= ALL REPORTS (white) ================= -->
-  <section class="pub-research">
-    <div class="container">
-      <div class="pub-research__head">
-        <h2 class="pub-research__h">All Reports</h2>
-        <div class="cat-toolbar">
-          <button class="cat-filter" id="sortBtn" data-order="desc" type="button">Date Published <span class="cat-filter__dir">(Newest)</span> <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></button>
-          <label class="cat-search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="catSearch" type="search" placeholder="Search" aria-label="Search reports" /></label>
-        </div>
-      </div>
-
-      <!-- The homepage reads this catalog in descending data-published order. -->
-      <div class="cat-grid">
-        <a class="cat-card" data-date="202612" data-published="2026-12-06" data-excerpt="The cost of breaking a cryptographic scheme differs from the cost of verifying the answer. This report examines what that difference means for Bitcoin mining and signatures in the age of superintelligence and quantum computers." href="/articles/can-superintelligence-flatten-the-energy-slope">
-          <div class="cat-card__media"><img src="/images/reports/dec2026-hero.webp?v=20261215-covers" alt="Two hikers climb a snowy ridge towards a white cube on the summit." loading="lazy" decoding="async"></div>
-          <span class="cat-card__tag">PERSPECTIVES</span>
-          <h3 class="cat-card__title">Can Superintelligence Eliminate the Energy Slope?</h3>
-          <span class="cat-card__authors">Taemin Oh</span>
-          <span class="cat-card__date">December 2026</span>
-        </a>
-        <a class="cat-card" data-date="202611" data-published="2026-11-25" data-excerpt="The report follows CoreWeave’s shift from Ethereum mining to AI data centers to examine how decentralization changes dependence on hardware, software, and power suppliers." href="/articles/what-decentralization-depends-on">
-          <div class="cat-card__media"><img src="/images/reports/nov2026-hero.webp?v=20261215-covers" alt="A small figure stands beside a giant chip supporting a city." loading="lazy" decoding="async"></div>
-          <span class="cat-card__tag">PERSPECTIVES</span>
-          <h3 class="cat-card__title">What Does Decentralization Depend On?</h3>
-          <span class="cat-card__authors">Boyoung Park</span>
-          <span class="cat-card__date">November 2026</span>
-        </a>
-        <a class="cat-card" data-date="202609" data-published="2026-09-25" data-excerpt="Overseas-issued crypto cards connect on-chain assets to everyday spending through existing card networks while transaction and income data remain fragmented across borders. This report examines the market structure, tax-information gaps, and policy responses Korea should consider before virtual-asset taxation begins in 2027." href="/articles/p2p-payments-and-crypto-cards">
-          <div class="cat-card__media"><picture><source media="(max-width: 640px)" srcset="/images/reports/sep2-2026-portrait.webp?v=20261215-editorial"><img src="/images/reports/sep2-2026-hero.webp?v=20261215-covers" alt="A shopper crosses a canal on a red payment card linking office towers and shops." loading="lazy" decoding="async"></picture></div>
-          <span class="cat-card__tag">POLICY &amp; STRATEGY</span>
-          <h3 class="cat-card__title">The Ideal of P2P Payments, and the Reality of Crypto Cards</h3>
-          <span class="cat-card__authors">Mingu Park</span>
-          <span class="cat-card__date">September 2026</span>
-        </a>
-        <a class="cat-card" data-date="202609" data-published="2026-09-15" data-excerpt="Drawing on self-custody incidents and institutional and government key management practices, this guide sets out security principles for individuals and practical steps for key generation, backup, storage, signing, and recovery." href="/articles/bitcoin-self-custody-guide">
-          <div class="cat-card__media"><img src="/images/reports/sep1-2026-hero.webp?v=20261215-editorial" alt="A key rests against the clasp of a small wallet in an open palm." loading="lazy" decoding="async"></div>
-          <span class="cat-card__tag">GUIDE</span>
-          <h3 class="cat-card__title">Bitcoin Self-Custody Guide</h3>
-          <span class="cat-card__authors">Jeehwan Lee</span>
-          <span class="cat-card__date">September 2026</span>
-        </a>
-        <a class="cat-card" data-date="202608" data-published="2026-08-31" data-excerpt="Prediction markets can aggregate dispersed information into accurate prices while concentrating profits among a small group. This report examines that paradox and asks what makes these markets fair and trustworthy information institutions." href="/articles/crypto-prediction-markets">
-          <div class="cat-card__media"><picture><source media="(max-width: 640px)" srcset="/images/reports/aug2-2026-portrait.webp?v=20261215-editorial"><img src="/images/reports/aug2-2026-hero.webp?v=20261215-covers" alt="A fisher in a small red boat draws a net around a school of fish in deep blue water." loading="lazy" decoding="async"></picture></div>
-          <span class="cat-card__tag">FINDINGS</span>
-          <h3 class="cat-card__title">Crypto Prediction Markets: Collective Wisdom or a Hunting Ground for the Few?</h3>
-          <span class="cat-card__authors">Seyeon Jo</span>
-          <span class="cat-card__date">August 2026</span>
-        </a>
-        <a class="cat-card" data-date="202608" data-published="2026-08-01" data-excerpt="How do DeFi protocols give participants and capital reasons to stay when exit is always available? Following the trials of MakerDAO, Uniswap, Yearn, and others, this report examines the evolution of governance that institutionalized crisis response and collective judgment beyond code and rules." href="/articles/legibility-exit-and-staying">
-          <div class="cat-card__media"><picture><source media="(max-width: 640px)" srcset="/images/reports/aug1-2026-portrait.webp?v=20261215-editorial"><img src="/images/reports/aug1-2026-hero.webp?v=20261215-covers" alt="One person waters a fruit tree in a greenhouse while another walks away along a winding path." loading="lazy" decoding="async"></picture></div>
-          <span class="cat-card__tag">PERSPECTIVES</span>
-          <h3 class="cat-card__title">Legibility, Exit, and Retention</h3>
-          <span class="cat-card__authors">Eunmi Kim</span>
-          <span class="cat-card__date">August 2026</span>
-        </a>
-        <a class="cat-card" data-date="202607" data-published="2026-07-02" data-excerpt="When people face financial controls, what makes them choose gold, bitcoin or stablecoins?" href="/articles/how-resistance-money-is-chosen">
-          <div class="cat-card__media"><img src="/images/reports/jul2-2026-hero.webp?v=20261215-covers" alt="A crane folded from a banknote flies over a red wall, casting a shadow." loading="lazy" decoding="async"></div>
-          <span class="cat-card__tag">PERSPECTIVES</span>
-          <h3 class="cat-card__title">How Resistance Money Is Chosen</h3>
-          <span class="cat-card__authors">Changjun Lee</span>
-          <span class="cat-card__date">July 2026</span>
-        </a>
-        <a class="cat-card" data-date="202607" data-published="2026-07-01" data-excerpt="Who tends Ethereum’s “Infinite Garden”, and how?" href="/articles/where-is-ethereum-going">
-          <div class="cat-card__media"><img src="/images/reports/jul1-2026-hero.webp?v=20261215-covers" alt="Two gardeners tend a plant shaped like the Ethereum symbol in a city garden." loading="lazy" decoding="async"></div>
-          <span class="cat-card__tag">PERSPECTIVES</span>
-          <h3 class="cat-card__title">Where Is Ethereum Headed in 2026?</h3>
-          <span class="cat-card__authors">Zooa Yoo</span>
-          <span class="cat-card__date">July 2026</span>
-        </a>
-        <a class="cat-card" data-date="202606" data-published="2026-06-01" data-excerpt="Blockchain Analytics and the Conditions for Crypto Institutionalization" href="/articles/traceable-money">
-          <div class="cat-card__media"><img src="/images/reports/jun2026-hero.webp?v=20261215-covers" alt="A long receipt trails behind a person in an orange coat climbing a staircase." loading="lazy" decoding="async"></div>
-          <span class="cat-card__tag">FINDINGS</span>
-          <h3 class="cat-card__title">Traceable Money</h3>
-          <span class="cat-card__authors">Sanghyeon Park</span>
-          <span class="cat-card__date">June 2026</span>
-        </a>
-        <a class="cat-card" data-date="202605" data-published="2026-05-02" data-excerpt="Which assumptions behind Bitcoin’s security could quantum computers challenge?" href="/articles/bitcoin-quantum-computing">
-          <div class="cat-card__media"><img src="/images/reports/may2-2026-hero.webp?v=20261215-covers" alt="Waves and fine oscillating lines approach a lighthouse bearing the Bitcoin symbol." loading="lazy" decoding="async"></div>
-          <span class="cat-card__tag">FINDINGS</span>
-          <h3 class="cat-card__title">Can Bitcoin Survive the Age of Quantum Computing?</h3>
-          <span class="cat-card__authors">Yonkyung Kim · Hyemin Son</span>
-          <span class="cat-card__date">May 2026</span>
-        </a>
-        <a class="cat-card" data-date="202605" data-published="2026-05-01" data-excerpt="The race to build payment infrastructure for the machine economy: x402 and its rivals." href="/articles/age-of-machine-payments">
-          <div class="cat-card__media"><picture><source media="(max-width: 640px)" srcset="/images/reports/may1-2026-portrait.webp?v=20261215-editorial"><img src="/images/reports/may1-2026-hero.webp?v=20261215-covers" alt="A blue robot offers a coin to a charging station connected by a cable." loading="lazy" decoding="async"></picture></div>
-          <span class="cat-card__tag">OUTLOOK</span>
-          <h3 class="cat-card__title">The Age of Machine Payments</h3>
-          <span class="cat-card__authors">Jeehwan Lee · Hyemin Son</span>
-          <span class="cat-card__date">May 2026</span>
-        </a>
-        <a class="cat-card" data-date="202604" data-published="2026-04-01" data-excerpt="A new path to real estate ownership through tradable digital shares in Gangnam apartments." href="/articles/tokenizing-gangnam-apartments">
-          <div class="cat-card__media"><img src="/images/reports/apr2026-hero.webp?v=20261215-editorial" alt="Three certificates held by different hands are linked to the same lit apartment." loading="lazy" decoding="async"></div>
-          <span class="cat-card__tag">POLICY &amp; STRATEGY</span>
-          <h3 class="cat-card__title">Tokenizing Gangnam Apartments</h3>
-          <span class="cat-card__authors">Suhoon Park</span>
-          <span class="cat-card__date">April 2026</span>
-        </a>
-        <a class="cat-card" data-date="202603" data-published="2026-03-01" data-excerpt="A structural shift in valuation driven by the mediatization of assets." href="/articles/tokenization-attention-economy">
-          <div class="cat-card__media"><img src="/images/reports/mar2026-hero.webp?v=20261215-covers" alt="Spotlights converge on a golden token in front of a theatre audience." loading="lazy" decoding="async"></div>
-          <span class="cat-card__tag">PERSPECTIVES</span>
-          <h3 class="cat-card__title">Tokenization and the Attention Economy</h3>
-          <span class="cat-card__authors">Sunghoon Jin</span>
-          <span class="cat-card__date">March 2026</span>
-        </a>
-        <a class="cat-card" data-date="202601" data-published="2026-01-01" data-excerpt="Survival strategies in the age of AI and the future of the metaverse." href="/articles/commuting-into-online-games">
-          <div class="cat-card__media"><img src="/images/reports/jan2026-hero.webp?v=20261215-covers" alt="A commuter with a bag steps out of a subway car towards a pixelated castle." loading="lazy" decoding="async"></div>
-          <span class="cat-card__tag">OUTLOOK</span>
-          <h3 class="cat-card__title">People Commuting into Online Games</h3>
-          <span class="cat-card__authors">Hyemin Son · Minguk Seok · Daehan Seok</span>
-          <span class="cat-card__date">January 2026</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= NEWSLETTER CTA ================= -->
-  <section class="cta" id="newsletter">
-    <div class="container">
-      <div class="cta__grid">
-        <p class="cta__lead">Get notified when new research and publications are released.</p>
-        <div class="signup">
-
-          <form class="signup__form" onsubmit="return false;">
-            <input class="signup__input" type="email" placeholder="Email address" />
-            <button class="signup__btn" type="submit">Get updates</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= FOOTER ================= -->
-    </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer__top">
-        <div class="footer__brand">
-          <a class="brand" href="/">
-            <img class="brand__logo" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" />
-          </a>
-          <p class="footer__tagline">Metanomia is a think tank that studies how Bitcoin and digital assets are reshaping money, finance, and the broader social order.</p>
-        </div>
-        <div class="footer__col">
-          <h4>REPORT SERIES</h4>
-          <a href="/series/outlook">OUTLOOK</a>
-          <a href="/series/research">FINDINGS</a>
-          <a href="/series/perspectives">PERSPECTIVES</a>
-          <a href="/series/policy-strategy">POLICY &amp; STRATEGY</a>
-          <a href="/series/guide">GUIDE</a>
-        </div>
-        <div class="footer__col">
-          <h4>Institute</h4>
-          <a href="/about">About</a>
-          <a href="/members">Members</a>
-          <a href="/contact">Contact</a>
-        </div>
-        <div class="footer__col">
-          <h4>Explore</h4>
-          <a href="/publications">Publications</a>
-          <a href="/papers">Papers</a>
-          <a href="/crypto-news">Crypto News</a>
-          <a href="/archive">Archive</a>
-        </div>
-        <div class="footer__col">
-          <h4>Follow</h4>
-          <a href="https://www.instagram.com/metanomia_en2026/" target="_blank" rel="noopener">Instagram</a>
-          <a href="https://x.com/metanomia2026" target="_blank" rel="noopener">X</a>
-          <a href="https://www.linkedin.com/company/metanomia/" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <span>© 2026 Metanomia</span>
-        <div class="footer__legal">
-          <a href="/privacy">Privacy Policy</a>
-          <a href="/terms">Terms</a>
-          <a href="/contact">Contact</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    (function () {
-      var nav = document.getElementById('siteNav');
-      var toggle = document.getElementById('navToggle');
-      if (!nav || !toggle) return;
-      toggle.addEventListener('click', function () {
-        var open = nav.classList.toggle('is-open');
-        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      });
-      nav.querySelectorAll('.nav__drawer a').forEach(function (a) {
-        a.addEventListener('click', function () {
-          nav.classList.remove('is-open');
-          toggle.setAttribute('aria-expanded', 'false');
-        });
-      });
-    })();
-
-    // All Reports: sort by date + text search
-    // Report search and sorting use the shared index in js/search.js.
-  </script>
-  <script src="/js/publications-feature.js"></script>
-  <script>
-  /* Metanomia 28: compact publication navigation */
-  (function () {
-    'use strict';
-    var root = document.querySelector('.pub-editorial');
-    var field = document.getElementById('catSearch');
-    if (!root || !field || !window.matchMedia) return;
-    var toolbar = field.closest('.cat-toolbar');
-    var label = field.closest('.cat-search');
-    var series = root.querySelector('.pub-sec');
-    var latest = root.querySelector('.pub-featured');
-    var panel = series && series.querySelector('.container');
-    if (!toolbar || !label || !series || !panel || !latest) return;
-    var small = window.matchMedia('(max-width: 900px)');
-    var isKo = document.documentElement.lang === 'ko';
-    var oldPlaceholder = field.placeholder;
-    var toggle = document.createElement('button');
-    toggle.type = 'button';
-    toggle.className = 'pub-series-toggle';
-    toggle.textContent = isKo ? '보고서 시리즈와 논문' : 'Report series and papers';
-    panel.id = 'pubCollections';
-    toggle.setAttribute('aria-controls', panel.id);
-    function expand(open) {
-      toggle.setAttribute('aria-expanded', String(open));
-      panel.hidden = !open;
-    }
-    function searching() {
-      root.classList.toggle('has-catalog-query', small.matches && !!field.value.trim());
-    }
-    function layout() {
-      root.classList.toggle('pub-compact', small.matches);
-      if (small.matches) {
-        root.insertBefore(label, latest);
-        root.appendChild(series);
-        series.insertBefore(toggle, panel);
-        field.placeholder = isKo ? '전체 보고서 검색' : 'Search all reports';
-        expand(false);
-      } else {
-        toolbar.appendChild(label);
-        root.insertBefore(series, latest);
-        toggle.remove();
-        field.placeholder = oldPlaceholder;
-        expand(true);
-      }
-      searching();
-    }
-    toggle.addEventListener('click', function () { expand(panel.hidden); });
-    field.addEventListener('input', searching);
-    window.addEventListener('pageshow', searching);
-    if (small.addEventListener) small.addEventListener('change', layout);
-    else small.addListener(layout);
-    layout();
-  })();
-  </script>
-  <script src="/js/subscribe.js" defer></script>
-  <script src="/js/search.js" defer></script>
+<script src="/js/subscribe.js" defer></script>
+<script src="/js/search.js" defer></script>
+<script src="/js/front-nav.js" defer></script>
+<script src="/js/front-catalog.js" defer></script>
+<script type="module" src="/js/auth.js"></script>
 </body>
 </html>

@@ -40,378 +40,58 @@
   <link rel="stylesheet" href="/style.css?v=20261215-covers" />
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://metanomia-site.vercel.app/#organization", "name": "Metanomia", "url": "https://metanomia-site.vercel.app/", "logo": "https://metanomia-site.vercel.app/images/brand/metanomia-lockup-meta-path-dark.svg", "sameAs": ["https://www.youtube.com/@metanomia_research"]}, {"@type": "WebSite", "@id": "https://metanomia-site.vercel.app/#website", "url": "https://metanomia-site.vercel.app/ko", "name": "메타노미아", "description": "메타노미아는 비트코인과 디지털 자산이 화폐와 금융, 나아가 사회의 질서를 어떻게 변화시키는지 연구하는 싱크탱크입니다.", "publisher": {"@id": "https://metanomia-site.vercel.app/#organization"}, "inLanguage": "ko"}]}</script>
+  <link rel="stylesheet" href="/css/front.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
 
   <!-- ================= NAV ================= -->
-  <header class="nav" id="siteNav">
-    <div class="container nav__inner">
-      <a class="brand" href="/ko">
-        <img class="brand__logo" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" />
-      </a>
-      <nav class="nav__menu">
-        <div class="nav__item nav__item--menu">
-          <a class="nav__link" href="/ko/about">소개 <svg class="nav__caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
-          <div class="nav__dropdown">
-            <a href="/ko/about">메타노미아 소개</a>
-            <a href="/ko/members">구성원</a>
-            <a href="/ko/contact">문의하기</a>
-          </div>
-        </div>
-        <div class="nav__item nav__item--menu">
-          <a class="nav__link" href="/ko/publications">연구·간행물 <svg class="nav__caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
-          <div class="nav__dropdown nav__dropdown--publications">
-            <a href="/ko/publications">전체</a>
-            <a href="/ko/papers">PAPERS | 논문</a>
-            <a href="/ko/series/outlook">OUTLOOK | 전망</a>
-            <a href="/ko/series/research">FINDINGS | 규명</a>
-            <a href="/ko/series/perspectives">PERSPECTIVES | 관점</a>
-            <a href="/ko/series/policy-strategy">POLICY &amp; STRATEGY | 정책 · 전략</a>
-            <a href="/ko/series/guide">GUIDE | 가이드</a>
-          </div>
-        </div>
-        <a class="nav__link" href="/ko/crypto-news">크립토 뉴스</a><a class="nav__link" href="/ko/archive">아카이브</a>
-      </nav>
-      <div class="nav__right">
-        <a class="nav__social" href="https://www.instagram.com/metanomia2026/" target="_blank" rel="noopener" aria-label="인스타그램"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
-        <a class="nav__social" href="https://www.threads.com/@metanomia2026" target="_blank" rel="noopener" aria-label="스레드"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
-        <a class="nav__social" href="https://www.youtube.com/@metanomia_research" target="_blank" rel="noopener" aria-label="유튜브"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.75-1.75C19.35 5.1 12 5.1 12 5.1s-7.35 0-8.85.45A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.75 1.75c1.5.45 8.85.45 8.85.45s7.35 0 8.85-.45A2.5 2.5 0 0 0 22.6 16.7C23 15.2 23 12 23 12ZM9.75 15.05v-6.1L15.5 12l-5.75 3.05Z"/></svg></a>
-        <a class="nav__lang" href="/" aria-label="English">EN</a>
-        <button type="button" class="nav__search" aria-label="검색">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        </button>
-        <button class="nav__toggle" id="navToggle" aria-label="메뉴" aria-expanded="false" aria-controls="navDrawer">
-          <svg class="nav__toggle-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-          <svg class="nav__toggle-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
-        </button>
-      </div>
+<header id="siteNav" class="nav c3-nav">
+  <div class="c3-width c3-bar">
+    <a class="c3-brand" href="/ko" aria-label="메타노미아 홈"><img width="190" height="38" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" loading="lazy" decoding="async"></a>
+    <nav class="desktop-links" aria-label="주요 메뉴"><div class="desktop-set"><a class="section-entry" href="/ko/about">소개</a><button type="button" aria-label="소개 하위 메뉴" aria-expanded="false" aria-controls="c3-drop0" class="reveal"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="section-links" id="c3-drop0" hidden><a class="c3-sub-link" href="/ko/about">기관 소개</a><a class="c3-sub-link" href="/ko/people/taemin-oh">원장 소개</a><a class="c3-sub-link" href="/ko/members">구성원</a></div></div><div class="desktop-set"><a class="section-entry" href="/ko/publications">연구·간행물</a><button type="button" aria-label="연구·간행물 하위 메뉴" aria-expanded="false" aria-controls="c3-drop1" class="reveal"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="section-links" id="c3-drop1" hidden><a class="c3-sub-link" href="/ko/publications">전체 보고서</a><a class="c3-sub-link" href="/ko/papers">학술 논문</a><a class="c3-sub-link" href="#newsletter">보고서 알림 신청</a></div></div><a class="section-entry" href="/ko/crypto-news">크립토 뉴스</a><a class="section-entry" href="/ko/archive">아카이브</a></nav>
+    <div class="nav__right">
+      <a class="nav__lang" href="/" aria-label="English">EN</a>
+      <button type="button" class="nav__search open-search" aria-label="통합 검색"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg></button>
+      <a class="topct" href="/ko/contact">문의하기<svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      <button type="button" id="navToggle" class="open-menu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><span class="bars"><svg width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg></span><span class="cross"><svg width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></span></button>
     </div>
-    <div class="container nav__drawer" id="navDrawer">
-      <a class="nav__drawer-link" href="/ko/about">메타노미아 소개</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/members">구성원</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/contact">문의하기</a>
-      <a class="nav__drawer-link" href="/ko/publications">연구·간행물</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/publications">전체</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/papers">PAPERS | 논문</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/outlook">OUTLOOK | 전망</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/research">FINDINGS | 규명</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/perspectives">PERSPECTIVES | 관점</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/policy-strategy">POLICY &amp; STRATEGY | 정책 · 전략</a>
-      <a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/guide">GUIDE | 가이드</a>
-      <a class="nav__drawer-link" href="/ko/crypto-news">크립토 뉴스</a><a class="nav__drawer-link" href="/ko/archive">아카이브</a>
-      <a class="nav__drawer-link" href="/">EN</a>
-    </div>
-  </header>
+  </div>
+  <div class="drawer" id="drawer" hidden>
+    <nav class="c3-width" aria-label="전체 메뉴"><div class="nav-groups"><section class="nav-set" aria-labelledby="c3-group0"><h2 id="c3-group0">메타노미아</h2><ul><li><a class="c3-sub-link" href="/ko/about">기관 소개</a></li><li><a class="c3-sub-link" href="/ko/people/taemin-oh">원장 소개</a></li><li><a class="c3-sub-link" href="/ko/members">구성원</a></li></ul></section><section class="nav-set" aria-labelledby="c3-group1"><h2 id="c3-group1">연구·간행물</h2><ul><li><a class="c3-sub-link" href="/ko/publications">전체 보고서</a></li><li><a class="c3-sub-link" href="/ko/papers">학술 논문</a></li></ul></section><section class="nav-set" aria-labelledby="c3-group2"><h2 id="c3-group2">뉴스·자료</h2><ul><li><a class="c3-sub-link" href="/ko/crypto-news">크립토 뉴스</a></li><li><a class="c3-sub-link" href="/ko/archive">아카이브</a></li></ul></section></div>
+      <div class="nav-actions"><a class="nav-alert" href="#newsletter"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>보고서 알림 신청</a><a class="nav-contact" href="/ko/contact">강연·연구 문의<svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+    </nav>
+  </div>
+</header>
+<main id="main-content" tabindex="-1">
+<section class="institute tone" id="about"><div class="wrap introflex"><div class="manifest"><div class="label"><i></i>비트코인·디지털 자산 싱크탱크</div><h1><span class="sr-only">메타노미아 · </span>화폐와 금융의 변화가<br><em>사회에 던지는 질문</em></h1>
+<p>메타노미아는 비트코인과 디지털 자산이 화폐와 금융, 나아가 사회의 질서를 어떻게 변화시키는지 연구하는 싱크탱크입니다.</p><div class="actions"><a href="/ko/contact" class="btn ink">강연·연구 문의<svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a href="/ko/about" class="textlink">메타노미아 소개<svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></div>
+<a href="/ko/people/taemin-oh" class="president"><img class="oh lead__img" src="/images/people/oh-taemin.webp" alt="메타노미아 원장 오태민" loading="eager" decoding="async" fetchpriority="high"><div><strong>오태민</strong><span>원장 · 연구책임자</span><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></div></a></div></section>
 
-  <main id="main-content">
-    <h1 class="sr-only">메타노미아 연구 보고서</h1>
+<section class="wrap block research reportset" id="publications"><div class="rowhead"><h2>주요 연구</h2><a href="/ko/publications" class="textlink">보고서 전체<svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+<article class="mainreport" id="feature"><a href="/ko/articles/can-superintelligence-flatten-the-energy-slope" class="pic" aria-label="초지능은 에너지의 비탈면을 없앨 수 있는가"><img class="art" src="/images/reports/dec2026-hero.webp?v=20261215-covers" alt="두 사람이 눈 덮인 능선을 따라 정상의 흰 정육면체를 향해 오른다." loading="lazy" decoding="async"></a><div id="lead"><div class="label"><i></i>최신 보고서<span>관점</span></div><h3><a href="/ko/articles/can-superintelligence-flatten-the-energy-slope" class="featuretitle">초지능은 에너지의 비탈면을 없앨 수 있는가</a></h3><div class="meta"><span>오태민</span><time datetime="2026-12-06">2026.12.06</time></div><p>비트코인을 채굴하는 데는 막대한 전력이 들지만, 그 결과는 적은 비용으로 검증할 수 있습니다. 초지능이 등장하면 이 격차는 어떻게 달라질까요?</p><div class="actions"><a href="/ko/articles/can-superintelligence-flatten-the-energy-slope" class="btn lime">보고서 읽기<svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a href="/ko/articles/can-superintelligence-flatten-the-energy-slope#report-video" class="preview" data-play><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 3.5 20 12 6 20.5Z"/></svg><span>예고편</span><time>0:28</time></a></div></div></article>
+<div class="itemgrid prevset">
+<a href="/ko/articles/what-decentralization-depends-on" class="tile" data-date="2026-11-25" data-type="관점"><div class="cover"><img class="art" src="/images/reports/nov2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div><div class="details"><span class="rtype">관점</span><h3>탈중앙화는 무엇에 기대는가</h3><div class="meta"><span>박보영</span><time datetime="2026-11-25">2026.11.25</time></div></div></a>
+<a href="/ko/articles/p2p-payments-and-crypto-cards" class="tile" data-date="2026-09-25" data-type="정책·전략"><div class="cover"><img class="art" src="/images/reports/sep2-2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div><div class="details"><span class="rtype">정책·전략</span><h3>P2P 결제의 이상, 크립토 카드의 현실</h3><div class="meta"><span>박민구</span><time datetime="2026-09-25">2026.09.25</time></div></div></a>
+<a href="/ko/articles/bitcoin-self-custody-guide" class="tile" data-date="2026-09-15" data-type="가이드"><div class="cover"><img class="art" src="/images/reports/sep1-2026-hero.webp?v=20261215-editorial" alt="" loading="lazy" decoding="async"></div><div class="details"><span class="rtype">가이드</span><h3>비트코인 셀프 커스터디 가이드</h3><div class="meta"><span>이지환</span><time datetime="2026-09-15">2026.09.15</time></div></div></a>
+</div></section>
 
-  <!-- ================= HERO ================= -->
-  <section class="hero" id="feature">
-    <div class="container">
-      <div class="hero__row">
-        <!-- 대표 캐러셀: 리포트 4편 -->
-        <div class="lead" id="lead">
-          <div class="lead__track">
-          <a class="lead__slide" href="/ko/articles/can-superintelligence-flatten-the-energy-slope">
-            <img class="lead__img" src="/images/reports/dec2026-hero.webp?v=20261215-covers" alt="두 사람이 눈 덮인 능선을 따라 정상의 흰 정육면체를 향해 오른다." loading="eager" decoding="async" fetchpriority="high">
-            <div class="lead__overlay">
-              <span class="lead__tag">PERSPECTIVES</span>
-              <h2 class="lead__title">초지능은 에너지의 비탈면을 없앨 수 있는가</h2>
-              <p class="lead__excerpt">암호를 푸는 비용과 답을 확인하는 비용의 차이가 초지능과 양자컴퓨터의 시대에 비트코인 채굴과 전자서명을 어떻게 바꿀지 살펴봅니다.</p>
-              <div class="lead__byline"><span>오태민</span><span class="dot"></span><span>2026년 12월</span></div>
-            </div>
-          </a>
-          <a class="lead__slide" href="/ko/articles/what-decentralization-depends-on">
-            <img class="lead__img" src="/images/reports/nov2026-hero.webp?v=20261215-covers" alt="도시를 받치는 커다란 반도체 옆에 작은 사람이 서 있다." loading="lazy" decoding="async">
-            <div class="lead__overlay">
-              <span class="lead__tag">PERSPECTIVES</span>
-              <h2 class="lead__title">탈중앙화는 무엇에 기대는가</h2>
-              <p class="lead__excerpt">코어위브가 이더리움 채굴장에서 AI 데이터센터로 전환한 사례를 통해, 탈중앙화 설계가 장비·소프트웨어·전력의 공급 의존을 어떻게 바꾸는지 살펴봅니다.</p>
-              <div class="lead__byline"><span>박보영</span><span class="dot"></span><span>2026년 11월</span></div>
-            </div>
-          </a>
-          <a class="lead__slide" href="/ko/articles/p2p-payments-and-crypto-cards">
-            <img class="lead__img" src="/images/reports/sep2-2026-hero.webp?v=20261215-covers" alt="한 사람이 금융가와 상점을 이어 주는 붉은 결제 카드 위를 건넌다." loading="lazy" decoding="async">
-            <div class="lead__overlay">
-              <span class="lead__tag">POLICY &amp; STRATEGY</span>
-              <h2 class="lead__title">P2P 결제의 이상, 크립토 카드의 현실</h2>
-              <p class="lead__excerpt">해외 발급 크립토 카드가 온체인 자산을 일상 소비로 연결하는 과정에서 생기는 과세 정보의 단절과 2027년 가상자산 과세의 제도적 과제를 살펴봅니다.</p>
-              <div class="lead__byline"><span>박민구</span><span class="dot"></span><span>2026년 9월</span></div>
-            </div>
-          </a>
-          <a class="lead__slide" href="/ko/articles/bitcoin-self-custody-guide">
-            <img class="lead__img" src="/images/reports/sep1-2026-hero.webp?v=20261215-editorial" alt="펼친 손바닥 위에서 열쇠 끝이 작은 지갑의 잠금쇠에 닿아 있다." loading="lazy" decoding="async">
-            <div class="lead__overlay">
-              <span class="lead__tag">GUIDE</span>
-              <h2 class="lead__title">비트코인 셀프 커스터디 가이드</h2>
-              <p class="lead__excerpt">셀프 커스터디 사고와 기관·국가의 키 관리 사례를 바탕으로, 개인이 적용할 수 있는 보안 원칙과 생성·백업·보관·서명·복구 단계별 실천 방안을 정리합니다.</p>
-              <div class="lead__byline"><span>이지환</span><span class="dot"></span><span>2026년 9월</span></div>
-            </div>
-          </a>
-          </div>
-          <div class="lead__dots" role="tablist" aria-label="주요 보고서">
-            <button class="is-active" aria-label="1"></button>
-            <button aria-label="2"></button>
-            <button aria-label="3"></button>
-            <button aria-label="4"></button>
-          </div>
-        </div>
+<section class="news block tone"><div class="wrap"><div class="rowhead"><h2>크립토 뉴스</h2><a href="/ko/crypto-news" class="textlink">뉴스 전체<svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div><div class="newsgrid"><div class="stories"><a href="/ko/crypto-news-2026-12-16-crypto-news-70e2c8934b" class="story"><time datetime="2026-12-16">2026.12.16</time><h3>위즈덤트리, 지갑에 담는 ETF 추진…미 SEC 실무진 비조치 의견</h3><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+<a href="/ko/crypto-news-2026-12-16-crypto-news-5a9e2886a8" class="story"><time datetime="2026-12-16">2026.12.16</time><h3>영란은행, 주요 파운드 스테이블코인 최종안…결제로 받은 코인도 발행사가 상환</h3><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+<aside><div class="label"><i></i>메타노미아 생각</div><small>지갑에 담는 ETF</small><p>거래소가 문을 닫은 뒤에도 토큰을 팔 수 있다면, 마지막 거래 가격과 실제 판매 가격은 얼마나 다를까요?</p><a href="/ko/crypto-news-2026-12-16-crypto-news-70e2c8934b" class="textlink">기사와 해석 읽기<svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></aside></div></div></section>
 
-        <!-- 우측 썸네일 카드 -->
-        <aside class="subfeed">
-          <a class="subcard" href="/ko/articles/crypto-prediction-markets">
-            <div class="subcard__media"><img src="/images/reports/aug2-2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"><span class="subcard__tag">FINDINGS</span></div>
-            <h3 class="subcard__title">크립토 예측시장: 모두의 지혜인가, 소수의 사냥터인가</h3>
-            <div class="subcard__meta"><span>2026년 8월</span><span class="dot"></span><span>조세연</span></div>
-          </a>
-          <a class="subcard" href="/ko/articles/legibility-exit-and-staying">
-            <div class="subcard__media"><img src="/images/reports/aug1-2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"><span class="subcard__tag">PERSPECTIVES</span></div>
-            <h3 class="subcard__title">가독성, 이탈, 그리고 머무름</h3>
-            <div class="subcard__meta"><span>2026년 8월</span><span class="dot"></span><span>김은미</span></div>
-          </a>
-          <a class="subcard" href="/ko/articles/how-resistance-money-is-chosen">
-            <div class="subcard__media"><img src="/images/reports/jul2-2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"><span class="subcard__tag">PERSPECTIVES</span></div>
-            <h3 class="subcard__title">저항의 화폐는 어떻게 선택되는가</h3>
-            <div class="subcard__meta"><span>2026년 7월</span><span class="dot"></span><span>이창준</span></div>
-          </a>
-        </aside>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= INTRO CTA ================= -->
-  <section class="cta cta--intro" id="about">
-    <div class="container">
-      <div class="cta__grid">
-        <p class="cta__lead">메타노미아는 비트코인과 디지털 자산이 화폐와 금융, 나아가 사회의 질서를 어떻게 변화시키는지 연구하는 싱크탱크입니다.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= MISSION (dark) ================= -->
-  <section class="mission" id="mission">
-    <div class="container">
-      <div class="mission__grid mission__grid--wide">
-        <span class="mission__mark"></span>
-        <p class="mission__lead">동료 연구자가 원고를 검토하고 담당 편집위원이 편집합니다. 연구책임자가 최종 승인하는 대로 보고서를 발행합니다.</p>
-        <p class="mission__body mission__body--statement">
-          <span class="mission__line">보고서는 제시하는 결론의 성격에 따라</span>
-          <span class="mission__line mission__line--series">OUTLOOK, FINDINGS, PERSPECTIVES, POLICY &amp; STRATEGY, GUIDE로 구분됩니다.</span>
-          <span class="mission__line mission__line--free">모든 보고서는 무료로 공개됩니다.</span>
-        </p>
-        <a class="btn btn--on-dark" href="/ko/about">메타노미아 소개</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= RESEARCH ================= -->
-  <section class="section" id="publications">
-    <div class="container">
-      <div class="section__head">
-        <h2 class="section__title">보고서</h2>
-      </div>
-      <div class="filterbar">
-        <div class="filters filters--main">
-          <button class="filter is-active" data-series-filter="all">전체</button>
-          <button class="filter" data-series-filter="OUTLOOK">OUTLOOK</button>
-          <button class="filter" data-series-filter="FINDINGS">FINDINGS</button>
-          <button class="filter" data-series-filter="PERSPECTIVES">PERSPECTIVES</button>
-          <button class="filter" data-series-filter="POLICY &amp; STRATEGY">POLICY &amp; STRATEGY</button>
-          <button class="filter" data-series-filter="GUIDE">GUIDE</button>
-        </div>
-      </div>
-
-      <div class="cards">
-        <a class="card card--feature" href="/ko/articles/can-superintelligence-flatten-the-energy-slope" data-series="PERSPECTIVES" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/dec2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__body">
-            <div class="card__row"><span class="tag">PERSPECTIVES</span><span class="card__date">2026년 12월</span></div>
-            <h3 class="card__title">초지능은 에너지의 비탈면을 없앨 수 있는가</h3>
-            <p class="card__excerpt">암호를 푸는 비용과 답을 확인하는 비용의 차이가 초지능과 양자컴퓨터의 시대에 비트코인 채굴과 전자서명을 어떻게 바꿀지 살펴봅니다.</p>
-            <span class="card__author">오태민</span>
-          </div>
-        </a>
-        <a class="card" href="/ko/articles/what-decentralization-depends-on" data-series="PERSPECTIVES" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/nov2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__body">
-            <div class="card__row"><span class="tag">PERSPECTIVES</span><span class="card__date">2026년 11월</span></div>
-            <h3 class="card__title">탈중앙화는 무엇에 기대는가</h3>
-            <p class="card__excerpt">코어위브가 이더리움 채굴장에서 AI 데이터센터로 전환한 사례를 통해, 탈중앙화 설계가 장비·소프트웨어·전력의 공급 의존을 어떻게 바꾸는지 살펴봅니다.</p>
-            <span class="card__author">박보영</span>
-          </div>
-        </a>
-        <a class="card" href="/ko/articles/p2p-payments-and-crypto-cards" data-series="POLICY &amp; STRATEGY" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/sep2-2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__body">
-            <div class="card__row">
-              <span class="tag">POLICY &amp; STRATEGY</span>
-            </div>
-            <h3 class="card__title">P2P 결제의 이상, 크립토 카드의 현실</h3>
-            <p class="card__excerpt">해외 발급 크립토 카드는 온체인 자산을 기존 카드망을 통해 일상 소비로 연결하지만 거래·소득 정보는 국경 밖에 분절됩니다. 2027년 가상자산 과세를 앞두고 시장 구조와 과세 정보 공백, 제도적 대응 과제를 살펴봅니다.</p>
-            <span class="card__author">박민구</span>
-          </div>
-        </a>
-        <a class="card" href="/ko/articles/bitcoin-self-custody-guide" data-series="GUIDE" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/sep1-2026-hero.webp?v=20261215-editorial" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">GUIDE</span><span class="card__date">이지환</span></div>
-          <h3 class="card__title">비트코인 셀프 커스터디 가이드</h3>
-        </a>
-        <a class="card" href="/ko/articles/crypto-prediction-markets" data-series="FINDINGS" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/aug2-2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">FINDINGS</span><span class="card__date">조세연</span></div>
-          <h3 class="card__title">크립토 예측시장: 모두의 지혜인가, 소수의 사냥터인가</h3>
-        </a>
-        <a class="card" href="/ko/articles/legibility-exit-and-staying" data-series="PERSPECTIVES" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/aug1-2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">PERSPECTIVES</span><span class="card__date">김은미</span></div>
-          <h3 class="card__title">가독성, 이탈, 그리고 머무름</h3>
-        </a>
-        <a class="card" href="/ko/articles/how-resistance-money-is-chosen" data-series="PERSPECTIVES" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/jul2-2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">PERSPECTIVES</span><span class="card__date">이창준</span></div>
-          <h3 class="card__title">저항의 화폐는 어떻게 선택되는가</h3>
-        </a>
-
-        <a class="card" href="/ko/articles/where-is-ethereum-going" data-series="PERSPECTIVES" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/jul1-2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">PERSPECTIVES</span><span class="card__date">유주아</span></div>
-          <h3 class="card__title">2026년, 이더리움은 어디로 가고 있는가</h3>
-        </a>
-        <a class="card" href="/ko/articles/traceable-money" data-series="FINDINGS" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/jun2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">FINDINGS</span><span class="card__date">박상현</span></div>
-          <h3 class="card__title">추적 가능한 화폐</h3>
-        </a>
-
-        <a class="card" href="/ko/articles/bitcoin-quantum-computing" data-series="FINDINGS" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/may2-2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">FINDINGS</span><span class="card__date">김연경 · 손혜민</span></div>
-          <h3 class="card__title quantum-report-title" aria-label="비트코인은 양자컴퓨팅 시대에도 살아남을 수 있는가"><span class="quantum-report-title__line">비트코인은 양자컴퓨팅 시대에도</span><span class="quantum-report-title__line">살아남을 수 있는가</span></h3>
-        </a>
-
-        <a class="card" href="/ko/articles/age-of-machine-payments" data-series="OUTLOOK" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/may1-2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">OUTLOOK</span><span class="card__date">이지환 · 손혜민</span></div>
-          <h3 class="card__title">기계가 결제하는 시대</h3>
-        </a>
-
-        <a class="card" href="/ko/articles/tokenizing-gangnam-apartments" data-series="POLICY &amp; STRATEGY" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/apr2026-hero.webp?v=20261215-editorial" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">POLICY &amp; STRATEGY</span><span class="card__date">박수훈</span></div>
-          <h3 class="card__title">토큰화</h3>
-        </a>
-
-        <a class="card" href="/ko/articles/tokenization-attention-economy" data-series="PERSPECTIVES" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/mar2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">PERSPECTIVES</span><span class="card__date">진성훈</span></div>
-          <h3 class="card__title">토큰화와 관심경제</h3>
-        </a>
-
-        <a class="card" href="/ko/articles/commuting-into-online-games" data-series="OUTLOOK" data-format="REPORT">
-          <div class="card__media"><img src="/images/reports/jan2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">OUTLOOK</span><span class="card__date">손혜민 · 석민국 · 석대한</span></div>
-          <h3 class="card__title">게임으로 출근하는 사람들</h3>
-        </a>
-      </div>
-      <p class="cards-empty" hidden>해당 시리즈의 보고서를 준비 중입니다.</p>
-
-      <div class="research__more">
-        <a class="btn btn--ghost" href="/ko/publications">전체 보기</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= NEWSLETTER CTA ================= -->
-  <section class="cta" id="newsletter">
-    <div class="container">
-      <div class="cta__grid">
-        <p class="cta__lead">새로운 보고서가 공개되면<br class="newsletter-break" />이메일로 알려드립니다.</p>
-        <div class="signup">
-
-          <form class="signup__form" onsubmit="return false;">
-            <input class="signup__input" type="email" placeholder="이메일 주소" />
-            <button class="signup__btn" type="submit">알림 받기</button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= FOOTER ================= -->
-    </main>
-
-  <footer class="footer" id="events">
-    <div class="container">
-      <div class="footer__top">
-        <div class="footer__brand">
-          <a class="brand" href="/ko">
-            <img class="brand__logo" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" />
-          </a>
-          <p class="footer__tagline">메타노미아는 비트코인과 디지털 자산이 화폐와 금융, 나아가 사회의 질서를 어떻게 변화시키는지 연구하는 싱크탱크입니다.</p>
-        </div>
-        <div class="footer__col">
-          <h4>보고서 시리즈</h4>
-          <a href="/ko/series/outlook">OUTLOOK&ensp;|&ensp;전망</a>
-          <a href="/ko/series/research">FINDINGS&ensp;|&ensp;규명</a>
-          <a href="/ko/series/perspectives">PERSPECTIVES&ensp;|&ensp;관점</a>
-          <a href="/ko/series/policy-strategy">POLICY &amp; STRATEGY&ensp;|&ensp;정책 · 전략</a>
-          <a href="/ko/series/guide">GUIDE&ensp;|&ensp;가이드</a>
-        </div>
-        <div class="footer__col">
-          <h4>메타노미아</h4>
-          <a href="/ko/about">소개</a>
-          <a href="/ko/members">구성원</a>
-          <a href="/ko/contact">문의하기</a>
-        </div>
-        <div class="footer__col">
-          <h4>콘텐츠</h4>
-          <a href="/ko/publications">연구·간행물</a>
-          <a href="/ko/papers">논문</a>
-          <a href="/ko/crypto-news">크립토 뉴스</a>
-          <a href="/ko/archive">아카이브</a>
-        </div>
-        <div class="footer__col">
-          <h4>팔로우</h4>
-          <a href="https://www.instagram.com/metanomia2026/" target="_blank" rel="noopener">인스타그램</a>
-          <a href="https://www.threads.com/@metanomia2026" target="_blank" rel="noopener">스레드</a>
-          <a href="https://www.linkedin.com/company/metanomia/" target="_blank" rel="noopener">링크드인</a>
-        </div>
-      </div>
-      <div class="footer__bottom">
-        <span>© 2026 Metanomia</span>
-        <div class="footer__legal">
-          <a href="/ko/privacy">개인정보 처리방침</a>
-          <a href="/ko/terms">이용약관</a>
-          <a href="/ko/contact">문의하기</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    (function () {
-      var nav = document.getElementById('siteNav');
-      var toggle = document.getElementById('navToggle');
-      if (!nav || !toggle) return;
-      toggle.addEventListener('click', function () {
-        var open = nav.classList.toggle('is-open');
-        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      });
-      nav.querySelectorAll('.nav__drawer a').forEach(function (a) {
-        a.addEventListener('click', function () {
-          nav.classList.remove('is-open');
-          toggle.setAttribute('aria-expanded', 'false');
-        });
-      });
-    })();
-
-  </script>
-  <script src="/js/home-reports.js?v=20260925-2"></script>
-  <script src="/js/subscribe.js" defer></script>
-  <script src="/js/search.js" defer></script>
-  <script type="module" src="/js/auth.js"></script>
+<section class="wrap process" id="mission"><div class="label"><i></i>발행 과정</div><p>동료 연구자가 원고를 검토하고 담당 편집위원이 편집합니다. 연구책임자가 최종 승인하는 대로 보고서를 발행합니다.</p><a href="/ko/members" class="textlink">구성원 보기<svg class="" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></section>
+<section id="newsletter"><div class="wrap follow"><div><h2>새 보고서를 이메일로 받아보세요.</h2><p>메타노미아의 모든 보고서는 무료로 공개됩니다.</p></div>
+<div class="signup"><form class="signup__form" onsubmit="return false;"><input class="signup__input" type="email" placeholder="이메일 주소" required><button class="signup__btn" type="submit">발행 알림 신청</button></form></div></div></section>
+</main>
+<footer id="events"><div class="wrap"><div class="footrow"><a href="/ko"><img class="logo" width="190" height="38" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" loading="lazy" decoding="async"></a><div class="fmenu"><a href="/ko/about">소개</a><a href="/ko/publications">연구·간행물</a><a href="/ko/crypto-news">크립토 뉴스</a><a href="/ko/archive">아카이브</a><a href="/ko/members">구성원</a><a href="/ko/people/taemin-oh">원장 소개</a><a href="/ko/papers">학술 논문</a><a href="/ko/contact">강연·연구 문의</a></div></div>
+<div class="footlinks"><div class="fmenu"><b>보고서 시리즈</b><a href="/ko/series/outlook">전망</a><a href="/ko/series/research">규명</a><a href="/ko/series/perspectives">관점</a><a href="/ko/series/policy-strategy">정책·전략</a><a href="/ko/series/guide">가이드</a></div><div class="fmenu social"><a href="https://www.youtube.com/@metanomia_research" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/metanomia2026/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@metanomia2026" target="_blank" rel="noopener">Threads</a><a href="https://www.linkedin.com/company/metanomia/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+<div class="legal"><span>© 2026 Metanomia</span><a href="/ko/privacy">개인정보 처리방침</a><a href="/ko/terms">이용약관</a></div></div></footer>
+<dialog class="movie" id="homeMovie" aria-labelledby="movieTitle"><div class="bar"><b id="movieTitle">보고서 예고편</b><button type="button" data-close aria-label="영상 닫기" class="icon"><svg class="" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5 19 19M19 5 5 19"/></svg></button></div><video preload="none" controls playsinline></video><div class="caption"></div></dialog>
+<script src="/js/subscribe.js" defer></script>
+<script src="/js/search.js" defer></script>
+<script src="/js/front-nav.js" defer></script>
+<script src="/js/front-home.js" defer></script>
+<script type="module" src="/js/auth.js"></script>
 </body>
-<!-- Deployment marker: media description shift 2026-08-18 -->
 </html>
