@@ -1,7 +1,78 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-15T10:11:13+09:00",
+  "generated_at_kst": "2026-12-16T09:30:36+09:00",
   "items": [
+    {
+      "slug": "2026-12-16-crypto-news-70e2c8934b",
+      "date_kst": "2026-12-16",
+      "title": "WisdomTree Plans Wallet-Held ETF Shares as SEC Staff Issues No-Action Letter",
+      "content": "U.S. asset manager WisdomTree is preparing an exchange-traded fund (ETF) whose shares can be held either in a brokerage account or as tokens in a blockchain wallet. The U.S. Securities and Exchange Commission’s (SEC) Division of Investment Management issued a no-action letter on December 15. The staff said it would not recommend enforcement action under the provisions specified in the letter if the fund operates as described in the request.\nThe WisdomTree 500 Digital ETF tracks an index of 500 large U.S.-based companies listed on U.S. exchanges. To convert a share from a brokerage account into a token, an investor submits a request to their broker. One share is debited from the account, and a token representing the same share is delivered to a wallet approved after identity verification. The share can be moved back into a brokerage account. Dividend and voting rights are the same in either form.\nShares held in brokerage accounts can be bought and sold on the listing exchange. At launch, investors who want to trade the tokens would request a quote from a WisdomTree-affiliated broker-dealer. WisdomTree also proposed using eligible trading platforms for tokenized securities. The tokens could trade outside the listing exchange’s hours, though conversion between the two forms takes time.\nThe letter expresses the views of SEC staff and has no legal force. The Commission has neither approved nor disapproved its contents. In a December 11 filing, WisdomTree postponed the scheduled effective date of the ETF’s amended registration statement to January 10, 2027. Neither the letter nor the filing specifies a launch date.",
+      "metanomia_thought": "If the fund launches as planned, investors will be able to sell ETF shares held as tokens in their wallets after the exchange closes. If buying interest is thin at that hour, they may have to wait for the shares to transfer back to a brokerage account or sell at a bid below the last price on the exchange.",
+      "sources": [
+        {
+          "title": "WisdomTree Digital Management, Inc. – Tokenized Exchange-Traded Funds",
+          "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526"
+        },
+        {
+          "title": "WisdomTree Digital Management, Inc. – Tokenized Exchange-Traded Funds (Incoming Letter)",
+          "url": "https://www.sec.gov/files/investment/no-action/wisdomtree-digital-management-inc-tokenized-exchange-traded-funds-incoming-letter-121526.pdf"
+        },
+        {
+          "title": "WisdomTree 500 Digital ETF – Form N-1A (Post-Effective Amendment No. 110)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1859001/000121465926015349/pea1101210261485bxt.htm"
+        },
+        {
+          "title": "WisdomTree 500 Digital ETF – Form N-1A (Post-Effective Amendment No. 95)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1859001/000121465926005986/wtd51126485apos.htm"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-16-crypto-news-5a9e2886a8",
+      "date_kst": "2026-12-16",
+      "title": "Bank of England Sets Final Policy for Systemic Sterling Stablecoins, Giving Payment Recipients Redemption Rights",
+      "content": "The Bank of England published its final policy and the text of its Code of Practice for sterling-denominated stablecoins on December 15. The framework applies to stablecoins designated by HM Treasury based on their role in payments and their potential impact on financial stability. Issuers of those stablecoins will be supervised by both the Financial Conduct Authority (FCA) and the Bank of England.\nHolders can ask the issuer directly to redeem the stablecoins at face value, even if they received them from someone else. Once an issuer receives a sterling redemption request, completes customer verification and receives the tokens, it generally must initiate payment within 24 hours, including on weekends. If the issuer operates the customer’s payment account itself, it must credit the funds to that account within 24 hours. If payment goes through an external payment system, the funds may arrive later even if the issuer initiated payment on time. The Bank dropped the draft’s first-come, first-served requirement. Issuers will instead have to prioritize redemptions on a fair and objective basis.\nIssuers generally must hold at least 30% of the amount in circulation in non-interest-bearing deposits at the Bank of England. They may hold the rest in short-term UK government debt. The Bank kept its June proposal for a £40 billion cap on circulation per stablecoin in place of limits on individual and business holdings. A sudden shift from bank deposits to stablecoins could reduce banks’ ability to lend.\nThe Code will be formally issued after the UK government brings into force legislation giving the Bank the powers it needs to protect backing assets through a trust.",
+      "metanomia_thought": "A shop that takes stablecoins as payment for a £100 sale and sells them for £98 on an exchange receives £2 less than the sale price. Once the new rules apply, the shop can return the tokens to the issuer and claim £100 if it meets the redemption requirements.",
+      "sources": [
+        {
+          "title": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice",
+          "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice"
+        },
+        {
+          "title": "The Bank of England Systemic Stablecoin Issuer Code of Practice",
+          "url": "https://www.bankofengland.co.uk/-/media/boe/files/paper/2026/boe-systemic-stablecoin-issuer-code-of-practice.pdf"
+        },
+        {
+          "title": "Sterling-denominated systemic stablecoins",
+          "url": "https://www.bankofengland.co.uk/paper/2026/ps/sterling-denominated-systemic-stablecoins"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-16-crypto-news-498b90f495",
+      "date_kst": "2026-12-16",
+      "title": "Coinbase Launches 57 Stock and ETF Perpetual Futures in the U.S., With Trading Beyond Regular Hours",
+      "content": "Crypto exchange Coinbase said on December 15 that it had launched 57 perpetual futures contracts in the United States. The contracts trade on Coinbase Derivatives, its own exchange, and track the prices of U.S.-listed stocks and exchange-traded funds (ETFs). U.S. customers place orders through futures commission merchants (FCMs). Trading runs from Sunday evening to Friday afternoon, U.S. Central time.\nTraders post a fraction of the contract’s value as margin and take positions on whether the price of a stock or ETF will rise or fall. Gains and losses are settled in cash as prices move. The contracts do not deliver shares of the underlying stock or ETF.\nWith futures that have a fixed expiration, traders must roll into the next contract to keep a position open. These perpetual futures require no regular rollover. Instead, traders on the long and short sides exchange payments to keep the futures price in line with the price of the underlying stock or ETF. These funding payments are applied to cash balances twice a day.\nA court challenge is testing whether the U.S. Commodity Futures Trading Commission (CFTC) has the authority to classify the contracts as security futures and allow retail investors to trade them. On November 3, the U.S. District Court for the Southern District of New York found that the plaintiff was likely to prevail on its claim that the CFTC lacked that authority, pointing to the absence of a fixed date for delivery of the underlying shares. The court denied a request for a temporary restraining order to halt trading because the plaintiff had not shown it faced imminent irreparable harm. The court heard the motion for a preliminary injunction on December 1 and received additional filings afterward. The public docket reviewed on December 16 showed no ruling on that motion.",
+      "metanomia_thought": "When a company reports earnings after the regular market closes, investors can respond through after-hours stock trading or perpetual futures. Funding payments continue while a futures position is open, so even if the share price returns to its starting point a few days later, actual gains or losses may differ.",
+      "sources": [
+        {
+          "title": "Stock Perps Are Now Live in the US",
+          "url": "https://www.coinbase.com/blog/stock-perps-are-now-live-in-the-us"
+        },
+        {
+          "title": "Market Notice 26-39 – Single Stock Perpetual Futures",
+          "url": "https://assets.ctfassets.net/k3n74unfin40/3hHvaXDpBYPl0tU9saI05D/14f5318561aac87c31ea1eda3eeeee92/CDE_Market_Notice_26-39_Single_Stock_Perpetual_Futures.pdf"
+        },
+        {
+          "title": "Order denying temporary restraining order (No. 26-cv-9608, ECF 11)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.11.0.pdf"
+        },
+        {
+          "title": "Order following the December 1 hearing (No. 26-cv-9608, ECF 90)",
+          "url": "https://cases.justia.com/federal/district-courts/new-york/nysdce/1:2026cv09608/676387/90/0.pdf"
+        }
+      ]
+    },
     {
       "slug": "2026-12-15-crypto-news-057b0e31dd",
       "date_kst": "2026-12-15",
