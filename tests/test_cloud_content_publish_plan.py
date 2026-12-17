@@ -35,9 +35,9 @@ def page(path, title, body, lang="en", script="window.fixture = 1;"):
     canonical = ko_url if lang == "ko" else en_url
     return (f'<!doctype html><html lang="{lang}"><head><title>{title} | Metanomia</title>'
             f'<meta name="description" content="{title} description">'
-            f'<link rel="canonical" href="https://metanomia-site.vercel.app{canonical}">'
-            f'<link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app{en_url}">'
-            f'<link rel="alternate" hreflang="ko" href="https://metanomia-site.vercel.app{ko_url}">'
+            f'<link rel="canonical" href="https://metanomia.org{canonical}">'
+            f'<link rel="alternate" hreflang="en" href="https://metanomia.org{en_url}">'
+            f'<link rel="alternate" hreflang="ko" href="https://metanomia.org{ko_url}">'
             f'<script>{script}</script></head><body><h1>{title}</h1><p>{body}</p></body></html>').encode()
 
 
@@ -59,8 +59,8 @@ class CloudContentPublishPlanTests(unittest.TestCase):
             {"lang": "en", "type": "Page", "title": "Contact", "sub": "keep", "meta": "", "url": "/contact"},
         ], ensure_ascii=False).encode())
         self.write("sitemap.xml", ("<?xml version=\"1.0\"?><urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" "
-            "xmlns:xhtml=\"http://www.w3.org/1999/xhtml\"><url><loc>https://metanomia-site.vercel.app/ko/about</loc></url>"
-            "<url><loc>https://metanomia-site.vercel.app/about</loc></url></urlset>\n").encode())
+            "xmlns:xhtml=\"http://www.w3.org/1999/xhtml\"><url><loc>https://metanomia.org/ko/about</loc></url>"
+            "<url><loc>https://metanomia.org/about</loc></url></urlset>\n").encode())
         for path in ("content-translation.py", "audit-site.py"):
             if path == "content-translation.py":
                 self.write("scripts/" + path, (SCRIPTS / path).read_bytes())
@@ -220,7 +220,7 @@ class CloudContentPublishPlanTests(unittest.TestCase):
         self.assertTrue(generated.startswith(original.split("</urlset>")[0]))
         xml = ET.fromstring(generated)
         locs = [i.text for i in xml.findall("{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-        self.assertEqual(locs, ["https://metanomia-site.vercel.app/ko/about", "https://metanomia-site.vercel.app/about", "https://metanomia-site.vercel.app/new"])
+        self.assertEqual(locs, ["https://metanomia.org/ko/about", "https://metanomia.org/about", "https://metanomia.org/new"])
 
     def test_korean_source_and_crypto_changes_block_before_validators(self):
         for path in ("ko/about.html", "data/media-videos.ko.json", "data/crypto-news.json"):
@@ -349,10 +349,10 @@ class CloudContentPublishPlanTests(unittest.TestCase):
     def test_canonical_wrong_host_path_and_language_links_block(self):
         originals = page("about.html", "About revised", "Body")
         edits = [
-            originals.replace(b'https://metanomia-site.vercel.app/about', b'https://evil.example/about', 1),
-            originals.replace(b'rel="canonical" href="https://metanomia-site.vercel.app/about"', b'rel="canonical" href="https://metanomia-site.vercel.app/wrong"'),
-            originals.replace(b'hreflang="ko" href="https://metanomia-site.vercel.app/ko/about"', b'hreflang="ko" href="https://evil.example/ko/about"'),
-            originals.replace(b'<link rel="alternate" hreflang="en" href="https://metanomia-site.vercel.app/about">', b''),
+            originals.replace(b'https://metanomia.org/about', b'https://evil.example/about', 1),
+            originals.replace(b'rel="canonical" href="https://metanomia.org/about"', b'rel="canonical" href="https://metanomia.org/wrong"'),
+            originals.replace(b'hreflang="ko" href="https://metanomia.org/ko/about"', b'hreflang="ko" href="https://evil.example/ko/about"'),
+            originals.replace(b'<link rel="alternate" hreflang="en" href="https://metanomia.org/about">', b''),
         ]
         state_bytes = (self.repo / planner.STATE).read_bytes()
         for raw in edits:

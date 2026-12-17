@@ -204,7 +204,7 @@ class CloudNewsPublishPlanTests(unittest.TestCase):
             validator.assert_not_called()
 
     def test_sitemap_non_news_sections_and_swiss_link_cannot_change(self):
-        self.write("sitemap.xml", f"<urlset><url><loc>https://metanomia-site.vercel.app/crypto-news-{SWISS}</loc></url></urlset>\n".encode())
+        self.write("sitemap.xml", f"<urlset><url><loc>https://metanomia.org/crypto-news-{SWISS}</loc></url></urlset>\n".encode())
         self.assert_blocked("Sitemap outside")
         self.write("sitemap.xml", b"<urlset>\n<!-- GENERATED CRYPTO NEWS START -->\n<!-- GENERATED CRYPTO NEWS END -->\n</urlset>\n")
         self.assertEqual(len(self.prepare()["files"]), 1)

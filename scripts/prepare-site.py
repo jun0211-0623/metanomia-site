@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = "https://metanomia-site.vercel.app"
+SITE = "https://metanomia.org"
 
 
 def attr(tag: str, name: str) -> str:

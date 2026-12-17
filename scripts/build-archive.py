@@ -13,7 +13,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = "https://metanomia-site.vercel.app"
+SITE = "https://metanomia.org"
 
 # Languages offered in the language filter: those with at least LANG_MIN papers.
 LANG_MIN = 100

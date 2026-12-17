@@ -247,7 +247,7 @@ def shared_outputs(repo, targets):
         en = output_url(path)
         if (en.rstrip("/") or "/") in existing: continue
         ko = "/ko" if en == "/" else "/ko" + en
-        base = "https://metanomia-site.vercel.app"
+        base = "https://metanomia.org"
         en_url, ko_url = xml_escape(base + en, {'"': '&quot;'}), xml_escape(base + ko, {'"': '&quot;'})
         extra.append(f'  <url><loc>{en_url}</loc><xhtml:link rel="alternate" hreflang="en" href="{en_url}"/>'
                      f'<xhtml:link rel="alternate" hreflang="ko" href="{ko_url}"/></url>\n')

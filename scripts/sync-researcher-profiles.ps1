@@ -135,7 +135,7 @@ foreach ($profile in $profiles) {
     if ($profile.Image) {
       $photo = '<div class="profile__photo"><img src="' + (Encode $profile.Image) + '" alt="' + (Encode $displayName) + '" loading="lazy" decoding="async"></div>'
       $html = [regex]::Replace($html, '<div class="profile__photo(?: profile__photo--empty)?"(?: aria-hidden="true")?>.*?</div>', $photo, 1, [System.TimeSpan]::FromSeconds(2))
-      $absoluteImage = 'https://metanomia-site.vercel.app' + $profile.Image
+      $absoluteImage = 'https://metanomia.org' + $profile.Image
       $html = [regex]::Replace($html, '<meta property="og:image" content="[^"]*" />', '<meta property="og:image" content="' + (Encode $absoluteImage) + '" />', 1)
       $html = [regex]::Replace($html, '<meta name="twitter:image" content="[^"]*" />', '<meta name="twitter:image" content="' + (Encode $absoluteImage) + '" />', 1)
     }
@@ -216,8 +216,8 @@ $sitemap = [System.IO.File]::ReadAllText($sitemapPath)
 $sitemapMarker = '  <!-- GENERATED CRYPTO NEWS START -->'
 $newSitemapEntries = ''
 foreach ($profile in ($profiles | Where-Object { $_.New })) {
-  $enUrl = "https://metanomia-site.vercel.app/people/$($profile.Slug)"
-  $koUrl = "https://metanomia-site.vercel.app/ko/people/$($profile.Slug)"
+  $enUrl = "https://metanomia.org/people/$($profile.Slug)"
+  $koUrl = "https://metanomia.org/ko/people/$($profile.Slug)"
   if ($sitemap.Contains("<loc>$enUrl</loc>")) { continue }
   foreach ($url in @($enUrl, $koUrl)) {
     $newSitemapEntries += @"

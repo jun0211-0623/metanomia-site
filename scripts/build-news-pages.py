@@ -9,7 +9,7 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = "https://metanomia-site.vercel.app"
+SITE = "https://metanomia.org"
 
 
 def clean(value: object) -> str:
