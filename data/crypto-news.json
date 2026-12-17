@@ -1,7 +1,85 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-16T09:30:36+09:00",
+  "generated_at_kst": "2026-12-17T09:06:47+09:00",
   "items": [
+    {
+      "id": "crypto-news-a3544f0e686c33d6",
+      "slug": "2026-12-17-crypto-news-a3544f0e68",
+      "date_kst": "2026-12-17",
+      "title": "코인베이스, 블랙록 ETF 연동 토큰 11종 출시…베이스서 24시간 거래",
+      "content": "가상자산 거래소 코인베이스(Coinbase)는 12월 16일 블랙록의 아이셰어즈(iShares) 상장지수펀드(ETF) 11종에 연동되는 토큰을 자체 블록체인 베이스(Base)에 출시했다고 밝혔다. 비트코인 현물 ETF와 주식·금·미국 국채에 투자하는 ETF가 포함됐다. 미국 외 허용 지역의 이용자는 토큰을 자신의 지갑에 보관하고 베이스의 탈중앙화 거래 서비스에서 24시간 사고팔 수 있다.\n블랙록은 기초 ETF를 운용하고 코인베이스의 아부다비 자회사가 토큰을 발행한다. 토큰은 ETF 지분과 구별되는 별도 금융상품이다. 발행사는 기초 ETF 지분을 미국 증권사 알파카(Alpaca)의 별도 계좌에 신탁 자산으로 보관한다. 각 토큰은 이 신탁 자산 전체에 대한 수익권을 나타낸다.\n투자설명서에 따르면 신원 확인 등 발행사가 정한 요건을 충족해 보유자로 등록한 사람만 환매를 청구할 수 있다. ETF 지분을 직접 받거나 달러 또는 스테이블코인으로 돌려받는 방식이다. 현금 환매의 경우 수탁기관이 기초 ETF 지분을 시장에서 팔아 그 대금을 지급한다. 탈중앙화 시장에서 거래되는 토큰 가격은 기초 ETF 시세와 크게 벌어질 수 있다.",
+      "metanomia_thought": "같은 토큰이라도 시장에서 팔면 토큰의 거래 가격이, 발행사에 현금 환매를 청구하면 기초 ETF의 매각 가격이 투자금 회수의 기준이 됩니다. 두 가격의 차이가 클수록 환매를 청구할 권리가 있는지에 따라 투자자가 손에 쥐는 금액도 달라질 수 있습니다.",
+      "sources": [
+        {
+          "title": "The Next Phase of Growth for Coinbase Tokenized Stocks on Base Now with Tokens Referencing BlackRock iShares ETFs",
+          "url": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base"
+        },
+        {
+          "title": "Coinbase Onchain SPV Ltd – Prospectus (IBITc), 14 December 2026",
+          "url": "https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-ibitc---14dec2026.pdf"
+        },
+        {
+          "title": "Coinbase Onchain SPV Ltd – Prospectus (IAUc), 14 December 2026",
+          "url": "https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-iauc---14dec2026.pdf"
+        },
+        {
+          "title": "Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base",
+          "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-8bb2aa2ca118beae",
+      "slug": "2026-12-17-crypto-news-8bb2aa2ca1",
+      "date_kst": "2026-12-17",
+      "title": "로빈후드, 연방 신탁은행 설립 신청…미국 전역서 가상자산 수탁 추진",
+      "content": "미국 온라인 증권사 로빈후드(Robinhood)가 고객의 가상자산을 맡아 관리할 연방 신탁은행 설립을 추진한다. 미국 통화감독청(OCC)은 12월 9일 로빈후드의 설립 인가 신청을 접수했다. 로빈후드 대변인은 12월 16일 더 블록(The Block)에 연방 신탁은행 인가를 받으면 고객의 가상자산을 보관하고 고객의 지시에 따른 거래도 지원할 계획이라고 밝혔다.\n현재 로빈후드는 미국에서 로빈후드 크립토와 비트스탬프 USA를 통해 가상자산 서비스를 제공한다. 두 회사는 미국 재무부 금융범죄단속네트워크(FinCEN)에 자금서비스업자로 등록하고 여러 주에서 송금업·가상자산 관련 면허를 받아 영업하고 있다.\n로빈후드 뱅킹의 예금 계좌는 연방예금보험에 가입한 제휴은행 코스털 커뮤니티 뱅크(Coastal Community Bank)가 제공한다. 로빈후드 크립토에 맡긴 가상자산은 연방예금보험이나 증권투자자보호공사(SIPC)의 보호를 받지 않는다.\n로빈후드는 새 신탁은행을 100% 자회사로 설립하고 본점을 뉴욕에 둘 계획이다. 영업 지역은 미국 전역과 영업이 허용되는 일부 해외 지역이다. OCC는 2027년 1월 7일까지 인가 신청에 대한 공개 의견을 받는다.",
+      "metanomia_thought": "가상자산이 은행 안으로 들어와도 예금과 같은 보호를 받는 것은 아닙니다. 로빈후드가 신탁은행 인가를 받으면 비트코인을 보관하는 업무는 연방 금융당국의 감독을 받지만, 비트코인 자체는 여전히 예금보험의 보호 범위 밖에 있습니다.",
+      "sources": [
+        {
+          "title": "Interagency Charter Application: Robinhood National Trust Bank (Public Version)",
+          "url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/robinhood-national-trust-bank.pdf"
+        },
+        {
+          "title": "Corporate Applications Search: Robinhood National Trust Bank",
+          "url": "https://apps.occ.gov/CAS/home/details?FilingID=1zpZ3888PoQG&FilingSubtypeID=1093&FilingTypeID=2"
+        },
+        {
+          "title": "Robinhood Banking",
+          "url": "https://robinhood.com/us/en/support/articles/robinhood-banking/"
+        },
+        {
+          "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-04fb31237dc478ad",
+      "slug": "2026-12-17-crypto-news-04fb31237d",
+      "date_kst": "2026-12-17",
+      "title": "이니시아서 약 350만 USDC 탈취…국내 거래소 3곳, INIT 출금 중단",
+      "content": "블록체인 이니시아(Initia)는 12월 16일 달러 연동 스테이블코인 약 350만 USDC가 탈취돼 메인넷 가동을 멈췄다고 밝혔다. 이니시아에 연결돼 별도로 거래를 처리하는 일부 네트워크도 뒤이어 멈췄다.\n이니시아는 예비 조사 결과 거래 처리 프로그램의 결함으로 공격자가 네트워크 운영 권한을 가진 주소를 사칭한 것으로 보인다고 설명했다. 탈취된 자금은 이더리움으로 옮겨졌다.\n이니시아 네트워크에서 새 블록이 생성되지 않자 국내 거래소 업비트·빗썸·코인원은 이니시아 토큰 INIT의 출금을 일시 중단했다. 빗썸과 코인원은 출금 중단 기간에도 매매할 수 있다고 안내했다. 업비트는 이미 INIT를 거래유의종목으로 지정해 출금만 지원하던 상태였다.\n이니시아는 수사기관·보안팀·네트워크 검증인·거래소와 협력하고 있다고 밝혔다. 첫 공지에는 메인넷 재가동 시점이나 손실 보전 방안이 담기지 않았다.",
+      "metanomia_thought": "같은 INIT를 보유하고 있어도 빗썸과 코인원 이용자는 거래소에서 팔 수 있지만, 업비트 이용자는 다른 거래소로 보내 팔 수 있는 길마저 막혔습니다. 가상자산을 원하는 때 처분할 수 있는지는 블록체인의 작동 여부와 거래소의 거래지원 정책이 함께 결정합니다.",
+      "sources": [
+        {
+          "title": "이니시아 메인넷 가동 중단과 예비 조사 결과(공식 공지)",
+          "url": "https://x.com/initia/status/2133209890445463918"
+        },
+        {
+          "title": "이니시아(INIT) 출금 일시 중단 안내",
+          "url": "https://upbit.com/service_center/notice?id=c70aed28-64cb-4185-859b-e30097d6eb71"
+        },
+        {
+          "title": "이니시아(INIT) 출금 일시 중지 안내",
+          "url": "https://m-feed.bithumb.com/notice/1656252"
+        },
+        {
+          "title": "이니시아(INIT) 출금 일시 중단 안내 (12/16 22:40~)",
+          "url": "https://coinone.co.kr/info/notice/6063"
+        }
+      ]
+    },
     {
       "id": "crypto-news-70e2c8934b8f3bbd",
       "slug": "2026-12-16-crypto-news-70e2c8934b",

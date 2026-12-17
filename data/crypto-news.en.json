@@ -1,7 +1,82 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-16T09:30:36+09:00",
+  "generated_at_kst": "2026-12-17T09:06:47+09:00",
   "items": [
+    {
+      "slug": "2026-12-17-crypto-news-a3544f0e68",
+      "date_kst": "2026-12-17",
+      "title": "Coinbase Launches 11 Tokens Referencing BlackRock ETFs, Tradable 24/7 on Base",
+      "content": "Crypto exchange Coinbase said on December 16 that it had launched 11 tokens referencing BlackRock’s iShares exchange-traded funds (ETFs) on its Base blockchain. The lineup includes products referencing a spot bitcoin ETF and ETFs that invest in equities, gold and U.S. Treasuries. Users in eligible jurisdictions outside the United States can hold the tokens in their own wallets and trade them around the clock through decentralized trading services on Base.\nBlackRock manages the underlying ETFs, while Coinbase’s Abu Dhabi-based subsidiary issues the tokens as separate financial products. The issuer holds the underlying ETF shares in trust in a segregated account with Alpaca, a U.S. broker-dealer. Each token represents a proportional beneficial interest in the pool of assets held in trust.\nAccording to the prospectus, redemption is available only to registered owners who satisfy the issuer’s requirements, including identity verification. They can receive the underlying ETF shares or be paid in dollars or stablecoins. For a cash redemption, the custodian sells the underlying ETF shares in the market and pays out the proceeds. Token prices in decentralized markets can diverge significantly from those of the underlying ETFs.",
+      "metanomia_thought": "A sale in the market is priced at the token’s trading price. A cash redemption pays out the proceeds from selling the underlying ETF shares. The wider the gap between those two prices, the more an investor’s right to request redemption can affect how much they recover.",
+      "sources": [
+        {
+          "title": "The Next Phase of Growth for Coinbase Tokenized Stocks on Base Now with Tokens Referencing BlackRock iShares ETFs",
+          "url": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base"
+        },
+        {
+          "title": "Coinbase Onchain SPV Ltd – Prospectus (IBITc), 14 December 2026",
+          "url": "https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-ibitc---14dec2026.pdf"
+        },
+        {
+          "title": "Coinbase Onchain SPV Ltd – Prospectus (IAUc), 14 December 2026",
+          "url": "https://www.adgm.com/globalassets/market-disclosure/content/prospectus/coinbase-onchain-spv-ltd---prospectus-iauc---14dec2026.pdf"
+        },
+        {
+          "title": "Coinbase launches tokens tracking BlackRock's IBIT and 10 other iShares ETFs on Base",
+          "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-17-crypto-news-8bb2aa2ca1",
+      "date_kst": "2026-12-17",
+      "title": "Robinhood Seeks National Trust Bank Charter to Offer Crypto Custody Across the U.S.",
+      "content": "U.S. online brokerage Robinhood is seeking to establish a national trust bank to hold and manage customers’ crypto assets. The U.S. Office of the Comptroller of the Currency (OCC) received its charter application on December 9. A Robinhood spokesperson told The Block on December 16 that, if the charter is granted, the company plans to hold customers’ crypto assets and support transactions at their direction.\nRobinhood currently provides crypto services in the United States through Robinhood Crypto and Bitstamp USA. Both are registered as money services businesses with the U.S. Treasury’s Financial Crimes Enforcement Network (FinCEN) and operate under money transmission and crypto-related licenses in multiple states.\nDeposit accounts offered through Robinhood Banking are provided by Coastal Community Bank, a partner bank insured by the Federal Deposit Insurance Corporation (FDIC). Crypto assets held through Robinhood Crypto fall outside both FDIC insurance and Securities Investor Protection Corporation (SIPC) coverage.\nRobinhood plans to establish the trust bank as a wholly owned subsidiary headquartered in New York. It would operate across the United States and in some overseas jurisdictions where it is permitted to do business. The OCC is accepting public comments on the charter application through January 7, 2027.",
+      "metanomia_thought": "Crypto assets held at a bank do not get the same protection as bank deposits. If Robinhood receives the trust bank charter, federal banking regulators will supervise its bitcoin custody business, while bitcoin itself will remain outside the scope of deposit insurance.",
+      "sources": [
+        {
+          "title": "Interagency Charter Application: Robinhood National Trust Bank (Public Version)",
+          "url": "https://www.occ.gov/topics/charters-and-licensing/digital-assets-licensing-applications/robinhood-national-trust-bank.pdf"
+        },
+        {
+          "title": "Corporate Applications Search: Robinhood National Trust Bank",
+          "url": "https://apps.occ.gov/CAS/home/details?FilingID=1zpZ3888PoQG&FilingSubtypeID=1093&FilingTypeID=2"
+        },
+        {
+          "title": "Robinhood Banking",
+          "url": "https://robinhood.com/us/en/support/articles/robinhood-banking/"
+        },
+        {
+          "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+          "url": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-17-crypto-news-04fb31237d",
+      "date_kst": "2026-12-17",
+      "title": "Initia Reports Theft of About 3.5 Million USDC, Three South Korean Exchanges Suspend INIT Withdrawals",
+      "content": "Initia said on December 16 that it had halted its mainnet after about 3.5 million USDC, a dollar-pegged stablecoin, was stolen. Some connected networks that process transactions separately also halted.\nInitia said its preliminary findings suggested that a flaw in its transaction-processing software had enabled an attacker to impersonate an address with administrative privileges on the network. The stolen funds were moved to Ethereum.\nAfter the Initia network stopped producing new blocks, South Korean exchanges Upbit, Bithumb and Coinone temporarily suspended withdrawals of Initia’s INIT token. Bithumb and Coinone said trading would remain available while withdrawals were suspended. Upbit had already flagged INIT for investment caution and was allowing withdrawals only.\nInitia said it was working with law enforcement, security teams, network validators and exchanges. Its first announcement gave no timeline for restarting the mainnet or plan for compensating losses.",
+      "metanomia_thought": "Bithumb and Coinone users can sell their INIT on those exchanges. Upbit users have lost the option of transferring the same token to another exchange to sell it. Whether people can sell a crypto asset when they want depends on both the blockchain’s operation and the exchange’s listing and trading policies.",
+      "sources": [
+        {
+          "title": "이니시아 메인넷 가동 중단과 예비 조사 결과(공식 공지)",
+          "url": "https://x.com/initia/status/2133209890445463918"
+        },
+        {
+          "title": "이니시아(INIT) 출금 일시 중단 안내",
+          "url": "https://upbit.com/service_center/notice?id=c70aed28-64cb-4185-859b-e30097d6eb71"
+        },
+        {
+          "title": "이니시아(INIT) 출금 일시 중지 안내",
+          "url": "https://m-feed.bithumb.com/notice/1656252"
+        },
+        {
+          "title": "이니시아(INIT) 출금 일시 중단 안내 (12/16 22:40~)",
+          "url": "https://coinone.co.kr/info/notice/6063"
+        }
+      ]
+    },
     {
       "slug": "2026-12-16-crypto-news-70e2c8934b",
       "date_kst": "2026-12-16",

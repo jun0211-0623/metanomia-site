@@ -904,6 +904,18 @@
     "2026-12-16-crypto-news-498b90f495": {
       "source_hash": "6cdc1cb389b3fdd19d7999038700aab7a57a6c03aef3c22a9f8e4469a5d4505b",
       "english_hash": "38d4e77608b38fcc131a83d2a9f0dff3c6a93c361762e29e65a4caa1f6cafc30"
+    },
+    "2026-12-17-crypto-news-a3544f0e68": {
+      "source_hash": "5b69c9ab0bc866306b3cea4805c092c2be3cc2b9192500f38be2523ad49ef78d",
+      "english_hash": "bbca14a49e6a91f83b8443e94a94ad1ee9b98e637af7eb4efc3b8d105287e2a4"
+    },
+    "2026-12-17-crypto-news-8bb2aa2ca1": {
+      "source_hash": "54c47748908b3d9372c29fa401f2aaa167e74565ba8b40a40060f467a672f905",
+      "english_hash": "f380149533777ede6139fe08bbba25f662cd54451f42908efb5851c1c3ecd28c"
+    },
+    "2026-12-17-crypto-news-04fb31237d": {
+      "source_hash": "0cdcc0235e2025ce4b8865f3563671977ee8da4615987a3da21086ba9ee52faf",
+      "english_hash": "2152c89d6864c9cd9829726c236683ae433055d3863a72fa0fba139d92eaa1ef"
     }
   }
 }
