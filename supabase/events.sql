@@ -78,6 +78,8 @@ begin
   select * into r from registrations where order_id = p_order and user_id = p_user;
   if not found then return json_build_object('ok', false, 'error', 'no_order'); end if;
   if r.status = 'paid' then return json_build_object('ok', false, 'error', 'already_paid'); end if;
+  -- A refunded order stays closed; reopening it would erase the refund record.
+  if r.status = 'cancelled' then return json_build_object('ok', false, 'error', 'cancelled'); end if;
   select * into e from events where id = r.event_id for update;
   if r.status <> 'pending' or r.hold_until <= now() then
     if exists (select 1 from registrations where event_id = r.event_id and user_id = p_user and status = 'paid') then

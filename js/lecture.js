@@ -3,6 +3,9 @@
 import { supabase, signInWithGoogle } from '/js/auth.js';
 
 const TOSS_CLIENT_KEY = 'test_gck_docs_Ovk5rk1EwkEbP0W43n07xlzm'; // Toss public docs test key
+// Until the Toss contract and live keys are in place, the real site shows the page but takes no registrations.
+// Local and preview hosts stay open for testing. Set to true together with the live client key.
+const SALES_READY = !location.hostname.endsWith('metanomia.org');
 const EVENT_ID = document.querySelector('main[data-event]').dataset.event;
 
 const $ = (id) => document.getElementById(id);
@@ -14,6 +17,7 @@ const MESSAGES = {
   closed: '신청이 마감됐어요.',
   already_registered: '이미 신청하셨어요.',
   already_paid: '이미 결제된 신청이에요.',
+  cancelled: '취소된 신청이에요. 다시 신청해 주세요.',
   no_event: '강연 정보를 찾을 수 없어요.',
   login_required: '로그인이 필요해요.'
 };
@@ -58,6 +62,7 @@ async function loadMine() {
 
 function refreshButtons() {
   if (registered) return setButtons('신청 완료', false);
+  if (!SALES_READY) return setButtons('결제 준비 중', false);
   if (seatsLeft === 0) return setButtons('마감', false);
   setButtons(session ? '신청하기' : '로그인하고 신청하기', true);
 }
@@ -101,6 +106,7 @@ async function openPayment(order) {
 }
 
 async function apply() {
+  if (!SALES_READY) return;
   if (!session) return signInWithGoogle();
   setButtons('좌석 확인 중', false);
   const order = await api('/api/events/reserve', { eventId: EVENT_ID });
