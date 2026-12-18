@@ -1,7 +1,70 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-17T09:06:47+09:00",
+  "generated_at_kst": "2026-12-18T10:31:31+09:00",
   "items": [
+    {
+      "slug": "2026-12-18-crypto-news-c4291b65fb",
+      "date_kst": "2026-12-18",
+      "title": "EU Bans Transactions With KuCoin Global, Allows Wind-Down Until January 7",
+      "content": "The Council of the European Union adopted its 22nd package of sanctions against Russia on December 17 and added Peken Global Limited, the operator of crypto exchange KuCoin Global, to its transaction ban list. Starting December 18, individuals and businesses subject to EU sanctions rules may no longer transact directly or indirectly with the company.\nEU member state nationals and entities established under a member state’s law may carry out transactions necessary to wind down existing business relationships until January 7, 2027. KuCoin Global advised users affected by the ban to withdraw their assets before January 7. The company said the measure does not freeze customer assets, though European exchanges and financial institutions may restrict deposits and withdrawals.\nKuCoin Global said its separate Austrian entity, KuCoin EU, is outside the scope of the sanctions. The company denied knowingly assisting any attempt to circumvent EU sanctions and said it would take legal action.\nThe EU also used its countrywide crypto transaction ban provision for the first time, citing Kyrgyzstan’s persistent failure to prevent sanctions circumvention involving crypto assets. Starting January 7, 2027, the EU will prohibit persons and entities subject to its sanctions rules from transacting with crypto asset service providers and crypto exchange or transfer platforms established in Kyrgyzstan. The provision exempts EU member state nationals who already lived there before that date and remain resident there.",
+      "metanomia_thought": "An account can remain unfrozen even when the routes for moving its assets are blocked. If a receiving exchange refuses the deposit, a transfer can be difficult even if KuCoin Global allows the withdrawal. Financial sanctions can narrow where assets can move without directly freezing them.",
+      "sources": [
+        {
+          "title": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+        },
+        {
+          "title": "Council Regulation (EU) 2026/2846 of 17 December 2026",
+          "url": "https://publications.europa.eu/resource/cellar/7d279d0d-fa03-11f1-b38b-01aa75ed71a1.0006.01/DOC_1#page=23"
+        },
+        {
+          "title": "KuCoin Global Statement on the EU Transaction Ban: We Disagree with the Decision",
+          "url": "https://www.kucoin.com/announcement/en-kucoin-global-statement-on-the-eu-transaction-ban-we-disagree-with-the-decision"
+        },
+        {
+          "title": "Council Regulation (EU) No 833/2014 (24 July 2026 consolidated text, Articles 5ad, 5bc and 13)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02014R0833-20260724#page=107"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-18-crypto-news-567acc78dc",
+      "date_kst": "2026-12-18",
+      "title": "SEC Staff Says Some DeFi Lending Transactions Do Not Require Securities Registration",
+      "content": "Staff of the U.S. Securities and Exchange Commission’s Division of Corporation Finance said on December 16 that transactions in decentralized finance (DeFi) lending pools that meet certain conditions do not constitute offers or sales of securities. In its view, participants are not required to register those transactions with the SEC under the Securities Act.\nIn the pools described by the staff, anyone can supply or borrow crypto assets that are not securities without prior approval or identity verification. Smart contracts pool the assets supplied by users and lend them to borrowers who post collateral. Interest rates typically rise as a larger share of the pooled assets is lent out.\nSuppliers receive no promise of repayment of principal or interest. Instead, each holds a share of the pool’s assets in proportion to what they supplied. Their shares grow as interest accrues, and they share losses if selling the collateral fails to cover the outstanding loan. The staff said those rights do not have the characteristics of debt securities.\nIn assessing whether these arrangements are investment contracts, the staff considered who could affect users’ returns after the pool was deployed. If no one can take actions that materially affect users’ returns, the returns do not depend on anyone else’s managerial decisions. The staff concluded that the transactions would therefore not constitute investment contracts.\nThe staff generally considered software bug fixes unlikely to have a material effect on returns. It said the facts of each case would need to be assessed if an operator could change the interest rate formula or collateral requirements, or move assets to a different pool. The statement expresses the staff’s nonbinding views.",
+      "metanomia_thought": "Even if demand for loans stays the same, an operator can reduce the interest I earn by changing how the rate is calculated. A smart contract can do the calculation, while people may still control the rules that determine how much interest it pays.",
+      "sources": [
+        {
+          "title": "Statement on Onchain Lending Pools",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-18-crypto-news-49c9783f9d",
+      "date_kst": "2026-12-18",
+      "title": "Kraken Parent Plans January Sale of Private-Share Tokens, With Redemption Unavailable While Firms Stay Private",
+      "content": "Payward, the parent company of crypto exchange Kraken, unveiled xPO on December 17 as a fundraising service for private companies. It allows companies to raise capital by selling tokens linked to their shares without listing on a stock exchange. Payward said it aims to raise more than $1 billion in total through initial token sales for three companies in January 2027. A specific sale date has yet to be set.\nA Bermuda special-purpose vehicle holds each participating company’s shares in a segregated account. Payward Digital Solutions, a Payward affiliate, then issues one token per share. Each token is linked to a share, and legally represents a debt obligation the issuer owes to the token holder. Buying a token confers neither direct ownership of the company’s shares nor voting rights.\nInvestors in the United States, the European Union, the United Kingdom, Japan, Canada, Australia and the United Arab Emirates, among other jurisdictions, are ineligible to participate in the sale. Investors in eligible jurisdictions can subscribe during a set period and receive an allocation. They may receive fewer tokens than requested if demand is high. After the sale ends and trading begins, the tokens can be traded around the clock on platforms including Kraken. Issuer redemption is unavailable while the company remains private, so holders need to find a buyer to cash out.\nParticipating companies are under no obligation to go public. If a company later lists or is acquired by a publicly traded company, investors can exchange their tokens for xStocks linked to publicly traded shares. The exchange requires investors to take action and meet the terms of the specific product, such as a minimum holding period.",
+      "metanomia_thought": "Private companies can raise capital by selling tokens, but when and how much investors can recover depends on a buyer coming forward. Even with round-the-clock trading, if only one buyer is willing to buy now, the investor must accept that buyer’s price or wait.",
+      "sources": [
+        {
+          "title": "xPO FAQs for Investors",
+          "url": "https://xstocks.fi/us/xpo/faqs"
+        },
+        {
+          "title": "Payward Launches xPO, Bringing Private Company Capital Raising and Trading Onchain",
+          "url": "https://www.payward.com/press-release/payward-launches-xpo"
+        },
+        {
+          "title": "Introducing xPO: a new way to access private markets",
+          "url": "https://blog.kraken.com/news/introducing-xpos"
+        },
+        {
+          "title": "What Is xPO on Kraken?",
+          "url": "https://support.kraken.com/articles/what-is-xpo"
+        }
+      ]
+    },
     {
       "slug": "2026-12-17-crypto-news-a3544f0e68",
       "date_kst": "2026-12-17",
