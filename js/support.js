@@ -10,7 +10,7 @@ const T = ko ? {
   sending: '보내는 중',
   send: '문의 보내기',
   short: '문의 내용을 5자 이상 적어 주세요.',
-  done: (ref) => '문의가 접수되었습니다. 접수 번호 ' + ref + '. 접수 확인 메일을 보냈고, 영업일 기준 2일 안에 답변드립니다.',
+  done: (ref) => '문의가 접수되었습니다. 접수 번호 ' + ref + '. 접수 확인 메일을 보냈고, 영업일 기준 5일 안에 답변드립니다.',
   errors: { too_many: '오늘은 문의를 더 보낼 수 없습니다. 메일로 연락해 주세요.', login_required: '로그인이 풀렸습니다. 다시 로그인해 주세요.' },
   fail: '보내지 못했습니다. 잠시 뒤 다시 시도하거나 메일로 연락해 주세요.'
 } : {
@@ -20,7 +20,7 @@ const T = ko ? {
   sending: 'Sending',
   send: 'Send message',
   short: 'Please write at least 5 characters.',
-  done: (ref) => 'Your inquiry has been received (reference ' + ref + '). We have emailed you a confirmation and will reply within 2 business days.',
+  done: (ref) => 'Your inquiry has been received (reference ' + ref + '). We have emailed you a confirmation and will reply within 5 business days.',
   errors: { too_many: 'You cannot send more messages today. Please email us instead.', login_required: 'You have been signed out. Please sign in again.' },
   fail: 'We could not send your message. Please try again later or email us.'
 };

@@ -50,8 +50,8 @@ function receipt(q, lang) {
   if (q.order_id) rows.push([en ? 'Order no.' : '주문 번호', esc(q.order_id)]);
   rows.push([en ? 'Message' : '문의 내용', nl(q.message)]);
   const lead = en
-    ? 'We have received your inquiry. We will reply to this email address within 2 business days (Korean business days).'
-    : (q.name ? esc(q.name) + '님, ' : '') + '문의가 접수되었습니다. 영업일 기준 2일 안에 이 메일 주소로 답변드립니다.';
+    ? 'We have received your inquiry. We will reply to this email address within 5 business days (Korean business days).'
+    : (q.name ? esc(q.name) + '님, ' : '') + '문의가 접수되었습니다. 영업일 기준 5일 안에 이 메일 주소로 답변드립니다.';
   const fine = en
     ? 'To add details, reply to this email. Business days exclude weekends and Korean public holidays.'
     : '내용을 덧붙이려면 이 메일에 회신해 주세요. 영업일은 주말과 공휴일을 제외한 날입니다.';
