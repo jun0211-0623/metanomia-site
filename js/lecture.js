@@ -37,6 +37,7 @@ function setButtons(label, enabled) {
 let session = null;
 let registered = false;
 let seatsLeft = null;
+let mine = null;
 
 async function loadSeats() {
   const { data, error } = await supabase.rpc('event_seats', { p_event: EVENT_ID });
@@ -52,12 +53,14 @@ async function loadMine() {
   if (!session) return;
   const { data } = await supabase
     .from('registrations')
-    .select('status, amount, paid_at, receipt_url')
+    .select('order_id, status, amount, paid_at, receipt_url')
     .eq('event_id', EVENT_ID)
     .eq('status', 'paid')
     .limit(1);
   registered = !!(data && data.length);
+  $('evMine').hidden = !registered;
   if (!registered) return;
+  mine = data[0];
   showStatus('신청이 완료된 강연이에요. ' + won(data[0].amount) + ' 결제', 'done');
   if (data[0].receipt_url) {
     const link = document.createElement('a');
@@ -148,6 +151,38 @@ async function handleReturn() {
     showStatus(msg, 'error');
   }
 }
+
+// Self-cancel: the server works out the refund from the policy; the page only shows it.
+const CANCEL_ERRORS = {
+  no_refund: '강연 당일에는 취소·환불이 되지 않아요.',
+  no_date: '강연 일정이 정해지기 전이라 바로 취소할 수 없어요. 고객지원으로 문의해 주세요.',
+  not_paid: '이미 취소된 신청이에요.'
+};
+$('evCancel').addEventListener('click', async () => {
+  const out = await api('/api/events/cancel', { orderId: mine.order_id });
+  if (!out.ok) return showStatus(CANCEL_ERRORS[out.error] || '취소하지 못했어요. (' + out.error + ')', 'error');
+  $('evCancelText').textContent = '지금 취소하면 ' + won(out.refund) + '(' + out.rate + '%)이 환불돼요. 취소하면 다시 신청해야 자리를 얻을 수 있어요.';
+  $('evCancel').hidden = true;
+  $('evCancelBox').hidden = false;
+});
+$('evCancelNo').addEventListener('click', () => { $('evCancelBox').hidden = true; $('evCancel').hidden = false; });
+$('evCancelYes').addEventListener('click', async () => {
+  const yes = $('evCancelYes');
+  yes.disabled = true;
+  yes.textContent = '처리 중';
+  const out = await api('/api/events/cancel', { orderId: mine.order_id, confirm: true });
+  yes.disabled = false;
+  yes.textContent = '취소하고 환불받기';
+  $('evCancelBox').hidden = true;
+  $('evCancel').hidden = false;
+  if (!out.ok) return showStatus(CANCEL_ERRORS[out.error] || '취소하지 못했어요. 고객지원으로 문의해 주세요. (' + (out.message || out.error) + ')', 'error');
+  registered = false;
+  mine = null;
+  $('evMine').hidden = true;
+  showStatus('신청을 취소했어요. ' + won(out.refund) + ' 환불이 진행되며, 안내 메일을 보냈어요.', 'done');
+  await loadSeats();
+  refreshButtons();
+});
 
 function closeModal() { $('evModal').hidden = true; }
 $('evModalClose').addEventListener('click', closeModal);

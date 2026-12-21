@@ -46,7 +46,14 @@
     .adm__refund input[name=reason] { width:140px; }
     .adm__refund button, .adm__csv { font:inherit; font-size:13px; padding:6px 12px; border:1px solid var(--ink); background:#fff; cursor:pointer; }
     .adm__refund button:hover, .adm__csv:hover { background:var(--accent); border-color:var(--accent); }
-    .adm__wrap { overflow-x:auto; }
+    .adm__wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+    .adm__wrap td { white-space:nowrap; }
+    .adm__notice { margin-top:56px; max-width:720px; }
+    .adm__hint { font-size:14px; color:var(--muted); line-height:1.6; margin-bottom:14px; }
+    .adm__notice input, .adm__notice textarea { display:block; width:100%; font:inherit; font-size:15px; padding:10px 12px; border:1px solid var(--line); margin-bottom:10px; background:#fff; color:var(--ink); }
+    .adm__notice input:focus, .adm__notice textarea:focus { outline:none; border-color:var(--ink); }
+    .adm__notice-actions { display:flex; gap:8px; flex-wrap:wrap; }
+    .adm__notice-actions button { min-height:44px; padding:8px 16px; }
     @media (max-width:760px) { .adm__sum { grid-template-columns:1fr 1fr; } .adm__sum div:nth-child(2) { border-right:0; } }
   </style>
 </head>
@@ -142,6 +149,16 @@
             <thead><tr><th>#</th><th>이름</th><th>이메일</th><th>결제일</th><th>수단</th><th class="num">금액</th><th>상태</th><th>환불</th></tr></thead>
             <tbody id="admRows"></tbody>
           </table>
+        </div>
+        <div class="adm__notice">
+          <div class="adm__bar"><h2>신청자 공지 메일</h2></div>
+          <p class="adm__hint">결제를 마친 신청자 전원에게 보냅니다. 메일에는 강연명, 일시, 장소, 주문 번호가 함께 들어갑니다. 먼저 나에게 시험 발송으로 확인해 주세요.</p>
+          <input id="ntTitle" maxlength="100" placeholder="제목 (예: 강연 장소 변경 안내)" />
+          <textarea id="ntBody" rows="7" maxlength="5000" placeholder="내용"></textarea>
+          <div class="adm__notice-actions">
+            <button type="button" class="adm__csv" id="ntTest">나에게 시험 발송</button>
+            <button type="button" class="adm__csv" id="ntSend">신청자 전체에게 보내기</button>
+          </div>
         </div>
       </div>
     </div>

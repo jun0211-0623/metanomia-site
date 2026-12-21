@@ -1,4 +1,4 @@
-/* Staff page: registrations for one lecture, CSV export, refunds.
+/* Staff page: registrations for one lecture, CSV export, refunds, notice emails.
    Access is checked on the server (ADMIN_EMAILS); see api/events/admin.js. */
 import { signInWithGoogle } from '/js/auth.js';
 
@@ -116,6 +116,33 @@ async function load(keepMsg) {
 }
 
 $('admCsv').addEventListener('click', csv);
+
+// Notice email to every paid registrant. The send button needs a second click that shows the count.
+async function sendNotice(test) {
+  const title = $('ntTitle').value.trim();
+  const body = $('ntBody').value.trim();
+  if (title.length < 2 || body.length < 5) return msg('공지 제목과 내용을 입력해 주세요.', true);
+  const out = await call('POST', { action: 'notice', eventId: EVENT_ID, title, body, test });
+  if (!out.ok) return msg('공지를 보내지 못했어요. (' + (out.message || out.error) + ')', true);
+  if (test) return msg('내 메일로 시험 발송했어요. 받은 편지함에서 확인해 주세요.');
+  msg(out.total + '명 중 ' + out.sent + '명에게 보냈어요.' + (out.failed.length ? ' 실패: ' + out.failed.join(', ') : ''), out.failed.length > 0);
+}
+$('ntTest').addEventListener('click', () => sendNotice(true));
+$('ntSend').addEventListener('click', async () => {
+  const btn = $('ntSend');
+  const count = rows.filter((r) => r.status === 'paid').length;
+  if (btn.dataset.armed !== '1') {
+    btn.dataset.armed = '1';
+    btn.textContent = count + '명에게 보내기 확인';
+    return;
+  }
+  btn.dataset.armed = '';
+  btn.disabled = true;
+  btn.textContent = '보내는 중';
+  await sendNotice(false);
+  btn.disabled = false;
+  btn.textContent = '신청자 전체에게 보내기';
+});
 
 let started = false;
 document.addEventListener('mn:auth', (e) => {

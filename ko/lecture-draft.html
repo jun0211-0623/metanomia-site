@@ -56,7 +56,10 @@
     .ev-bar { display:none; }
     @media (max-width:900px) {
       .ev-grid { grid-template-columns:1fr; gap:0; }
-      .ev-aside { display:none; }
+      /* On phones the ticket sits above the content (seats left, status, cancel); the fixed bar keeps the apply button. */
+      .ev-aside { order:-1; margin-bottom:40px; }
+      .ev-ticket { position:static; padding:22px; }
+      .ev-ticket .js-ev-apply, .ev-ticket__fine { display:none; }
       .ev-meta { grid-template-columns:1fr 1fr; }
       .ev-bar { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:50; background:#fff; border-top:1px solid var(--ink); padding:12px 20px; align-items:center; justify-content:space-between; gap:16px; }
       .ev-bar strong { font-size:20px; color:var(--ink); }
@@ -67,6 +70,12 @@
     .ev-status.is-error { border-left-color:#d92d20; }
     .ev-status.is-done { border-left-color:var(--tag-fg); }
     .ev-status a { font-weight:600; text-decoration:underline; }
+    .ev-mine { margin-top:-4px; margin-bottom:16px; }
+    .ev-cancel { font:inherit; font-size:13px; color:var(--muted); background:none; border:0; padding:4px 0; min-height:44px; text-decoration:underline; cursor:pointer; }
+    .ev-cancel:hover { color:var(--ink); }
+    .ev-cancel-box { border:1px solid var(--line); padding:14px; font-size:14px; line-height:1.6; color:var(--ink); }
+    .ev-cancel-box p { margin-bottom:12px; }
+    .ev-cancel-box .btn { width:100%; justify-content:center; margin-bottom:4px; }
     .btn[disabled] { opacity:.45; cursor:not-allowed; }
     .ev-modal { position:fixed; inset:0; z-index:100; background:rgba(0,0,0,.6); display:flex; align-items:center; justify-content:center; padding:20px; }
     .ev-modal[hidden] { display:none; }
@@ -224,6 +233,14 @@
           </div>
           <div class="ev-seats" aria-hidden="true"><i id="evSeatsBar"></i></div>
           <div class="ev-status" id="evStatus" hidden></div>
+          <div class="ev-mine" id="evMine" hidden>
+            <button type="button" class="ev-cancel" id="evCancel">신청 취소</button>
+            <div class="ev-cancel-box" id="evCancelBox" hidden>
+              <p id="evCancelText"></p>
+              <button type="button" class="btn" id="evCancelYes">취소하고 환불받기</button>
+              <button type="button" class="ev-cancel" id="evCancelNo">그대로 두기</button>
+            </div>
+          </div>
           <button type="button" class="btn js-ev-apply" disabled>신청하기</button>
           <p class="ev-ticket__fine">결제는 토스페이먼츠로 진행됩니다. 취소·환불 규정은 본문을 확인해 주세요.</p>
         </div>

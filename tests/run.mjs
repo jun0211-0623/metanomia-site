@@ -24,6 +24,7 @@ const T = Date.now();
 const realFetch = globalThis.fetch;
 const mails = [];            // every email the code tried to send
 const cancels = [];          // paymentKeys the code asked Toss to cancel
+const cancelBodies = {};     // paymentKey -> body of the cancel request
 const tossPayments = {};     // paymentKey -> payment object returned by GET
 let onConfirm = null;        // test hook for POST /payments/confirm
 let failCancel = false;
@@ -41,7 +42,9 @@ globalThis.fetch = async (url, init = {}) => {
     if (rest === '/confirm') return onConfirm(JSON.parse(init.body));
     if (rest.endsWith('/cancel')) {
       if (failCancel) return new Response('{"code":"FAKE"}', { status: 500 });
-      cancels.push(decodeURIComponent(rest.slice(1, -'/cancel'.length)));
+      const key = decodeURIComponent(rest.slice(1, -'/cancel'.length));
+      cancels.push(key);
+      cancelBodies[key] = JSON.parse(init.body);
       return new Response('{}', { status: 200 });
     }
     const p = tossPayments[decodeURIComponent(rest.slice(1))];
@@ -66,8 +69,8 @@ function check(name, ok, detail) {
   if (ok) { pass++; console.log('  PASS ' + name); } else { fail++; console.log('  FAIL ' + name + (detail ? '  ' + JSON.stringify(detail).slice(0, 300) : '')); }
 }
 
-async function user(tag) {
-  const email = 'delivered+test-' + tag + '-' + T + '@resend.dev';
+async function user(tag, fixedEmail) {
+  const email = fixedEmail || 'delivered+test-' + tag + '-' + T + '@resend.dev';
   const password = 'T' + Math.random().toString(36).slice(2) + '!9a';
   const u = await db('/auth/v1/admin/users', { method: 'POST', body: JSON.stringify({ email, password, email_confirm: true, user_metadata: { full_name: '시험 ' + tag } }) });
   const tok = await realFetch(U + '/auth/v1/token?grant_type=password', { method: 'POST', headers: { apikey: PK, 'Content-Type': 'application/json' }, body: JSON.stringify({ email, password }) }).then((r) => r.json());
@@ -80,6 +83,9 @@ const webhook = require('../api/events/webhook.js');
 const remind = require('../api/events/remind.js');
 const submit = require('../api/support/submit.js');
 const supportAdmin = require('../api/support/admin.js');
+const cancelApi = require('../api/events/cancel.js');
+const eventsAdmin = require('../api/events/admin.js');
+const { policyRefund } = require('../api/_lib/refund.js');
 
 const users = [];
 try {
@@ -186,6 +192,63 @@ try {
   check('next run sends only the one that failed', r.body.due === 1 && r.body.sent === 1, r);
   r = await call(remind, { headers: { authorization: 'Bearer test-cron' } });
   check('nobody gets it twice', r.body.due === 0, r);
+
+  console.log('Refund policy');
+  const at = (kstDate) => Date.parse(kstDate + 'T09:00:00+09:00');
+  const lec = '2027-01-10T14:00:00+09:00';
+  check('7 days before: full refund', policyRefund(60000, lec, at('2027-01-03')).amount === 60000);
+  check('6 days before: half', policyRefund(60000, lec, at('2027-01-04')).amount === 30000);
+  check('1 day before (late at night): half', policyRefund(60000, lec, Date.parse('2027-01-09T23:59:00+09:00')).amount === 30000);
+  check('lecture day: no refund', policyRefund(60000, lec, at('2027-01-10')).error === 'no_refund');
+  check('no lecture date: no automatic refund', policyRefund(60000, null).error === 'no_date');
+
+  console.log('Notice email (staff)');
+  const staff = await user('staff', STAFF);
+  users.push(staff);
+  r = await call(eventsAdmin, { headers: e.auth, body: { action: 'notice', eventId: EV, title: '장소 변경', body: '강연 장소가 바뀌었습니다.' } });
+  check('only staff can send notices', r.code === 403, r);
+  r = await call(eventsAdmin, { headers: staff.auth, body: { action: 'notice', eventId: EV, title: '장', body: '짧' } });
+  check('empty notice is refused', r.code === 400 && r.body.error === 'bad_notice', r);
+  r = await call(eventsAdmin, { headers: staff.auth, body: { action: 'notice', eventId: EV, title: '장소 변경 안내', body: '강연 장소가 바뀌었습니다.\n새 장소는 추후 안내합니다.', test: true } });
+  check('test notice goes only to the staff member', r.body.total === 1 && sentTo(STAFF, '장소 변경 안내').length === 1, r);
+  const before = mails.length;
+  r = await call(eventsAdmin, { headers: staff.auth, body: { action: 'notice', eventId: EV, title: '장소 변경 안내', body: '강연 장소가 바뀌었습니다.\n새 장소는 추후 안내합니다.' } });
+  const sent = mails.slice(before);
+  check('notice goes to every paid registrant', r.body.total === 2 && r.body.sent === 2 && [a.email, b.email].every((m) => sent.some((x) => x.to.includes(m))), r);
+  check('notice keeps line breaks and the lecture details', sent.every((m) => m.html.includes('바뀌었습니다.<br />') && m.html.includes('시험 장소')));
+  await call(eventsAdmin, { headers: staff.auth, body: { action: 'notice', eventId: EV, title: '장소 변경 안내', body: '강연 장소가 바뀌었습니다.\n새 장소는 추후 안내합니다.' } });
+  const again = mails.slice(before + 2);
+  check('sending the same notice twice reuses the email keys', again.length === 2 && again.every((m) => sent.some((x) => x.key === m.key)));
+
+  console.log('Self-cancel and staff refund');
+  const regA = (await db('/rest/v1/registrations?event_id=eq.' + EV + '&user_id=eq.' + a.id + '&status=eq.paid&select=order_id'))[0];
+  r = await call(cancelApi, { headers: e.auth, body: { orderId: regA.order_id } });
+  check('nobody can cancel someone else\'s order', r.code === 404, r);
+  r = await call(cancelApi, { headers: a.auth, body: { orderId: regA.order_id } });
+  check('preview shows the policy refund (day before: 50%)', r.body.preview && r.body.refund === 30000 && r.body.rate === 50 && (await row(regA.order_id)).status === 'paid', r);
+  r = await call(cancelApi, { headers: a.auth, body: { orderId: regA.order_id, confirm: true } });
+  reg = await row(regA.order_id);
+  check('cancel refunds half at Toss and records it', r.body.ok && cancelBodies['pk-a'].cancelAmount === 30000 && reg.status === 'cancelled' && reg.refunded_amount === 30000, { r, reg });
+  check('buyer gets the cancellation email with the amount', sentTo(a.email, '취소되었습니다').some((m) => m.html.includes('30,000원')));
+  r = await call(cancelApi, { headers: a.auth, body: { orderId: regA.order_id, confirm: true } });
+  check('second cancel is refused', r.code === 409 && r.body.error === 'not_paid', r);
+  const today = new Date(Date.now() + 60e3).toISOString();
+  const LATE = 'test-late-' + T, EARLY = 'test-early-' + T;
+  await db('/rest/v1/events', { method: 'POST', body: JSON.stringify({ id: LATE, title: '오늘 강연', price: 60000, capacity: 5, starts_at: today }) });
+  await db('/rest/v1/events', { method: 'POST', body: JSON.stringify({ id: EARLY, title: '다음 주 강연', price: 60000, capacity: 5, starts_at: new Date(Date.now() + 8 * 86400e3).toISOString() }) });
+  const paidReg = (ev, u, o, key) => db('/rest/v1/registrations', { method: 'POST', body: JSON.stringify({
+    event_id: ev, user_id: u.id, order_id: o, amount: 60000, status: 'paid', payment_key: key, hold_until: new Date().toISOString(), buyer_email: u.email, buyer_name: '시험' }) });
+  await paidReg(LATE, c, 'ev-test-L-' + T, 'kL');
+  r = await call(cancelApi, { headers: c.auth, body: { orderId: 'ev-test-L-' + T, confirm: true } });
+  check('lecture-day cancel is refused', r.code === 409 && r.body.error === 'no_refund' && !cancels.includes('kL'), r);
+  await paidReg(EARLY, d, 'ev-test-F-' + T, 'kF');
+  r = await call(cancelApi, { headers: d.auth, body: { orderId: 'ev-test-F-' + T, confirm: true } });
+  check('a week ahead: full refund without a partial amount', r.body.refund === 60000 && cancelBodies.kF && cancelBodies.kF.cancelAmount === undefined, { r, body: cancelBodies.kF });
+  await paidReg(EARLY, e, 'ev-test-S-' + T, 'kS');
+  r = await call(eventsAdmin, { headers: staff.auth, body: { orderId: 'ev-test-S-' + T, amount: 10000, reason: '시험 환불' } });
+  reg = await row('ev-test-S-' + T);
+  check('staff refund still works', r.body.ok && cancelBodies.kS.cancelAmount === 10000 && reg.refunded_amount === 10000, { r, reg });
+  check('staff refund also emails the buyer', sentTo(e.email, '취소되었습니다').some((m) => m.html.includes('10,000원')));
 
   console.log('Support inquiries');
   r = await call(submit, { body: { category: 'payment', message: '결제 문의입니다' } });
