@@ -102,7 +102,13 @@ returns json language plpgsql security definer set search_path = public as $$
 begin
   update registrations set status = 'paid', payment_key = p_key, method = p_method, paid_at = p_paid_at
    where order_id = p_order and status = 'pending';
-  if not found then return json_build_object('ok', false, 'error', 'not_pending'); end if;
+  if not found then
+    -- The Toss webhook may have recorded this same payment first; that is a success, not a reason to cancel.
+    if exists (select 1 from registrations where order_id = p_order and status = 'paid' and payment_key = p_key) then
+      return json_build_object('ok', true, 'already', true);
+    end if;
+    return json_build_object('ok', false, 'error', 'not_pending');
+  end if;
   return json_build_object('ok', true);
 end $$;
 
@@ -119,3 +125,31 @@ alter table public.registrations add column if not exists cancel_reason text;
 
 -- Venue shown on the page and in the confirmation email.
 alter table public.events add column if not exists venue text;
+
+-- Server only (Toss webhook): Toss reports a completed payment that we have not
+-- recorded, e.g. the server stopped between charging and recording. Record it if
+-- the hold lapsed but a seat is still free; otherwise the caller cancels the charge.
+create or replace function public.settle_paid(p_order text, p_key text, p_method text, p_paid_at timestamptz)
+returns json language plpgsql security definer set search_path = public as $$
+declare r registrations; e events; used int;
+begin
+  select * into r from registrations where order_id = p_order;
+  if not found then return json_build_object('ok', false, 'error', 'no_order'); end if;
+  select * into e from events where id = r.event_id for update;
+  select * into r from registrations where order_id = p_order;
+  if r.status = 'paid' then
+    return json_build_object('ok', r.payment_key = p_key, 'already', true, 'error', case when r.payment_key = p_key then null else 'other_payment' end);
+  end if;
+  if r.status = 'cancelled' then return json_build_object('ok', false, 'error', 'cancelled'); end if;
+  if exists (select 1 from registrations where event_id = r.event_id and user_id = r.user_id and status = 'paid') then
+    return json_build_object('ok', false, 'error', 'already_registered');
+  end if;
+  select count(*) into used from registrations
+   where event_id = r.event_id and order_id <> p_order
+     and (status = 'paid' or (status = 'pending' and hold_until > now()));
+  if used >= e.capacity then return json_build_object('ok', false, 'error', 'sold_out'); end if;
+  update registrations set status = 'paid', payment_key = p_key, method = p_method, paid_at = p_paid_at where order_id = p_order;
+  return json_build_object('ok', true, 'settled', true);
+end $$;
+revoke all on function public.settle_paid(text, text, text, timestamptz) from public, anon, authenticated;
+grant execute on function public.settle_paid(text, text, text, timestamptz) to service_role;
