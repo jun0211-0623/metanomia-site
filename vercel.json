@@ -4,6 +4,9 @@
   "outputDirectory": ".",
   "cleanUrls": true,
   "trailingSlash": false,
+  "crons": [
+    { "path": "/api/events/remind", "schedule": "0 0 * * *" }
+  ],
   "redirects": [
     {
       "source": "/",

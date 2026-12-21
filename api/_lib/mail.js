@@ -8,17 +8,18 @@ function when(iso) {
   return new Date(iso).toLocaleString('ko-KR', { timeZone: 'Asia/Seoul', dateStyle: 'long', timeStyle: 'short' });
 }
 
-function html({ name, title, startsAt, venue, amount, orderId, pageUrl }) {
+function html({ name, title, startsAt, venue, amount, orderId, pageUrl }, kind) {
+  const remind = kind === 'remind';
   const row = (k, v) => '<tr><td style="padding:10px 0;border-bottom:1px solid #e5e5e0;color:#666a72;width:96px;">' + k +
     '</td><td style="padding:10px 0;border-bottom:1px solid #e5e5e0;color:#151515;">' + v + '</td></tr>';
   return '<div style="background:#f5f5f2;padding:32px 16px;font-family:Pretendard,-apple-system,\'Apple SD Gothic Neo\',sans-serif;">' +
     '<div style="max-width:560px;margin:0 auto;background:#fff;">' +
     '<div style="background:#000;padding:24px 28px;"><span style="color:#C8FF34;font-size:20px;font-weight:700;">Metanomia</span></div>' +
     '<div style="padding:28px;">' +
-    '<p style="margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.12em;color:#4d6b00;">REGISTRATION</p>' +
-    '<h1 style="margin:0 0 16px;font-size:22px;color:#151515;">강연 신청이 완료되었습니다</h1>' +
+    '<p style="margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.12em;color:#4d6b00;">' + (remind ? 'REMINDER' : 'REGISTRATION') + '</p>' +
+    '<h1 style="margin:0 0 16px;font-size:22px;color:#151515;">' + (remind ? '내일 강연이 열립니다' : '강연 신청이 완료되었습니다') + '</h1>' +
     '<p style="margin:0 0 20px;font-size:15px;line-height:1.7;color:#151515;">' + esc(name || '') + (name ? '님, ' : '') +
-    '메타노미아 강연에 신청해 주셔서 감사합니다. 신청 내용은 아래와 같습니다.</p>' +
+    (remind ? '신청하신 메타노미아 강연이 내일 열립니다. 일시와 장소를 다시 확인해 주세요.</p>' : '메타노미아 강연에 신청해 주셔서 감사합니다. 신청 내용은 아래와 같습니다.</p>') +
     '<table style="width:100%;border-collapse:collapse;font-size:15px;margin-bottom:24px;">' +
     row('강연', esc(title)) + row('일시', esc(when(startsAt))) + row('장소', esc(venue || '추후 안내')) +
     row('결제 금액', esc(won(amount))) + row('주문 번호', esc(orderId)) + '</table>' +
@@ -28,18 +29,19 @@ function html({ name, title, startsAt, venue, amount, orderId, pageUrl }) {
     '</div></div></div>';
 }
 
-async function sendConfirmation(info) {
+async function send(info, kind) {
   const key = process.env.RESEND_API_KEY;
   if (!key || !info.to) return { ok: false, skipped: true };
+  const remind = kind === 'remind';
   try {
     const res = await fetch('https://api.resend.com/emails', {
       method: 'POST',
-      headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json', 'Idempotency-Key': 'confirm-' + info.orderId },
+      headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json', 'Idempotency-Key': (remind ? 'remind-' : 'confirm-') + info.orderId },
       body: JSON.stringify({
         from: process.env.MAIL_FROM || 'Metanomia <lecture@metanomia.org>',
         to: [info.to],
-        subject: '[메타노미아] 강연 신청이 완료되었습니다: ' + info.title,
-        html: html(info)
+        subject: (remind ? '[메타노미아] 내일 강연 안내: ' : '[메타노미아] 강연 신청이 완료되었습니다: ') + info.title,
+        html: html(info, kind)
       })
     });
     if (!res.ok) console.error('[mail] send failed', res.status, await res.text());
@@ -50,4 +52,7 @@ async function sendConfirmation(info) {
   }
 }
 
-module.exports = { sendConfirmation };
+const sendConfirmation = (info) => send(info, 'confirm');
+const sendReminder = (info) => send(info, 'remind');
+
+module.exports = { sendConfirmation, sendReminder };

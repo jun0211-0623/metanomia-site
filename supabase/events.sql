@@ -153,3 +153,6 @@ begin
 end $$;
 revoke all on function public.settle_paid(text, text, text, timestamptz) from public, anon, authenticated;
 grant execute on function public.settle_paid(text, text, text, timestamptz) to service_role;
+
+-- Day-before reminder email (api/events/remind.js): set once it is sent.
+alter table public.registrations add column if not exists reminded_at timestamptz;
