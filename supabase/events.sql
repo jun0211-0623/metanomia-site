@@ -156,3 +156,6 @@ grant execute on function public.settle_paid(text, text, text, timestamptz) to s
 
 -- Day-before reminder email (api/events/remind.js): set once it is sent.
 alter table public.registrations add column if not exists reminded_at timestamptz;
+
+-- Toss receipt (card slip) page for the payment, shown in emails and on the lecture page.
+alter table public.registrations add column if not exists receipt_url text;

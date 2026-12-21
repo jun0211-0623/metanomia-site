@@ -1,6 +1,7 @@
 /* Registration confirmation email through Resend. Never throws: a failed
    email must not undo a paid registration. */
 const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const { alertStaff } = require('./alert');
 const won = (n) => Number(n).toLocaleString('ko-KR') + '원';
 
 function when(iso) {
@@ -8,7 +9,7 @@ function when(iso) {
   return new Date(iso).toLocaleString('ko-KR', { timeZone: 'Asia/Seoul', dateStyle: 'long', timeStyle: 'short' });
 }
 
-function html({ name, title, startsAt, venue, amount, orderId, pageUrl }, kind) {
+function html({ name, title, startsAt, venue, amount, orderId, pageUrl, receiptUrl }, kind) {
   const remind = kind === 'remind';
   const row = (k, v) => '<tr><td style="padding:10px 0;border-bottom:1px solid #e5e5e0;color:#666a72;width:96px;">' + k +
     '</td><td style="padding:10px 0;border-bottom:1px solid #e5e5e0;color:#151515;">' + v + '</td></tr>';
@@ -22,7 +23,8 @@ function html({ name, title, startsAt, venue, amount, orderId, pageUrl }, kind) 
     (remind ? '신청하신 메타노미아 강연이 내일 열립니다. 일시와 장소를 다시 확인해 주세요.</p>' : '메타노미아 강연에 신청해 주셔서 감사합니다. 신청 내용은 아래와 같습니다.</p>') +
     '<table style="width:100%;border-collapse:collapse;font-size:15px;margin-bottom:24px;">' +
     row('강연', esc(title)) + row('일시', esc(when(startsAt))) + row('장소', esc(venue || '추후 안내')) +
-    row('결제 금액', esc(won(amount))) + row('주문 번호', esc(orderId)) + '</table>' +
+    row('결제 금액', esc(won(amount))) + row('주문 번호', esc(orderId)) +
+    (receiptUrl ? row('영수증', '<a href="' + esc(receiptUrl) + '" style="color:#151515;">카드 전표·영수증 보기</a>') : '') + '</table>' +
     '<a href="' + esc(pageUrl) + '" style="display:inline-block;background:#C8FF34;color:#000;text-decoration:none;font-weight:600;padding:12px 20px;">강연 페이지에서 확인하기</a>' +
     '<p style="margin:24px 0 0;font-size:13px;line-height:1.7;color:#666a72;">취소·환불: 강연 7일 전까지 전액, 6일 전부터 1일 전까지 50%, 당일 환불 불가. ' +
     '메타노미아 사정으로 취소되거나 일시·장소가 바뀌면 전액 환불합니다. 강연 전날까지 참석자 변경을 신청할 수 있습니다.</p>' +
@@ -44,10 +46,15 @@ async function send(info, kind) {
         html: html(info, kind)
       })
     });
-    if (!res.ok) console.error('[mail] send failed', res.status, await res.text());
+    if (!res.ok) {
+      const detail = res.status + ' ' + (await res.text()).slice(0, 300);
+      console.error('[mail] send failed', detail);
+      await alertStaff('mail_failed', info.orderId, ['메일 종류: ' + (remind ? '강연 전날 안내' : '신청 확인'), '받는 사람: ' + info.to, '오류: ' + detail]);
+    }
     return { ok: res.ok };
   } catch (error) {
     console.error('[mail] send error', error);
+    await alertStaff('mail_failed', info.orderId, ['메일 종류: ' + (remind ? '강연 전날 안내' : '신청 확인'), '받는 사람: ' + info.to, '오류: ' + String(error.message || error)]);
     return { ok: false };
   }
 }

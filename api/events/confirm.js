@@ -2,6 +2,8 @@
    If the charge succeeds but recording fails, the charge is cancelled. */
 const { getUser, rpc, configured, readBody } = require('../_lib/supa');
 const { sendConfirmation } = require('../_lib/mail');
+const { alertStaff } = require('../_lib/alert');
+const { rest } = require('../_lib/staff');
 
 const TOSS = 'https://api.tosspayments.com/v1/payments';
 const tossAuth = () => 'Basic ' + Buffer.from(process.env.TOSS_SECRET_KEY + ':').toString('base64');
@@ -9,13 +11,13 @@ const tossAuth = () => 'Basic ' + Buffer.from(process.env.TOSS_SECRET_KEY + ':')
 async function mailInfo(orderId, req) {
   try {
     const res = await fetch(process.env.SUPABASE_URL + '/rest/v1/registrations?order_id=eq.' + encodeURIComponent(orderId) +
-      '&select=buyer_email,buyer_name,amount,events(title,starts_at,venue)', { headers: { apikey: process.env.SUPABASE_SECRET_KEY } });
+      '&select=buyer_email,buyer_name,amount,receipt_url,events(title,starts_at,venue)', { headers: { apikey: process.env.SUPABASE_SECRET_KEY } });
     const r = (await res.json())[0];
     const host = req.headers['x-forwarded-host'] || req.headers.host;
     const proto = req.headers['x-forwarded-proto'] || (String(host).startsWith('localhost') ? 'http' : 'https');
     return {
       to: r.buyer_email, name: r.buyer_name, amount: r.amount, orderId,
-      title: r.events.title, startsAt: r.events.starts_at, venue: r.events.venue,
+      title: r.events.title, startsAt: r.events.starts_at, venue: r.events.venue, receiptUrl: r.receipt_url,
       pageUrl: proto + '://' + host + '/ko/lecture-draft'
     };
   } catch (error) {
@@ -60,14 +62,22 @@ module.exports = async function handler(req, res) {
   }
   if (!marked.ok) {
     console.error('[events/confirm] record failed, cancelling', orderId, marked.error);
-    await fetch(TOSS + '/' + encodeURIComponent(payment.paymentKey) + '/cancel', {
+    const cancelled = await fetch(TOSS + '/' + encodeURIComponent(payment.paymentKey) + '/cancel', {
       method: 'POST',
       headers: { Authorization: tossAuth(), 'Content-Type': 'application/json', 'Idempotency-Key': 'cancel-' + orderId },
       body: JSON.stringify({ cancelReason: '신청 기록 실패로 자동 취소' })
-    }).catch((e) => console.error('[events/confirm] cancel failed', orderId, e));
+    }).then((r) => r.ok, (e) => { console.error('[events/confirm] cancel failed', orderId, e); return false; });
+    await alertStaff(cancelled ? 'auto_cancelled' : 'cancel_failed', orderId, [
+      '결제 금액: ' + payment.totalAmount + '원', '기록 실패 사유: ' + marked.error,
+      cancelled ? '신청 기록에 실패해 결제를 자동 취소함.' : '신청 기록과 자동 취소가 모두 실패함. 토스 상점관리자에서 직접 취소 필요.'
+    ]);
     return res.status(500).json({ ok: false, error: 'record_failed_cancelled' });
   }
 
+  if (payment.receipt && payment.receipt.url) {
+    await rest('registrations?order_id=eq.' + encodeURIComponent(orderId), { method: 'PATCH', body: JSON.stringify({ receipt_url: payment.receipt.url }) })
+      .catch((e) => console.error('[events/confirm] receipt save failed', orderId, e));
+  }
   await sendConfirmation(await mailInfo(orderId, req));
   return res.status(200).json({ ok: true, orderId, amount: payment.totalAmount, method: payment.method, title: claim.title });
 };

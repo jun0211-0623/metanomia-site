@@ -52,12 +52,19 @@ async function loadMine() {
   if (!session) return;
   const { data } = await supabase
     .from('registrations')
-    .select('status, amount, paid_at')
+    .select('status, amount, paid_at, receipt_url')
     .eq('event_id', EVENT_ID)
     .eq('status', 'paid')
     .limit(1);
   registered = !!(data && data.length);
-  if (registered) showStatus('신청이 완료된 강연이에요. ' + won(data[0].amount) + ' 결제', 'done');
+  if (!registered) return;
+  showStatus('신청이 완료된 강연이에요. ' + won(data[0].amount) + ' 결제', 'done');
+  if (data[0].receipt_url) {
+    const link = document.createElement('a');
+    link.href = data[0].receipt_url; link.target = '_blank'; link.rel = 'noopener';
+    link.textContent = '영수증 보기';
+    $('evStatus').append(' ', link);
+  }
 }
 
 function refreshButtons() {

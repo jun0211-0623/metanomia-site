@@ -80,4 +80,4 @@ function notice(q, adminUrl) {
   }, 'inq-notice-' + q.id);
 }
 
-module.exports = { receipt, notice, LABELS };
+module.exports = { receipt, notice, LABELS, send, SUPPORT };

@@ -22,14 +22,14 @@ module.exports = async function handler(req, res) {
 
   const [from, to] = tomorrowKst();
   const rows = await rest('registrations?status=eq.paid&reminded_at=is.null' +
-    '&select=order_id,buyer_email,buyer_name,amount,events!inner(title,starts_at,venue)' +
+    '&select=order_id,buyer_email,buyer_name,amount,receipt_url,events!inner(title,starts_at,venue)' +
     '&events.starts_at=gte.' + encodeURIComponent(from) + '&events.starts_at=lt.' + encodeURIComponent(to));
 
   let sent = 0, failed = 0;
   for (const r of rows) {
     const out = await sendReminder({
       to: r.buyer_email, name: r.buyer_name, amount: r.amount, orderId: r.order_id,
-      title: r.events.title, startsAt: r.events.starts_at, venue: r.events.venue,
+      title: r.events.title, startsAt: r.events.starts_at, venue: r.events.venue, receiptUrl: r.receipt_url,
       pageUrl: 'https://metanomia.org/ko/lecture-draft'
     });
     if (!out.ok) { failed++; continue; }

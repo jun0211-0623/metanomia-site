@@ -6,6 +6,7 @@
 const { rpc } = require('../_lib/supa');
 const { rest } = require('../_lib/staff');
 const { sendConfirmation } = require('../_lib/mail');
+const { alertStaff } = require('../_lib/alert');
 
 const TOSS = 'https://api.tosspayments.com/v1/payments';
 const tossAuth = () => 'Basic ' + Buffer.from(process.env.TOSS_SECRET_KEY + ':').toString('base64');
@@ -21,14 +22,21 @@ async function cancel(paymentKey, orderId, reason) {
 
 async function confirmationMail(orderId) {
   const rows = await rest('registrations?order_id=eq.' + encodeURIComponent(orderId) +
-    '&select=buyer_email,buyer_name,amount,events(title,starts_at,venue)');
+    '&select=buyer_email,buyer_name,amount,receipt_url,events(title,starts_at,venue)');
   const r = rows[0];
   if (!r) return;
   await sendConfirmation({
     to: r.buyer_email, name: r.buyer_name, amount: r.amount, orderId,
-    title: r.events.title, startsAt: r.events.starts_at, venue: r.events.venue,
+    title: r.events.title, startsAt: r.events.starts_at, venue: r.events.venue, receiptUrl: r.receipt_url,
     pageUrl: 'https://metanomia.org/ko/lecture-draft'
   });
+}
+
+// Toss gives a card slip / receipt page per payment; shown in the email and on the lecture page.
+async function saveReceipt(orderId, payment) {
+  const url = payment.receipt && payment.receipt.url;
+  if (!url) return;
+  await rest('registrations?order_id=eq.' + encodeURIComponent(orderId), { method: 'PATCH', body: JSON.stringify({ receipt_url: url }) });
 }
 
 // Returns a short word describing what was done, for the log and the response.
@@ -48,7 +56,10 @@ async function handlePayment(payment) {
       p_order: orderId, p_key: payment.paymentKey, p_method: payment.method || null, p_paid_at: payment.approvedAt || null
     });
     if (settled.ok) {
-      if (settled.settled) await confirmationMail(orderId);
+      if (settled.settled) {
+        await saveReceipt(orderId, payment);
+        await confirmationMail(orderId);
+      }
       return settled.settled ? 'recorded' : 'already_recorded';
     }
     // Our record says refunded while Toss shows the full charge: leave it for staff (see the log)
@@ -96,7 +107,18 @@ module.exports = async function handler(req, res) {
   const payment = await tossRes.json();
   if (payment.orderId !== data.orderId) return res.status(200).json({ ok: true, result: 'order_mismatch' });
 
-  const result = await handlePayment(payment);
+  let result;
+  try {
+    result = await handlePayment(payment);
+  } catch (error) {
+    // Most often the automatic cancel itself failed. Toss retries on 500; staff is told now.
+    await alertStaff('cancel_failed', payment.orderId, ['결제 상태: ' + payment.status, '결제 금액: ' + payment.totalAmount + '원', '오류: ' + String(error.message || error).slice(0, 500)]);
+    return res.status(500).json({ ok: false, error: 'handling_failed' });
+  }
   console.log('[events/webhook]', payment.orderId, payment.status, result);
+  const facts = ['결제 상태: ' + payment.status, '결제 금액: ' + payment.totalAmount + '원', '처리 결과: ' + result];
+  if (result === 'recorded') await alertStaff('late_recorded', payment.orderId, facts.concat('브라우저 확인 단계에서 기록되지 않은 결제를 웹훅이 신청 완료로 기록함. 확인 메일 발송됨.'));
+  else if (result.startsWith('cancelled_')) await alertStaff('auto_cancelled', payment.orderId, facts.concat('신청으로 기록할 수 없어 결제를 자동 취소함.'));
+  else if (result.startsWith('needs_review')) await alertStaff('needs_review', payment.orderId, facts.concat('이미 환불 처리된 주문에 결제 완료 알림이 옴. 자동 처리하지 않았으니 토스 상점관리자에서 결제 상태 확인 필요.'));
   return res.status(200).json({ ok: true, result });
 };
