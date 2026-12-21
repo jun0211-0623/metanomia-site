@@ -1,0 +1,27 @@
+{
+  "_comment": "Seller information shown at the bottom of every page (전자상거래법 제10조, Toss card review). Must match the 사업자등록증. Set mailOrderNo once the 통신판매업 report is filed.",
+  "ko": {
+    "name": "오태버스(주)",
+    "ceo": "대표자 오태민",
+    "regNo": "사업자등록번호 857-81-02529",
+    "mailOrderNo": null,
+    "mailOrderLabel": "통신판매업 신고번호",
+    "address": "06624 서울특별시 서초구 사임당로 149-5, 1층, 2층 (서초동, 프라임빌딩)",
+    "phone": "전화 010-8581-1495",
+    "email": "jun@btcmobick.org",
+    "hosting": "호스팅 Vercel Inc.",
+    "support": { "href": "/ko/support", "label": "고객지원" }
+  },
+  "en": {
+    "name": "Otaverse Corp.",
+    "ceo": "Representative Taemin Oh",
+    "regNo": "Business registration no. 857-81-02529",
+    "mailOrderNo": null,
+    "mailOrderLabel": "Mail-order business report no.",
+    "address": "1F and 2F, Prime Building, 149-5 Saimdang-ro, Seocho-gu, Seoul 06624, Republic of Korea",
+    "phone": "Phone +82 10-8581-1495",
+    "email": "jun@btcmobick.org",
+    "hosting": "Hosting Vercel Inc.",
+    "support": { "href": "/support", "label": "Support" }
+  }
+}

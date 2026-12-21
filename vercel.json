@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npm install --prefix /tmp/pf pagefind@1.6.0 --no-save --no-audit --no-fund && PAGEFIND_PREFIX=/tmp/pf node scripts/build-archive-index.mjs && node scripts/prepare-home-routes.mjs",
+  "buildCommand": "npm install --prefix /tmp/pf pagefind@1.6.0 --no-save --no-audit --no-fund && PAGEFIND_PREFIX=/tmp/pf node scripts/build-archive-index.mjs && node scripts/prepare-home-routes.mjs && node scripts/add-business-footer.mjs",
   "outputDirectory": ".",
   "cleanUrls": true,
   "trailingSlash": false,

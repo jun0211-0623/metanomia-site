@@ -5,6 +5,7 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { addBusinessFooter } from './add-business-footer.mjs';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const require = createRequire(import.meta.url);
@@ -58,5 +59,7 @@ http.createServer((req, res) => {
   const file = resolveStatic(urlPath);
   if (!file) { res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' }); return fs.createReadStream(path.join(root, '404.html')).pipe(res); }
   res.writeHead(200, { 'Content-Type': TYPES[path.extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
+  // Same footer step as the Vercel build, so local pages match production.
+  if (file.endsWith('.html')) return res.end(addBusinessFooter(fs.readFileSync(file, 'utf8')));
   fs.createReadStream(file).pipe(res);
 }).listen(PORT, () => console.log('Metanomia dev server: http://localhost:' + PORT));
