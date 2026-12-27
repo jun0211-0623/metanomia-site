@@ -1,7 +1,55 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-27T23:13:19+09:00",
+  "generated_at_kst": "2026-12-27T23:17:50+09:00",
   "items": [
+    {
+      "id": "crypto-news-6c6295046661086a",
+      "slug": "2026-12-23-crypto-news-6c62950466",
+      "date_kst": "2026-12-23",
+      "title": "미 하원, 전쟁·사망 관련 예측시장 계약 상장·청산 금지 법안 통과",
+      "content": "미국 하원은 12월 21일 전쟁이나 개인의 사망 등에 돈을 거는 예측시장 계약의 상장과 청산을 금지하는 법안(DEATH BETS Act, S.4035)을 구두 표결로 통과시켰다. 11월 19일 상원을 통과한 법안을 수정 없이 가결했다.\n예측시장에서는 특정 사건의 발생 여부에 따라 지급액이 달라지는 계약을 사고판다. 현행 상품거래법에 따르면 미국 상품선물거래위원회(CFTC)는 전쟁·테러·암살 등과 관련된 계약이 공익에 반한다고 판단하면 상장과 청산을 막을 수 있다.\n법안이 시행되면 CFTC에 등록한 거래소와 청산소 등은 전쟁·테러·암살·미군의 군사작전을 명시적으로 언급한 사건 계약을 상장하거나 청산할 수 없다. CFTC가 계약별로 공익에 반하는지 따로 판단할 필요도 없다. CFTC는 규칙으로 유사한 활동을 금지 목록에 추가할 수 있다.\n개인의 사망과 관련된 계약은 상장 시점에 무엇이 결과를 좌우할 것으로 예상되는지 따진다. 특정인의 사망 여부가 계약 결과를 결정할 주된 요인으로 합리적으로 예상되면 이 계약도 상장과 청산이 금지된다. 게임 등 금지 목록에 없는 활동에 관한 계약의 허용 여부는 이번 법안으로 달라지지 않는다.\n양원을 통과한 법안은 12월 22일 대통령에게 송부됐다. 법률로 성립하려면 대통령 서명 등의 절차를 거쳐야 한다.",
+      "metanomia_thought": "예측시장은 사람들이 자신의 판단에 돈을 걸도록 해 미래의 불확실성을 가격으로 표현합니다. 그런데 전쟁이나 누군가의 죽음도 예측의 대상이 되면, 다른 사람의 불행이 현실이 될수록 돈을 버는 금융상품이 만들어집니다. 이번 법안은 예측시장이 거래할 수 있는 불확실성의 범위에 선을 긋는 시도입니다.",
+      "sources": [
+        {
+          "title": "Actions - S.4035 - 119th Congress (2025-2026): DEATH BETS Act",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035/all-actions"
+        },
+        {
+          "title": "DEATH BETS Act, S.4035 — Enrolled Bill, §§ 2–3",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035enr/pdf/BILLS-119s4035enr.pdf"
+        },
+        {
+          "title": "NEWS: Senate Unanimously Passes Sens. Schiff, Curtis' Legislation to Explicitly Ban Death and War Prediction Contracts",
+          "url": "https://www.schiff.senate.gov/news/press-releases/news-senate-unanimously-passes-sens-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts/"
+        },
+        {
+          "title": "Congressional Record, December 21, 2026 — House, pp. H8142–H8144 (S.4035)",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8142.htm"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-51de63ef180f2dc9",
+      "slug": "2026-12-23-crypto-news-51de63ef18",
+      "date_kst": "2026-12-23",
+      "title": "홍콩 증권선물위, 보안 기준 미달 중개사에 가상자산 출금 중단 요구",
+      "content": "홍콩 증권선물위원회(SFC)는 12월 21일 가상자산 출금 서비스를 제공하는 중개 증권사에 보안 체계를 즉시 점검하라고 요구했다. 기준을 모두 충족하지 못한 증권사는 출금 서비스를 질서 있게 중단해야 한다.\n이들 증권사는 인가받은 거래소에 통합 계정을 열어 여러 고객의 가상자산을 한데 보관한다. SFC에 따르면 지난 1년간 이런 계정에서 고객 자산이 무단으로 빠져나간 사고가 여러 차례 발생했다. 한 증권사에서는 공격자가 거래소 접속에 쓰는 인증 정보를 빼냈다. 이 정보로 행사할 수 있는 권한이 넓고 출금 한도도 허술해 공격자는 여러 차례 자금을 빼돌렸다.\nSFC는 중개 증권사와 인가 거래소, 거래소 관계 법인에 출금 권한을 나누고 자동 출금의 금액과 횟수를 제한하도록 했다. 출금 전에는 고객이 지시한 내용과 일치하는지 별도로 확인하고, 검증에 실패하면 송금을 막아야 한다. 짧은 시간에 출금 요청이 몰리는 등 이상 징후가 미리 정한 기준에 이르면 해당 계정이나 출금 기능이 자동으로 정지돼야 한다.\n새로 등록하거나 변경한 지갑 주소를 처음 쓰기 전에는 일정 시간을 기다리게 하거나 다른 담당자가 한 번 더 확인하는 등 보호 조치를 둬야 한다. SFC는 대기 시간을 최소 24시간으로 두는 방안과 거액 출금 시 고객에게 다시 확인하는 방안을 검토하도록 했다.\nSFC는 보안 통제나 관리 체계의 허점이 가상자산 업무에 영향을 미치면 해당 업체의 가상자산 영업을 제한하거나 정지할 수 있다고 밝혔다. 회람에는 모든 업체에 공통으로 적용할 이행 기한을 명시하지 않았다.",
+      "metanomia_thought": "블록체인에서는 일단 송금이 끝나면 거래를 되돌리기 어렵습니다. 출금 절차에서 이용자가 불편하게 느끼는 대기 시간과 반복되는 확인 절차는 자산이 자신의 통제를 벗어나기 전에 개입할 수 있는 마지막 기회가 될 수도 있습니다.",
+      "sources": [
+        {
+          "title": "Circular to licensed virtual asset service providers, associated entities and licensed corporations providing virtual asset dealing services: Safeguarding client assets from unauthorised virtual asset withdrawals",
+          "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&refNo=26EC88"
+        },
+        {
+          "title": "Appendix 1: Incidents involving unauthorised virtual asset withdrawals",
+          "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openAppendix?appendix=0&lang=EN&refNo=26EC88"
+        },
+        {
+          "title": "Appendix 2: Expected Standards",
+          "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openAppendix?appendix=1&lang=EN&refNo=26EC88"
+        }
+      ]
+    },
     {
       "id": "crypto-news-8c5fb17cef337d5e",
       "slug": "2026-12-22-crypto-news-8c5fb17cef",

@@ -1,7 +1,53 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-27T23:13:19+09:00",
+  "generated_at_kst": "2026-12-27T23:17:50+09:00",
   "items": [
+    {
+      "slug": "2026-12-23-crypto-news-6c62950466",
+      "date_kst": "2026-12-23",
+      "title": "U.S. House Passes Bill to Ban Listing and Clearing of Prediction Market Contracts on War and Death",
+      "content": "On December 21, the U.S. House of Representatives passed the DEATH BETS Act (S.4035) by voice vote, a bill that would prohibit the listing and clearing of prediction market contracts involving bets on war or an individual’s death. The House passed the bill without amending the version approved by the Senate on November 19.\n\nPrediction markets allow trading in contracts whose payouts depend on whether a particular event occurs. Under the current Commodity Exchange Act, the U.S. Commodity Futures Trading Commission (CFTC) can prohibit the listing and clearing of contracts involving war, terrorism, assassination, and other activities if it determines that they are contrary to the public interest.\n\nIf the bill becomes law, exchanges, clearinghouses, and other entities registered with the CFTC will be prohibited from listing or clearing event contracts that explicitly reference war, terrorism, assassination, or military operations of the U.S. armed forces. The CFTC will no longer need to determine separately whether each contract is contrary to the public interest. It may also add similar activities to the prohibited list by rule.\n\nFor contracts involving an individual’s death, the test is what is reasonably expected to determine the outcome at the time of listing. Listing and clearing will also be prohibited if whether a particular individual dies is reasonably expected to be the predominant factor determining the contract’s outcome. The bill does not change whether contracts involving activities outside the prohibited list, such as gaming, are permitted.\n\nAfter passing both chambers, the bill was presented to the president on December 22. It must still go through the remaining steps to become law, such as receiving the president’s signature.",
+      "metanomia_thought": "Prediction markets express uncertainty about the future through prices by letting people put money behind their judgments. When war or someone's death becomes the subject of a prediction, however, financial products emerge whose holders make money when other people's misfortune becomes reality. This bill seeks to set a boundary on the kinds of uncertainty that prediction markets can trade.",
+      "sources": [
+        {
+          "title": "Actions - S.4035 - 119th Congress (2025-2026): DEATH BETS Act",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035/all-actions"
+        },
+        {
+          "title": "DEATH BETS Act, S.4035 — Enrolled Bill, §§ 2–3",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035enr/pdf/BILLS-119s4035enr.pdf"
+        },
+        {
+          "title": "NEWS: Senate Unanimously Passes Sens. Schiff, Curtis' Legislation to Explicitly Ban Death and War Prediction Contracts",
+          "url": "https://www.schiff.senate.gov/news/press-releases/news-senate-unanimously-passes-sens-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts/"
+        },
+        {
+          "title": "Congressional Record, December 21, 2026 — House, pp. H8142–H8144 (S.4035)",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8142.htm"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-23-crypto-news-51de63ef18",
+      "date_kst": "2026-12-23",
+      "title": "Hong Kong SFC Requires Brokers Falling Short of Security Standards to Halt Virtual Asset Withdrawals",
+      "content": "On December 21, the Hong Kong Securities and Futures Commission (SFC) told brokerage firms offering virtual asset withdrawal services to immediately review their security controls. Firms that cannot fully meet the standards must cease their withdrawal services in an orderly manner.\n\nThese brokers open omnibus accounts with licensed virtual asset trading platforms and hold multiple clients’ virtual assets together in those accounts. According to the SFC, multiple incidents over the past year resulted in unauthorized withdrawals of client assets from such accounts. At one brokerage firm, an attacker obtained credentials used to connect to a trading platform. The credentials carried overly broad permissions, and inadequate withdrawal limits allowed the attacker to siphon off funds through multiple withdrawals.\n\nThe SFC instructed brokers, licensed trading platforms, and the platforms’ associated entities to segregate withdrawal-related permissions and impose limits on the amount and frequency of automated withdrawals. Before a withdrawal, the transaction must be independently verified against the corresponding client instruction, and any transfer that fails verification must be blocked. If suspicious activity such as a burst of withdrawal requests within a short period reaches predefined thresholds, the relevant account or withdrawal function must be suspended automatically.\n\nNewly added or modified wallet addresses must be subject to safeguards before they can be used for the first time, such as a cooling-off period or an additional check by another staff member. The SFC said firms should consider a cooling-off period of at least 24 hours and client reconfirmation for large withdrawals.\n\nThe SFC said it may limit or suspend a firm’s virtual asset business if weaknesses in its security controls or governance affect its virtual asset activities. The circular did not specify a common implementation deadline for all firms.",
+      "metanomia_thought": "Once a transfer has been completed on a blockchain, it is difficult to reverse. Waiting periods and repeated confirmation steps that users may find inconvenient during the withdrawal process may be their last chance to intervene before their assets leave their control.",
+      "sources": [
+        {
+          "title": "Circular to licensed virtual asset service providers, associated entities and licensed corporations providing virtual asset dealing services: Safeguarding client assets from unauthorised virtual asset withdrawals",
+          "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&refNo=26EC88"
+        },
+        {
+          "title": "Appendix 1: Incidents involving unauthorised virtual asset withdrawals",
+          "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openAppendix?appendix=0&lang=EN&refNo=26EC88"
+        },
+        {
+          "title": "Appendix 2: Expected Standards",
+          "url": "https://apps.sfc.hk/edistributionWeb/api/circular/openAppendix?appendix=1&lang=EN&refNo=26EC88"
+        }
+      ]
+    },
     {
       "slug": "2026-12-22-crypto-news-8c5fb17cef",
       "date_kst": "2026-12-22",
