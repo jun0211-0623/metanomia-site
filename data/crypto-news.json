@@ -1,7 +1,85 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-18T10:31:31+09:00",
+  "generated_at_kst": "2026-12-27T23:07:22+09:00",
   "items": [
+    {
+      "id": "crypto-news-8f3a6534b469126e",
+      "slug": "2026-12-21-crypto-news-8f3a6534b4",
+      "date_kst": "2026-12-21",
+      "title": "일본 여당, 신탁형 스테이블코인 보유자별 세무 조서 제출 면제 추진",
+      "content": "일본 자민당과 일본유신회는 12월 18일 신탁형 스테이블코인을 발행한 신탁은행 등의 세무 보고 부담을 줄이는 방안을 내놨다. 두 당이 발표한 2027년도 세제개정대강에는 발행사가 코인 보유자별로 세무 조서를 제출할 의무를 없애는 내용이 담겼다.\n신탁형 스테이블코인은 코인을 보유한 사람이 그 가치를 뒷받침하는 신탁 재산에 대한 권리를 갖는 구조다. 따라서 코인을 다른 사람에게 보내면 신탁 재산에 대한 권리도 함께 넘어간다. 현행 제도에서는 이처럼 신탁의 수익자가 바뀌면 신탁은행이 원칙적으로 새 수익자의 이름과 신탁 재산의 가액 등을 적은 조서를 세무서에 제출해야 한다.\n문제는 스테이블코인이 개인 지갑 사이에서 거래될 때다. 블록체인에는 코인이 어느 주소로 이동했는지 기록되지만, 주소만으로는 그 지갑의 주인이 누구인지 알기 어렵다. 일본 금융청은 코인이 여러 사람의 손을 거칠수록 신탁은행이 새 보유자를 파악하기 어렵다고 설명했다.\n이에 두 당은 특정 신탁수익권에 관한 ‘수익자별(위탁자별) 조서’ 제출 의무를 없애는 방안을 마련했다. 2027년 1월 1일 이후 제출 사유가 발생하는 조서부터 적용할 계획이다.\n일본에서는 이미 신탁형 스테이블코인의 외부 유통을 위한 준비가 진행돼 왔다. SBI그룹과 스타테일 그룹 등 5개사는 6월 24일 SBI신세이신탁은행이 발행한 엔화 스테이블코인 JPYSC를 SBI VC트레이드 계좌 안에서 우선 제공한다고 발표했다. 당시 공개 블록체인을 통한 유통 준비는 마쳤지만, 관련 법령과 세무 처리 방식이 정리된 뒤 감독당국의 확인을 거쳐 외부 지갑으로의 이전을 허용할 계획이었다.\n[12월 27일 추가] 일본 정부는 12월 25일 같은 방안을 담은 세제개정대강을 각의에서 채택했다. 실제 면제에는 법령 개정이 필요하다. 같은 날 SBI VC트레이드는 2027년 1월 6일 오후 4시께 정기 점검이 끝나면 이더리움망을 통해 JPYSC를 외부 지갑과 주고받을 수 있도록 할 계획이라고 밝혔다.",
+      "metanomia_thought": "은행이 발행한 스테이블코인으로 물건값을 내고, 가게가 그 코인으로 납품 대금을 치르면 은행을 거치지 않고도 코인의 주인이 두 번 바뀝니다. 기존 세무 제도에서는 스테이블코인이 결제 수단으로 널리 쓰일수록 발행 은행이 파악해야 하는 사람도 늘어나는 셈입니다.",
+      "sources": [
+        {
+          "title": "令和9年度税制改正大綱",
+          "url": "https://storage2.jimin.jp/pdf/news/policy/214884_1.pdf"
+        },
+        {
+          "title": "SBIグループおよびStartale Groupによる、国内初の信託型円建てステーブルコイン「JPYSC」の提供開始に関するお知らせ",
+          "url": "https://prtimes.jp/main/html/rd/p/000000021.000114522.html"
+        },
+        {
+          "title": "令和９（2027）年度税制改正について －税制改正大綱における金融庁関係の主要項目－",
+          "url": "https://www.fsa.go.jp/news/r8/sonota/fsa_r9trs.pdf#page=4"
+        },
+        {
+          "title": "国内初の信託型円建てステーブルコイン「JPYSC」、2027年1月6日よりパブリックチェーン上での流通を開始",
+          "url": "https://www.sbivc.co.jp/newsview/antclunyhe"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-8d4bb38942c9c510",
+      "slug": "2026-12-21-crypto-news-8d4bb38942",
+      "date_kst": "2026-12-21",
+      "title": "미 SEC, 호가 보호 규칙 폐지 결정…토큰화 주식 거래 때 결제 속도도 고려",
+      "content": "미국 증권거래위원회(SEC)는 12월 18일 주식시장의 호가 보호 규칙을 폐지하기로 했다. 이에 따라 토큰화 주식을 거래할 때 가격뿐 아니라 결제 속도와 보관 방식까지 고려해 거래 장소를 선택할 여지가 커질 전망이다.\n현행 규칙 611은 다른 거래소에 더 유리한 가격으로 나온 주문이 있는데도 투자자가 불리한 가격에 거래하는 것을 막기 위해 마련됐다. 거래소와 증권사 등은 다른 시장의 보호 대상 호가를 확인하고, 이보다 불리한 가격에 주문이 체결되지 않도록 절차를 갖춰야 한다.\n그런데 같은 주식이라도 거래 방식에 따라 투자자가 선호하는 조건은 달라질 수 있다. SEC가 인용한 사례에서 한 투자자는 기존 거래소에서 10달러에 살 수 있는 주식을 블록체인에서 10달러 2센트에 사려 한다. 2센트를 더 내더라도 주식과 대금을 즉시 주고받고 원하는 방식으로 주식을 보관할 수 있기 때문이다. 현행 규칙은 이러한 선택을 제약할 수 있다.\n토큰화 주식 거래 플랫폼에도 부담이 따른다. 블록체인에 주문을 제출한 뒤 거래가 체결되는 사이에도 기존 거래소의 호가는 계속 바뀐다. 규칙을 준수하려면 이러한 가격 변화를 거래 시스템에 반영해야 할 수 있다.\nSEC는 규칙 611과 함께 매수·매도 호가의 표시를 제한하는 규칙 610(e)도 폐지하기로 했다. 두 규칙을 한시적으로 면제받은 토큰화 주식 플랫폼의 기존 영업에는 영향이 작을 것으로 봤다. 다만 면제 범위를 넘어 사업을 확대하거나 면제 기간이 끝난 뒤 정식 증권거래소나 대체거래시스템(ATS)으로 전환할 때는 관련 비용이 줄어들 수 있다고 설명했다.\n규칙 폐지 이후에도 증권사가 고객의 주문을 가능한 한 유리한 조건으로 체결하도록 노력해야 하는 최선집행 의무는 유지된다. SEC는 개인 투자자의 평균 거래 조건이 크게 달라지지 않을 것으로 예상했다. 다만 일부 투자자는 다른 시장에 더 싼 매물이 있는데도 높은 가격에 주식을 사게 될 수 있다.\n[12월 27일 추가] 최종규칙은 12월 23일 미국 연방관보에 게재됐으며, 두 규칙은 2027년 6월 21일 폐지된다.",
+      "metanomia_thought": "같은 주식이라도 조금 더 비싸게 사는 대신 즉시 결제하고 자신의 지갑에 보관하고 싶은 투자자가 있을 수 있습니다. 토큰화 주식의 등장은 주식을 얼마에 사느냐에 더해, 언제 넘겨받고 어디에 보관할 수 있느냐도 거래소를 선택하는 기준으로 만들고 있습니다.",
+      "sources": [
+        {
+          "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e) (2026-136)",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
+        },
+        {
+          "title": "Final rule: The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS (Release No. 34-107265)",
+          "url": "https://www.sec.gov/files/rules/final/2026/34-107265_0.pdf"
+        },
+        {
+          "title": "5310. Best Execution and Interpositioning",
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5310"
+        },
+        {
+          "title": "The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS (91 FR 85630)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/html/2026-26206.htm"
+        }
+      ]
+    },
+    {
+      "id": "crypto-news-7a80ed7c3440f6a9",
+      "slug": "2026-12-21-crypto-news-7a80ed7c34",
+      "date_kst": "2026-12-21",
+      "title": "에퀴니티, 주식·토큰 전환 시간 단축 추진…미 SEC 실무진 비조치 의견",
+      "content": "주주 명부 관리업체 에퀴니티(Equiniti)가 증권계좌와 디지털 지갑 사이에서 주식을 더 빠르게 옮기는 방안을 내놨다. 증권계좌에 보유한 주식을 토큰으로 바꾸거나 토큰화한 주식을 다시 증권계좌로 옮기는 데 걸리는 시간을 줄이겠다는 것이다. 미국 증권거래위원회(SEC) 기업금융국 실무진은 12월 18일 이 방안에 비조치 의견을 냈다.\n에퀴니티에 따르면 기존 직접등록시스템(DRS)을 통해 주식을 옮기는 데는 통상 3~5영업일이 걸리고 때로는 그보다 오래 걸린다. 에퀴니티는 이 시간을 줄이기 위해 미국 증권예탁기관(DTC) 내부에서 주식을 이체하는 방식을 제안했다.\n가령 주주가 보유한 주식 100주를 토큰으로 바꿔 달라고 요청하면, 해당 주식은 DTC 내 발행 기업 계정으로 옮겨진다. 에퀴니티는 발행 기업을 대신해 주주 명부에 해당 주주를 직접 등록하고, 토큰화한 주식 100주를 주주의 디지털 지갑으로 보낸다. 기존 주식 100주는 유통 물량에서 빠지므로 전체 유통주식 수는 달라지지 않는다.\nDTC에 참여하는 증권사끼리는 영업시간 중에 주식 이체를 요청하면 보통 당일에 처리가 끝난다. 특히 시장조성사 등이 에퀴니티와 같은 DTC 참가사에 계좌를 두고 있다면, 해당 참가사의 내부 이체만으로 주말에도 거의 실시간으로 주식을 옮길 수 있다는 설명이다.\n다만 발행 기업 계정에 보관할 수 있는 주식은 DTC에 예탁된 해당 기업 주식 총량의 20%까지다. 한도에 이르면 발행 기업은 해당 주식을 DTC에서 인출해 소각하는 절차를 밟는다. 반대로 토큰화한 주식을 기존 주식으로 되돌릴 때 발행 기업 계정에 주식이 부족하면 DRS를 통해 부족분을 채워야 한다.\n이번 전환 대상은 에퀴니티 고객사가 발행해 유통 중인 증권 가운데 등록 공모로 발행됐거나 재판매 제한이 없는 증권이다. SEC 실무진은 전환 전후로 주주가 바뀌지 않고 의결권과 배당 등 권리도 유지되는 등 요청서에 제시된 조건을 충족하면, 전환 거래를 증권법에 따라 별도로 등록하지 않아도 제재를 권고하지 않겠다고 밝혔다. 이번 의견에는 법적 구속력이 없다.\n에퀴니티와 이 회사의 인수를 추진하는 가상자산 거래소 운영사 불리시(Bullish)는 2027년 초 전환 서비스를 시작할 수 있을 것으로 내다봤다.",
+      "metanomia_thought": "같은 주식이 토큰 시장에서 더 비싸게 거래돼도 전환에 며칠씩 걸리면 그사이 가격 차이가 사라질 수 있습니다. 주식을 토큰으로 바꿔 곧바로 팔 수 있게 되면 가격 차이를 이용한 거래가 활발해지면서 두 시장의 가격도 더 빠르게 수렴할 수 있습니다.",
+      "sources": [
+        {
+          "title": "Equiniti Tokenization Program (Response of the Office of Chief Counsel, Division of Corporation Finance)",
+          "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826"
+        },
+        {
+          "title": "Incoming Letter: Equiniti Tokenization Program (December 15, 2026)",
+          "url": "https://www.sec.gov/file/equiniti-no-action-letter-request-121526"
+        },
+        {
+          "title": "Equiniti and Bullish announce first-ever facility for real-time conversion of traditional shares to digital shares",
+          "url": "https://www.globenewswire.com/news-release/2026/12/18/3424631/0/en/equiniti-and-bullish-announce-first-ever-facility-for-real-time-conversion-of-traditional-shares-to-digital-shares.html"
+        },
+        {
+          "title": "Bullish receives required regulatory approvals for Equiniti deal, expects to complete acquisition on January 6, 2027",
+          "url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm"
+        }
+      ]
+    },
     {
       "id": "crypto-news-c4291b65fb2f6044",
       "slug": "2026-12-18-crypto-news-c4291b65fb",

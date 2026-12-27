@@ -1,7 +1,82 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-18T10:31:31+09:00",
+  "generated_at_kst": "2026-12-27T23:07:22+09:00",
   "items": [
+    {
+      "slug": "2026-12-21-crypto-news-8f3a6534b4",
+      "date_kst": "2026-12-21",
+      "title": "Japan’s Ruling Parties Plan to Exempt Trust-Based Stablecoin Issuers From Beneficiary-by-Beneficiary Tax Reporting",
+      "content": "Japan’s Liberal Democratic Party and Japan Innovation Party announced a plan on December 18 to ease the tax reporting burden on trust banks and other issuers of trust-based stablecoins. Their fiscal 2027 tax reform outline includes a measure to abolish the requirement for issuers to submit tax reports for individual coin holders.\nTrust-based stablecoins give holders rights to the trust assets that back their value. Transferring the coins to another person also transfers those rights. Under the current system, when a trust’s beneficiary changes, the trust bank generally must submit a report to the tax office identifying the new beneficiary and the value of the trust assets, among other details.\nThe problem arises when stablecoins move between personal wallets. A blockchain records the addresses to which coins are transferred, but addresses alone make it difficult to identify wallet owners. Japan’s Financial Services Agency explained that as coins pass through more hands, it becomes harder for trust banks to identify new holders.\nThe two parties therefore proposed removing the obligation to submit beneficiary-specific (or settlor-specific) tax reports for specified trust beneficial interests. The change is planned to apply to reports for which the filing obligation arises on or after January 1, 2027.\nPreparations for the external circulation of trust-based stablecoins have already been under way in Japan. On June 24, five companies including SBI Group and Startale Group announced that JPYSC, the yen stablecoin issued by SBI Shinsei Trust Bank, would initially be made available within SBI VC Trade accounts. They had completed preparations for circulation on a public blockchain and planned to enable transfers to external wallets after the relevant laws and tax treatment had been clarified and regulators had confirmed the arrangements.\n[December 27 update] On December 25, the Japanese government adopted a tax reform outline containing the same measure at a Cabinet meeting. Implementing the exemption requires amendments to laws and regulations. That day, SBI VC Trade announced plans to enable JPYSC transfers to and from external wallets via Ethereum once scheduled maintenance ends at around 4 p.m. on January 6, 2027.",
+      "metanomia_thought": "If a customer pays a shop using a bank-issued stablecoin and the shop uses the coin to pay a supplier, the coin changes hands twice without going through the bank. Under the existing tax system, the more widely stablecoins are used for payments, the more people the issuing bank has to identify.",
+      "sources": [
+        {
+          "title": "令和9年度税制改正大綱",
+          "url": "https://storage2.jimin.jp/pdf/news/policy/214884_1.pdf"
+        },
+        {
+          "title": "SBIグループおよびStartale Groupによる、国内初の信託型円建てステーブルコイン「JPYSC」の提供開始に関するお知らせ",
+          "url": "https://prtimes.jp/main/html/rd/p/000000021.000114522.html"
+        },
+        {
+          "title": "令和９（2027）年度税制改正について －税制改正大綱における金融庁関係の主要項目－",
+          "url": "https://www.fsa.go.jp/news/r8/sonota/fsa_r9trs.pdf#page=4"
+        },
+        {
+          "title": "国内初の信託型円建てステーブルコイン「JPYSC」、2027年1月6日よりパブリックチェーン上での流通を開始",
+          "url": "https://www.sbivc.co.jp/newsview/antclunyhe"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-21-crypto-news-8d4bb38942",
+      "date_kst": "2026-12-21",
+      "title": "SEC Decides to Repeal Order Protection Rule, Giving Settlement Speed More Weight in Tokenized Stock Trading",
+      "content": "The U.S. Securities and Exchange Commission (SEC) decided on December 18 to repeal the stock market’s order protection rule. The move is expected to give investors more latitude to choose trading venues for tokenized stocks based on settlement speed and custody arrangements as well as price.\nExisting Rule 611 was designed to prevent investors from trading at unfavorable prices when better-priced orders are available on another exchange. Exchanges, broker-dealers and other trading centers must check protected quotations in other markets and maintain procedures to prevent orders from being executed at inferior prices.\nEven for the same stock, investors may prefer different terms depending on how it is traded. In an example cited by the SEC, an investor wants to buy a stock on a blockchain for $10.02 even though it is available on a traditional exchange for $10. The investor is willing to spend an extra two cents to exchange the shares and payment immediately and hold the shares in their preferred way. The existing rule can constrain that choice.\nTokenized stock trading platforms also face compliance burdens. Quotations on traditional exchanges continue to change between the submission of an order to a blockchain and the execution of the trade. Complying with the rule may require platforms to incorporate those price changes into their trading systems.\nAlongside Rule 611, the SEC also decided to repeal Rule 610(e), which restricts the display of certain bid and ask quotations. It expected little impact on the existing operations of tokenized stock platforms with temporary exemptions from the two rules. It said related costs could fall when platforms expand beyond the scope of their exemptions or transition to registered securities exchanges or alternative trading systems (ATSs) after the exemptions expire.\nEven after the repeal, broker-dealers will retain their best execution obligation to seek the most favorable terms available for customers’ orders. The SEC expected average execution quality for retail investors to remain largely unchanged. Some investors, however, could pay higher prices for shares even when cheaper shares are available in another market.\n[December 27 update] The final rule was published in the Federal Register on December 23, and the repeal of both rules takes effect on June 21, 2027.",
+      "metanomia_thought": "Some investors may prefer to pay a little more for the same stock in exchange for immediate settlement and the ability to hold it in their own wallets. Tokenized stocks are making when investors receive their shares and where they can hold them, alongside the purchase price, factors in choosing a trading venue.",
+      "sources": [
+        {
+          "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e) (2026-136)",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
+        },
+        {
+          "title": "Final rule: The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS (Release No. 34-107265)",
+          "url": "https://www.sec.gov/files/rules/final/2026/34-107265_0.pdf"
+        },
+        {
+          "title": "5310. Best Execution and Interpositioning",
+          "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/5310"
+        },
+        {
+          "title": "The Trade-Through Rule and Locked and Crossed Markets Provisions of Regulation NMS (91 FR 85630)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/html/2026-26206.htm"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-21-crypto-news-7a80ed7c34",
+      "date_kst": "2026-12-21",
+      "title": "Equiniti Seeks Faster Conversion Between Shares and Tokens, Receives SEC Staff No-Action Letter",
+      "content": "Equiniti, a share registry services provider, has proposed a faster way to transfer shares between brokerage accounts and digital wallets. The company aims to reduce the time needed to convert shares held in brokerage accounts into tokens and to convert tokenized shares back into conventional shares. Staff of the U.S. Securities and Exchange Commission’s Division of Corporation Finance issued a no-action letter regarding the proposal on December 18.\nAccording to Equiniti, transfers through the existing Direct Registration System (DRS) typically take three to five business days and sometimes longer. To shorten the process, Equiniti proposed transferring shares within the U.S. Depository Trust Company (DTC).\nFor example, when a shareholder requests the conversion of 100 shares into tokens, those shares are transferred to the issuer’s account at DTC. Acting on the issuer’s behalf, Equiniti directly registers the shareholder on the share register and sends 100 tokenized shares to the shareholder’s digital wallet. The original 100 shares are removed from circulation, leaving the total number of outstanding shares unchanged.\nTransfer requests between brokerage firms participating in DTC are generally completed on the same day if submitted during business hours. Equiniti explained that when market makers and similar parties hold accounts with the same DTC participant as Equiniti, internal transfers at that participant can move shares in near real time, including on weekends.\nShares held in an issuer’s account are capped at 20% of that issuer’s shares on deposit at DTC. When the cap is reached, the issuer withdraws the shares from DTC for cancellation. Conversely, if an issuer has insufficient shares in its account when converting tokenized shares back into conventional shares, the shortfall must be covered through DRS.\nThe program covers outstanding securities issued by Equiniti’s clients in registered public offerings or without resale restrictions. SEC staff said it would refrain from recommending enforcement action for conversions carried out without separate Securities Act registration if the conditions in the request were met, including continuity of shareholder ownership and preservation of rights such as voting and dividends. The staff’s position is not legally binding.\nEquiniti and crypto exchange operator Bullish, which is pursuing the acquisition of Equiniti, said they expect to be able to launch the conversion service in early 2027.",
+      "metanomia_thought": "Even when the same stock trades at a higher price in the token market, the gap may disappear if conversion takes several days. If shares can be converted into tokens and sold immediately, trading that takes advantage of price differences may become more active, helping prices in the two markets converge faster.",
+      "sources": [
+        {
+          "title": "Equiniti Tokenization Program (Response of the Office of Chief Counsel, Division of Corporation Finance)",
+          "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826"
+        },
+        {
+          "title": "Incoming Letter: Equiniti Tokenization Program (December 15, 2026)",
+          "url": "https://www.sec.gov/file/equiniti-no-action-letter-request-121526"
+        },
+        {
+          "title": "Equiniti and Bullish announce first-ever facility for real-time conversion of traditional shares to digital shares",
+          "url": "https://www.globenewswire.com/news-release/2026/12/18/3424631/0/en/equiniti-and-bullish-announce-first-ever-facility-for-real-time-conversion-of-traditional-shares-to-digital-shares.html"
+        },
+        {
+          "title": "Bullish receives required regulatory approvals for Equiniti deal, expects to complete acquisition on January 6, 2027",
+          "url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm"
+        }
+      ]
+    },
     {
       "slug": "2026-12-18-crypto-news-c4291b65fb",
       "date_kst": "2026-12-18",
