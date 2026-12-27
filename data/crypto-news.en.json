@@ -1,7 +1,28 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-27T23:07:22+09:00",
+  "generated_at_kst": "2026-12-27T23:13:19+09:00",
   "items": [
+    {
+      "slug": "2026-12-22-crypto-news-8c5fb17cef",
+      "date_kst": "2026-12-22",
+      "title": "Bridge Receives Final Conditional Approval for U.S. Trust Bank, Plans to Move Stablecoin Issuance",
+      "content": "U.S. payments company Stripe said on December 21 that its subsidiary Bridge plans to move its stablecoin issuance activities to a new federally chartered national trust bank. On December 18, the Office of the Comptroller of the Currency (OCC) granted final conditional approval to charter Bridge National Trust Bank and authorized the bank to open on December 21.\n\nOver the coming weeks, Bridge plans to move existing and new stablecoin issuance activities to the bank. The new bank is also expected to take over the reserve assets and redemption obligations associated with coins already issued by its affiliate Bridge Building Inc. Stripe said the bank plans to provide custodial wallets for stablecoins and support exchanges between fiat currency and stablecoins.\n\nThe OCC limited the bank’s operations to trust and related activities. During its first three years of operation, the bank must maintain at least $45 million in Tier 1 capital.\n\nApproval of the bank’s charter is separate from approval to issue stablecoins under the GENIUS Act. When the Act takes effect on January 18, 2027, firms seeking to issue payment stablecoins in the United States will generally be required to obtain prior approval. The OCC imposed a condition requiring the bank, if necessary to comply with the Act, to modify or cease issuance and redemption activities or, in some circumstances, divest the relevant business.",
+      "metanomia_thought": "Payments companies are establishing their own banks to issue stablecoins that can be sent around the world without passing through banks. As blockchain reduces the role of banks in transferring money, banks are taking on a new role in issuance and redemption.",
+      "sources": [
+        {
+          "title": "Corporate Decision #1365 – Bridge National Trust Bank, Final Authorization (December 18, 2026, pp. 15–18)",
+          "url": "https://www.occ.treas.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1365.pdf#page=15"
+        },
+        {
+          "title": "Bridge National Trust Bank receives final OCC approval",
+          "url": "https://stripe.com/newsroom/news/bridge-national-trust-bank-receives-final-occ-approval"
+        },
+        {
+          "title": "OCC Bulletin 2026-65, GENIUS Act: OCC Signals Readiness to Accept Applications and Waiver Requests",
+          "url": "https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-65.html"
+        }
+      ]
+    },
     {
       "slug": "2026-12-21-crypto-news-8f3a6534b4",
       "date_kst": "2026-12-21",
