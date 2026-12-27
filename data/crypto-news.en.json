@@ -1,7 +1,57 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-27T23:17:50+09:00",
+  "generated_at_kst": "2026-12-27T23:24:07+09:00",
   "items": [
+    {
+      "slug": "2026-12-24-crypto-news-ed4fb4e89d",
+      "date_kst": "2026-12-24",
+      "title": "U.S. Treasury Finalizes Stablecoin Oversight Standards, Offers Existing Issuers Up to One Year of Transitional Relief",
+      "content": "On December 23, the U.S. Treasury Department finalized the standards for assessing state-level regulatory regimes for payment stablecoins. It also established a transitional safe harbor allowing certain existing issuers to continue issuing stablecoins for up to one year if the new law takes effect before the federal review is complete.\n\nUnder the GENIUS Act, which takes effect on January 18, 2027, eligible issuers with $10 billion or less in outstanding stablecoins on a consolidated basis may opt for state-level supervision. The federal Stablecoin Certification Review Committee must, however, determine that the state's regulatory regime is substantially similar to the federal framework.\n\nThe safe harbor applies to entities established under state law that obtained state approval and began issuing stablecoins before December 1, 2026, and continue to be supervised by that state. Insured depository institutions, their subsidiaries, and certain other entities are excluded.\n\nDuring the safe harbor period, issuers may issue only a limited amount of additional stablecoins within their ordinary course of business as of December 1, 2026. Factors considered include changes in the volume of business with existing customers and in net issuance, calculated by subtracting redemptions from issuance. Even if those conditions are met, total new issuance may not exceed twice the gross amount issued from December 2025 through November 2026.\n\nThe safe harbor applies for up to one year from the Act's effective date. It ends earlier if the relevant state's certification application is approved or finally denied. It also ends if the issuer loses state approval or violates the issuance conditions.",
+      "metanomia_thought": "Even if a stablecoin issuer issues the same amount of new coins as it did last year, more coins will remain in circulation if users request fewer redemptions. This is why the U.S. Treasury considers both issuance and redemptions when assessing how much an existing issuer's operations have grown.",
+      "sources": [
+        {
+          "title": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor",
+          "url": "https://home.treasury.gov/news/press-releases/sb0721/"
+        },
+        {
+          "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
+          "url": "https://home.treasury.gov/system/files/136/TreasuryStateSimilarityFinalRule.pdf"
+        },
+        {
+          "title": "Forms and Procedures for Review of State Certifications by the Stablecoin Certification Review Committee",
+          "url": "https://www.federalregister.gov/documents/2026/09/30/2026-19966/forms-and-procedures-for-review-of-state-certifications-by-the-stablecoin-certification-review"
+        },
+        {
+          "title": "GENIUS Act (Public Law 119-27)",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-24-crypto-news-b852250f79",
+      "date_kst": "2026-12-24",
+      "title": "Ethereum Plans Post-Quantum Signatures, With Only Some Validator Votes Counting Toward Finality",
+      "content": "At their regular meeting on December 22, Ethereum core developers selected PQ Orbit, a proposal to introduce digital signatures resistant to attacks by quantum computers, as a key priority for the Izar upgrade.\n\nOn Ethereum today, validators that stake ether (ETH) periodically verify transaction records and cast votes using digital signatures. The proposed post-quantum signatures are larger than the current signatures, making it difficult to include every validator's signature in a block. The developers therefore plan to temporarily reduce the number of validators participating in attestations until technology for efficiently aggregating signatures becomes available.\n\nUnder the proposal (EIP-8558), a core set would be formed primarily from validators with larger stakes, and their votes would determine finality. The composition of this core set would change gradually based on factors including stake rankings.\n\nOther validators could still propose new blocks and participate in attestations through a random selection process each epoch. Their votes would be recorded on-chain and eligible for rewards, but would not count toward finality. As attestation opportunities become less frequent, the attestation rewards and ordinary penalties per opportunity would increase proportionally.\n\nThe original proposal set out 6,144 core validators and 2,048 randomly selected validators. A subsequently published development specification adjusted these figures to 7,168 and 1,024, respectively. Implementation, timing, and validator counts have yet to be finalized.",
+      "metanomia_thought": "Even if you stake ether and run your own Ethereum validator, your vote may not be used to finalize the transaction record. The random selection mechanism is designed to provide similar rewards over the long term, but the power to finalize the transaction record could become concentrated among validators with larger stakes.",
+      "sources": [
+        {
+          "title": "EIP-8558: Post-Quantum Orbit Consensus",
+          "url": "https://eips.ethereum.org/EIPS/eip-8558"
+        },
+        {
+          "title": "All Core Devs - Consensus (ACDC) #194, December 22, 2026",
+          "url": "https://ethereum-magicians.org/t/all-core-devs-consensus-acdc-194-december-22-2026/30736"
+        },
+        {
+          "title": "EIP-7723: Network Upgrade Inclusion Stages",
+          "url": "https://eips.ethereum.org/EIPS/eip-7723"
+        },
+        {
+          "title": "Izar -- The Beacon Chain (Attesting set)",
+          "url": "https://ethereum.github.io/consensus-specs/specs/izar/beacon-chain/#attesting-set"
+        }
+      ]
+    },
     {
       "slug": "2026-12-23-crypto-news-6c62950466",
       "date_kst": "2026-12-23",
