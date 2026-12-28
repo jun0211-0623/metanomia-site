@@ -1,5 +1,6 @@
 import { readdir, readFile, writeFile } from "node:fs/promises";
-import { join } from "node:path";
+import { join, relative, sep } from "node:path";
+import { siteShell } from "./site-shell.mjs";
 
 const site = "https://metanomia.org";
 const home = { ko: site + "/ko", en: site + "/en", "x-default": site + "/ko" };
@@ -45,13 +46,17 @@ const koreanPage = join(root, "ko", "index.html");
 // Keep the existing source paths for the editorial and translation workflows.
 const english = await readFile(englishSource, "utf8");
 const korean = await readFile(koreanPage, "utf8");
-await writeFile(englishPage, homeMetadata(englishHomeLinks(english), "en"));
-await writeFile(koreanPage, homeMetadata(englishHomeLinks(korean), "ko"));
+const enHome = homeMetadata(englishHomeLinks(english), "en");
+const koHome = homeMetadata(englishHomeLinks(korean), "ko");
+const applyShell = siteShell(koHome, enHome);
+await writeFile(englishPage, applyShell(enHome, "/en"));
+await writeFile(koreanPage, applyShell(koHome, "/ko"));
 
 for await (const path of htmlFiles(root)) {
   if (path === englishSource || path === englishPage || path === koreanPage) continue;
   const html = await readFile(path, "utf8");
-  if (!/<html\b[^>]*\blang="en(?:-[\w]+)?"/i.test(html)) continue;
-  const updated = englishHomeLinks(html);
+  const route = "/" + relative(root, path).split(sep).join("/").slice(0, -5);
+  const normalized = /<html\b[^>]*\blang="en(?:-[\w]+)?"/i.test(html) ? englishHomeLinks(html) : html;
+  const updated = applyShell(normalized, route);
   if (updated !== html) await writeFile(path, updated);
 }

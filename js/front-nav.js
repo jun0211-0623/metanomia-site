@@ -7,6 +7,8 @@
   const groups = Array.from(header.querySelectorAll('.desktop-set'))
   const mobile = window.matchMedia('(max-width: 960px)')
   const ko = document.documentElement.lang === 'ko'
+  let hovered = null
+  let hoverTimer
 
   function setOpen(button, open) {
     const panel = document.getElementById(button.getAttribute('aria-controls'))
@@ -19,13 +21,14 @@
     }
   }
   function closeGroups() {
+    clearTimeout(hoverTimer)
+    hovered = null
     groups.forEach(group => setOpen(group.querySelector('.reveal'), false))
   }
   function closeAll() {
     closeGroups()
     setOpen(toggle, false)
   }
-
   toggle.addEventListener('click', () => {
     closeGroups()
     setOpen(toggle, drawer.hidden)
@@ -34,7 +37,34 @@
     const button = group.querySelector('.reveal')
     const panel = group.querySelector('.section-links')
     const reveal = () => { closeGroups(); setOpen(button, true) }
-    button.addEventListener('click', () => panel.hidden ? reveal() : closeGroups())
+
+    // Mouse users can move diagonally between the trigger and the full-width bar.
+    // Touch and keyboard activation use the button, never a synthetic hover.
+    group.addEventListener('pointerenter', event => {
+      if (mobile.matches || event.pointerType !== 'mouse' || header.querySelector('.sitesearch:not([hidden])')) return
+      clearTimeout(hoverTimer)
+      if (!panel.hidden) return
+      const openOnHover = () => {
+        reveal()
+        hovered = button
+      }
+      // Crossing another heading on the way to a link must not replace the panel.
+      if (header.querySelector('.reveal[aria-expanded=true]')) {
+        hoverTimer = setTimeout(openOnHover, 260)
+      } else openOnHover()
+    })
+    group.addEventListener('pointerleave', event => {
+      if (event.pointerType !== 'mouse') return
+      clearTimeout(hoverTimer)
+      hoverTimer = setTimeout(() => {
+        if (hovered && !header.querySelector('.section-links:focus-within')) closeGroups()
+      }, 240)
+    })
+    button.addEventListener('click', () => {
+      // First click after a hover pins the menu instead of immediately hiding it.
+      if (panel.hidden || hovered === button) reveal()
+      else closeGroups()
+    })
     group.addEventListener('keydown', event => {
       if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return
       event.preventDefault()
@@ -66,6 +96,7 @@
     if (!header.contains(event.target) || event.target.closest('.sitesearch')) closeAll()
   })
   mobile.addEventListener('change', closeAll)
+  window.addEventListener('pagehide', closeAll)
   // The shared search module restores language-switch menu state before DOMContentLoaded.
   function restore() {
     setOpen(toggle, mobile.matches && header.classList.contains('is-open'))

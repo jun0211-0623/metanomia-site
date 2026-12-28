@@ -1,0 +1,173 @@
+/* One shell for the home, catalogue and content pages. Keep all resets local. */
+header.c3-nav, footer.c3-footer {
+  font: 450 17px/1.55 var(--sans);
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+:is(header.c3-nav, footer.c3-footer) :is(a, button) {touch-action:manipulation}
+header.c3-nav svg {flex:none;vertical-align:middle}
+header.c3-nav .nav__account-email {color:rgba(255,255,255,.7);line-height:1.55}
+header.c3-nav .sitesearch__input,header.c3-nav .sitesearch__close {letter-spacing:inherit;line-height:1.55}
+header.c3-nav .sitesearch__input {border-radius:0}
+header.c3-nav .sitesearch__input:focus-visible {outline:2px solid var(--lime);outline-offset:2px}
+
+header.c3-nav,header.c3-nav.nav.is-open{--lime:#c8ff34;--ink:#151515;--c3-gap:clamp(20px,5.55vw,96px);position:sticky;inset:auto;top:0;z-index:55;background:#070807;color:#fff;overflow:visible;border:0;letter-spacing:-.024em}
+header.c3-nav [hidden]{display:none!important}
+header.c3-nav .c3-width{width:min(1280px,100% - var(--c3-gap)*2);margin-inline:auto}
+header.c3-nav .c3-bar,header.c3-nav .desktop-links,header.c3-nav .c3-brand,header.c3-nav .section-entry,header.c3-nav .section-links a,header.c3-nav .nav__right,header.c3-nav .nav__lang,header.c3-nav .topct{display:flex;align-items:center}
+header.c3-nav .c3-bar{height:var(--barH);gap:16px;justify-content:space-between;position:static}
+header.c3-nav .c3-brand{width:clamp(155px,14vw,202px);flex:none}
+header.c3-nav .c3-brand img{height:auto;width:100%;display:block}
+header.c3-nav .desktop-links{gap:clamp(20px,2.6vw,43px)}
+header.c3-nav .nav__right{gap:12px;flex:none}
+header.c3-nav .section-entry,header.c3-nav .topct,header.c3-nav .nav__lang{font-size:16px;min-height:44px;color:#fff;font-weight:570;white-space:nowrap}
+header.c3-nav .nav__lang{justify-content:center;min-width:33px;letter-spacing:0;font-size:14px;padding:0}
+header.c3-nav .topct{gap:10px;border:1px solid #696b67;font-size:14px;padding:0 14px;min-height:42px}
+header.c3-nav .section-entry:hover,header.c3-nav .nav__lang:hover,header.c3-nav .topct:hover,header.c3-nav .section-entry[aria-current=page]{color:var(--lime);opacity:1}
+header.c3-nav .topct:hover{border-color:var(--lime)}
+header.c3-nav button.nav__search,header.c3-nav .open-menu,header.c3-nav .reveal{border:none;border-radius:0;background:none!important;color:#fff;padding:0;cursor:pointer}
+header.c3-nav button.nav__search,header.c3-nav .open-menu{flex:none;width:44px;height:44px;align-items:center;justify-content:center;display:flex}
+header.c3-nav .open-menu{display:none}
+header.c3-nav button.nav__search:hover,header.c3-nav .open-menu:hover{color:var(--lime)}
+header.c3-nav .nav__signin{white-space:nowrap;min-height:34px;font-size:14px;padding:6px 12px}
+@media(max-width:1110px){
+ header.c3-nav .nav__right{gap:6px}
+ header.c3-nav .desktop-links{gap:17px}
+ header.c3-nav .section-entry{font-size:15px}
+ header.c3-nav .topct{padding:0 10px}
+}
+@media(max-width:960px){
+ header.c3-nav .desktop-links,header.c3-nav .topct{display:none}
+ header.c3-nav .open-menu{display:flex}
+ header.c3-nav .c3-bar{gap:6px}
+ header.c3-nav .nav__account-menu{min-width:min(220px, 62vw);max-width:62vw;right:-60px}
+}
+@media(max-width:640px){
+ header.c3-nav,header.c3-nav.nav.is-open{--c3-gap:clamp(16px,5.2vw,26px)}
+ header.c3-nav .c3-brand{width:clamp(112px,37vw,173px)}
+ header.c3-nav .nav__right{gap:3px}
+ header.c3-nav .nav__signin{font-size:12px;padding:6px 9px}
+ header.c3-nav .nav__lang{font-size:13px;min-width:26px}
+ header.c3-nav button.nav__search,header.c3-nav .open-menu{width:40px}
+}
+@media(max-width:380px){
+ header.c3-nav,header.c3-nav.nav.is-open{--c3-gap:13px}
+ header.c3-nav .nav__right{gap:0}
+ header.c3-nav .c3-brand{width:clamp(104px,35vw,133px)}
+ header.c3-nav .nav__lang{font-size:12px}
+ header.c3-nav button.nav__search,header.c3-nav .open-menu{width:36px}
+ header.c3-nav .nav__signin{font-size:12px;padding:5px 7px}
+}
+
+
+header.c3-nav {--barH:82px;--softline:#30332f;--black:#090b0a}
+header.c3-nav button:focus-visible,header.c3-nav a:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+header.c3-nav button:focus:not(:focus-visible){outline:none}
+header.c3-nav button,header.c3-nav a{-webkit-tap-highlight-color:transparent}
+header.c3-nav .open-menu span{display:flex;align-items:center;justify-content:center}
+header.c3-nav .open-menu[aria-expanded=true] .bars,header.c3-nav .open-menu[aria-expanded=false] .cross{display:none}
+header.c3-nav .open-menu[aria-expanded=true]{color:var(--lime)}
+header.c3-nav .open-menu[aria-expanded=true] .cross svg{width:24px;height:24px}
+header.c3-nav .drawer{display:none}
+header.c3-nav .desktop-set{position:static;display:flex;align-items:center;height:var(--barH)}
+header.c3-nav .desktop-set .reveal{display:grid;place-items:center;min-height:44px;width:31px;margin:0;color:#dededb}
+header.c3-nav .desktop-set .reveal[aria-expanded=true],header.c3-nav .desktop-set:has(.reveal[aria-expanded=true])>.section-entry,header.c3-nav .desktop-set .reveal:hover{color:var(--lime)}
+header.c3-nav .desktop-set .reveal[aria-expanded=true] svg{transform:rotate(180deg)}
+@media(min-width:961px){
+ /* Let pointers travel all the way to the panel, without pushing the page down. */
+ header.c3-nav .desktop-set:has(.reveal[aria-expanded=true]){box-shadow:inset 0 -2px 0 var(--lime)}
+}
+header.c3-nav .desktop-set .section-links{position:absolute;top:var(--barH);left:0;width:100%;height:66px;background:#121512;display:flex;align-items:center;justify-content:center;border-top:1px solid var(--softline)}
+header.c3-nav .desktop-set .section-links a{min-height:46px;font-size:16px;font-weight:510;color:#f8f9f5;padding-inline:34px;position:relative}
+header.c3-nav .desktop-set .section-links a+a::before{content:"";position:absolute;left:0;width:1px;height:15px;background:#40453f}
+header.c3-nav .desktop-set .section-links a:hover,header.c3-nav .desktop-set .section-links a[aria-current=page]{color:var(--lime);box-shadow:none}
+header.c3-nav .desktop-set .section-links a[aria-current=page]::after,header.c3-nav .drawer .nav-set a[aria-current=page]::after{content:"";width:5px;height:5px;border-radius:100%;background:var(--lime);margin-left:10px}
+@media(max-width:960px){
+ header.c3-nav{--barH:72px}
+ header.c3-nav .drawer{display:block;position:absolute;inset:100% 0 auto;background:var(--black);border-top:1px solid var(--softline);max-height:calc(100vh - var(--barH));max-height:calc(100dvh - var(--barH));padding:0;overflow:auto;overscroll-behavior-y:contain;scrollbar-width:thin;scrollbar-color:#757970 #111411}
+ header.c3-nav .nav-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:28px 0 22px}
+ header.c3-nav .nav-set{padding-left:clamp(20px,4.6vw,44px)}
+ header.c3-nav .nav-set:first-child{padding-left:0}
+ header.c3-nav .nav-set+.nav-set{border-left:1px solid var(--softline)}
+ header.c3-nav .nav-set h2{font-size:14px;letter-spacing:-.012em;line-height:1.55;font-weight:640;color:var(--lime);margin-bottom:10px}
+ header.c3-nav .nav-set ul{list-style:none;padding:0;margin:0}
+ header.c3-nav .drawer .nav-set a,header.c3-nav .drawer .nav-actions a{display:flex;align-items:center;min-height:44px;padding:0;border-top:none;font-size:17px;line-height:1.35;font-weight:540}
+ header.c3-nav .drawer .nav-set a{width:fit-content;min-width:86px;color:#fcfcfa;letter-spacing:-.025em}
+ header.c3-nav .drawer .nav-set a:hover,header.c3-nav .drawer .nav-set a:focus-visible,header.c3-nav .drawer .nav-set a[aria-current=page]{color:var(--lime)}
+ header.c3-nav .nav-actions{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #41433f;gap:15px;padding:18px 0 22px}
+ header.c3-nav .drawer .nav-actions a{display:inline-flex;align-items:center;gap:10px;font-size:15px;min-height:45px}
+ header.c3-nav .drawer .nav-actions .nav-alert{color:#f0f3ed}header.c3-nav .drawer .nav-actions .nav-alert:hover{color:var(--lime)}
+ header.c3-nav .drawer .nav-actions .nav-contact{padding:10px 16px;gap:20px;color:var(--ink);background:var(--lime);font-weight:670;justify-content:center}
+ header.c3-nav .drawer .nav-actions .nav-contact:hover{background:#b3ef1c}
+}
+@media(max-width:640px){header.c3-nav{--barH:66px}}
+@media(max-width:600px){
+ header.c3-nav .nav-groups{display:block;padding:5px 0 0}
+ header.c3-nav .nav-set{display:grid;grid-template-columns:40% minmax(0,1fr);align-items:start;padding:11px 0}
+ header.c3-nav .nav-set+.nav-set{border-left:0;border-top:1px solid var(--softline)}
+ header.c3-nav .nav-set h2{display:flex;align-items:center;min-height:44px;font-size:14px;margin:0}
+ header.c3-nav .drawer .nav-set a{width:100%;font-size:16px}
+ header.c3-nav .nav-actions{padding-block:17px 21px;gap:12px}
+ header.c3-nav .drawer .nav-actions a{font-size:14px;gap:7px}
+ header.c3-nav .drawer .nav-actions .nav-contact{gap:11px;padding-inline:14px}
+}
+@media(max-width:360px){
+ header.c3-nav .drawer .nav-actions a{gap:6px;font-size:13px}
+ header.c3-nav .drawer .nav-actions .nav-contact{padding-inline:10px;gap:7px}
+ header.c3-nav .nav-set h2{font-size:13px}
+ header.c3-nav .nav-actions{gap:7px}
+ header.c3-nav .drawer .nav-set a{font-size:15.5px}
+}
+
+/* Footer uses the home layout even on pages that have their own .legal section. */
+footer.c3-footer {
+  --lime:#c8ff34;
+  --gutter:clamp(20px,5.55vw,96px);
+  background:#070807;
+  color:#fff;
+  letter-spacing:-.026em;
+  scroll-margin-top:96px;
+}
+footer.c3-footer .wrap {width:min(1280px,100% - var(--gutter)*2);margin-inline:auto}
+footer.c3-footer .logo {width:100%;height:auto}
+footer.c3-footer :is(.footrow,.fmenu,.footlinks,.legal) {display:flex;align-items:center}
+footer.c3-footer .footrow {justify-content:space-between;gap:20px;padding:43px 0 26px}
+footer.c3-footer .footrow>a {width:168px;flex:none}
+footer.c3-footer .fmenu {gap:14px 22px;flex-wrap:wrap;justify-content:flex-end}
+footer.c3-footer .fmenu a {font-weight:570;font-size:14px;color:#e5e9e3}
+footer.c3-footer .footlinks {padding-bottom:30px;flex-wrap:wrap;justify-content:space-between;gap:18px}
+footer.c3-footer .footlinks b {font-size:14px;color:#c2c6bc}
+footer.c3-footer .footlinks a {color:#ced0cb;font-weight:460}
+footer.c3-footer .social a {letter-spacing:0}
+footer.c3-footer .legal {
+  background:transparent;
+  justify-content:space-between;
+  border-top:1px solid #373a37;
+  padding:20px 0 28px;
+  color:#bbbfb8;
+  font-size:13px;
+  gap:22px;
+}
+footer.c3-footer .legal>span {margin-right:auto}
+footer.c3-footer a:hover, footer.c3-footer a:focus-visible {color:var(--lime)}
+footer.c3-footer a:focus-visible {outline:2px solid var(--lime);outline-offset:3px}
+@media(max-width:960px) {
+  footer.c3-footer .fmenu {gap:11px 17px}
+}
+@media(max-width:800px) {
+  footer.c3-footer .footrow {flex-direction:column;align-items:flex-start}
+  footer.c3-footer .fmenu {justify-content:flex-start}
+}
+@media(max-width:640px) {
+  footer.c3-footer {--gutter:clamp(18px,5.2vw,26px)}
+  footer.c3-footer .footrow {padding-top:30px;gap:22px}
+  footer.c3-footer .footrow>a {width:155px}
+  footer.c3-footer .fmenu {display:grid;grid-template-columns:1fr 1fr;gap:0 20px;width:100%}
+  footer.c3-footer .fmenu a {display:flex;align-items:center;min-height:40px}
+  footer.c3-footer .footlinks b {grid-column:1/-1}
+  footer.c3-footer .footlinks {padding:21px 0 18px;border-top:1px solid #373a37}
+  footer.c3-footer .footlinks .social {display:flex;gap:5px 16px}
+  footer.c3-footer .legal {flex-wrap:wrap;gap:12px 18px}
+  footer.c3-footer .legal>span {width:100%}
+  footer.c3-footer .legal a {min-height:34px;display:flex;align-items:center;gap:3px}
+}

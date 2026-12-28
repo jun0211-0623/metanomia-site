@@ -4,10 +4,10 @@
   const profile = document.querySelector('.researcher-bio');
   if (!profile) return;
 
-  // Profile pages carry the common drawer markup but no toggle listener.
+  // Only the unbuilt legacy preview needs a local toggle handler.
   const nav = document.getElementById('siteNav');
   const menu = document.getElementById('navToggle');
-  if (nav && menu) {
+  if (nav && menu && !nav.classList.contains('c3-nav')) {
     const toggle = open => {
       nav.classList.toggle('is-open', open);
       menu.setAttribute('aria-expanded', String(open));
