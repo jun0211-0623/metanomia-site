@@ -1,0 +1,249 @@
+/* Contact page only. The site header, search and sign-in are shared. */
+.concept { --lime: #c8ff34; --paper: #f4f5f1; --text: #151615; --rule: #d7d9d3; }
+.concept { color: var(--text); font-family: "Pretendard Variable", Pretendard, "Noto Sans KR", "Malgun Gothic", Arial, sans-serif; letter-spacing: -0.026em; word-break: keep-all; line-height: 1.55; overflow-wrap: break-word; }
+:where(.concept) button, :where(.concept) input, :where(.concept) textarea { font: inherit; color: inherit; letter-spacing: inherit; border: 0px; background: none; border-radius: 0px; }
+:where(.concept) button { cursor: pointer; }
+:where(.concept) [hidden] { display: none !important; }
+.concept { font-size: 17px; color: var(--text); font-weight: 460; background: white; }
+.concept :focus-visible { outline: 3px solid rgb(61, 104, 5); outline-offset: 3px; }
+.concept .width { width: min(1280px, 100% - (2 * clamp(20px, 5.55vw, 96px))); margin-inline: auto; }
+.concept h1, .concept h2 { margin: 0px; color: var(--text); font-weight: 735; letter-spacing: -0.052em; line-height: 1.26; text-wrap: balance; }
+.concept h1 { font-size: clamp(42px, 4.2vw, 62px); font-weight: 790; line-height: 1.16; }
+.concept h1 em { background: linear-gradient(transparent 78%,var(--lime) 78%,var(--lime) 94%,transparent 94%); font-style: normal; white-space: nowrap; }
+.concept h2 { font-size: clamp(23px, 2vw, 31px); }
+.concept .intro-copy { font-size: clamp(17px, 1.36vw, 20px); margin-top: 19px; color: rgb(69, 73, 71); line-height: 1.65; max-width: 37em; text-wrap: pretty; }
+.concept svg { flex-shrink: 0; vertical-align: middle; }
+:where(.concept) .addr, :where(.concept) .sample, :where(.concept) .formAction, :where(.concept) .modalTitle, :where(.concept) .dual, :where(.concept) .endnotes .width, .concept .endnotes a, .concept .endnotes .width > div, :where(.concept) .choices button, :where(.concept) .addr button, .concept .reference, .concept .cta16 { display: flex; align-items: center; }
+:where(.concept) .formAction, :where(.concept) .modalTitle, :where(.concept) .endnotes .width { justify-content: space-between; gap: 28px; }
+:where(.concept) .mailbox { flex: 0 0 auto; }
+:where(.concept) .mailbox > span, :where(.concept) .refType { color: rgb(91, 98, 93); font-weight: 570; line-height: 1.4; font-size: 15px; }
+:where(.concept) .addr { gap: 9px; flex-wrap: wrap; }
+:where(.concept) .addr-link { font-size: clamp(18px, 1.7vw, 24px); font-weight: 650; letter-spacing: -0.025em; text-decoration: none; }
+:where(.concept) .addr-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+:where(.concept) .addr button, :where(.concept) .modalTitle button { width: 42px; min-height: 42px; justify-content: center; background: none; border: 1px solid var(--rule); }
+:where(.concept) .addr button:hover, :where(.concept) .modalTitle button:hover { background: var(--lime); border-color: var(--text); }
+.concept .cta16 { padding: 14px 23px; gap: 20px; min-height: 52px; font-size: 17px; font-weight: 650; border: 1px solid var(--text); justify-content: center; line-height: 1.35; }
+.concept .dark16 { color: white; background: var(--text); }
+.concept .line16 { background: white; color: var(--text); }
+.concept .cta16:hover { background: var(--lime); color: var(--text); }
+.concept .reference { display: inline-flex; gap: 6px; font-size: 16px; font-weight: 560; color: rgb(48, 54, 50); line-height: 1.5; }
+.concept .reference:hover, :where(.concept) .endnotes a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.concept .reference svg { margin-bottom: 1px; }
+:where(.concept) .endnotes { border-top: 1px solid var(--rule); background: rgb(255, 255, 255); color: rgb(69, 74, 69); font-weight: 560; }
+:where(.concept) .endnotes .width { min-height: 83px; padding: 15px 0px; gap: 16px; flex-wrap: wrap; }
+:where(.concept) .endnotes a, :where(.concept) .endnotes .width > div { gap: 8px; font-size: 16px; min-height: 42px; }
+:where(.concept) .bBody { background: var(--paper); padding: clamp(38px, 4.5vw, 75px) 0px; }
+:where(.concept) .bGrid { display: grid; grid-template-columns: 0.87fr 1.36fr; gap: clamp(36px, 6.15vw, 100px); }
+:where(.concept) .left16 { padding-top: 5px; }
+:where(.concept) .left16 .intro-copy { max-width: 22em; }
+:where(.concept) .choices { margin: clamp(26px, 3vw, 46px) 0px; border-top: 1px solid rgb(153, 158, 152); }
+:where(.concept) .choices button { width: 100%; padding: 19px 20px; min-height: 72px; color: rgb(47, 51, 46); border-bottom: 1px solid rgb(186, 189, 183); gap: 16px; text-align: left; font-weight: 615; font-size: clamp(19px, 1.6vw, 24px); }
+:where(.concept) .choices button:hover { background: white; }
+:where(.concept) .choices button svg:last-child { margin-left: auto; }
+:where(.concept) .choices button[aria-pressed="true"] { background: rgb(16, 18, 17); color: white; border-color: rgb(16, 18, 17); }
+:where(.concept) .choices button[aria-pressed="true"] svg { color: var(--lime); }
+:where(.concept) .choices .small { display: none; }
+:where(.concept) .left16 .addr { margin-top: 6px; }
+:where(.concept) .brief { background: white; border-top: 3px solid rgb(23, 25, 22); padding: clamp(26px, 3vw, 48px); box-shadow: rgba(21, 21, 21, 0.024) 0px 7px 25px; }
+:where(.concept) .brief h2 { font-size: clamp(24px, 2.23vw, 35px); }
+:where(.concept) .tip { font-size: 16px; color: rgb(82, 89, 81); margin-top: 9px; }
+:where(.concept) .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 17px 19px; margin: 27px 0px; }
+:where(.concept) .fields label { min-width: 0px; }
+:where(.concept) .fields label:nth-child(n+3) { grid-column: 1 / -1; }
+:where(.concept) [data-kind="talk"] .fields label:nth-child(n+4) { grid-column: auto; }
+:where(.concept) .fields label, :where(.concept) .topic { display: grid; gap: 7px; font-size: 16px; font-weight: 645; }
+.concept input, .concept textarea { line-height: 1.5; display: block; width: 100%; min-width: 0px; padding: 12px 14px; border: 1px solid rgb(197, 201, 195); font-size: 16px; font-weight: 450; color: rgb(21, 21, 21); background: rgb(255, 255, 255); }
+.concept input::placeholder { color: rgb(113, 119, 113); }
+.concept input:focus, .concept textarea:focus { border-color: rgb(21, 21, 21); outline: 2px solid rgb(208, 250, 114); outline-offset: 0px; }
+:where(.concept) .formAction { flex-direction: row-reverse; gap: 16px; }
+:where(.concept) .formAction p { font-size: 14px; color: rgb(91, 98, 92); }
+:where(.concept) .formAction .cta16 { flex: 0 0 auto; }
+:where(.concept) .formAction svg { color: var(--lime); }
+:where(.concept) .formAction .cta16:hover svg { color: inherit; }
+:where(.concept) .sample { gap: 16px; margin-top: 27px; padding-top: 20px; border-top: 1px solid var(--rule); }
+:where(.concept) .sample .refType { font-size: 14px; margin-bottom: 3px; }
+:where(.concept) .sample .reference { font-size: 17px; font-weight: 640; }
+:where(.concept) .tinyArt { width: 95px; height: 65px; flex: 0 0 auto; background: rgb(224, 224, 224); }
+:where(.concept) .tinyArt img, :where(.concept) .tinyArt > svg { width: 100%; height: 100%; object-fit: cover; display: block; }
+:where(.concept) .tinyArt img.portrait { object-position: 50% 27%; }
+.concept dialog { background: white; color: rgb(20, 22, 21); margin: auto; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; width: min(605px, 95vw); max-height: 94dvh; max-width: none; overflow: auto; }
+.concept dialog::backdrop { background: rgba(14, 17, 16, 0.64); }
+body:has(.concept dialog[open]) { overflow: hidden; }
+:where(.concept) .modalInner { padding: clamp(19px, 3vw, 32px); border-top: 5px solid var(--lime); }
+:where(.concept) .modalTitle h2 { font-size: 27px; }
+:where(.concept) .notice { color: rgb(73, 80, 73); margin: 9px 0px 14px; font-size: 15px; }
+:where(.concept) .recipient { margin-bottom: 13px; }
+:where(.concept) .recipient .addr-link { font-size: 18px; }
+:where(.concept) .topic { margin: 0px 0px 13px; }
+.concept textarea { resize: vertical; min-height: 140px; height: clamp(160px, 31dvh, 325px); }
+:where(.concept) .dual { gap: 11px; }
+:where(.concept) .dual .cta16 { flex: 1 1 0%; padding-inline: 10px; gap: 10px; }
+:where(.concept) .status { margin-top: 8px; color: rgb(53, 83, 5); font-size: 15px; }
+:where(.concept) .toast { position: fixed; bottom: 29px; left: 50%; transform: translateX(-50%); padding: 14px 21px; color: white; background: rgb(22, 24, 22); box-shadow: rgba(17, 17, 17, 0.133) 0px 4px 16px; z-index: 1000; width: max-content; max-width: 94vw; font-size: 15px; }
+
+@media (max-width: 1060px) {
+  :where(.concept) .bGrid { gap: 32px; grid-template-columns: 0.8fr 1.25fr; }
+  :where(.concept) .brief { padding: 25px; }
+  :where(.concept) .choices button { padding: 15px; gap: 10px; }
+  :where(.concept) .formAction p { font-size: 13px; }
+}
+
+@media (max-width: 870px) {
+  :where(.concept) .bGrid { grid-template-columns: 1fr; gap: 23px; }
+  :where(.concept) .left16 { display: grid; grid-template-columns: 1fr auto; gap: 9px 14px; align-items: center; }
+  :where(.concept) .left16 .intro-copy { grid-column: 1 / 2; max-width: 100%; margin-top: 2px; }
+  :where(.concept) .left16 .mailbox { grid-area: 1 / 2 / 3; padding-left: 12px; }
+  :where(.concept) .choices { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0px, 1fr)); margin: 15px 0px 0px; }
+  :where(.concept) .choices button { justify-content: center; text-align: center; font-size: 17px; min-height: 57px; }
+  :where(.concept) .choices button svg:last-child { display: none; }
+  :where(.concept) .choices button + button { border-left: 1px solid rgb(186, 189, 183); }
+  :where(.concept) .choices .big { display: none; }
+  :where(.concept) .choices .small { display: inline; }
+  :where(.concept) .left16 .addr { margin: 0px; }
+}
+
+@media (max-width: 670px) {
+  .concept .width { width: calc(100% - 40px); }
+  .concept h1 { font-size: clamp(32px, 8.65vw, 41px); }
+  .concept .intro-copy { font-size: 16px; line-height: 1.55; margin-top: 11px; }
+  :where(.concept) .left16 { display: block; }
+  :where(.concept) .bBody { padding: 30px 0px; }
+  :where(.concept) .mailbox, :where(.concept) .left16 .mailbox { margin-top: 18px; padding: 0px; border: 0px; }
+  :where(.concept) .mailbox > span { font-size: 13px; }
+  :where(.concept) .addr { gap: 8px; }
+  :where(.concept) .addr-link { font-size: 19px; }
+  :where(.concept) .addr button { width: 39px; min-height: 39px; }
+  :where(.concept) .bBody { padding: 20px 0px 24px; }
+  :where(.concept) .bGrid { display: flex; flex-direction: column; gap: 0px; }
+  :where(.concept) .left16 { display: flex; flex-direction: column; align-items: stretch; gap: 0px; padding-top: 0px; }
+  :where(.concept) .left16 .mailbox { margin-top: 11px; order: 2; }
+  :where(.concept) .left16 .mailbox > span { display: none; }
+  :where(.concept) .choices { order: 3; margin: 17px 0px 0px; border-top: 1px solid rgb(153, 158, 152); }
+  :where(.concept) .choices button { font-size: 15px; min-height: 49px; line-height: 1.3; padding: 8px 2px; }
+  :where(.concept) .choices button svg { display: none; }
+  :where(.concept) .brief { padding: 17px 17px 19px; border-top-width: medium; border-top-style: none; border-top-color: currentcolor; }
+  :where(.concept) .brief h2 { font-size: 22px; }
+  :where(.concept) .tip { font-size: 14px; line-height: 1.5; }
+  :where(.concept) .fields { margin: 14px 0px; grid-template-columns: 1fr; gap: 9px; }
+  :where(.concept) .fields label { font-size: 14px; gap: 3px; }
+  .concept input { padding: 9px 10px; font-size: 16px; }
+  :where(.concept) .formAction { display: block; }
+  :where(.concept) .formAction button { width: 100%; }
+  :where(.concept) .formAction p { margin-top: 9px; text-align: center; }
+  :where(.concept) .sample { margin-top: 18px; padding-top: 16px; gap: 12px; }
+  :where(.concept) .sample .reference { font-size: 16px; }
+  :where(.concept) .tinyArt { width: 73px; height: 57px; }
+  :where(.concept) .endnotes .width { gap: 6px; min-height: 72px; }
+  :where(.concept) .endnotes a { font-size: 14px; gap: 5px; }
+  :where(.concept) .endnotes .width > div > svg { display: none; }
+  :where(.concept) .dual .cta16 { font-size: 15px; gap: 7px; }
+  :where(.concept) .dual svg { width: 16px; }
+  :where(.concept) .modalTitle h2 { font-size: 24px; }
+  :where(.concept) .topic { font-size: 15px; }
+}
+
+@media (max-width: 365px) {
+  .concept .width { width: calc(100% - 32px); }
+  :where(.concept) .dual .cta16 { font-size: 14px; gap: 4px; }
+}
+:where(.concept) .mediaModes { display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 12px; margin-top: 20px; }
+:where(.concept) .mediaModes button { display: grid; grid-template-columns: 18px 1fr; align-items: center; gap: 1px 12px; text-align: left; border: 1px solid rgb(185, 190, 182); padding: 13px 15px; background: white; line-height: 1.42; }
+:where(.concept) .mediaModes button::before { content: ""; display: block; grid-row: 1 / 3; height: 18px; width: 18px; border: 1px solid rgb(158, 163, 154); border-radius: 50%; box-sizing: border-box; background: white; }
+:where(.concept) .mediaModes button[aria-pressed="true"] { background: rgb(245, 252, 223); border-color: rgb(25, 27, 21); box-shadow: rgb(25, 27, 21) 0px 0px 0px 1px inset; }
+:where(.concept) .mediaModes button[aria-pressed="true"]::before { background: rgb(200, 255, 52); border: 5px solid rgb(21, 22, 20); }
+:where(.concept) .mediaModes button:hover { border-color: rgb(21, 22, 20); }
+:where(.concept) .mediaModes button span { font-size: 18px; font-weight: 715; }
+:where(.concept) .mediaModes button small { color: rgb(83, 89, 79); font-size: 14px; }
+:where(.concept) .mediaModes button:focus-visible { outline: 3px solid rgb(57, 124, 199); outline-offset: 3px; }
+.concept [data-fields] label:not(:nth-child(3)), .concept [data-fields="booking"] label:nth-child(3) { grid-column: auto; }
+.concept [data-fields] textarea { resize: vertical; min-height: 76px; height: 126px; }
+
+@media (max-width: 670px) {
+  .concept [data-fields] textarea { height: 100px; }
+}
+:where(.concept) [data-kind="media"] .fields { margin: 21px 0px; gap: 14px 19px; grid-template-columns: repeat(2, minmax(0px, 1fr)); }
+
+@media (max-width: 1060px) {
+  :where(.concept) .mediaModes button { padding: 12px 9px; column-gap: 8px; }
+  :where(.concept) .mediaModes button span { font-size: 16px; }
+  :where(.concept) .mediaModes button small { font-size: 13px; }
+}
+
+@media (max-width: 670px) {
+  :where(.concept) .mediaModes { gap: 8px; margin-top: 14px; }
+  :where(.concept) .mediaModes button { display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 10px 2px; text-align: center; }
+  :where(.concept) .mediaModes button::before { display: none; }
+  :where(.concept) .mediaModes button[aria-pressed="true"] { background: rgb(200, 255, 52); box-shadow: none; }
+  :where(.concept) .mediaModes button[aria-pressed="true"] small { color: rgb(51, 56, 44); }
+  :where(.concept) .mediaModes button span { font-size: 15px; }
+  :where(.concept) .mediaModes button small { font-size: 12px; }
+  :where(.concept) [data-kind="media"] .fields { grid-template-columns: minmax(0px, 1fr); margin: 14px 0px; gap: 9px; }
+}
+
+@media (max-width: 365px) {
+  :where(.concept) .mediaModes button span { font-size: 14px; }
+}
+.concept .extra { color: rgb(49, 59, 49); border-top: 1px solid var(--rule); margin: 0px 0px 13px; font-size: 15px; }
+.concept .extra summary { font-weight: 620; cursor: pointer; display: flex; align-items: center; gap: 6px; min-height: 44px; line-height: 1.36; padding: 6px 0px; }
+:where(.concept) .extra summary span { font-weight: 450; color: rgb(89, 98, 84); }
+:where(.concept) .extra summary::-webkit-details-marker { display: none; }
+:where(.concept) .extra summary::before { content: "+"; font: 500 21px / 1 Arial; display: grid; place-items: center; width: 22px; height: 22px; background: rgb(237, 242, 231); color: rgb(24, 36, 20); flex-shrink: 0; }
+:where(.concept) .extra[open] summary::before { content: "−"; background: var(--lime); }
+:where(.concept) .extra summary:hover::before { background: var(--lime); }
+:where(.concept) .extra .additional { display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 12px 19px; padding: 2px 0px 10px; }
+:where(.concept) .additional label { font-weight: 630; display: grid; gap: 6px; min-width: 0px; }
+:where(.concept) .brief .fieldset .fields { margin-bottom: 15px; }
+:where(.concept) [data-kind="research"] .fields textarea { height: 88px; min-height: 76px; }
+.concept .version, :where(.concept) #limitNote { background: rgb(240, 244, 233); border-left: 3px solid rgb(139, 187, 22); margin-bottom: 12px; padding: 9px 12px; font-size: 14px; color: rgb(36, 42, 32); }
+:where(.concept) .version button { font-weight: 650; display: block; text-decoration: underline; text-underline-offset: 3px; padding: 5px 0px; }
+.concept #manual { height: 110px; min-height: 80px; }
+:where(.concept) .dual { align-items: stretch; }
+.concept dialog { padding: 0px; overscroll-behavior: contain; }
+.concept .modalTitle button { flex-shrink: 0; }
+.concept .status:empty { display: none; }
+.concept .addr-link { overflow-wrap: anywhere; }
+.concept .modalInner .addr { flex-wrap: nowrap; }
+.concept .addr button { flex-shrink: 0; }
+
+@media (max-width: 670px) {
+  .concept .extra { margin-bottom: 6px; font-size: 14px; }
+  :where(.concept) .extra .additional { grid-template-columns: minmax(0px, 1fr); gap: 10px; }
+  :where(.concept) .brief .fieldset .fields { margin-bottom: 10px; }
+  .concept .intro-copy { font-size: 15px; }
+  .concept .extra summary { font-size: 14px; gap: 5px; min-height: 42px; }
+  .concept .extra summary span { white-space: nowrap; }
+  .concept .addr button { width: 42px; min-height: 42px; }
+  :where(.concept) .modalInner { padding: 16px; }
+  .concept .modalInner .addr-link { font-size: clamp(14px, 4.4vw, 18px); }
+  .concept .formAction p { font-size: 13px; }
+}
+
+@media (max-width: 370px) {
+  .concept .dual .cta16 { font-size: 14px; padding-inline: 5px; }
+}
+
+@media (max-width: 670px) {
+  :where(.concept) .left16 .intro-copy { display: none; }
+  html[lang="ko"] .concept .choices { grid-template-columns: 30% 30% 40%; }
+  html[lang="ko"] .concept .choices button { font-size: clamp(13px, 3.78vw, 15px); }
+  .concept.vb .bBody { padding-top: 16px; }
+}
+
+@media (min-width: 671px) and (max-width: 870px) {
+  html[lang="ko"] .concept .choices button { font-size: 16px; gap: 7px; padding-inline: 6px; }
+}
+
+/* The address inside the draft opens the edited message, just like the main button. */
+.concept .recipient button.addr-link {
+  width: auto;
+  min-width: 0;
+  min-height: 42px;
+  padding: 0;
+  text-align: left;
+  border: 0;
+  flex-shrink: 1;
+  background: none;
+  cursor: pointer;
+}
+.concept .recipient button.addr-link:hover { text-decoration: underline; }
+.concept .endnotes a:focus-visible { outline-offset: 0; }
