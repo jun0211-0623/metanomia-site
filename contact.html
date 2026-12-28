@@ -161,10 +161,10 @@
           <article data-kind="media" id="panel-media" data-brief="1" hidden="">
             <h2>How can we help?</h2>
             <div class="mediaModes" role="group" aria-label="Type of media request">
-              <button type="button" data-mode="interview" aria-pressed="true" aria-controls="fields-interview"><span>Interview request</span><small>Answers for a story</small></button>
-              <button type="button" data-mode="booking" aria-pressed="false" aria-controls="fields-booking"><span>Guest booking</span><small>Guest or panelist</small></button>
+              <button type="button" data-mode="booking" aria-pressed="true" aria-controls="fields-booking"><span>Guest booking</span><small>Guest or panelist</small></button>
+              <button type="button" data-mode="interview" aria-pressed="false" aria-controls="fields-interview"><span>Interview request</span><small>Answers for a story</small></button>
             </div>
-            <div class="fieldset" id="fields-interview" data-fields="interview" data-topic="Interview request" data-opening="We would like to request an interview on the following topic." data-closing="Please let us know if you are available for an interview.">
+            <div class="fieldset" id="fields-interview" data-fields="interview" hidden="" data-topic="Interview request" data-opening="We would like to request an interview on the following topic." data-closing="Please let us know if you are available for an interview.">
               <div class="fields">
                 <label><span>Media outlet</span><input type="text" maxlength="80" name="finterview_0" autocomplete="off" placeholder="Newspaper or broadcaster"></label>
                 <label><span>Response deadline</span><input type="text" maxlength="80" name="finterview_1" autocomplete="off" placeholder="Date, time and time zone" data-fallback="To be confirmed"></label>
@@ -180,7 +180,7 @@
                 </div>
               </details>
             </div>
-            <div class="fieldset" id="fields-booking" data-fields="booking" hidden="" data-topic="Guest booking" data-opening="We would like to invite a guest from Metanomia to join our program." data-closing="Please let us know about your availability and any arrangements we should make.">
+            <div class="fieldset" id="fields-booking" data-fields="booking" data-topic="Guest booking" data-opening="We would like to invite a guest from Metanomia to join our program." data-closing="Please let us know about your availability and any arrangements we should make.">
               <div class="fields">
                 <label><span>Network or channel</span><input type="text" maxlength="80" name="fbooking_0" autocomplete="off" placeholder="TV, radio, YouTube or podcast"></label>
                 <label><span>Program name</span><input type="text" maxlength="80" name="fbooking_1" autocomplete="off" placeholder="Show or segment title"></label>
