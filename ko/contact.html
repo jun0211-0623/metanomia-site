@@ -123,20 +123,20 @@
         <div id="brief" class="brief">
           <article data-kind="talk" id="panel-talk" data-brief="0">
             <h2>어떤 강연을 준비하고 계신가요?</h2>
-            <p class="tip">일정이나 장소를 비워 두면 메일에 ‘미정’으로 표시됩니다.</p>
+            <p class="tip">강연자, 강연 시간, 일정, 장소 중 비워 둔 항목은 메일에 ‘미정’으로 표시됩니다.</p>
             <div class="fieldset" data-topic="강연 요청" data-opening="다음 행사에 메타노미아의 강연을 요청드립니다." data-closing="강연 가능 여부와 진행 조건을 알려주시면 감사하겠습니다.">
               <div class="fields">
                 <label><span>주최 기관</span><input type="text" maxlength="80" name="ftalk_0" autocomplete="off" placeholder="기관명 또는 행사명"></label>
                 <label><span>참석 대상</span><input type="text" maxlength="80" name="ftalk_1" autocomplete="off" placeholder="예) 금융사 실무자 40명"></label>
                 <label><span>강연 주제</span><input type="text" maxlength="80" name="ftalk_2" autocomplete="off" placeholder="예) 스테이블코인이 바꾸는 국제 결제"></label>
+                <label><span>희망 강연자</span><input name="talk_speaker" type="text" maxlength="100" autocomplete="off" placeholder="예) 오태민 원장" data-fallback="미정"></label>
+                <label><span>예상 강연 시간</span><input name="talk_duration" type="text" maxlength="100" autocomplete="off" placeholder="예) 강연 60분, 질의응답 15분" data-fallback="미정"></label>
                 <label><span>희망 일정</span><input type="text" maxlength="80" name="ftalk_3" autocomplete="off" placeholder="예) 3월 중 평일 오후" data-fallback="미정"></label>
                 <label><span>장소</span><input type="text" maxlength="80" name="ftalk_4" autocomplete="off" placeholder="예) 서울 강남구 또는 온라인" data-fallback="미정"></label>
               </div>
               <details class="extra">
-                <summary>강연자·강연 시간·회신 정보 <span>(선택)</span></summary>
+                <summary>담당자·회신 정보 <span>(선택)</span></summary>
                 <div class="additional">
-                  <label><span>희망 강연자</span><input name="talk_extra0" type="text" maxlength="100" autocomplete="off" placeholder="예) 오태민 원장"></label>
-                  <label><span>예상 강연 시간</span><input name="talk_extra1" type="text" maxlength="100" autocomplete="off" placeholder="예) 강연 60분, 질의응답 15분"></label>
                   <label><span>담당자 이름</span><input name="talk_extra2" type="text" maxlength="100" autocomplete="off" placeholder="이름 또는 담당 부서"></label>
                   <label><span>회신 연락처</span><input name="talk_extra3" type="text" maxlength="100" autocomplete="off" placeholder="이메일 또는 전화번호"></label>
                 </div>
@@ -144,7 +144,7 @@
             </div>
             <div class="formAction">
               <button class="cta16 dark16" data-open="0" type="button" aria-haspopup="dialog" aria-controls="draft">메일 초안 보기<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></button>
-              <p>모든 항목은 선택 사항입니다.</p>
+              <p>초안을 확인한 뒤 직접 보내 주세요.</p>
             </div>
             <div class="sample">
               <div class="tinyArt">

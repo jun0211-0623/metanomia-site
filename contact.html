@@ -125,20 +125,20 @@
         <div id="brief" class="brief">
           <article data-kind="talk" id="panel-talk" data-brief="0">
             <h2>Tell us about your event</h2>
-            <p class="tip">Blank dates or venues show as “To be confirmed”.</p>
+            <p class="tip">If the speaker, duration, date or venue is undecided, leave it blank. The draft will say “To be confirmed”.</p>
             <div class="fieldset" data-topic="Speaking invitation" data-opening="We would like to invite a speaker from Metanomia to our event." data-closing="Could you let us know your availability and terms?">
               <div class="fields">
                 <label><span>Organizer</span><input type="text" maxlength="80" name="ftalk_0" autocomplete="off" placeholder="Organization or event"></label>
                 <label><span>Audience</span><input type="text" maxlength="80" name="ftalk_1" autocomplete="off" placeholder="e.g. 40 finance professionals"></label>
                 <label><span>Topic</span><input type="text" maxlength="80" name="ftalk_2" autocomplete="off" placeholder="e.g. Stablecoins in global trade"></label>
+                <label><span>Preferred speaker</span><input name="talk_speaker" type="text" maxlength="100" autocomplete="off" placeholder="Name or area of expertise" data-fallback="To be confirmed"></label>
+                <label><span>Talk duration</span><input name="talk_duration" type="text" maxlength="100" autocomplete="off" placeholder="e.g. 60 min + 15 min Q&amp;A" data-fallback="To be confirmed"></label>
                 <label><span>Preferred date and time</span><input type="text" maxlength="80" name="ftalk_3" autocomplete="off" placeholder="e.g. Weekdays in March" data-fallback="To be confirmed"></label>
                 <label><span>Venue</span><input type="text" maxlength="80" name="ftalk_4" autocomplete="off" placeholder="e.g. Seoul or online" data-fallback="To be confirmed"></label>
               </div>
               <details class="extra">
-                <summary>Speaker, duration and reply details <span>(optional)</span></summary>
+                <summary>Contact details <span>(optional)</span></summary>
                 <div class="additional">
-                  <label><span>Preferred speaker</span><input name="talk_extra0" type="text" maxlength="100" autocomplete="off" placeholder="Name or area of expertise"></label>
-                  <label><span>Talk duration</span><input name="talk_extra1" type="text" maxlength="100" autocomplete="off" placeholder="e.g. 60 min + 15 min Q&amp;A"></label>
                   <label><span>Contact name</span><input name="talk_extra2" type="text" maxlength="100" autocomplete="off" placeholder="Name or department"></label>
                   <label><span>Reply contact</span><input name="talk_extra3" type="text" maxlength="100" autocomplete="off" placeholder="Email or phone"></label>
                 </div>
@@ -146,7 +146,7 @@
             </div>
             <div class="formAction">
               <button class="cta16 dark16" data-open="0" type="button" aria-haspopup="dialog" aria-controls="draft">Preview email<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></button>
-              <p>All fields are optional.</p>
+              <p>Review the draft before sending.</p>
             </div>
             <div class="sample">
               <div class="tinyArt">
