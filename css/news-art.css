@@ -1,0 +1,364 @@
+/* Loaded only by the two Crypto News indexes and illustrated story pages. */
+.crypto-news-hero,
+.crypto-news-index,
+.crypto-news-article {
+  --news-paper: #f5f5f1;
+  --news-muted: #555e54;
+  --news-width: min(1280px, 100% - 2 * clamp(20px, 5.55vw, 96px));
+  color: var(--ink);
+  letter-spacing: -.025em;
+  overflow-wrap: anywhere;
+}
+html[lang="ko"] :is(.crypto-news-hero, .crypto-news-index, .mn-news-story) {
+  word-break: keep-all;
+}
+
+/* Edition heading, above the lead group. */
+.crypto-news-hero {
+  padding: 0;
+  color: var(--ink);
+  background: var(--news-paper);
+  border: 0;
+}
+:is(.crypto-news-hero, .crypto-news-index) > .container {
+  padding: 0;
+  width: var(--news-width);
+  max-width: none;
+  position: relative;
+}
+.crypto-news-hero > .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+  padding-block: 34px 26px;
+  border-bottom: 2px solid var(--ink);
+}
+.crypto-news-hero__title {
+  margin: 0;
+  color: var(--ink);
+  font: 740 clamp(36px, 3.4vw, 47px)/1.2 var(--sans);
+  letter-spacing: -.052em;
+}
+.crypto-news-hero__intro {
+  color: #444a42;
+  max-width: min(57%, 550px);
+  margin-top: 0;
+  font: 560 17px/1.5 var(--sans);
+  text-align: right;
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+.crypto-news-hero__eyebrow,
+.crypto-news-index .mn-news-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.crypto-news-index { padding: 0 0 clamp(48px, 6vw, 82px); }
+.crypto-news-index__head, .mn-news-earlier {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 32px 0 16px;
+  border-bottom: 2px solid var(--ink);
+}
+.crypto-news-index__label {
+  font-size: 24px;
+  line-height: 1.35;
+  letter-spacing: -.04em;
+  text-transform: none;
+  scroll-margin-top: 106px;
+}
+.crypto-news-index__count {
+  font-size: 15px;
+  color: var(--news-muted);
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+.mn-news-topic::before, .crypto-news-index__label::before, .crypto-news-thought__label::before {
+  display: inline-block;
+  content: "";
+  width: .48em;
+  height: .94em;
+  margin: 0 .54em 0 .14em;
+  background: var(--accent);
+  transform: skew(-14deg);
+  vertical-align: -.07em;
+}
+
+/* Existing list controller still owns sorting, language links and 20-item pages. */
+.mn-news-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.52fr) minmax(0, 1fr);
+  gap: 36px;
+  align-items: center;
+  padding: 30px 0 42px;
+  background: var(--news-paper);
+  box-shadow: 0 0 0 100vmax var(--news-paper);
+  clip-path: inset(0 -100vmax);
+}
+.crypto-news-card {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+  padding: 0;
+  border: 0;
+}
+.crypto-news-card:focus-visible, .mn-news-back:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+}
+.crypto-news-card:is(:hover,:focus-visible) .crypto-news-card__title {
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 5px;
+}
+.mn-news-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px 11px;
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 570;
+  letter-spacing: 0;
+}
+.mn-news-topic { color: var(--ink); font-weight: 720; }
+.crypto-news-card__date {
+  color: var(--news-muted);
+  font: inherit;
+}
+.mn-news-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 32 / 37;
+  object-fit: cover;
+}
+.mn-news-term { white-space: nowrap; }
+.crypto-news-card__title {
+  font: 680 21px/1.35 var(--sans);
+  letter-spacing: -.036em;
+  text-wrap: pretty;
+}
+.mn-news-lead.mn-has-art { grid-template-columns: 44% minmax(0, 1fr); gap: 29px; }
+.mn-news-lead .crypto-news-card__title {
+  margin: 18px 0 15px;
+  font-size: clamp(27px, 2.52vw, 39px);
+  font-weight: 735;
+  line-height: 1.29;
+  letter-spacing: -.048em;
+  text-wrap: balance;
+}
+.mn-news-lead .crypto-news-card__excerpt {
+  margin-top: 0;
+  color: #50574e;
+  font: 470 17px/1.6 var(--sans);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+html[lang="ko"] .mn-news-lead .crypto-news-card__excerpt { text-align: start; }
+.mn-news-read { display: inline-block; margin-top: 24px; font-size: 16px; font-weight: 670; }
+.mn-news-read::after { content: "→"; margin-inline-start: 14px; }
+.mn-news-stack {
+  display: grid;
+  padding-left: 32px;
+  border-left: 1px solid #cacdc5;
+}
+.mn-news-side { padding-block: 16px; border-bottom: 1px solid #cdd0c9; }
+.mn-news-side:first-child { padding-top: 0; }
+.mn-news-side:last-child { padding-bottom: 0; }
+.mn-news-side.mn-has-art { grid-template-columns: 92px minmax(0,1fr); }
+.mn-news-side .mn-news-meta, .mn-news-row .mn-news-meta { font-size: 14px; }
+.mn-news-side .mn-news-topic { color: #4d5749; }
+.mn-news-side .mn-news-topic::before { display: none; }
+.mn-news-side .mn-news-topic::after { content: "·"; margin-left: 11px; }
+.mn-news-side .crypto-news-card__title, .mn-news-row.mn-has-art .crypto-news-card__title { margin-top: 6px; }
+.mn-news-row {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 18px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+.mn-news-row:not(.mn-has-art) > div {
+  display: grid;
+  grid-template-columns: 137px minmax(0,1fr);
+  align-items: center;
+  gap: 18px;
+}
+.mn-news-row.mn-has-art {
+  grid-template-columns: 78px minmax(0,1fr) auto;
+  padding: 17px 0;
+}
+.mn-news-row .crypto-news-card__arrow { width: 32px; height: 32px; border: 0; }
+.mn-news-row:is(:hover,:focus-visible) .crypto-news-card__arrow { background: transparent; }
+
+/* Reading page. The original article, sources and previous/next links remain. */
+.crypto-news-article { padding: 0 0 clamp(58px, 7vw, 94px); }
+.crypto-news-article > .container { width: min(1020px, var(--news-width)); padding: 0; }
+.crypto-news-article__inner { max-width: none; }
+.mn-news-back, .mn-news-story {
+  display: block;
+  background: var(--news-paper);
+  box-shadow: 0 0 0 100vmax var(--news-paper);
+  clip-path: inset(0 -100vmax);
+}
+.mn-news-back {
+  padding: 28px 0 18px;
+  font-weight: 670;
+  line-height: 1.5;
+}
+.mn-news-back:focus-visible { outline-offset: -3px; }
+.mn-news-back:hover { text-decoration: underline; text-underline-offset: 4px; }
+.mn-news-story {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 44px;
+  padding: 26px 0 35px;
+  border-top: 2px solid var(--ink);
+}
+.mn-news-story .crypto-news-article__header { padding: 0; border: 0; }
+.mn-news-story .mn-news-topic { font-size: 15px; margin-right: 11px; }
+.mn-news-story .crypto-news-article__date {
+  display: inline;
+  color: var(--news-muted);
+  font-size: 15px;
+  font-weight: 560;
+  letter-spacing: 0;
+}
+.mn-news-story .crypto-news-article__title {
+  margin-top: 19px;
+  font: 735 clamp(32px, 3.35vw, 50px)/1.27 var(--sans);
+  letter-spacing: -.05em;
+  text-wrap: balance;
+}
+.crypto-news-article__inner > :is(.crypto-news-article__body, .crypto-news-thought, .crypto-news-sources, .crypto-news-pagination) {
+  max-width: 760px;
+  margin-inline: auto;
+}
+.crypto-news-article__body { padding: 36px 0 40px; }
+.crypto-news-article__body p, .crypto-news-thought__body {
+  color: var(--ink);
+  font: 440 20px/1.78 var(--sans);
+  white-space: normal;
+  letter-spacing: -.02em;
+}
+.crypto-news-article__body p + p, .crypto-news-thought__body p + p { margin-top: 1.2em; }
+.crypto-news-thought { background: #f4f5ef; padding: 26px; }
+.crypto-news-thought__label { display: block; color: var(--ink); font-size: 24px; letter-spacing: -.04em; line-height: 1.35; }
+.crypto-news-thought__body { margin-top: 12px; }
+.crypto-news-sources { margin-top: 38px; }
+/* Citations in Chinese may contain no spaces. Allow those titles to wrap
+   independently of the Korean article's word-boundary rules. */
+.crypto-news-sources .crypto-news-sources__link {
+  word-break: normal;
+  overflow-wrap: anywhere;
+  font-size: clamp(16px, 1.5vw, 19px);
+}
+.crypto-news-pagination { margin-top: 38px; }
+
+html[lang="en"] .crypto-news-card__title { letter-spacing: -.022em; }
+html[lang="en"] .mn-news-side .crypto-news-card__title { font-size: 19px; line-height: 1.24; }
+html[lang="en"] .mn-news-lead .crypto-news-card__title { font-size: clamp(24px,2.3vw,35px); line-height: 1.16; }
+html[lang="en"] .mn-news-story .crypto-news-article__title {
+  font-size: clamp(31px,3.1vw,46px);
+  line-height: 1.16;
+  letter-spacing: -.038em;
+}
+
+@media (max-width: 1140px) {
+  .mn-news-feature { gap: 21px; }
+  .mn-news-stack { padding-left: 20px; }
+  .mn-news-lead.mn-has-art { gap: 18px; }
+  .mn-news-side.mn-has-art { grid-template-columns: 76px minmax(0,1fr); gap: 14px; }
+  .mn-news-side .crypto-news-card__title,
+  html[lang="en"] .mn-news-side .crypto-news-card__title { font-size: 18px; }
+}
+@media (max-width: 920px) {
+  .crypto-news-hero__intro {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .mn-news-feature { display: block; padding: 22px 0 8px; }
+  .mn-news-stack { margin-top: 24px; padding: 0; border: 0; }
+  .mn-news-side, .mn-news-side:first-child, .mn-news-side:last-child {
+    padding: 14px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 0;
+  }
+  .mn-news-side.mn-has-art { grid-template-columns: 80px minmax(0,1fr); gap: 16px; }
+  .mn-news-story { gap: 20px; grid-template-columns: minmax(0,1.5fr) minmax(0,1fr); }
+  .mn-news-row:not(.mn-has-art) > div { grid-template-columns: 108px minmax(0,1fr); }
+}
+@media (max-width: 610px) {
+  .crypto-news-hero > .container { padding-block: 23px 15px; }
+  .crypto-news-hero__title { font-size: 32px; }
+  .mn-news-feature { padding-top: 18px; }
+  .mn-news-lead.mn-has-art { grid-template-columns: 36% minmax(0, 1fr); gap: 16px; }
+  .mn-news-lead .crypto-news-card__title, html[lang="en"] .mn-news-lead .crypto-news-card__title {
+    font-size: 22px;
+    line-height: 1.32;
+    letter-spacing: -.036em;
+    margin: 10px 0 0;
+  }
+  html[lang="en"] .mn-news-lead .crypto-news-card__title { font-size: 20px; line-height: 1.23; }
+  .mn-news-lead .crypto-news-card__excerpt, .mn-news-read { display: none; }
+  .mn-news-meta, .mn-news-side .mn-news-meta, .mn-news-row .mn-news-meta { font-size: 12px; gap: 4px 7px; }
+  .mn-news-side .mn-news-topic::after { margin-left: 7px; }
+  .mn-news-stack { margin-top: 18px; }
+  .mn-news-row { display: block; padding: 14px 0; }
+  .mn-news-row:not(.mn-has-art) > div { display: block; }
+  .mn-news-row.mn-has-art, .mn-news-side.mn-has-art {
+    display: grid;
+    grid-template-columns: 78px minmax(0,1fr);
+    gap: 14px;
+    padding: 14px 0;
+  }
+  .mn-news-side .crypto-news-card__title, .mn-news-row .crypto-news-card__title,
+  .mn-news-row.mn-has-art .crypto-news-card__title {
+    font-size: 17px;
+    line-height: 1.35;
+    margin-top: 4px;
+    letter-spacing: -.025em;
+  }
+  html[lang="en"] .mn-news-side .crypto-news-card__title,
+  html[lang="en"] .mn-news-row .crypto-news-card__title { font-size: 16px; }
+  .mn-news-row .crypto-news-card__arrow { display: none; }
+  .crypto-news-index__head, .mn-news-earlier { padding: 23px 0 12px; }
+  .crypto-news-index__label { font-size: 20px; scroll-margin-top: 86px; }
+  .crypto-news-index__count { font-size: 13px; }
+  .mn-news-back { padding: 20px 0 12px; font-size: 14px; }
+  .mn-news-story { display: block; padding: 18px 0 22px; }
+  .mn-news-story .crypto-news-article__date, .mn-news-story .mn-news-topic { font-size: 13px; }
+  .mn-news-story .crypto-news-article__title, html[lang="en"] .mn-news-story .crypto-news-article__title {
+    font-size: 29px;
+    line-height: 1.27;
+    margin-top: 12px;
+  }
+  .mn-news-story .mn-news-art { width: min(79%,292px); margin: 18px auto 0; }
+  .crypto-news-article__body { padding: 23px 0 30px; }
+  .crypto-news-article__body p, .crypto-news-thought__body { font-size: 17px; line-height: 1.73; }
+  .crypto-news-thought { padding: 18px; }
+  .crypto-news-thought__label { font-size: 21px; }
+  .crypto-news-article__inner > .crypto-news-thought { margin-inline: 0; }
+}
+@media (max-width: 359px) {
+  .mn-news-lead.mn-has-art { gap: 12px; }
+  .mn-news-side.mn-has-art, .mn-news-row.mn-has-art { grid-template-columns: 66px minmax(0,1fr); gap: 10px; }
+  .mn-news-lead .crypto-news-card__title, html[lang="en"] .mn-news-lead .crypto-news-card__title { font-size: 19px; }
+  .mn-news-side .crypto-news-card__title, .mn-news-row .crypto-news-card__title { font-size: 16px; }
+}

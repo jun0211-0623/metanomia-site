@@ -980,6 +980,10 @@ const archive = new Map([
   ]],
 ])
 
+// Before article illustrations were introduced, these entries used topic art.
+// New articles are not appended to this historical table.
+export const hasLegacyNewsCard = slug => archive.has('crypto-news-' + slug)
+
 function normalize(value) {
   return String(value ?? '').normalize('NFC').replace(/\s+/gu, ' ').trim()
     .replace(/\s+\|\s+(?:메타노미아 크립토 뉴스|Metanomia Crypto News)$/iu, '')

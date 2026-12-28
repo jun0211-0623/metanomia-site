@@ -51,6 +51,12 @@
   var manifestUrl = COPY.manifest;
   var PAGE_SIZE = 20;
   var listItems = [];
+  var artElement = document.getElementById('mn-news-art');
+  var artwork = null;
+  if (listRoot && artElement) {
+    try { artwork = JSON.parse(artElement.textContent); }
+    catch (_) { /* The text-only news list still works without illustrations. */ }
+  }
 
   function text(value) {
     return typeof value === 'string' ? value.trim() : '';
@@ -209,6 +215,50 @@
     listPaginationRoot.hidden = false;
   }
 
+  function newsPart(tag, className, value) {
+    var node = document.createElement(tag);
+    node.className = className;
+    if (value) node.textContent = value;
+    return node;
+  }
+
+  function illustrate(link, item, role, time, copy, summary, arrow) {
+    var art = artwork[itemKey(item)];
+    var meta = newsPart('div', 'mn-news-meta');
+    link.classList.add('mn-news-' + role);
+    if (art && art.src) {
+      var img = newsPart('img', 'mn-news-art');
+      img.alt = art.alt;
+      img.width = 1024;
+      img.height = 1184;
+      img.decoding = 'async';
+      if (role === 'lead') img.fetchPriority = 'high';
+      if (role === 'row') img.loading = 'lazy';
+      img.src = role === 'lead' ? art.src : art.thumb || art.src;
+      link.classList.add('mn-has-art');
+      link.appendChild(img);
+      if (art.topic) meta.appendChild(newsPart('span', 'mn-news-topic', art.topic));
+    }
+    meta.appendChild(time);
+    copy.prepend(meta);
+    if (role === 'lead') {
+      // Keep the original wording. A single complete first sentence avoids
+      // cutting off a short lede in the middle of an abbreviation or a quote.
+      var paragraph = text(item.content).split(/\r?\n/)[0];
+      if (typeof Intl.Segmenter === 'function') {
+        var segmenter = new Intl.Segmenter(isKo ? 'ko' : 'en', { granularity: 'sentence' });
+        var first = segmenter.segment(paragraph)[Symbol.iterator]().next().value;
+        if (first) paragraph = first.segment.trim();
+      }
+      summary.textContent = paragraph;
+      copy.appendChild(newsPart('span', 'mn-news-read', isKo ? '기사와 해석 읽기' : 'Read the story'));
+    } else {
+      summary.hidden = true;
+    }
+    link.appendChild(copy);
+    if (role === 'row') link.appendChild(arrow);
+  }
+
   function renderList(items, page) {
     var count = document.querySelector('[data-crypto-news-count]');
     if (count) count.textContent = COPY.count(items.length);
@@ -221,7 +271,25 @@
     var currentPage = Math.min(Math.max(page, 1), totalPages);
     var start = (currentPage - 1) * PAGE_SIZE;
     var fragment = document.createDocumentFragment();
-    items.slice(start, start + PAGE_SIZE).forEach(function (item) {
+    var featured = artwork && currentPage === 1 && items.length >= 4;
+    var feature, stack;
+    if (artwork) {
+      var head = document.querySelector('.crypto-news-index__head');
+      if (head) head.classList.toggle('mn-news-sr', !!featured);
+      listRoot.classList.toggle('mn-news-first', !!featured);
+    }
+    if (featured) {
+      feature = newsPart('div', 'mn-news-feature');
+      stack = newsPart('div', 'mn-news-stack');
+      fragment.appendChild(feature);
+      if (items.length > 4) {
+        var earlier = newsPart('div', 'mn-news-earlier');
+        earlier.append(newsPart('h2', 'crypto-news-index__label', isKo ? '이전 뉴스' : 'Earlier news'),
+          newsPart('span', 'crypto-news-index__count', COPY.count(items.length)));
+        fragment.appendChild(earlier);
+      }
+    }
+    items.slice(start, start + PAGE_SIZE).forEach(function (item, index) {
       var link = document.createElement('a');
       link.className = 'crypto-news-card';
       link.href = detailUrl(item);
@@ -234,7 +302,15 @@
       var copy = document.createElement('div');
       var title = document.createElement('h2');
       title.className = 'crypto-news-card__title';
-      title.textContent = text(item.title);
+      var headline = text(item.title);
+      if (artwork && isKo && headline.includes('·')) {
+        // Keep short compound terms together so a new line never starts with a middle dot.
+        headline.split(/([가-힣]+(?:·[가-힣]+)+)/).forEach(function (part, i) {
+          title.append(i % 2 && part.length <= 8 ? newsPart('span', 'mn-news-term', part) : part);
+        });
+      } else {
+        title.textContent = headline;
+      }
       var summary = document.createElement('p');
       summary.className = 'crypto-news-card__excerpt';
       summary.textContent = excerpt(item.content, 180);
@@ -245,9 +321,17 @@
       arrow.setAttribute('aria-hidden', 'true');
       arrow.textContent = '→';
 
-      link.append(time, copy, arrow);
-      fragment.appendChild(link);
+      if (artwork) {
+        var role = !featured || index >= 4 ? 'row' : index === 0 ? 'lead' : 'side';
+        illustrate(link, item, role, time, copy, summary, arrow);
+        var parent = role === 'lead' ? feature : role === 'side' ? stack : fragment;
+        parent.appendChild(link);
+      } else {
+        link.append(time, copy, arrow);
+        fragment.appendChild(link);
+      }
     });
+    if (featured) feature.appendChild(stack);
     listRoot.replaceChildren(fragment);
     renderListPagination(items.length, currentPage);
     updateListLanguageLinks(currentPage);

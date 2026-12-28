@@ -94,8 +94,11 @@ ENGLISH_ITEM_FIELDS = {
 ALLOWED_PUBLICATION_PATHS = {
     "data/crypto-news.json",
     "data/crypto-news.en.json",
+    "data/news-art.json",
+    ".newsroom/translation-state.json",
     "sitemap.xml",
 }
+ALLOWED_ART_RE = re.compile(r"images/news/20\d{2}-\d{2}-\d{2}-crypto-news-[0-9a-f]{10}\.webp")
 ALLOWED_PUBLICATION_PAGE_RE = re.compile(
     r"^(?:ko/)?crypto-news-20\d{2}-\d{2}-\d{2}-crypto-news-[0-9a-f]{10}\.html$"
 )
@@ -607,7 +610,9 @@ def validate_publish_id(publish_id: str) -> str:
 
 
 def publication_path_allowed(path: str) -> bool:
-    return path in ALLOWED_PUBLICATION_PATHS or bool(ALLOWED_PUBLICATION_PAGE_RE.fullmatch(path))
+    return path in ALLOWED_PUBLICATION_PATHS or bool(
+        ALLOWED_PUBLICATION_PAGE_RE.fullmatch(path) or ALLOWED_ART_RE.fullmatch(path)
+    )
 
 
 def parse_safe_name_status(output: str, label: str) -> list[str]:
@@ -764,6 +769,14 @@ def command_prepare(args: argparse.Namespace) -> None:
         atomic_write_json(args.metadata_output, metadata)
     if args.github_output:
         append_github_outputs(args.github_output, metadata)
+    if metadata["added_count"] and not args.github_output:
+        print(
+            f"Illustrations required for {metadata['added_count']} new article(s). "
+            "Use the publication project's news_publish.py with this --metadata-output. "
+            "Have the publishing agent prepare, generate and inspect A/B, then install one "
+            "winner per new slug before bilingual verification. See docs/news-art.md.",
+            file=sys.stderr,
+        )
 
 
 def command_install(args: argparse.Namespace) -> None:
@@ -793,6 +806,7 @@ def verify_korean_pages(repository: Path) -> None:
     ]
     if missing:
         raise PublishValidationError("Published static article pages are missing: " + ", ".join(missing[:5]))
+    verify_news_art(repository)
 
 
 def verify_static_pages(repository: Path) -> None:
@@ -829,6 +843,25 @@ def verify_static_pages(repository: Path) -> None:
         preview = ", ".join(missing[:5])
         suffix = f" (+{len(missing) - 5} more)" if len(missing) > 5 else ""
         raise PublishValidationError(f"Bilingual static article pages are missing: {preview}{suffix}.")
+    verify_news_art(repository)
+
+
+def verify_news_art(repository: Path) -> None:
+    # The website includes this validator. Standalone manifest fixtures do not.
+    checker = repository / "scripts/news-art-registry.mjs"
+    if checker.is_file():
+        try:
+            result = subprocess.run(
+                ["node", str(checker.resolve())], cwd=repository, capture_output=True,
+                text=True, encoding="utf-8", errors="replace", timeout=60,
+            )
+        except (OSError, subprocess.TimeoutExpired) as exc:
+            raise PublishValidationError(f"Could not check selected news artwork: {exc}") from exc
+        if result.returncode:
+            raise PublishValidationError(
+                "Complete the A/B selection before publishing. See docs/news-art.md. "
+                + result.stderr[:1000]
+            )
 
 
 def build_parser() -> argparse.ArgumentParser:

@@ -6,7 +6,9 @@ import { pathToFileURL } from 'node:url'
 import { createHash } from 'node:crypto'
 import { sectionCopy } from './share/sections.mjs'
 import { newsCopy } from './share/news.mjs'
-import { createRenderer } from './share/render.mjs'
+import { createRenderer, newsThumbnail } from './share/render.mjs'
+import { loadNewsArt, homeNewsArt } from './news-art-registry.mjs'
+import { applyNewsArt } from './news-art.mjs'
 
 const site = 'https://metanomia.org'
 const output = 'images/share/generated'
@@ -165,11 +167,15 @@ async function* documents(root) {
 }
 
 export async function build(root = process.cwd()) {
+  const artBySlug = await loadNewsArt(root)
   const render = await createRenderer(root)
   const results = [],
     topics = new Map(),
     written = new Map()
   await mkdir(join(root, output), { recursive: true })
+  for (const {src,thumb} of Object.values(artBySlug)) {
+    await writeFile(join(root,thumb), await newsThumbnail(join(root,src)))
+  }
   for await (const row of documents(root)) {
     const { path, route, key, lang } = row
     const html = await readFile(path, 'utf8')
@@ -195,6 +201,11 @@ export async function build(root = process.cwd()) {
         date,
         topic: lang === 'ko' ? '크립토 뉴스' : 'Crypto News',
       }
+      const artwork = artBySlug[slug.slice('crypto-news-'.length)]
+      if (artwork) {
+        copy.art = artwork.src
+        copy.artAlt = artwork[lang]
+      }
     } else if (article.test(key)) copy = reportCopy(info)
     else copy = sectionCopy(info)
     if (!copy.title || !copy.topic) throw Error('Missing share text for ' + route)
@@ -209,7 +220,9 @@ export async function build(root = process.cwd()) {
     const alt = [copy.topic, copy.date, copy.title.replaceAll('|', ' '), copy.foot, copy.artAlt]
       .filter(Boolean)
       .join(' · ')
-    const page = withCard(html, url, alt, !!n)
+    let page = withCard(html, url, alt, !!n)
+    if (n || key === '/crypto-news') page = applyNewsArt(page, {lang,route,artBySlug})
+    if (route === '/ko' || route === '/en') page = homeNewsArt(page, artBySlug)
     if (page !== html) await writeFile(path, page)
     results.push({
       route,

@@ -100,7 +100,7 @@ export async function createRenderer(root) {
     }
     if (!cache.has(art)) {
       let path
-      if (/^\/images\/(?:reports|people)\/[\w./-]+\.(?:png|webp|jpe?g)$/i.test(art)) {
+      if (/^\/images\/(?:reports|people|news)\/[\w./-]+\.(?:png|webp|jpe?g)$/i.test(art)) {
         path = resolve(root, '.' + art)
         if (!path.startsWith(resolve(root, 'images') + sep) || art.includes('..'))
           throw Error('Invalid art path')
@@ -169,4 +169,15 @@ export async function createRenderer(root) {
       },
     }
   }
+}
+
+// Thumbnails come from the selected asset. No separate thumbnail is sent to the repository.
+export async function newsThumbnail(path) {
+  const img = await loadImage(path)
+  if (img.width !== 1024 || img.height !== 1184) throw Error('Unexpected news artwork size: '+path)
+  const canvas = createCanvas(224, 259)
+  const brush = canvas.getContext('2d')
+  brush.imageSmoothingQuality = 'high'
+  brush.drawImage(img,0,0,224,259)
+  return canvas.toBuffer('image/webp', 86)
 }

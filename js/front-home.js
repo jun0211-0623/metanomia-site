@@ -183,6 +183,7 @@
   async function refreshNews() {
     const grid = main.querySelector('.newsgrid');
     if (!grid) return;
+    const illustrated = new Set((grid.dataset.newsThumbs || '').split(','));
     const payload = await read(ko ? '/data/crypto-news.json' : '/data/crypto-news.en.json', true);
     const seen = new Set();
     const stories = payload.items.filter(item => {
@@ -190,7 +191,7 @@
       seen.add(item.slug);
       return true;
     }).map(item => ({
-      date: item.date_kst, title: item.title,
+      date: item.date_kst, title: item.title, slug: item.slug,
       href: root + '/crypto-news-' + item.slug,
       thought: String(item.metanomia_thought || '').trim()
     })).sort(newest).slice(0, 2);
@@ -203,6 +204,21 @@
       time.dateTime = item.date;
       time.textContent = showDate(item.date);
       link.querySelector('h3').textContent = item.title;
+      if (illustrated.has(item.slug)) {
+        const pic = document.createElement('img');
+        pic.alt = '';
+        pic.loading = 'lazy';
+        pic.decoding = 'async';
+        pic.width = 224;
+        pic.height = 259;
+        pic.addEventListener('error', () => {
+          pic.remove();
+          link.classList.remove('has-news-art');
+        }, { once: true });
+        pic.src = '/images/share/generated/thumb-' + item.slug + '.webp';
+        link.classList.add('has-news-art');
+        link.prepend(pic);
+      }
       return link;
     });
     const first = stories[0];

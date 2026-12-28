@@ -502,6 +502,13 @@ class PublishCryptoNewsTests(unittest.TestCase):
             with self.assertRaisesRegex(publisher.PublishValidationError, "allowlist"):
                 publisher.find_applied_publish_id(Path("."), payload()["publish_id"])
 
+    def test_news_art_only_allows_the_public_registry_and_named_webps(self) -> None:
+        self.assertTrue(publisher.publication_path_allowed("data/news-art.json"))
+        self.assertTrue(publisher.publication_path_allowed("images/news/2026-12-28-crypto-news-0123456789.webp"))
+        for path in ("images/news/A.webp", "images/news/2026-12-28-crypto-news-0123456789-B.webp",
+                     "images/news/../secret.webp", "selection.json", "data/briefs.json"):
+            self.assertFalse(publisher.publication_path_allowed(path))
+
     def test_no_change_is_a_valid_guard_result(self) -> None:
         with patch.object(publisher, "run_git", return_value=""):
             self.assertEqual(publisher.guard_worktree(Path(".")), [])
