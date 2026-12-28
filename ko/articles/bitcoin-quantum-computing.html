@@ -13,7 +13,7 @@
   <meta name="theme-color" content="#000000" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>비트코인은 양자컴퓨팅 시대에도 살아남을 수 있는가 | 메타노미아 보고서</title>
-  <meta name="description" content="양자컴퓨터는 비트코인 보안의 어떤 전제를 흔들까?" />
+  <meta name="description" content="비트코인은 누구도 마음대로 규칙을 바꿀 수 없다는 믿음 위에 서 있다. 양자컴퓨터에 대비해 그 규칙을 바꿔야 한다면 어떻게 합의할 것인가?" />
   <link rel="canonical" href="https://metanomia.org/ko/articles/bitcoin-quantum-computing" />
   <link rel="alternate" hreflang="ko" href="https://metanomia.org/ko/articles/bitcoin-quantum-computing" />
   <link rel="alternate" hreflang="en" href="https://metanomia.org/articles/bitcoin-quantum-computing" />
@@ -25,13 +25,13 @@
   <meta property="og:site_name" content="Metanomia" />
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:title" content="비트코인은 양자컴퓨팅 시대에도 살아남을 수 있는가 | 메타노미아 보고서" />
-  <meta property="og:description" content="양자컴퓨터는 비트코인 보안의 어떤 전제를 흔들까?" />
+  <meta property="og:description" content="비트코인은 누구도 마음대로 규칙을 바꿀 수 없다는 믿음 위에 서 있다. 양자컴퓨터에 대비해 그 규칙을 바꿔야 한다면 어떻게 합의할 것인가?" />
   <meta property="og:url" content="https://metanomia.org/ko/articles/bitcoin-quantum-computing" />
   <meta property="og:image" content="https://metanomia.org/images/reports/may2-2026-hero.webp?v=20261215-covers" />
   <meta property="og:image:alt" content="비트코인 표시가 있는 등대 오른쪽으로 파도와 가느다란 파형이 밀려온다." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="비트코인은 양자컴퓨팅 시대에도 살아남을 수 있는가 | 메타노미아 보고서" />
-  <meta name="twitter:description" content="양자컴퓨터는 비트코인 보안의 어떤 전제를 흔들까?" />
+  <meta name="twitter:description" content="비트코인은 누구도 마음대로 규칙을 바꿀 수 없다는 믿음 위에 서 있다. 양자컴퓨터에 대비해 그 규칙을 바꿔야 한다면 어떻게 합의할 것인가?" />
   <meta name="twitter:image" content="https://metanomia.org/images/reports/may2-2026-hero.webp?v=20261215-covers" />
   <meta name="twitter:image:alt" content="비트코인 표시가 있는 등대 오른쪽으로 파도와 가느다란 파형이 밀려온다." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -42,6 +42,8 @@
   <link rel="stylesheet" href="/style.css?v=20261005-1" />
   <link rel="stylesheet" href="/css/report-film.css" />
   <script src="/js/report-film.js?v=f6fb57fd542a" defer></script>
+  <link rel="stylesheet" href="/css/december-brief.css?v=f705d9a59abf" />
+  <link rel="stylesheet" href="/css/report-brief.css?v=454923f8960f" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
@@ -107,27 +109,20 @@
   </header>
 
   <!-- ================= ARTICLE HEADER ================= -->
-  <article class="article" id="main-content">
-    <div class="container">
-      <div class="article__inner">
-        <span class="article__cat">FINDINGS</span>
-        <h1 class="article__title quantum-report-title" aria-label="비트코인은 양자컴퓨팅 시대에도 살아남을 수 있는가"><span class="quantum-report-title__line">비트코인은 양자컴퓨팅 시대에도</span><span class="quantum-report-title__line">살아남을 수 있는가</span></h1>
-        <p class="article__sub">양자 위협과 비트코인 보안의 진화</p>
-        <div class="article__bar">
-          <a class="btn" href="/pdfs/Metanomia_MAY-2-2026_computer_KOR_v3.0_final.pdf" target="_blank" rel="noopener">PDF 보기</a>
-          <span class="article__meta"><span>2026년 5월</span></span>
-          <a class="article__extlink" href="/pdfs/Metanomia_MAY-2-2026_computer_KOR_v3.0_final.pdf" target="_blank" rel="noopener" aria-label="새 탭에서 PDF 열기">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></svg>
-          </a>
-        </div>
-        <div class="article__author">
-          <img class="article__avatar" src="/images/people/kim-yonkyung.webp" alt="" loading="lazy" decoding="async">
-          <div>
-            <div class="article__author-name"><a href="/ko/people/yonkyung-kim">김연경</a>, <a href="/ko/people/hyemin-son">손혜민</a></div>
-            <div class="article__author-role">연구진 · 메타노미아 · 교신저자 오태민</div>
+  <main class="dec-brief rb-catalog" id="main-content">
+    <article aria-labelledby="report-title">
+      <div class="rb-top"><div class="rb-width rb-split">
+        <div class="rb-mast">
+          <div class="rb-series"><span class="article__cat">FINDINGS</span><i></i><span class="article__meta"><span>2026년 5월</span></span></div>
+          <h1 class="article__title" id="report-title">비트코인은 <span class="rb-mark">양자컴퓨팅</span> 시대에도 살아남을 수 있는가</h1>
+          <p class="rb-sub">양자 위협과 비트코인 보안의 진화</p>
+          <p class="rb-lede">비트코인은 누구도 마음대로 규칙을 바꿀 수 없다는 믿음 위에 서 있다. 양자컴퓨터에 대비해 그 규칙을 바꿔야 한다면 어떻게 합의할 것인가?</p>
+          <div class="rb-by">
+            <div class="rb-author rb-multi"><img src="/images/people/kim-yonkyung.webp" alt="" width="49" height="49" decoding="async">
+              <div><div class="article__author-name"><a href="/ko/people/yonkyung-kim">김연경</a>, <a href="/ko/people/hyemin-son">손혜민</a></div><div class="article__author-role">교신저자 <a href="/ko/people/taemin-oh">오태민</a></div></div>
+            </div><a class="rb-pdf rb-dark" href="/pdfs/Metanomia_MAY-2-2026_computer_KOR_v3.0_final.pdf" target="_blank" rel="noopener" aria-label="원문 보기 (PDF, 새 탭)">원문 보기 <span>PDF</span><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5h13v13"/></svg></a>
           </div>
         </div>
-
         <figure class="report-film" id="report-video" aria-label="보고서 예고편">
           <div class="article__hero">
             <img src="/images/reports/may2-2026-hero.webp?v=20261215-covers" alt="비트코인 표시가 있는 등대 오른쪽으로 파도와 가느다란 파형이 밀려온다." loading="lazy" decoding="async">
@@ -137,58 +132,66 @@
               <a href="/videos/may2-2026-bdc13d6e620d-ko.mp4">영상 열기 (MP4)</a>
             </video>
             <button class="report-film__play" type="button" hidden aria-label="보고서 예고편 재생, 21초">
-              <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true" focusable="false"><circle cx="36" cy="36" r="35" fill="currentColor"/><path d="M29 22L51 36 29 50Z" fill="#132749"/></svg>
+              <span class="rb-cue"><i><svg width="14" height="16" viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M4 2L18 10 4 18Z"/></svg></i>예고편 재생 <time datetime="PT21S">0:21</time></span>
             </button>
           </div>
-          <figcaption id="report-film-caption" style="align-items:center;row-gap:8px">
-            <span><strong>보고서 예고편</strong> <time datetime="PT21S">0:21</time></span>
-            <span style="display:inline-flex;align-items:center;gap:9px;max-width:100%;min-width:0"><img src="/images/brand/mia-72e10544efa6.webp" width="36" height="36" alt="" style="width:36px;height:36px;flex:none;object-fit:contain;border-radius:100%;background:#faf6ea" loading="lazy" decoding="async"><span style="min-width:0;word-break:keep-all;overflow-wrap:anywhere;line-height:1.4"><span style="display:block;color:var(--ink);font-weight:500;text-wrap:balance">내레이션　메타노미아 AI 연구원 미아</span></span></span>
-          </figcaption>
-          <details>
-            <summary>예고편 대본 읽기</summary>
-            <p>양자컴퓨터가 비트코인의 개인 키를 알아낸다고 가정해 보죠. 정작 그 키를 잃어버린 주인은 코인을 옮길 수 없습니다.</p>
-            <p>이때도 서명만 맞으면 주인으로 인정해야 할까요? 이번 보고서에서는 비트코인의 보안 규칙을 바꾸려면 어떤 합의가 필요한지 살펴봅니다.</p>
-          </details>
+          <figcaption id="report-film-caption" class="rb-caption">
+            <span class="rb-credit"><img src="/images/brand/mia-72e10544efa6.webp" alt="" width="32" height="32" loading="lazy" decoding="async"><span>내레이션 <strong>AI 연구원 미아</strong></span></span>
+            <details><summary>예고편 대본<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg></summary><div class="rb-script"><p>양자컴퓨터가 비트코인의 개인 키를 알아낸다고 가정해 보죠. 정작 그 키를 잃어버린 주인은 코인을 옮길 수 없습니다.</p>
+            <p>이때도 서명만 맞으면 주인으로 인정해야 할까요? 이번 보고서에서는 비트코인의 보안 규칙을 바꾸려면 어떤 합의가 필요한지 살펴봅니다.</p></div></details></figcaption>
         </figure>
-        <p class="report-question">양자컴퓨터는 비트코인 보안의 어떤 전제를 흔들까?</p>
-
-        <div class="article__body">
-          <h2>본문 발췌</h2>
-          <p>비트코인은 해킹당한 적이 있는가. 뉴스 헤드라인만 보면 그렇다고 믿기 쉽다. 2013년 CNBC는 시장 과열 이후 마운트곡스(Mt. Gox)의 보안 사고로 가격이 흔들리던 국면을 전하면서 기사 제목을 아예 ‘비트코인이 해킹당했다(Bitcoin Hacked)’라고 붙였다. 제목만 읽으면 비트코인이라는 프로토콜 자체가 뚫린 것처럼 보인다. 그때의 사건이 단발적 보안 사고였다면, 2014년의 마운트곡스 사태는 붕괴에 가까웠다. 당시 세계 최대 비트코인 거래소였던 마운트곡스에서 고객 자산을 포함해 약 85만 개의 비트코인이 사라졌다. 당시 금액으로 약 4.8억 달러, 전체 유통량의 약 7%에 해당하는 물량이었다. 많은 보도는 이를 ‘거래소의 파산’ 혹은 ‘거래소 해킹’으로 전했지만, 대중에게는 ‘비트코인 해킹’으로 압축되어 각인됐다. 2016년에는 또 다른 대형 거래소 비트파이넥스(Bitfinex)에서도 약 12만 개의 비트코인이 탈취되며 같은 프레임이 반복됐다.</p>
+      </div></div>
+      <div class="rb-width">
+        <div class="rb-insight">
+          <section aria-labelledby="brief-heading">
+            <h2 id="brief-heading">연구 요약</h2>
+            <div class="rb-point"><h3>핵심 질문</h3><div><p>비트코인은 양자컴퓨터에 대비하면서도 누구도 임의로 규칙을 바꿀 수 없다는 원칙을 어떻게 지킬 수 있는가?</p></div></div>
+            <div class="rb-point"><h3>연구자의 해석</h3>
+              <ol class="rb-views">
+                <li><div class="rb-view-head"><strong>불변성의 의미</strong><span class="rb-pages"><a href="/pdfs/Metanomia_MAY-2-2026_computer_KOR_v3.0_final.pdf#page=31" target="_blank" rel="noopener" aria-label="불변성의 의미 근거, 보고서 31쪽, PDF 새 탭">31쪽<svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5h13v13"/></svg></a></span></div><p>저자들은 비트코인의 불변성이 합의 없이는 누구도 규칙을 바꿀 수 없다는 데 있다고 본다. 소유권을 지키려면 오히려 서명 규칙을 바꿔야 할 수도 있다.</p></li>
+                <li><div class="rb-view-head"><strong>멈춰 있는 코인의 소유권</strong><span class="rb-pages"><a href="/pdfs/Metanomia_MAY-2-2026_computer_KOR_v3.0_final.pdf#page=29" target="_blank" rel="noopener" aria-label="멈춰 있는 코인의 소유권 근거, 보고서 29쪽, PDF 새 탭">29쪽<svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5h13v13"/></svg></a><a href="/pdfs/Metanomia_MAY-2-2026_computer_KOR_v3.0_final.pdf#page=30" target="_blank" rel="noopener" aria-label="멈춰 있는 코인의 소유권 근거, 보고서 30쪽, PDF 새 탭">30쪽<svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5h13v13"/></svg></a></span></div><p>거래 기록만으로는 오랫동안 보유한 코인과 열쇠를 잃어버린 코인을 구별하기 어렵다. 움직임이 없다는 이유로 코인을 재분배하면 소유권을 다시 판정하는 셈이다.</p></li>
+                <li><div class="rb-view-head"><strong>체인의 정통성</strong><span class="rb-pages"><a href="/pdfs/Metanomia_MAY-2-2026_computer_KOR_v3.0_final.pdf#page=29" target="_blank" rel="noopener" aria-label="체인의 정통성 근거, 보고서 29쪽, PDF 새 탭">29쪽<svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5h13v13"/></svg></a></span></div><p>체인이 갈라지면 거래소와 상장지수펀드(ETF) 발행사의 선택이 시장에 영향을 줄 수 있다. 저자들은 이들의 결정만으로 공동체 전체의 합의가 성립하지는 않는다고 본다.</p></li>
+              </ol>
+            </div>
+            <div class="rb-point"><h3>남은 쟁점</h3><div><p>오랫동안 움직이지 않은 코인을 공공 기금으로 돌리자는 제안이 나온다면, 누가 분실 여부를 판정하고 기금을 관리할 권한을 갖는가?</p>
+              <a class="rb-jump" href="#related-research">12월호와 함께 읽기<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg></a></div></div>
+            <details class="rb-original rb-about"><summary>보고서 소개 전문<svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="article__body"><p>비트코인의 발행량 상한과 반감기 일정은 예측할 수 있다. 저자들은 이런 예측 가능성이 장기적인 신뢰를 쌓는 데 기여했다고 본다. 양자컴퓨터에 대비하는 과정에서도 그 신뢰를 지킬 수 있는가?</p>
+              <p>보고서는 비트코인이 과거에 규칙을 바꾼 과정과 양자 내성 서명으로 전환할 때의 과제를 살펴본다. 특히 새 방식으로 옮기지 않은 코인을 두고 소유권과 보안, 경제적 안정성이 어떻게 충돌하는지 네 가지 선택지를 비교한다.</p>
+              <p>합의에 실패해 체인이 갈라지는 시나리오에서는 어느 쪽이 비트코인이라는 이름을 이어받을지도 쟁점이다. 저자들은 금융기관의 선택과 직접 코인을 보관하는 이용자, 노드 운영자 등의 동의가 어떤 관계에 있는지 묻는다.</p></div></details>
+            <details class="rb-original rb-excerpt"><summary>본문 발췌<svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><div class="article__body"><p>비트코인은 해킹당한 적이 있는가. 뉴스 헤드라인만 보면 그렇다고 믿기 쉽다. 2013년 CNBC는 시장 과열 이후 마운트곡스(Mt. Gox)의 보안 사고로 가격이 흔들리던 국면을 전하면서 기사 제목을 아예 ‘비트코인이 해킹당했다(Bitcoin Hacked)’라고 붙였다. 제목만 읽으면 비트코인이라는 프로토콜 자체가 뚫린 것처럼 보인다. 그때의 사건이 단발적 보안 사고였다면, 2014년의 마운트곡스 사태는 붕괴에 가까웠다. 당시 세계 최대 비트코인 거래소였던 마운트곡스에서 고객 자산을 포함해 약 85만 개의 비트코인이 사라졌다. 당시 금액으로 약 4.8억 달러, 전체 유통량의 약 7%에 해당하는 물량이었다. 많은 보도는 이를 ‘거래소의 파산’ 혹은 ‘거래소 해킹’으로 전했지만, 대중에게는 ‘비트코인 해킹’으로 압축되어 각인됐다. 2016년에는 또 다른 대형 거래소 비트파이넥스(Bitfinex)에서도 약 12만 개의 비트코인이 탈취되며 같은 프레임이 반복됐다.</p>
           <p>그러나 이 사건들에서 뚫린 것은 비트코인 네트워크가 아니라 거래소의 서버였다. 거래소는 사용자들의 비트코인을 중앙화된 서버에 모아 보관하는 사기업이다. 비유하자면, 금고 안에 여러 사람의 금을 모아둔 보관소가 도둑을 맞은 것이지 금이라는 금속의 속성 자체가 깨진 것이 아니다. 해커가 공격한 것은 기업의 보안 체계, 즉 서버 관리와 내부 통제의 허점이었지 비트코인의 암호학적 구조가 아니었다.</p>
           <p>비트코인 네트워크 자체는 2009년 1월 3일 출범 이래 단 한 번도 해킹당한 적이 없다. 이것이 의미하는 바를 곱씹어볼 필요가 있다. 비트코인 네트워크는 16년 넘게 매 10분마다 쉬지 않고 블록을 생성해 왔다. 그 위에 쌓인 자산의 가치는 시가총액 기준 (2026년 5월) 약 1.6조 달러에 이른다. 이 네트워크의 암호를 깨뜨릴 수 있는 자에게는 엄청난 규모의 현상금이 걸린 것이나 다름없다. 전 세계의 해커, 연구 기관, 심지어 국가 수준의 행위자에 이르기까지 수많은 공격의 유인이 존재했지만, 이 시스템은 단 한 번의 침해도 허용하지 않았다.</p>
-          <p>그런데 이 견고함에 유효기간은 없는가. 이 질문이 유효한 이유는 비트코인의 방어선이 모두 하나의 전제 위에 서 있기 때문이다. 비트코인의 보안을 떠받치는 수학 자체가 깨지지 않는다는 전제다. 만약 그 수학이 깨진다면, 16년의 무결점 기록은 아무런 보증이 되지 못한다.</p>
-          <a class="btn" href="/pdfs/Metanomia_MAY-2-2026_computer_KOR_v3.0_final.pdf" target="_blank" rel="noopener">보고서 전문 읽기 (PDF)</a>
+          <p>그런데 이 견고함에 유효기간은 없는가. 이 질문이 유효한 이유는 비트코인의 방어선이 모두 하나의 전제 위에 서 있기 때문이다. 비트코인의 보안을 떠받치는 수학 자체가 깨지지 않는다는 전제다. 만약 그 수학이 깨진다면, 16년의 무결점 기록은 아무런 보증이 되지 못한다.</p></div></details>
+          </section>
+          <figure class="rb-diagram">
+            <figcaption><span>그림 01</span><h3>규칙 변경은 어떻게 정당성을 얻는가?</h3><p>저자들은 비트코인의 규칙을 바꿀 때 지켜야 할 세 가지 절차를 제시한다.</p></figcaption>
+            <div class="rb-houses">
+              <div><svg viewBox="0 0 128 86" width="128" height="86" aria-hidden="true" class="house"><ellipse cx="64" cy="70" rx="49" ry="7" fill="#dce5e9"/><g fill="none" stroke="#182e4b" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"><path d="M72 51L80 43L105 64Q109 68 104 72Q100 76 96 72Z" fill="#ffc699" stroke-width="1.8"/><circle cx="56" cy="35" r="28" fill="#91aaca"/><circle cx="56" cy="35" r="21" fill="#fffdf5"/><path d="M43 35L52 44L69 26" fill="none" stroke-width="3"/></g></svg><b>공개 검증</b><span>변경안을 공개해 검토한다</span></div>
+              <div><svg viewBox="0 0 128 86" width="128" height="86" aria-hidden="true" class="house"><ellipse cx="64" cy="70" rx="49" ry="7" fill="#dce5e9"/><g fill="none" stroke="#182e4b" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"><rect x="31" y="11" width="66" height="56" rx="5" fill="#91aaca"/><rect x="27" y="7" width="66" height="56" rx="5" fill="#fffdf5"/><path d="M27 20H93M34 14h1m5 0h1m5 0h1M36 30h38M36 39h20M36 48h16" fill="none" stroke-width="1.8"/><circle cx="83" cy="53" r="19" fill="#ffc699"/><path d="M73 52l7 7 13-14" fill="none" stroke-width="3"/></g></svg><b>자발적 채택</b><span>참여자가 수용 여부를 정한다</span></div>
+              <div><svg viewBox="0 0 128 86" width="128" height="86" aria-hidden="true" class="house"><ellipse cx="64" cy="70" rx="49" ry="7" fill="#dce5e9"/><g fill="none" stroke="#182e4b" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"><path d="M22 44L42 15H86L106 44L86 66H42ZM22 44L86 15V66L42 15V66L106 44Z" fill="none" stroke-width="1.8"/><circle cx="22" cy="44" r="7" fill="#91aaca"/><circle cx="42" cy="15" r="7" fill="#fffdf5"/><circle cx="86" cy="15" r="7" fill="#91aaca"/><circle cx="106" cy="44" r="7" fill="#fffdf5"/><circle cx="86" cy="66" r="7" fill="#91aaca"/><circle cx="42" cy="66" r="7" fill="#fffdf5"/><circle cx="64" cy="39" r="12" fill="#ffc699"/><circle cx="64" cy="39" r="4" fill="#fffdf5"/></g></svg><b>분산된 합의</b><span>여러 참여자가 합의에 이른다</span></div>
+            </div>
+            <div class="rb-self"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13m-5-5 5 5-5 5"/></svg><span>어느 한 주체도 규칙을 일방적으로 정할 수 없다.</span></div>
+            <div class="rb-note"><div><a class="rb-source" href="/pdfs/Metanomia_MAY-2-2026_computer_KOR_v3.0_final.pdf#page=31" target="_blank" rel="noopener" aria-label="규칙 변경은 어떻게 정당성을 얻는가? 근거, 보고서 31쪽, PDF 새 탭">31쪽<svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5h13v13"/></svg></a></div><span>보고서 내용을 바탕으로 재구성</span></div>
+          </figure>
+        </div>
+        <div class="rb-readend"><div><small>메타노미아 2026년 5월호</small><strong>비트코인은 양자컴퓨팅 시대에도 살아남을 수 있는가</strong></div><a class="rb-pdf" href="/pdfs/Metanomia_MAY-2-2026_computer_KOR_v3.0_final.pdf" target="_blank" rel="noopener" aria-label="전문 읽기 (PDF, 새 탭)">전문 읽기 <span>PDF</span><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5h13v13"/></svg></a></div>
+      </div>
+    </article>
+    <section class="rb-related" id="related-research" aria-labelledby="related-title">
+      <div class="rb-width">
+        <div class="rb-nexthead"><h2 id="related-title">이어 읽을 연구</h2><a class="rb-more" href="/ko/publications">전체 보고서<svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></a></div>
+        <div class="rb-nextbox">
+          <a class="rb-art" href="/ko/articles/can-superintelligence-flatten-the-energy-slope"><img src="/images/reports/dec2026-hero.webp?v=20261215-covers" width="1672" height="941" alt="초지능은 에너지의 비탈면을 없앨 수 있는가 보고서 열기" loading="lazy" decoding="async"></a>
+          <div class="rb-related-text">
+            <div class="rb-series"><b class="article__cat">PERSPECTIVES</b><i></i><span class="article__meta"><span>2026년 12월</span></span></div>
+            <h3><a href="/ko/articles/can-superintelligence-flatten-the-energy-slope">초지능은 에너지의 비탈면을 없앨 수 있는가&nbsp;<svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></a></h3>
+            <div class="rb-people"><span>저자 <a href="/ko/people/taemin-oh">오태민</a></span></div>
+            <p>5월호가 움직이지 않는 코인을 둘러싼 선택지를 비교했다면, 12월호는 공동체가 그 코인의 사용 조건을 바꾸기로 할 때 어떤 갈등이 생길지 묻는다.</p>
+          </div>
         </div>
       </div>
-    </div>
-  </article>
-
-  <!-- ================= RELATED ================= -->
-  <section class="section article-related">
-    <div class="container">
-      <div class="section__head">
-        <h2 class="section__title">다른 보고서</h2>
-      </div>
-      <div class="cards">
-        <a class="card" href="/ko/articles/age-of-machine-payments">
-          <div class="card__media"><img src="/images/reports/may1-2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">OUTLOOK</span><span class="card__date">2026년 5월</span></div>
-          <h3 class="card__title">기계가 결제하는 시대</h3>
-        </a>
-        <a class="card" href="/ko/articles/tokenizing-gangnam-apartments">
-          <div class="card__media"><img src="/images/reports/apr2026-hero.webp?v=20261215-editorial" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">POLICY &amp; STRATEGY</span><span class="card__date">2026년 4월</span></div>
-          <h3 class="card__title">토큰화</h3>
-        </a>
-        <a class="card" href="/ko/articles/tokenization-attention-economy">
-          <div class="card__media"><img src="/images/reports/mar2026-hero.webp?v=20261215-covers" alt="" loading="lazy" decoding="async"></div>
-          <div class="card__row"><span class="card__cat">PERSPECTIVES</span><span class="card__date">2026년 3월</span></div>
-          <h3 class="card__title">토큰화와 관심경제</h3>
-        </a>
-      </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <!-- ================= NEWSLETTER CTA ================= -->
   <section class="cta" id="newsletter">

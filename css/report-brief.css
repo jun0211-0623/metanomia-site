@@ -1,0 +1,88 @@
+/* Additional layouts for bylines, subtitles and figure captions in the research series. */
+.rb-catalog .rb-mast h1.article__title{ text-wrap:balance; margin:20px 0 14px }
+.rb-catalog .rb-mast h1:lang(ko)>.rb-mark{display:inline}
+.rb-catalog .rb-mark{white-space:normal; -webkit-box-decoration-break:clone}
+.rb-catalog .rb-sub{color:#384751;line-height:1.42;font-weight:610;font-size:clamp(18px,1.36vw,22px);text-wrap:pretty;margin:0 0 13px}
+.rb-catalog .rb-sub:lang(en){font-weight:520;letter-spacing:-.012em}
+.rb-catalog .rb-series {flex-wrap:wrap;row-gap:4px}
+.rb-catalog .rb-series .article__cat {letter-spacing:.06em}
+.rb-catalog .rb-split {align-items:center}
+.rb-catalog .rb-by {display:flex;flex-wrap:wrap;gap:17px 25px;margin-top:24px}
+.rb-catalog .rb-author {min-width:0; max-width:100%}
+.rb-catalog .rb-author img {flex:none; object-position:center 25%}
+.rb-catalog .rb-author img.rb-portrait{filter:none}
+.rb-catalog .rb-author a {display:inline; padding:2px 0; margin:0;white-space:nowrap}
+.rb-catalog .article__author-role {line-height:1.55; margin-top:3px}
+.rb-catalog .article__author-role a {font-size:inherit; font-weight:600}
+.rb-catalog .rb-author .article__author-name {line-height:1.52}
+.rb-catalog .rb-insight>section,.rb-catalog .rb-insight>figure,.rb-catalog .rb-point>* {min-width:0}
+.rb-catalog .rb-view-head{flex-wrap:wrap;row-gap:0}
+.rb-catalog .rb-pages{flex-wrap:wrap;row-gap:6px;max-width:100%}
+.rb-catalog .rb-pages a {margin-block:0}
+.rb-catalog .rb-point p,.rb-catalog .rb-lede,.rb-catalog .rb-related-text p,.rb-catalog .rb-diagram p {text-wrap:pretty}
+.rb-catalog .rb-original+.rb-original{border-top:0}
+.rb-catalog .rb-original .article__body p {overflow-wrap:anywhere}
+.rb-catalog .rb-diagram {width:100%;margin-inline:0}
+.rb-catalog .rb-houses{gap:12px}
+.rb-catalog .rb-houses>div{min-width:0}
+.rb-catalog .rb-houses svg{aspect-ratio:128/86;flex:none;max-width:100%}
+.rb-catalog .rb-houses b,.rb-catalog .rb-houses span {text-wrap:balance;line-height:1.45}
+.rb-catalog .rb-self {font-size:15px;line-height:1.6;padding:13px 16px;justify-content:flex-start}
+.rb-catalog .rb-self svg{flex:none}
+.rb-catalog .rb-note{margin-top:12px;flex-wrap:wrap}
+.rb-catalog .rb-note>div{display:flex;align-items:center;gap:12px}
+.rb-catalog .rb-nexthead h2{min-width:0}
+.rb-catalog .rb-people span {line-height:1.45}
+.rb-catalog .rb-people a{white-space:nowrap}
+.rb-catalog .rb-series .article__meta{white-space:nowrap}
+.rb-catalog .rb-related-text h3{overflow-wrap:anywhere;text-wrap:pretty}
+.rb-catalog .rb-related-text h3 a{display:inline}
+.rb-catalog .rb-related-text h3 svg {vertical-align:middle}
+.rb-catalog .rb-nextbox .rb-art {align-self:start}
+.rb-catalog .rb-art:focus-visible{outline-offset:3px}
+.rb-catalog .rb-nextbox p{margin-bottom:0}
+.rb-catalog .rb-source{white-space:nowrap}
+.rb-catalog .rb-point .rb-jump {display:inline-flex;gap:6px}
+.rb-catalog .rb-people .rb-corresponding {white-space:normal}
+@media (min-width:961px) and (max-width:1250px){
+.rb-catalog .rb-lede {font-size:17px}
+.rb-catalog .rb-by {gap:12px 18px}
+.rb-catalog .rb-author {gap:10px}
+.rb-catalog .rb-author .article__author-name {font-size:16px}
+.rb-catalog .rb-diagram {padding-inline:19px}
+}
+@media (max-width:960px){
+.rb-catalog .rb-split{align-items:stretch}
+}
+@media (max-width:720px),(min-width:961px) and (max-width:1120px){
+.rb-catalog .rb-houses{display:flex;flex-direction:column;gap:0;text-align:left}
+.rb-catalog .rb-houses>div{display:grid;grid-template-columns:minmax(62px,23%) 1fr;gap:2px 14px;padding-block:11px}
+.rb-catalog .rb-houses>div+div{border-top:1px solid #d9e0e6}
+.rb-catalog .rb-houses svg {grid-row:1/3;width:100%;max-width:108px;margin:0;justify-self:center}
+.rb-catalog .rb-houses b{align-self:end;font-size:16px}
+.rb-catalog .rb-houses span{align-self:start;font-size:14px;text-wrap:pretty;margin-top:0}
+.rb-catalog .rb-self{font-size:14px;padding:12px}
+}
+@media (max-width:600px){
+.rb-catalog .rb-mast h1.article__title {margin:14px 0 12px}
+.rb-catalog .rb-series,.rb-catalog .rb-series .article__meta {font-size:14px;gap:4px 9px}
+.rb-catalog .rb-series>b,.rb-catalog .rb-series .article__cat{font-size:12px}
+.rb-catalog .rb-sub{font-size:17px;margin-bottom:10px}
+.rb-catalog .rb-by {margin-top:17px;gap:13px 10px}
+.rb-catalog .rb-author .article__author-role {font-size:13px}
+.rb-catalog .rb-by .rb-pdf {min-height:44px;padding:10px 13px}
+.rb-catalog .rb-by:has(.rb-multi) .rb-pdf{flex:1 1 100%}
+.rb-catalog .rb-by:lang(en) .rb-pdf{flex:1 1 100%}
+.rb-catalog .rb-view-head {margin-bottom:4px}
+.rb-catalog .rb-pages a{padding-block:4px}
+.rb-catalog .rb-people a{min-height:34px}
+.rb-catalog .rb-note{display:flex}
+.rb-catalog .rb-point h3 {line-height:1.55}
+}
+@media (max-width:389px){
+.rb-catalog .rb-by .rb-pdf{flex:1 1 100%}
+.rb-catalog .rb-series,.rb-catalog .rb-series .article__meta {font-size:12px;gap:3px 7px}
+.rb-catalog .rb-series>b,.rb-catalog .rb-series .article__cat {font-size:11px;letter-spacing:.035em}
+.rb-catalog .rb-note {align-items:baseline}
+.rb-catalog .rb-people .rb-corresponding a {margin-left:0}
+}
