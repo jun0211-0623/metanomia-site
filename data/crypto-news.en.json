@@ -1,7 +1,103 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-27T23:24:07+09:00",
+  "generated_at_kst": "2026-12-28T09:56:36+09:00",
   "items": [
+    {
+      "slug": "2026-12-28-crypto-news-e16886fb85",
+      "date_kst": "2026-12-28",
+      "title": "Russia’s Sberbank Launches Bitcoin and Ether Trading; External Deposits and Withdrawals Not Yet Available",
+      "content": "Russia’s Sberbank has launched a service that allows customers to buy and sell bitcoin and ether for rubles through its banking app and website. Russian news agency PRIME reported the launch on December 24, citing the bank’s press office. The bank has been expanding access to the service since December 1.\n\nAdult Russian citizens can open a crypto-asset wallet through the latest Android version of Sberbank Online or on the web. Support for the iPhone app is planned for the next version. Before making their first transaction, customers must take a test required under Bank of Russia standards and answer at least seven of eight questions correctly.\n\nNon-qualified investors may purchase only the assets designated by the central bank, subject to an annual limit of 300,000 rubles per intermediary. Sberbank says it applies the same limit to customers who obtained qualified-investor status before May 23, 2025.\n\nCustomers currently cannot transfer crypto-assets to or from external wallets. The bank plans to support external deposits and withdrawals, as well as purchases of the U.S. dollar-linked stablecoin USDT, in early 2027. The Bank of Russia, however, has said that current law prohibits individuals from transferring assets from a digital account to a wallet they control themselves.",
+      "metanomia_thought": "In Russia, customers can buy and sell bitcoin through a banking app, but they cannot transfer it to a wallet they control themselves. As Bitcoin becomes integrated into regulated finance, access to it as an investment may expand without a corresponding increase in individuals’ freedom to hold and transfer their own assets.",
+      "sources": [
+        {
+          "title": "\"Сбер\" открыл клиентам доступ к покупке и продаже криптовалюты в приложении",
+          "url": "https://1prime.ru/20261224/sber-876319896.html"
+        },
+        {
+          "title": "Банк России утвердил первые базовые стандарты с правилами тестирования по криптовалютам",
+          "url": "https://www.cbr.ru/press/event/?id=33017"
+        },
+        {
+          "title": "Курсы валют на сегодня: курс покупки и продажи валюты (가상자산 지갑 문답)",
+          "url": "https://digital.sber.ru/ru/quotes/currencies?chips=chips5"
+        },
+        {
+          "title": "Регулирование обращения криптовалют в России (문답 11·14)",
+          "url": "https://www.cbr.ru/explan/cryptocurrency"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-28-crypto-news-7de97311d7",
+      "date_kst": "2026-12-28",
+      "title": "Coinbase Reports Company Funds Stolen Due to Deposit Processing Bug; Says Customer Funds Unaffected",
+      "content": "U.S. crypto exchange Coinbase said on December 25 that company funds had been stolen due to a bug in its deposit processing. It said customer funds and business operations were unaffected and described the cash stolen as a “small amount.”\n\nAccording to Coinbase, the attacker exploited the bug to extract funds without gaining access to the company’s systems or accounts. The company said it had fixed the bug and was working to track down the attacker and recover the funds.\n\nCrypto news outlet The Block reported the scale of the withdrawals on December 26, based on blockchain transaction records. Its analysis covered four networks: Ethereum, Base, Arbitrum, and Optimism. According to The Block, approximately $81.4 million in the dollar-pegged stablecoin USDC was withdrawn to 43 wallets. Around $5 million in the bitcoin-linked token cbBTC was also withdrawn. A Coinbase spokesperson did not disclose the exact amount of the loss to The Block.",
+      "metanomia_thought": "While Coinbase described the loss only as a “small amount,” outside observers traced about $86.4 million in withdrawals using blockchain transaction records. It is notable that market participants can independently estimate the scale of an incident even if an exchange does not disclose the exact amount of its loss.",
+      "sources": [
+        {
+          "title": "Coinbase Support, @News_crypto에 보낸 회사 자금 유출 관련 답변(12월 25일)",
+          "url": "https://x.com/CoinbaseSupport/status/2136434487609184487"
+        },
+        {
+          "title": "Jeff Lunglhofer, 입금 처리 오류와 회사 자금 유출 관련 설명(12월 25일)",
+          "url": "https://x.com/JLunglhofer/status/2136448524996812950"
+        },
+        {
+          "title": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+        },
+        {
+          "title": "Coinbase Individual User Agreement, § 2.7.4. Omnibus Accounts",
+          "url": "https://www.coinbase.com/legal/user_agreement/united_states"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-28-crypto-news-754d89ac93",
+      "date_kst": "2026-12-28",
+      "title": "Bank of Korea Plans Live Deposit Token Trial in February 2027 With Up to 500,000 Participants",
+      "content": "The Bank of Korea plans to conduct a live transaction trial of deposit tokens in February 2027, with up to 500,000 participants. The central bank announced the schedule for the follow-up trial of Project Hangang in its monetary policy directions for 2027, released on December 27.\n\nDeposit tokens are issued by banks by converting customers’ deposits into digital tokens. They are covered by deposit insurance, just like conventional deposits. During the first trial from April to June 2025, participants created digital wallets in their banking apps, converted deposits into tokens, and used them to make payments via QR codes at participating merchants.\n\nThe Bank of Korea plans to increase the number of participating banks from seven to nine, raise the participant cap from 100,000 to 500,000, and expand the range of places where deposit tokens can be used. When participants in the first trial were asked what needed improvement, expanding the range of places where the tokens could be used was the most common response, at 71.7%.\n\nUnder the second-stage plan announced by the Financial Services Commission on July 15, the holding limit per wallet will rise from KRW 1 million to KRW 10 million. If a user's wallet balance is insufficient for a payment, a new feature will automatically convert only the amount needed from the linked bank account into deposit tokens. A remittance function will also be added, allowing individuals to send up to KRW 1 million per transaction and KRW 5 million per day.",
+      "metanomia_thought": "Today, we can already send money to anyone using a banking app. Deposit tokens could add the ability to specify when, where, and under what conditions money is paid. This would mark a step from recording money digitally to determining how it can be used through programming.",
+      "sources": [
+        {
+          "title": "[보도자료] 2027년 통화신용정책 운영방향",
+          "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068190&menuNo=200690"
+        },
+        {
+          "title": "“한국은행 디지털화폐(CBDC) 시스템 내 예금토큰 기반 지급결제 테스트(프로젝트 한강) 2단계 시행” 등 혁신금융서비스 5건 신규 지정 의결",
+          "url": "https://www.fsc.go.kr/no010101/87338"
+        },
+        {
+          "title": "프로젝트 한강 1차 실거래 파일럿 결과보고서",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000232/view.do?menuNo=200725&nttId=10094317"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-28-crypto-news-073c32ccd5",
+      "date_kst": "2026-12-28",
+      "title": "China Proposes Including Mining Equipment Production, Storage and Repair in Crypto Mining Restrictions",
+      "content": "China’s National Development and Reform Commission (NDRC) released a draft notice on December 22 that would classify the production, storage, and repair of mining machines as virtual currency mining. The draft clarifies the scope of virtual currency mining, which China has designated for elimination in its Catalogue for Guiding Industry Restructuring.\n\nIn 2021, China defined mining as the process of producing virtual currency through computations performed with dedicated equipment. It prohibited new investment in mining projects and called for existing operations to be phased out. In February 2026, eight agencies, including the People’s Bank of China, prohibited manufacturers from selling mining machines within China and providing related services.\n\nIn addition to the production and sale of mining machines, the draft expressly lists their import, transfer, use, storage, repair, and modification as mining activities. It applies to equipment dedicated to mining, typically servers designed or configured for proof-of-work networks.\n\nRunning mining software and building, operating, and maintaining mining pools would also be included. A mining pool is a service in which multiple participants combine their computing power to mine and share rewards according to their contributions. The commission is accepting public comments through January 21, 2027.",
+      "metanomia_thought": "Mining bitcoin also requires factories that produce mining machines and companies that repair faulty equipment. If the production and repair of mining equipment are restricted in China as proposed in the draft, miners around the world that depend on Chinese-made equipment could face higher procurement and maintenance costs.",
+      "sources": [
+        {
+          "title": "国家发展改革委关于向社会公开征求《关于明确“虚拟货币‘挖矿’活动”释义的通知》（公开征求意见稿）意见的公告",
+          "url": "https://yyglxxbsgw.ndrc.gov.cn/htmls/article/article.html?articleId=2c97d16c-9ff00a63-01a2-a153fe06-003e"
+        },
+        {
+          "title": "关于明确“虚拟货币‘挖矿’活动”释义的通知（公开征求意见稿）",
+          "url": "https://yyglxxbs.ndrc.gov.cn/file-submission/20261223131548378507.doc"
+        },
+        {
+          "title": "关于整治虚拟货币“挖矿”活动的通知（发改运行〔2021〕1283号）",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202109/t20210924_1297474.html"
+        },
+        {
+          "title": "关于进一步防范和处置虚拟货币等相关风险的通知（银发〔2026〕42号，第九项）",
+          "url": "https://www.csrc.gov.cn/csrc/c100028/c7614318/content.shtml"
+        }
+      ]
+    },
     {
       "slug": "2026-12-24-crypto-news-ed4fb4e89d",
       "date_kst": "2026-12-24",
