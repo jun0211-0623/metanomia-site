@@ -34,653 +34,337 @@
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,300;8..60,400;8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="/style.css?v=20261203-archive4" />
+  <link rel="stylesheet" href="/css/site-shell.css?v=20261228">
+  <link rel="stylesheet" href="/css/archive-b.css?v=20261228b">
 </head>
 <body>
   <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
-  <header class="nav" id="siteNav">
-    <div class="container nav__inner">
-      <a class="brand" href="/ko"><img class="brand__logo" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" /></a>
-      <nav class="nav__menu">
-        <div class="nav__item nav__item--menu">
-          <a class="nav__link" href="/ko/about">소개 <svg class="nav__caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
-          <div class="nav__dropdown"><a href="/ko/about">메타노미아 소개</a><a href="/ko/members">구성원</a><a href="/ko/contact">문의하기</a></div>
-        </div>
-        <div class="nav__item nav__item--menu">
-          <a class="nav__link" href="/ko/publications">연구·간행물 <svg class="nav__caret" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a>
-          <div class="nav__dropdown nav__dropdown--publications">
-            <a href="/ko/publications">전체</a>
-            <a href="/ko/papers">PAPERS | 논문</a><a href="/ko/series/outlook">OUTLOOK | 전망</a><a href="/ko/series/research">FINDINGS | 규명</a><a href="/ko/series/perspectives">PERSPECTIVES | 관점</a><a href="/ko/series/policy-strategy">POLICY &amp; STRATEGY | 정책 · 전략</a><a href="/ko/series/guide">GUIDE | 가이드</a>
-          </div>
-        </div>
-        <a class="nav__link" href="/ko/crypto-news">크립토 뉴스</a><a class="nav__link" href="/ko/archive" aria-current="page">아카이브</a>
-      </nav>
-      <div class="nav__right">
-        <a class="nav__social" href="https://www.instagram.com/metanomia2026/" target="_blank" rel="noopener" aria-label="인스타그램"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
-        <a class="nav__social" href="https://www.threads.com/@metanomia2026" target="_blank" rel="noopener" aria-label="스레드"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
-        <a class="nav__social" href="https://www.youtube.com/@metanomia_research" target="_blank" rel="noopener" aria-label="유튜브"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 12s0-3.2-.4-4.7a2.5 2.5 0 0 0-1.75-1.75C19.35 5.1 12 5.1 12 5.1s-7.35 0-8.85.45A2.5 2.5 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a2.5 2.5 0 0 0 1.75 1.75c1.5.45 8.85.45 8.85.45s7.35 0 8.85-.45A2.5 2.5 0 0 0 22.6 16.7C23 15.2 23 12 23 12ZM9.75 15.05v-6.1L15.5 12l-5.75 3.05Z"/></svg></a>
-        <a class="nav__lang" href="/archive" aria-label="English">EN</a>
-        <button type="button" class="nav__search" aria-label="검색"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
-        <button class="nav__toggle" id="navToggle" aria-label="메뉴" aria-expanded="false" aria-controls="navDrawer"><svg class="nav__toggle-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="nav__toggle-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-      </div>
+  <header id="siteNav" class="nav c3-nav">
+  <div class="c3-width c3-bar">
+    <a class="c3-brand" href="/ko" aria-label="메타노미아 홈"><img width="190" height="38" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" loading="lazy" decoding="async"></a>
+    <nav class="desktop-links" aria-label="주요 메뉴"><div class="desktop-set"><a class="section-entry" href="/ko/about">소개</a><button type="button" aria-label="소개 하위 메뉴" aria-expanded="false" aria-controls="c3-drop0" class="reveal"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="section-links" id="c3-drop0" hidden><a class="c3-sub-link" href="/ko/about">기관 소개</a><a class="c3-sub-link" href="/ko/people/taemin-oh">원장 소개</a><a class="c3-sub-link" href="/ko/members">구성원</a></div></div><div class="desktop-set"><a class="section-entry" href="/ko/publications">연구·간행물</a><button type="button" aria-label="연구·간행물 하위 메뉴" aria-expanded="false" aria-controls="c3-drop1" class="reveal"><svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="section-links" id="c3-drop1" hidden><a class="c3-sub-link" href="/ko/publications">전체 보고서</a><a class="c3-sub-link" href="/ko/papers">학술 논문</a><a class="c3-sub-link" href="/ko/publications#newsletter">보고서 알림 신청</a></div></div><a class="section-entry" href="/ko/crypto-news">크립토 뉴스</a><a class="section-entry" href="/ko/archive" aria-current="page">아카이브</a></nav>
+    <div class="nav__right">
+      <a class="nav__lang" href="/archive" aria-label="English">EN</a>
+      <button type="button" class="nav__search open-search" aria-label="통합 검색"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.2"/><path d="m16 16 5 5"/></svg></button>
+      <a class="topct" href="/ko/contact">문의하기<svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      <button type="button" id="navToggle" class="open-menu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><span class="bars"><svg width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h20M2 12h20M2 18h20"/></svg></span><span class="cross"><svg width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></span></button>
     </div>
-    <div class="container nav__drawer" id="navDrawer">
-      <a class="nav__drawer-link" href="/ko/about">메타노미아 소개</a><a class="nav__drawer-link nav__drawer-link--sub" href="/ko/members">구성원</a><a class="nav__drawer-link nav__drawer-link--sub" href="/ko/contact">문의하기</a>
-      <a class="nav__drawer-link" href="/ko/publications">연구·간행물</a><a class="nav__drawer-link nav__drawer-link--sub" href="/ko/publications">전체</a><a class="nav__drawer-link nav__drawer-link--sub" href="/ko/papers">PAPERS | 논문</a><a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/outlook">OUTLOOK | 전망</a><a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/research">FINDINGS | 규명</a><a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/perspectives">PERSPECTIVES | 관점</a><a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/policy-strategy">POLICY &amp; STRATEGY | 정책 · 전략</a><a class="nav__drawer-link nav__drawer-link--sub" href="/ko/series/guide">GUIDE | 가이드</a>
-      <a class="nav__drawer-link" href="/ko/crypto-news">크립토 뉴스</a><a class="nav__drawer-link" href="/ko/archive" aria-current="page">아카이브</a><a class="nav__drawer-link" href="/archive">EN</a>
-    </div>
-  </header>
+  </div>
+  <div class="drawer" id="drawer" hidden>
+    <nav class="c3-width" aria-label="전체 메뉴"><div class="nav-groups"><section class="nav-set" aria-labelledby="c3-group0"><h2 id="c3-group0">메타노미아</h2><ul><li><a class="c3-sub-link" href="/ko/about">기관 소개</a></li><li><a class="c3-sub-link" href="/ko/people/taemin-oh">원장 소개</a></li><li><a class="c3-sub-link" href="/ko/members">구성원</a></li></ul></section><section class="nav-set" aria-labelledby="c3-group1"><h2 id="c3-group1">연구·간행물</h2><ul><li><a class="c3-sub-link" href="/ko/publications">전체 보고서</a></li><li><a class="c3-sub-link" href="/ko/papers">학술 논문</a></li></ul></section><section class="nav-set" aria-labelledby="c3-group2"><h2 id="c3-group2">뉴스·자료</h2><ul><li><a class="c3-sub-link" href="/ko/crypto-news">크립토 뉴스</a></li><li><a class="c3-sub-link" href="/ko/archive" aria-current="page">아카이브</a></li></ul></section></div>
+      <div class="nav-actions"><a class="nav-alert" href="/ko/publications#newsletter"><svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>보고서 알림 신청</a><a class="nav-contact" href="/ko/contact">강연·연구 문의<svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+    </nav>
+  </div>
+</header>
 
-  <main id="main-content">
-    <section class="cat-hero about-hero about-hero--paper">
-      <div class="container cat-hero__title">
-        <a class="cat-back" href="/ko/publications">← 연구·간행물로</a>
-        <h1 class="cat-title arc-title">ARCHIVE <span aria-hidden="true">|</span> 아카이브</h1>
-        <p class="about-hero__lead">크립토는 어떤 연구 위에서 만들어졌고, 지금 무엇이 논의되고 있을까요? 메타노미아가 고른 화폐·금융·크립토 분야의 논문, 백서, 보고서, 법령을 주제별로 살펴봅니다.</p>
-      </div>
-    </section>
-    <section class="arc" data-archive>
-      <div class="arc-find">
-        <div class="container">
-          <form id="archive-search" class="arc-find__form" role="search" data-arc-form>
-            <label class="arc-find__box">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-              <input type="search" name="q" data-arc-q placeholder="문헌 34,335편 검색 · 제목, 저자, 학술지, 주제" aria-label="아카이브 검색" autocomplete="off" />
-            </label>
-            <button class="arc-find__btn" type="submit">검색</button>
-          </form>
-          <details class="arc-filters" data-arc-filters>
-            <summary class="arc-filters__toggle">상세 필터 <span class="arc-filters__count" data-arc-filter-count hidden></span></summary>
-            <div class="arc-find__opts">
-              <label class="arc-find__opt"><span>정렬</span><select data-arc-sort><option value="" data-arc-default-sort>인용 많은 순</option><option value="cites">인용 많은 순</option><option value="date">최신순</option></select></label>
-              <label class="arc-find__opt"><span>기간</span><select data-arc-years><option value="">전체 기간</option><option value="2026">2026년부터</option><option value="2025">2025년부터</option><option value="2022">2022년부터</option><option value="custom">기간 지정</option></select></label>
-              <span class="arc-find__range" data-arc-range hidden><input type="number" inputmode="numeric" min="1982" max="2026" placeholder="1982" aria-label="시작 연도" data-arc-from /><span aria-hidden="true">–</span><input type="number" inputmode="numeric" min="1982" max="2026" placeholder="2026" aria-label="끝 연도" data-arc-to /></span>
-              <label class="arc-find__opt"><span>언어</span><select data-arc-lang><option value="">모든 언어</option><option value="en">영어</option><option value="ko">한국어</option><option value="ru">러시아어</option><option value="id">인도네시아어</option><option value="es">스페인어</option><option value="tr">터키어</option><option value="pt">포르투갈어</option><option value="uk">우크라이나어</option><option value="de">독일어</option><option value="fr">프랑스어</option><option value="ar">아랍어</option><option value="pl">폴란드어</option><option value="other">기타 언어</option></select></label>
-              <button class="arc-filters__apply" type="submit" form="archive-search">필터로 검색</button>
-            </div>
-          </details>
-        </div>
-      </div>
-      <div data-arc-curated-view>
-        <div class="arc-tabs">
-          <div class="container">
-            <nav class="arc-tabs__row" aria-label="주제"><a class="arc-tab is-active" href="?topic=foundations" data-arc-tab="foundations" data-index-count="0" aria-current="page" aria-label="기원 · 핵심 문헌 10편"><span class="arc-tab__name">기원</span><span class="arc-tab__count">10</span></a><a class="arc-tab" href="?topic=monetary" data-arc-tab="monetary" data-index-count="5412" aria-label="화폐·통화제도 · 핵심 문헌 8편"><span class="arc-tab__name">화폐·통화제도</span><span class="arc-tab__count">8</span></a><a class="arc-tab" href="?topic=protocol" data-arc-tab="protocol" data-index-count="10832" aria-label="프로토콜·보안 · 핵심 문헌 9편"><span class="arc-tab__name">프로토콜·보안</span><span class="arc-tab__count">9</span></a><a class="arc-tab" href="?topic=economics" data-arc-tab="economics" data-index-count="2852" aria-label="블록체인 경제학 · 핵심 문헌 8편"><span class="arc-tab__name">블록체인 경제학</span><span class="arc-tab__count">8</span></a><a class="arc-tab" href="?topic=markets" data-arc-tab="markets" data-index-count="9537" aria-label="시장·금융 · 핵심 문헌 8편"><span class="arc-tab__name">시장·금융</span><span class="arc-tab__count">8</span></a><a class="arc-tab" href="?topic=defi" data-arc-tab="defi" data-index-count="9" aria-label="디파이·토큰화 · 핵심 문헌 9편"><span class="arc-tab__name">디파이·토큰화</span><span class="arc-tab__count">9</span></a><a class="arc-tab" href="?topic=law" data-arc-tab="law" data-index-count="4797" aria-label="법·규제·범죄 · 핵심 문헌 6편"><span class="arc-tab__name">법·규제·범죄</span><span class="arc-tab__count">6</span></a></nav>
-            <div class="arc-tabs__actions"><a class="arc-type-link" href="?topic=whitepapers" data-arc-type-link>백서 모아보기</a><a href="https://bitcoin.org/bitcoin.pdf" target="_blank" rel="noopener noreferrer" data-arc-foundations-link>비트코인 백서 바로 읽기 ↗</a></div>
-          </div>
-        </div>
-        <div class="container">
-          <div data-arc-static>
-            <div class="arc-head">
-              <h2 class="arc-head__title" data-arc-heading>메타노미아가 고른 핵심 문헌</h2>
-            </div>
-            <div class="arc-list" data-arc-list>
-          <article class="arc-item is-curated" data-topic="foundations" data-url="https://doi.org/10.1145/357172.357176" data-year="1982" data-related-topics="protocol">
-            <span class="arc-item__year">1982</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 기원</span><a class="arc-item__tag" href="?topic=protocol" data-arc-topic-link="protocol">프로토콜·보안</a></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1145/357172.357176" target="_blank" rel="noopener">The Byzantine Generals Problem</a></h3>
-              <p class="arc-item__desc">일부 구성원이 거짓 정보를 퍼뜨릴 때 나머지가 어떻게 하나의 결정에 합의할 수 있는지를 장군들의 비유로 정식화합니다. 구두 메시지만 쓰면 충성스러운 장군이 3분의 2를 넘어야 합의가 가능하고, 위조할 수 없는 서명 메시지를 쓰면 배신자 수와 관계없이 합의가 가능함을 보입니다.</p>
-              <p class="arc-item__cite">Lamport, Leslie, Robert Shostak, and Marshall Pease. “The Byzantine Generals Problem.” <i>ACM Transactions on Programming Languages and Systems</i> 4, no. 3 (1982): 382–401. https://doi.org/10.1145/357172.357176.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="foundations" data-url="https://doi.org/10.1007/978-1-4757-0602-4_18" data-year="1983">
-            <span class="arc-item__year">1983</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 기원</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1007/978-1-4757-0602-4_18" target="_blank" rel="noopener">Blind Signatures for Untraceable Payments</a></h3>
-              <p class="arc-item__desc">제3자가 누가 언제 얼마를 지급했는지 알 수 없으면서도 지급 사실은 증명할 수 있는 전자 지급 체계를 위해 은닉 서명이라는 새로운 암호 기법을 제안합니다. 사생활 보호와 범죄 악용 방지라는 상충하는 요구를 함께 다룹니다.</p>
-              <p class="arc-item__cite">Chaum, David. “Blind Signatures for Untraceable Payments.” In <i>Advances in Cryptology: Proceedings of Crypto 82</i>, edited by David Chaum, Ronald L. Rivest, and Alan T. Sherman, 199–203. Springer, 1983. https://doi.org/10.1007/978-1-4757-0602-4_18.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="foundations" data-url="https://doi.org/10.1007/3-540-48184-2_32" data-year="1988">
-            <span class="arc-item__year">1988</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 기원</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1007/3-540-48184-2_32" target="_blank" rel="noopener">A Digital Signature Based on a Conventional Encryption Function</a></h3>
-              <p class="arc-item__desc">소인수분해의 어려움에 기대지 않고 일반 암호 함수만으로 만든 전자서명을 제시합니다. 서명할 메시지 수에 제한이 없고 서명 크기는 로그 수준으로만 늘어나며, 이를 위해 쓰인 트리 구조는 머클 트리로 불립니다.</p>
-              <p class="arc-item__cite">Merkle, Ralph C. “A Digital Signature Based on a Conventional Encryption Function.” In <i>Advances in Cryptology: CRYPTO ’87</i>, edited by Carl Pomerance, 369–78. Lecture Notes in Computer Science 293. Springer, 1988. https://doi.org/10.1007/3-540-48184-2_32.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="foundations" data-url="https://doi.org/10.1007/BF00196791" data-year="1991">
-            <span class="arc-item__year">1991</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 기원</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1007/BF00196791" target="_blank" rel="noopener">How to Time-Stamp a Digital Document</a></h3>
-              <p class="arc-item__desc">디지털 문서가 언제 만들어지고 마지막으로 바뀌었는지를 증명하는 방법을 다룹니다. 시점 인증 기관과 결탁하더라도 날짜를 앞당기거나 늦출 수 없는 절차를 제안하며, 문서 내용은 공개되지 않고 기관은 기록을 보관할 필요가 없습니다. 비트코인 백서가 인용한 문헌입니다.</p>
-              <p class="arc-item__cite">Haber, Stuart, and W. Scott Stornetta. “How to Time-Stamp a Digital Document.” <i>Journal of Cryptology</i> 3, no. 2 (1991): 99–111. https://doi.org/10.1007/BF00196791.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="foundations" data-url="https://doi.org/10.1007/3-540-48071-4_10" data-year="1993">
-            <span class="arc-item__year">1993</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 기원</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1007/3-540-48071-4_10" target="_blank" rel="noopener">Pricing via Processing or Combatting Junk Mail</a></h3>
-              <p class="arc-item__desc">스팸 메일을 막고 공유 자원에 대한 접근을 통제하기 위해, 사용자가 어렵지만 풀 수는 있는 계산을 해야만 자원을 쓸 수 있게 하는 기법을 제안합니다.</p>
-              <p class="arc-item__cite">Dwork, Cynthia, and Moni Naor. “Pricing via Processing or Combatting Junk Mail.” In <i>Advances in Cryptology: CRYPTO ’92</i>, edited by Ernest F. Brickell, 139–47. Lecture Notes in Computer Science 740. Springer, 1993. https://doi.org/10.1007/3-540-48071-4_10.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="foundations" data-url="https://doi.org/10.5210/fm.v2i9.548" data-year="1997">
-            <span class="arc-item__year">1997</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 기원</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.5210/fm.v2i9.548" target="_blank" rel="noopener">Formalizing and Securing Relationships on Public Networks</a></h3>
-              <p class="arc-item__desc">프로토콜과 사용자 인터페이스를 결합해 네트워크 위의 거래 관계를 정식화하고 보호하는 스마트 계약 개념을 소개합니다. 법 원리, 경제 이론, 보안 프로토콜 이론에서 설계 원칙을 끌어내고 신용, 콘텐츠 권리, 지급 체계 등에 적용하는 방법을 논의합니다.</p>
-              <p class="arc-item__cite">Szabo, Nick. “Formalizing and Securing Relationships on Public Networks.” <i>First Monday</i> 2, no. 9 (1997). https://doi.org/10.5210/fm.v2i9.548.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="foundations" data-url="https://www.weidai.com/bmoney.txt" data-year="1998">
-            <span class="arc-item__year">1998</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 기원</span></div>
-              <h3 class="arc-item__title"><a href="https://www.weidai.com/bmoney.txt" target="_blank" rel="noopener">b-money</a></h3>
-              <p class="arc-item__desc">디지털 가명으로만 식별되는 익명의 참여자들이 정부 기관에 기대지 않고 화폐와 계약 이행 수단을 스스로 제공하는 프로토콜을 구상합니다. 비트코인 백서가 인용한 문헌입니다.</p>
-              <p class="arc-item__cite">Dai, Wei. “b-money.” 1998. https://www.weidai.com/bmoney.txt.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="foundations" data-url="http://www.hashcash.org/papers/hashcash.pdf" data-year="2002">
-            <span class="arc-item__year">2002</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 기원</span></div>
-              <h3 class="arc-item__title"><a href="http://www.hashcash.org/papers/hashcash.pdf" target="_blank" rel="noopener">Hashcash: A Denial of Service Counter-Measure</a></h3>
-              <p class="arc-item__desc">이메일처럼 비용 없이 쓰는 인터넷 자원의 남용을 막으려고 1997년 제안된 해시캐시의 5년간 응용과 개선을 정리합니다. 연산 비용을 치러야 만들 수 있는 토큰을 작업증명으로 씁니다. 비트코인 백서가 인용한 문헌입니다.</p>
-              <p class="arc-item__cite">Back, Adam. “Hashcash: A Denial of Service Counter-Measure.” August 1, 2002. http://www.hashcash.org/papers/hashcash.pdf.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="foundations" data-url="https://bitcoin.org/bitcoin.pdf" data-year="2008" data-type="whitepaper">
-            <span class="arc-item__year">2008</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 기원</span><span class="arc-item__type">백서</span></div>
-              <h3 class="arc-item__title"><a href="https://bitcoin.org/bitcoin.pdf" target="_blank" rel="noopener">Bitcoin: A Peer-to-Peer Electronic Cash System</a></h3>
-              <p class="arc-item__desc">금융기관을 거치지 않고 당사자끼리 직접 온라인 지급을 주고받기 위해, P2P 네트워크로 이중 지불 문제를 푸는 방법을 제안합니다. 거래는 해시 기반 작업증명의 사슬에 시점이 기록되며, 작업을 다시 하지 않고는 이 기록을 바꿀 수 없습니다.</p>
-              <p class="arc-item__cite">Nakamoto, Satoshi. “Bitcoin: A Peer-to-Peer Electronic Cash System.” 2008. https://bitcoin.org/bitcoin.pdf.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="foundations" data-url="https://doi.org/10.1145/3132259" data-year="2017" data-related-topics="protocol">
-            <span class="arc-item__year">2017</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 기원</span><a class="arc-item__tag" href="?topic=protocol" data-arc-topic-link="protocol">프로토콜·보안</a></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1145/3132259" target="_blank" rel="noopener">Bitcoin’s Academic Pedigree</a></h3>
-              <p class="arc-item__desc">암호화폐라는 개념이 학계에서 잊혀 있던 아이디어들로 지어졌음을 보여 주며, 비트코인이 한데 엮은 구성 요소 각각의 학문적 기원을 추적합니다.</p>
-              <p class="arc-item__cite">Narayanan, Arvind, and Jeremy Clark. “Bitcoin’s Academic Pedigree.” <i>Communications of the ACM</i> 60, no. 12 (2017): 36–45. https://doi.org/10.1145/3132259.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="monetary" data-url="https://doi.org/10.1093/rfs/hhag072" data-year="2026" data-related-topics="markets" hidden>
-            <span class="arc-item__year">2026</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 화폐·통화제도</span><a class="arc-item__tag" href="?topic=markets" data-arc-topic-link="markets">시장·금융</a></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1093/rfs/hhag072" target="_blank" rel="noopener">Stablecoin Runs and the Centralization of Arbitrage</a></h3>
-              <p class="arc-item__desc">차익거래가 원활하면 스테이블코인의 유통가격은 1달러에 가까워집니다. 동시에 매도에 따른 가격 하락폭이 줄어 투자자가 먼저 팔 유인이 커지고, 대량 상환 위험도 높아질 수 있습니다. 논문은 발행사가 직접 상환을 요청할 수 있는 차익거래자 수를 제한하는 이유를 가격 안정과 대량 상환 위험 사이의 절충으로 설명합니다.</p>
-              <p class="arc-item__cite">Ma, Yiming, Yao Zeng, and Anthony Lee Zhang. “Stablecoin Runs and the Centralization of Arbitrage.” <i>The Review of Financial Studies</i>, advance online publication, September 3, 2026. https://doi.org/10.1093/rfs/hhag072.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="monetary" data-url="https://www.bis.org/publ/arpdf/ar2023e3.htm" data-year="2023" data-type="report" hidden>
-            <span class="arc-item__year">2023</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 화폐·통화제도</span><span class="arc-item__type">보고서</span></div>
-              <h3 class="arc-item__title"><a href="https://www.bis.org/publ/arpdf/ar2023e3.htm" target="_blank" rel="noopener">Blueprint for the Future Monetary System: Improving the Old, Enabling the New</a></h3>
-              <p class="arc-item__desc">중앙은행 화폐, 토큰화된 예금, 토큰화된 자산을 하나의 프로그래밍 가능한 플랫폼에 올리는 통합 원장이라는 새로운 금융시장 인프라를 제안하는 국제결제은행의 보고서입니다.</p>
-              <p class="arc-item__cite">Bank for International Settlements. “Blueprint for the Future Monetary System: Improving the Old, Enabling the New.” Chap. 3 in <i>Annual Economic Report 2023</i>. Bank for International Settlements, 2023. https://www.bis.org/publ/arpdf/ar2023e3.htm.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="monetary" data-url="https://lawreview.uchicago.edu/print-archive/taming-wildcat-stablecoins" data-year="2023" data-related-topics="law" hidden>
-            <span class="arc-item__year">2023</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 화폐·통화제도</span><a class="arc-item__tag" href="?topic=law" data-arc-topic-link="law">법·규제·범죄</a></div>
-              <h3 class="arc-item__title"><a href="https://lawreview.uchicago.edu/print-archive/taming-wildcat-stablecoins" target="_blank" rel="noopener">Taming Wildcat Stablecoins</a></h3>
-              <p class="arc-item__desc">스테이블코인은 19세기에 유통되던 민간 은행권을 되살린 것이고 그 발행자는 규제받지 않는 은행이라고 주장합니다. 은행을 통한 발행, 안전자산 일대일 보유, 국가 디지털 화폐 도입 등 금융 안정 위험을 줄이는 선택지의 장단점을 검토합니다.</p>
-              <p class="arc-item__cite">Gorton, Gary B., and Jeffery Y. Zhang. “Taming Wildcat Stablecoins.” <i>University of Chicago Law Review</i> 90, no. 3 (2023): 909–71. https://lawreview.uchicago.edu/print-archive/taming-wildcat-stablecoins.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="monetary" data-url="https://www.bis.org/publ/arpdf/ar2022e3.htm" data-year="2022" data-type="report" hidden>
-            <span class="arc-item__year">2022</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 화폐·통화제도</span><span class="arc-item__type">보고서</span></div>
-              <h3 class="arc-item__title"><a href="https://www.bis.org/publ/arpdf/ar2022e3.htm" target="_blank" rel="noopener">The Future Monetary System</a></h3>
-              <p class="arc-item__desc">안정적인 명목 기준이 없고 확장성에 한계가 있다는 구조적 결함 때문에 크립토는 통화제도의 기반이 되기 어렵다고 보고, 중앙은행 화폐에 기반한 체계가 혁신의 더 튼튼한 토대라고 주장하는 국제결제은행의 보고서입니다.</p>
-              <p class="arc-item__cite">Bank for International Settlements. “The Future Monetary System.” Chap. 3 in <i>Annual Economic Report 2022</i>. Bank for International Settlements, 2022. https://www.bis.org/publ/arpdf/ar2022e3.htm.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="monetary" data-url="https://doi.org/10.1093/ej/ueaa073" data-year="2021" hidden>
-            <span class="arc-item__year">2021</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 화폐·통화제도</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1093/ej/ueaa073" target="_blank" rel="noopener">Assessing the Impact of Central Bank Digital Currency on Private Banks</a></h3>
-              <p class="arc-item__desc">시장 지배력이 있는 은행과 이자를 지급하는 중앙은행 디지털화폐(CBDC)가 예금을 두고 경쟁하는 상황을 분석합니다. 경쟁으로 예금금리가 오를 수 있고, 대출에 미치는 효과는 은행의 자금 조달 수단과 유동성 제약에 따라 달라집니다.</p>
-              <p class="arc-item__cite">Andolfatto, David. “Assessing the Impact of Central Bank Digital Currency on Private Banks.” <i>The Economic Journal</i> 131, no. 634 (2021): 525–40. https://doi.org/10.1093/ej/ueaa073.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="monetary" data-url="https://doi.org/10.1016/j.jmoneco.2019.07.003" data-year="2019" hidden>
-            <span class="arc-item__year">2019</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 화폐·통화제도</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1016/j.jmoneco.2019.07.003" target="_blank" rel="noopener">Can Currency Competition Work?</a></h3>
-              <p class="arc-item__desc">민간이 발행한 불환화폐가 서로 경쟁하는 상황을 모형으로 분석합니다. 기술적 조건에 따라 물가가 안정될 수 있지만, 민간 발행만으로 사회적으로 효율적인 통화 공급이 이루어지지는 않는다고 봅니다.</p>
-              <p class="arc-item__cite">Fernández-Villaverde, Jesús, and Daniel Sanches. “Can Currency Competition Work?” <i>Journal of Monetary Economics</i> 106 (2019): 1–15. https://doi.org/10.1016/j.jmoneco.2019.07.003.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="monetary" data-url="https://doi.org/10.1006/jeth.1997.2357" data-year="1998" hidden>
-            <span class="arc-item__year">1998</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 화폐·통화제도</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1006/jeth.1997.2357" target="_blank" rel="noopener">Money Is Memory</a></h3>
-              <p class="arc-item__desc">미래의 약속을 강제할 수 없는 경제에서 과거 행동 기록이 화폐의 역할을 대신할 수 있는지 살펴봅니다. 참가자들이 직간접적으로 관계를 맺은 사람들의 과거 행동 기록을 이용할 수 있다면, 화폐로 가능한 자원 배분을 모두 화폐 없이도 실현할 수 있습니다. 환경에 따라 이 기록을 이용하면 화폐만으로는 실현할 수 없는 배분도 가능합니다.</p>
-              <p class="arc-item__cite">Kocherlakota, Narayana R. “Money Is Memory.” <i>Journal of Economic Theory</i> 81, no. 2 (1998): 232–51. https://doi.org/10.1006/jeth.1997.2357.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="monetary" data-url="https://doi.org/10.1086/261634" data-year="1989" hidden>
-            <span class="arc-item__year">1989</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 화폐·통화제도</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1086/261634" target="_blank" rel="noopener">On Money as a Medium of Exchange</a></h3>
-              <p class="arc-item__desc">교환 상대를 우연히 만나는 경제에서 어떤 재화가 교환수단이 되는지 분석합니다. 재화의 특성과 다른 사람도 받아들일 것이라는 기대에 따라 상품화폐가 등장하며, 조건에 따라 불환화폐를 도입하면 후생이 높아질 수 있음을 보입니다.</p>
-              <p class="arc-item__cite">Kiyotaki, Nobuhiro, and Randall Wright. “On Money as a Medium of Exchange.” <i>Journal of Political Economy</i> 97, no. 4 (1989): 927–54. https://doi.org/10.1086/261634.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="protocol" data-url="https://doi.org/10.1109/SP40000.2020.00040" data-year="2020" data-related-topics="defi" hidden>
-            <span class="arc-item__year">2020</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 프로토콜·보안</span><a class="arc-item__tag" href="?topic=defi" data-arc-topic-link="defi">디파이·토큰화</a></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1109/SP40000.2020.00040" target="_blank" rel="noopener">Flash Boys 2.0: Frontrunning in Decentralized Exchanges, Miner Extractable Value, and Consensus Instability</a></h3>
-              <p class="arc-item__desc">탈중앙화 거래소에서 고빈도 매매자처럼 높은 수수료를 내고 일반 사용자의 거래를 앞질러 가는 차익거래 봇이 늘고 있음을 기록하고 측정합니다. 채굴자 추출 가능 가치(MEV) 개념과 그것이 합의 안정성에 주는 위험을 제시합니다.</p>
-              <p class="arc-item__cite">Daian, Philip, Steven Goldfeder, Tyler Kell, et al. “Flash Boys 2.0: Frontrunning in Decentralized Exchanges, Miner Extractable Value, and Consensus Instability.” In <i>2020 IEEE Symposium on Security and Privacy</i>, 910–27. IEEE, 2020. https://doi.org/10.1109/SP40000.2020.00040.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="protocol" data-url="https://doi.org/10.1007/978-3-319-63688-7_12" data-year="2017" hidden>
-            <span class="arc-item__year">2017</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 프로토콜·보안</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1007/978-3-319-63688-7_12" target="_blank" rel="noopener">Ouroboros: A Provably Secure Proof-of-Stake Blockchain Protocol</a></h3>
-              <p class="arc-item__desc">비트코인에 견줄 만한 엄밀한 보안 보장을 갖춘 첫 지분증명 블록체인 프로토콜을 제시합니다. 정직하게 행동하는 것이 근사적 내시 균형이 되도록 하는 보상 구조도 함께 설계합니다.</p>
-              <p class="arc-item__cite">Kiayias, Aggelos, Alexander Russell, Bernardo David, and Roman Oliynykov. “Ouroboros: A Provably Secure Proof-of-Stake Blockchain Protocol.” In <i>Advances in Cryptology: CRYPTO 2017</i>, edited by Jonathan Katz and Hovav Shacham, 357–88. Lecture Notes in Computer Science 10401. Springer, 2017. https://doi.org/10.1007/978-3-319-63688-7_12.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="protocol" data-url="https://lightning.network/lightning-network-paper.pdf" data-year="2016" data-type="whitepaper" hidden>
-            <span class="arc-item__year">2016</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 프로토콜·보안</span><span class="arc-item__type">백서</span></div>
-              <h3 class="arc-item__title"><a href="https://lightning.network/lightning-network-paper.pdf" target="_blank" rel="noopener">The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments</a></h3>
-              <p class="arc-item__desc">가치 이전이 블록체인 밖에서 일어나는 소액 결제 채널의 네트워크를 제안합니다. 서로 믿지 않는 당사자 사이의 계약은 단계적으로 줄어드는 타임락을 통해 비트코인 블록체인에서 집행할 수 있게 남겨 둡니다.</p>
-              <p class="arc-item__cite">Poon, Joseph, and Thaddeus Dryja. “The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments.” Draft version 0.5.9.2, January 14, 2016. https://lightning.network/lightning-network-paper.pdf.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="protocol" data-url="https://doi.org/10.1007/978-3-662-46803-6_10" data-year="2015" hidden>
-            <span class="arc-item__year">2015</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 프로토콜·보안</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1007/978-3-662-46803-6_10" target="_blank" rel="noopener">The Bitcoin Backbone Protocol: Analysis and Applications</a></h3>
-              <p class="arc-item__desc">비트코인 프로토콜의 핵심 골격을 추려 내고, 공격자의 해시파워와 네트워크 동기화 정도에 대한 가정 아래에서 공통 접두부와 체인 품질이라는 두 가지 기본 성질을 수학적으로 증명합니다.</p>
-              <p class="arc-item__cite">Garay, Juan, Aggelos Kiayias, and Nikos Leonardos. “The Bitcoin Backbone Protocol: Analysis and Applications.” In <i>Advances in Cryptology: EUROCRYPT 2015</i>, edited by Elisabeth Oswald and Marc Fischlin, 281–310. Lecture Notes in Computer Science 9057. Springer, 2015. https://doi.org/10.1007/978-3-662-46803-6_10.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="protocol" data-url="https://doi.org/10.1109/SP.2015.14" data-year="2015" hidden>
-            <span class="arc-item__year">2015</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 프로토콜·보안</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1109/SP.2015.14" target="_blank" rel="noopener">SoK: Research Perspectives and Challenges for Bitcoin and Cryptocurrencies</a></h3>
-              <p class="arc-item__desc">흩어져 있던 연구를 모아 비트코인과 여러 알트코인을 처음으로 체계적으로 정리합니다. 비트코인 설계를 서로 분리할 수 있는 세 요소로 나누고, 그동안 제안된 수정안들이 어디에 놓이는지 지도를 그립니다.</p>
-              <p class="arc-item__cite">Bonneau, Joseph, Andrew Miller, Jeremy Clark, Arvind Narayanan, Joshua A. Kroll, and Edward W. Felten. “SoK: Research Perspectives and Challenges for Bitcoin and Cryptocurrencies.” In <i>2015 IEEE Symposium on Security and Privacy</i>, 104–21. IEEE, 2015. https://doi.org/10.1109/SP.2015.14.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="protocol" data-url="https://ethereum.org/en/whitepaper/" data-year="2014" data-related-topics="defi" data-type="whitepaper" hidden>
-            <span class="arc-item__year">2014</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 프로토콜·보안</span><span class="arc-item__type">백서</span><a class="arc-item__tag" href="?topic=defi" data-arc-topic-link="defi">디파이·토큰화</a></div>
-              <h3 class="arc-item__title"><a href="https://ethereum.org/en/whitepaper/" target="_blank" rel="noopener">Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform</a></h3>
-              <p class="arc-item__desc">비트코인의 핵심을 화폐보다 분산 합의 도구로서의 블록체인에서 찾고, 튜링 완전한 프로그래밍 언어를 내장해 누구나 임의의 규칙을 계약으로 작성할 수 있는 블록체인을 제안합니다.</p>
-              <p class="arc-item__cite">Buterin, Vitalik. “Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform.” 2014. https://ethereum.org/en/whitepaper/.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="protocol" data-url="https://ethereum.github.io/yellowpaper/paper.pdf" data-year="2014" data-type="whitepaper" hidden>
-            <span class="arc-item__year">2014</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 프로토콜·보안</span><span class="arc-item__type">백서</span></div>
-              <h3 class="arc-item__title"><a href="https://ethereum.github.io/yellowpaper/paper.pdf" target="_blank" rel="noopener">Ethereum: A Secure Decentralised Generalised Transaction Ledger</a></h3>
-              <p class="arc-item__desc">이더리움을 상태를 공유하는 범용 거래 기계로 정의하고 그 설계와 구현을 수식으로 명세한 문서로, 옐로페이퍼로 불립니다. 2014년 처음 나온 뒤 네트워크 업그레이드마다 개정되고 있습니다.</p>
-              <p class="arc-item__cite">Wood, Gavin. “Ethereum: A Secure Decentralised Generalised Transaction Ledger.” Shanghai version efc5f9a, February 4, 2025. https://ethereum.github.io/yellowpaper/paper.pdf.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="protocol" data-url="https://doi.org/10.1109/SP.2014.36" data-year="2014" hidden>
-            <span class="arc-item__year">2014</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 프로토콜·보안</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1109/SP.2014.36" target="_blank" rel="noopener">Zerocash: Decentralized Anonymous Payments from Bitcoin</a></h3>
-              <p class="arc-item__desc">공개 장부에 거래가 기록되는 비트코인은 강한 사생활 보호를 제공하지 못합니다. 이 논문은 영지식 증명(zk-SNARK)을 이용해 송금인, 수취인, 금액을 모두 감추는 장부 기반 디지털 화폐를 설계합니다.</p>
-              <p class="arc-item__cite">Ben-Sasson, Eli, Alessandro Chiesa, Christina Garman, et al. “Zerocash: Decentralized Anonymous Payments from Bitcoin.” In <i>2014 IEEE Symposium on Security and Privacy</i>, 459–74. IEEE, 2014. https://doi.org/10.1109/SP.2014.36.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="protocol" data-url="https://doi.org/10.1007/978-3-662-45472-5_28" data-year="2014" hidden>
-            <span class="arc-item__year">2014</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 프로토콜·보안</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1007/978-3-662-45472-5_28" target="_blank" rel="noopener">Majority Is Not Enough: Bitcoin Mining Is Vulnerable</a></h3>
-              <p class="arc-item__desc">비트코인 채굴 프로토콜이 유인 양립적이지 않다는 것을 보입니다. 담합한 채굴자들은 이기적 채굴로 몫보다 많은 수익을 얻을 수 있고, 합리적인 채굴자들이 여기에 합류하면서 담합 집단이 과반에 이를 수 있습니다.</p>
-              <p class="arc-item__cite">Eyal, Ittay, and Emin Gün Sirer. “Majority Is Not Enough: Bitcoin Mining Is Vulnerable.” In <i>Financial Cryptography and Data Security: FC 2014</i>, edited by Nicolas Christin and Reihaneh Safavi-Naini, 436–54. Lecture Notes in Computer Science 8437. Springer, 2014. https://doi.org/10.1007/978-3-662-45472-5_28. <i>Communications of the ACM</i> 61권 7호(2018)에 재게재.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="economics" data-url="https://doi.org/10.1093/qje/qjae033" data-year="2025" hidden>
-            <span class="arc-item__year">2025</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 블록체인 경제학</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1093/qje/qjae033" target="_blank" rel="noopener">Trust at Scale: The Economic Limits of Cryptocurrencies and Blockchains</a></h3>
-              <p class="arc-item__desc">나카모토가 만든 새로운 형태의 신뢰는 독창적이지만 경제적으로 깊은 한계를 가진다고 주장합니다. 블록체인을 지키는 데 드는 비용이 공격으로 얻을 이익보다 언제나 커야 하므로, 기존의 신뢰 수단에 비해 지극히 비싸다는 것입니다.</p>
-              <p class="arc-item__cite">Budish, Eric. “Trust at Scale: The Economic Limits of Cryptocurrencies and Blockchains.” <i>Quarterly Journal of Economics</i> 140, no. 1 (2025): 1–62. https://doi.org/10.1093/qje/qjae033.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="economics" data-url="https://doi.org/10.1257/jel.20201593" data-year="2022" hidden>
-            <span class="arc-item__year">2022</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 블록체인 경제학</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1257/jel.20201593" target="_blank" rel="noopener">The Microeconomics of Cryptocurrencies</a></h3>
-              <p class="arc-item__desc">지난 10년간 쌓인 학술 연구를 바탕으로 암호화폐의 공급, 수요, 거래 가격, 암호화폐 사이의 경쟁을 결정하는 요인을 정리한 서베이 논문입니다.</p>
-              <p class="arc-item__cite">Halaburda, Hanna, Guillaume Haeringer, Joshua Gans, and Neil Gandal. “The Microeconomics of Cryptocurrencies.” <i>Journal of Economic Literature</i> 60, no. 3 (2022): 971–1013. https://doi.org/10.1257/jel.20201593.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="economics" data-url="https://doi.org/10.1093/restud/rdab014" data-year="2021" hidden>
-            <span class="arc-item__year">2021</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 블록체인 경제학</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1093/restud/rdab014" target="_blank" rel="noopener">Monopoly without a Monopolist: An Economic Analysis of the Bitcoin Payment System</a></h3>
-              <p class="arc-item__desc">비트코인 지급 체계의 경제 구조를 모형화합니다. 탈중앙 설계 덕분에 어떤 주체도 수수료를 마음대로 정해 이익을 볼 수 없고, 수수료는 처리 우선순위를 사려는 이용자들의 시장에서 정해진다는 것을 보입니다.</p>
-              <p class="arc-item__cite">Huberman, Gur, Jacob D. Leshno, and Ciamac Moallemi. “Monopoly without a Monopolist: An Economic Analysis of the Bitcoin Payment System.” <i>Review of Economic Studies</i> 88, no. 6 (2021): 3011–40. https://doi.org/10.1093/restud/rdab014.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="economics" data-url="https://doi.org/10.1093/rfs/hhaa089" data-year="2021" hidden>
-            <span class="arc-item__year">2021</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 블록체인 경제학</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1093/rfs/hhaa089" target="_blank" rel="noopener">Tokenomics: Dynamic Adoption and Valuation</a></h3>
-              <p class="arc-item__desc">토큰 가격이 현금흐름 할인이 아니라 플랫폼 이용자들의 거래 수요를 모아 정해지는 동태적 자산가격 모형을 제시합니다. 토큰은 이용자가 플랫폼 성장의 과실을 미리 나눠 갖게 해 채택을 앞당긴다는 것을 보입니다.</p>
-              <p class="arc-item__cite">Cong, Lin William, Ye Li, and Neng Wang. “Tokenomics: Dynamic Adoption and Valuation.” <i>Review of Financial Studies</i> 34, no. 3 (2021): 1105–55. https://doi.org/10.1093/rfs/hhaa089.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="economics" data-url="https://doi.org/10.1145/3359552" data-year="2020" hidden>
-            <span class="arc-item__year">2020</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 블록체인 경제학</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1145/3359552" target="_blank" rel="noopener">Some Simple Economics of the Blockchain</a></h3>
-              <p class="arc-item__desc">블록체인이 어떤 조건에서 디지털 플랫폼의 혁신과 경쟁을 바꿀 수 있는지 묻습니다. 거래 속성을 검증하는 비용과, 믿을 만한 중개자 없이 네트워크를 꾸리는 비용이라는 두 비용을 낮춘다는 점을 중심으로 분석합니다.</p>
-              <p class="arc-item__cite">Catalini, Christian, and Joshua S. Gans. “Some Simple Economics of the Blockchain.” <i>Communications of the ACM</i> 63, no. 7 (2020): 80–90. https://doi.org/10.1145/3359552.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="economics" data-url="https://doi.org/10.1093/rfs/hhy095" data-year="2019" hidden>
-            <span class="arc-item__year">2019</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 블록체인 경제학</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1093/rfs/hhy095" target="_blank" rel="noopener">The Blockchain Folk Theorem</a></h3>
-              <p class="arc-item__desc">작업증명 채굴을 확률 게임으로 모형화합니다. 가장 긴 체인을 채굴하는 것은 균형이지만 프로토콜은 여러 균형을 가진 조정 게임이어서 체인이 계속 갈라지는 균형도 존재하며, 균형에서의 연산 설비 투자는 과도하다는 것을 보입니다.</p>
-              <p class="arc-item__cite">Biais, Bruno, Christophe Bisière, Matthieu Bouvard, and Catherine Casamatta. “The Blockchain Folk Theorem.” <i>Review of Financial Studies</i> 32, no. 5 (2019): 1662–715. https://doi.org/10.1093/rfs/hhy095.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="economics" data-url="https://doi.org/10.1093/rfs/hhz007" data-year="2019" hidden>
-            <span class="arc-item__year">2019</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 블록체인 경제학</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1093/rfs/hhz007" target="_blank" rel="noopener">Blockchain Disruption and Smart Contracts</a></h3>
-              <p class="arc-item__desc">스마트 계약은 정보 비대칭을 줄이고 진입과 경쟁을 늘려 후생을 높일 수 있지만, 탈중앙 합의를 위해 정보를 퍼뜨리는 과정이 오히려 담합을 쉽게 만들 수 있음을 분석합니다. 블록체인 응용에 대한 반독점 정책의 시사점도 논의합니다.</p>
-              <p class="arc-item__cite">Cong, Lin William, and Zhiguo He. “Blockchain Disruption and Smart Contracts.” <i>Review of Financial Studies</i> 32, no. 5 (2019): 1754–97. https://doi.org/10.1093/rfs/hhz007.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="economics" data-url="https://doi.org/10.1257/jep.29.2.213" data-year="2015" hidden>
-            <span class="arc-item__year">2015</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 블록체인 경제학</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1257/jep.29.2.213" target="_blank" rel="noopener">Bitcoin: Economics, Technology, and Governance</a></h3>
-              <p class="arc-item__desc">법률가나 규제 당국의 영향 없이 엔지니어들이 설계한 비트코인의 규칙이 되돌릴 수 없는 거래, 미리 정해진 통화 발행 경로, 공개 거래 기록을 낳는 과정을 경제학자를 위해 풀어 설명하고, 그것이 규제에 갖는 의미를 짚습니다.</p>
-              <p class="arc-item__cite">Böhme, Rainer, Nicolas Christin, Benjamin Edelman, and Tyler Moore. “Bitcoin: Economics, Technology, and Governance.” <i>Journal of Economic Perspectives</i> 29, no. 2 (2015): 213–38. https://doi.org/10.1257/jep.29.2.213.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="markets" data-url="https://doi.org/10.1287/mnsc.2024.05069" data-year="2026" hidden>
-            <span class="arc-item__year">2026</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 시장·금융</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1287/mnsc.2024.05069" target="_blank" rel="noopener">Crypto Carry</a></h3>
-              <p class="arc-item__desc">암호화폐 선물과 현물의 가격 차이(캐리)가 연 40%를 넘을 만큼 커지고 크게 출렁인다는 것을 기록합니다. 레버리지를 원하는 추세 추종형 소액 투자자의 수요와, 규제와 증거금 부담으로 묶인 차익거래 자본이 맞물린 결과로 설명합니다.</p>
-              <p class="arc-item__cite">Schmeling, Maik, Andreas Schrimpf, and Karamfil Todorov. “Crypto Carry.” <i>Management Science</i>, published online May 6, 2026. https://doi.org/10.1287/mnsc.2024.05069.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="markets" data-url="https://doi.org/10.1287/mnsc.2021.02709" data-year="2023" data-related-topics="law" hidden>
-            <span class="arc-item__year">2023</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 시장·금융</span><a class="arc-item__tag" href="?topic=law" data-arc-topic-link="law">법·규제·범죄</a></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1287/mnsc.2021.02709" target="_blank" rel="noopener">Crypto Wash Trading</a></h3>
-              <p class="arc-item__desc">중앙화 가상자산 거래소 29곳의 거래 자료를 바탕으로 자전거래 규모를 추정합니다. 허위 거래가 공시 거래량을 부풀리고 거래소 간 비교를 왜곡할 수 있음을 보여 줍니다.</p>
-              <p class="arc-item__cite">Cong, Lin William, Xi Li, Ke Tang, and Yang Yang. “Crypto Wash Trading.” <i>Management Science</i> 69, no. 11 (2023): 6427–6454. https://doi.org/10.1287/mnsc.2021.02709.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="markets" data-url="https://doi.org/10.1111/jofi.13119" data-year="2022" hidden>
-            <span class="arc-item__year">2022</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 시장·금융</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1111/jofi.13119" target="_blank" rel="noopener">Common Risk Factors in Cryptocurrency</a></h3>
-              <p class="arc-item__desc">시장 전체의 수익률, 자산 규모, 모멘텀이 암호화폐 종목별 기대수익률의 차이를 설명하는지 검증합니다. 이 세 요인이 다양한 종목 특성을 바탕으로 구성한 투자전략의 수익률도 설명한다고 보고합니다.</p>
-              <p class="arc-item__cite">Liu, Yukun, Aleh Tsyvinski, and Xi Wu. “Common Risk Factors in Cryptocurrency.” <i>Journal of Finance</i> 77, no. 2 (2022): 1133–1177. https://doi.org/10.1111/jofi.13119.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="markets" data-url="https://doi.org/10.1093/rfs/hhaa113" data-year="2021" hidden>
-            <span class="arc-item__year">2021</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 시장·금융</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1093/rfs/hhaa113" target="_blank" rel="noopener">Risks and Returns of Cryptocurrency</a></h3>
-              <p class="arc-item__desc">암호화폐 수익률은 암호화폐 시장 고유의 요인으로 움직이고 예측할 수 있음을 보입니다. 이용자 채택을 나타내는 네트워크 요인에는 노출되지만 생산 비용 요인에는 노출되지 않으며, 강한 모멘텀과 투자자 관심의 영향이 나타납니다.</p>
-              <p class="arc-item__cite">Liu, Yukun, and Aleh Tsyvinski. “Risks and Returns of Cryptocurrency.” <i>Review of Financial Studies</i> 34, no. 6 (2021): 2689–727. https://doi.org/10.1093/rfs/hhaa113.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="markets" data-url="https://doi.org/10.1016/j.jfineco.2019.07.001" data-year="2020" hidden>
-            <span class="arc-item__year">2020</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 시장·금융</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1016/j.jfineco.2019.07.001" target="_blank" rel="noopener">Trading and Arbitrage in Cryptocurrency Markets</a></h3>
-              <p class="arc-item__desc">거래소 사이에 큰 차익거래 기회가 반복적으로 나타나며 그 격차가 한 나라 안보다 나라 사이에서 훨씬 크다는 것을 기록합니다. 차익거래 자본의 이동을 막는 자본 통제가 중요한 원인임을 보여 줍니다.</p>
-              <p class="arc-item__cite">Makarov, Igor, and Antoinette Schoar. “Trading and Arbitrage in Cryptocurrency Markets.” <i>Journal of Financial Economics</i> 135, no. 2 (2020): 293–319. https://doi.org/10.1016/j.jfineco.2019.07.001.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="markets" data-url="https://doi.org/10.1111/jofi.12903" data-year="2020" data-related-topics="law" hidden>
-            <span class="arc-item__year">2020</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 시장·금융</span><a class="arc-item__tag" href="?topic=law" data-arc-topic-link="law">법·규제·범죄</a></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1111/jofi.12903" target="_blank" rel="noopener">Is Bitcoin Really Untethered?</a></h3>
-              <p class="arc-item__desc">2017년 상승장에서 테더가 비트코인 가격에 영향을 주었는지 블록체인 데이터로 추적합니다. 한 주체에게서 나온 테더 매수가 하락장 직후에 집중되고 그 뒤 가격이 크게 올랐다는 점에서, 준비금 없는 디지털 화폐가 가격을 부풀렸다는 가설에 가장 부합한다고 결론짓습니다.</p>
-              <p class="arc-item__cite">Griffin, John M., and Amin Shams. “Is Bitcoin Really Untethered?” <i>Journal of Finance</i> 75, no. 4 (2020): 1913–64. https://doi.org/10.1111/jofi.12903.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="markets" data-url="https://doi.org/10.1016/j.jfs.2020.100776" data-year="2020" hidden>
-            <span class="arc-item__year">2020</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 시장·금융</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1016/j.jfs.2020.100776" target="_blank" rel="noopener">Price Discovery in Bitcoin: The Impact of Unregulated Markets</a></h3>
-              <p class="arc-item__desc">비트코인 현물·선물·무기한계약의 분 단위 가격을 비교해 새 정보가 어느 시장에 먼저 반영되는지 살핍니다. 분석 표본에서는 비규제 거래소의 파생상품 가격이 다른 시장보다 먼저 움직였습니다.</p>
-              <p class="arc-item__cite">Alexander, Carol, and Daniel F. Heck. “Price Discovery in Bitcoin: The Impact of Unregulated Markets.” <i>Journal of Financial Stability</i> 50 (2020): 100776. https://doi.org/10.1016/j.jfs.2020.100776.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="markets" data-url="https://doi.org/10.1080/00036846.2015.1109038" data-year="2016" hidden>
-            <span class="arc-item__year">2016</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 시장·금융</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1080/00036846.2015.1109038" target="_blank" rel="noopener">The Economics of BitCoin Price Formation</a></h3>
-              <p class="arc-item__desc">5년간의 일별 자료를 이용해 비트코인 가격이 시장의 수급과 투자자·이용자의 관심에 어떻게 반응하는지 살핍니다. 각 요인이 가격에 미치는 영향은 시기에 따라 달라졌습니다.</p>
-              <p class="arc-item__cite">Ciaian, Pavel, Miroslava Rajcaniova, and d’Artis Kancs. “The Economics of BitCoin Price Formation.” <i>Applied Economics</i> 48, no. 19 (2016): 1799–1815. https://doi.org/10.1080/00036846.2015.1109038.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="defi" data-url="https://doi.org/10.1016/j.jfineco.2026.104359" data-year="2026" data-related-topics="monetary" hidden>
-            <span class="arc-item__year">2026</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 디파이·토큰화</span><a class="arc-item__tag" href="?topic=monetary" data-arc-topic-link="monetary">화폐·통화제도</a></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1016/j.jfineco.2026.104359" target="_blank" rel="noopener">Anatomy of a Run: The Terra Luna Crash</a></h3>
-              <p class="arc-item__desc">2022년 5월 사흘 만에 500억 달러가 사라진 테라 붕괴를 앵커 프로토콜에서 일어난 뱅크런으로 분석합니다. 외부의 시세 조작보다 체계의 지속 가능성에 대한 우려가 원인이었고, 부유하고 정보가 많은 투자자가 먼저 빠져나가 손실이 적었습니다.</p>
-              <p class="arc-item__cite">Liu, Jiageng, Igor Makarov, and Antoinette Schoar. “Anatomy of a Run: The Terra Luna Crash.” <i>Journal of Financial Economics</i> 184 (2026): 104359. https://doi.org/10.1016/j.jfineco.2026.104359.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="defi" data-url="https://doi.org/10.1111/jofi.13405" data-year="2025" data-related-topics="markets" hidden>
-            <span class="arc-item__year">2025</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 디파이·토큰화</span><a class="arc-item__tag" href="?topic=markets" data-arc-topic-link="markets">시장·금융</a></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1111/jofi.13405" target="_blank" rel="noopener">Decentralized Exchange: The Uniswap Automated Market Maker</a></h3>
-              <p class="arc-item__desc">유니스왑 유동성 풀의 균형을 분석하고, 9,580만 건에 이르는 유니스왑 거래 전체를 중앙화된 지정가 주문장과 비교해 자동화 마켓 메이커가 우위에 서는 조건을 밝힙니다.</p>
-              <p class="arc-item__cite">Lehar, Alfred, and Christine Parlour. “Decentralized Exchange: The Uniswap Automated Market Maker.” <i>Journal of Finance</i> 80, no. 1 (2025): 321–74. https://doi.org/10.1111/jofi.13405.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="defi" data-url="https://doi.org/10.1016/j.jfi.2025.101166" data-year="2025" hidden>
-            <span class="arc-item__year">2025</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 디파이·토큰화</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1016/j.jfi.2025.101166" target="_blank" rel="noopener">Why DeFi Lending? Evidence from Aave V2</a></h3>
-              <p class="arc-item__desc">아베(Aave) V2의 거래별 데이터를 이용해 이용자가 자산을 예치하는 이유와 대출을 받는 이유를 비교합니다. 예치는 주로 이자 수익과 연관됐고, 차입에는 투자 목적과 일부 대형 이용자의 거버넌스 영향력 확보 동기가 나타났습니다.</p>
-              <p class="arc-item__cite">Cornelli, Giulio, Leonardo Gambacorta, Rodney Garratt, and Alessio Reghezza. “Why DeFi Lending? Evidence from Aave V2.” <i>Journal of Financial Intermediation</i> 63 (2025): 101166. https://doi.org/10.1016/j.jfi.2025.101166.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="defi" data-url="https://doi.org/10.1145/3570639" data-year="2023" data-related-topics="markets" hidden>
-            <span class="arc-item__year">2023</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 디파이·토큰화</span><a class="arc-item__tag" href="?topic=markets" data-arc-topic-link="markets">시장·금융</a></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1145/3570639" target="_blank" rel="noopener">SoK: Decentralized Exchanges (DEX) with Automated Market Maker (AMM) Protocols</a></h3>
-              <p class="arc-item__desc">자동화 시장조성자를 쓰는 여러 탈중앙화 거래소를 살펴보고, 설계에 따라 교환 가격이 결정되고 거래가 체결되는 방식이 어떻게 달라지는지 비교합니다. 거래자와 유동성 공급자가 각 구조에서 겪는 비용과 위험도 다룹니다.</p>
-              <p class="arc-item__cite">Xu, Jiahua, Krzysztof Paruch, Simon Cousaert, and Yebo Feng. “SoK: Decentralized Exchanges (DEX) with Automated Market Maker (AMM) Protocols.” <i>ACM Computing Surveys</i> 55, no. 11 (2023), article 238. https://doi.org/10.1145/3570639.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="defi" data-url="https://doi.org/10.1186/s40854-022-00427-5" data-year="2023" data-related-topics="markets" hidden>
-            <span class="arc-item__year">2023</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 디파이·토큰화</span><a class="arc-item__tag" href="?topic=markets" data-arc-topic-link="markets">시장·금융</a></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1186/s40854-022-00427-5" target="_blank" rel="noopener">Empirical Evidence on the Ownership and Liquidity of Real Estate Tokens</a></h3>
-              <p class="arc-item__desc">미국 임대주택 58곳의 토큰화 사례에서 주택 소유권을 나눈 토큰이 투자자 사이에 어떻게 분포하는지 조사합니다. 이 토큰이 실제로 얼마나 자주 거래되는지도 살핍니다.</p>
-              <p class="arc-item__cite">Swinkels, Laurens. “Empirical Evidence on the Ownership and Liquidity of Real Estate Tokens.” <i>Financial Innovation</i> 9, no. 1 (2023), article 45. https://doi.org/10.1186/s40854-022-00427-5.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="defi" data-url="https://uniswap.org/whitepaper-v3.pdf" data-year="2021" data-type="whitepaper" hidden>
-            <span class="arc-item__year">2021</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 디파이·토큰화</span><span class="arc-item__type">백서</span></div>
-              <h3 class="arc-item__title"><a href="https://uniswap.org/whitepaper-v3.pdf" target="_blank" rel="noopener">Uniswap v3 Core</a></h3>
-              <p class="arc-item__desc">유동성 공급자가 자기 자본이 쓰일 가격 구간을 직접 정할 수 있게 한 자동화 마켓 메이커 유니스왑 v3를 소개합니다. 집중 유동성, 유연한 수수료 구조, 개선된 가격 오라클이 핵심입니다.</p>
-              <p class="arc-item__cite">Adams, Hayden, Noah Zinsmeister, Moody Salem, River Keefer, and Dan Robinson. “Uniswap v3 Core.” March 2021. https://uniswap.org/whitepaper-v3.pdf.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="defi" data-url="https://doi.org/10.20955/r.103.153-74" data-year="2021" hidden>
-            <span class="arc-item__year">2021</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 디파이·토큰화</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.20955/r.103.153-74" target="_blank" rel="noopener">Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets</a></h3>
-              <p class="arc-item__desc">이더리움 위에 세워진 대안 금융 인프라로서 디파이를 설명하고, 토큰 표준, 탈중앙화 거래소, 대출 시장, 파생상품, 자산운용 프로토콜까지 구성 요소를 층위별로 분석하는 틀을 제시합니다.</p>
-              <p class="arc-item__cite">Schär, Fabian. “Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets.” <i>Federal Reserve Bank of St. Louis Review</i> 103, no. 2 (2021): 153–74. https://doi.org/10.20955/r.103.153-74.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="defi" data-url="https://doi.org/10.1007/978-3-662-64331-0_24" data-year="2021" hidden>
-            <span class="arc-item__year">2021</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 디파이·토큰화</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1007/978-3-662-64331-0_24" target="_blank" rel="noopener">Liquidations: DeFi on a Knife-Edge</a></h3>
-              <p class="arc-item__desc">컴파운드(Compound)의 실제 거래 기록으로 담보 가격 변화와 보상 설계가 청산 위험에 미치는 영향을 분석합니다. 청산 조건에 해당하는 대출이 얼마나 빠르게 정리되는지도 살핍니다.</p>
-              <p class="arc-item__cite">Perez, Daniel, Sam M. Werner, Jiahua Xu, and Benjamin Livshits. “Liquidations: DeFi on a Knife-Edge.” In <i>Financial Cryptography and Data Security</i>, 457–476. Lecture Notes in Computer Science 12675. Springer, 2021. https://doi.org/10.1007/978-3-662-64331-0_24.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="defi" data-url="https://makerdao.com/whitepaper/White%20Paper%20-The%20Maker%20Protocol_%20MakerDAO%E2%80%99s%20Multi-Collateral%20Dai%20%28MCD%29%20System-FINAL-%20021720.pdf" data-year="2020" data-related-topics="monetary" data-type="whitepaper" hidden>
-            <span class="arc-item__year">2020</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 디파이·토큰화</span><span class="arc-item__type">백서</span><a class="arc-item__tag" href="?topic=monetary" data-arc-topic-link="monetary">화폐·통화제도</a></div>
-              <h3 class="arc-item__title"><a href="https://makerdao.com/whitepaper/White%20Paper%20-The%20Maker%20Protocol_%20MakerDAO%E2%80%99s%20Multi-Collateral%20Dai%20%28MCD%29%20System-FINAL-%20021720.pdf" target="_blank" rel="noopener">The Maker Protocol: MakerDAO’s Multi-Collateral Dai (MCD) System</a></h3>
-              <p class="arc-item__desc">사용자가 메이커 거버넌스가 승인한 담보 자산을 맡기고 미국 달러에 느슨하게 연동된 담보형 암호화폐 다이(Dai)를 발행하는 구조를 설명합니다. MKR 보유자들이 투표로 프로토콜과 위험을 관리하는 방식도 함께 다룹니다.</p>
-              <p class="arc-item__cite">MakerDAO. “The Maker Protocol: MakerDAO’s Multi-Collateral Dai (MCD) System.” 2020. https://makerdao.com/whitepaper/White%20Paper%20-The%20Maker%20Protocol_%20MakerDAO%E2%80%99s%20Multi-Collateral%20Dai%20%28MCD%29%20System-FINAL-%20021720.pdf.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="law" data-url="https://doi.org/10.17251/legal.2024.36.3.297" data-year="2024" hidden>
-            <span class="arc-item__year">2024</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 법·규제·범죄</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.17251/legal.2024.36.3.297" target="_blank" rel="noopener">가상자산 이용자 보호법의 한계와 새로운 가상자산기본법 제정 방안</a></h3>
-              <p class="arc-item__desc">국내 자본시장법과 EU의 MiCA를 바탕으로 가상자산 이용자 보호법의 한계를 검토합니다. 가상자산 유형과 발행·공시 기준, 이해상충 관리 등 사업자의 이용자 보호 의무를 담은 기본법의 방향을 제안합니다.</p>
-              <p class="arc-item__cite">남유선·이대훈. “가상자산 이용자 보호법의 한계와 새로운 가상자산기본법 제정 방안.” <i>법학논총</i> 36, 제3호 (2024): 297–365. https://doi.org/10.17251/legal.2024.36.3.297.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="law" data-url="https://eur-lex.europa.eu/eli/reg/2023/1114/oj" data-year="2023" data-related-topics="monetary" data-type="legislation" hidden>
-            <span class="arc-item__year">2023</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 법·규제·범죄</span><span class="arc-item__type">법령</span><a class="arc-item__tag" href="?topic=monetary" data-arc-topic-link="monetary">화폐·통화제도</a></div>
-              <h3 class="arc-item__title"><a href="https://eur-lex.europa.eu/eli/reg/2023/1114/oj" target="_blank" rel="noopener">Regulation (EU) 2023/1114 on Markets in Crypto-assets (MiCA)</a></h3>
-              <p class="arc-item__desc">유럽연합의 가상자산시장규정(MiCA) 원문입니다. 가상자산의 공개 모집과 거래소 상장, 자산준거토큰·전자화폐토큰 발행, 가상자산사업자 인가, 시장 남용 방지에 관한 규칙을 정합니다.</p>
-              <p class="arc-item__cite">European Parliament and Council of the European Union. Regulation (EU) 2023/1114 of 31 May 2023 on Markets in Crypto-assets. <i>Official Journal of the European Union</i> L 150 (June 9, 2023): 40–205. https://eur-lex.europa.eu/eli/reg/2023/1114/oj.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="law" data-url="https://doi.org/10.1093/rfs/hhz015" data-year="2019" data-related-topics="markets" hidden>
-            <span class="arc-item__year">2019</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 법·규제·범죄</span><a class="arc-item__tag" href="?topic=markets" data-arc-topic-link="markets">시장·금융</a></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1093/rfs/hhz015" target="_blank" rel="noopener">Sex, Drugs, and Bitcoin: How Much Illegal Activity Is Financed through Cryptocurrencies?</a></h3>
-              <p class="arc-item__desc">비트코인 이용자의 약 4분의 1이 불법 활동에 관여했고 그 규모가 연간 약 760억 달러에 이른다고 추정합니다. 비트코인에 대한 대중의 관심이 커지고 더 불투명한 암호화폐가 등장하면서 그 비중은 줄어든다는 것도 보입니다.</p>
-              <p class="arc-item__cite">Foley, Sean, Jonathan R. Karlsen, and Tālis J. Putniņš. “Sex, Drugs, and Bitcoin: How Much Illegal Activity Is Financed through Cryptocurrencies?” <i>Review of Financial Studies</i> 32, no. 5 (2019): 1798–853. https://doi.org/10.1093/rfs/hhz015.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="law" data-url="https://doi.org/10.1016/j.jmoneco.2017.12.004" data-year="2018" data-related-topics="markets" hidden>
-            <span class="arc-item__year">2018</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 법·규제·범죄</span><a class="arc-item__tag" href="?topic=markets" data-arc-topic-link="markets">시장·금융</a></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1016/j.jmoneco.2017.12.004" target="_blank" rel="noopener">Price Manipulation in the Bitcoin Ecosystem</a></h3>
-              <p class="arc-item__desc">약 60만 비트코인이 부정하게 취득된 마운트곡스 거래소의 의심 거래를 분석해, 2013년 말 비트코인 가격이 두 달 만에 150달러 안팎에서 1,000달러 이상으로 뛴 원인이 이 거래였을 가능성이 높음을 보입니다.</p>
-              <p class="arc-item__cite">Gandal, Neil, JT Hamrick, Tyler Moore, and Tali Oberman. “Price Manipulation in the Bitcoin Ecosystem.” <i>Journal of Monetary Economics</i> 95 (2018): 86–96. https://doi.org/10.1016/j.jmoneco.2017.12.004.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="law" data-url="https://doi.org/10.15779/Z38H41JM9N" data-year="2018" hidden>
-            <span class="arc-item__year">2018</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 법·규제·범죄</span></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.15779/Z38H41JM9N" target="_blank" rel="noopener">Trust, but Verify: Why the Blockchain Needs the Law</a></h3>
-              <p class="arc-item__desc">블록체인의 규칙이 계약 이행과 거래 검증에서 법적 집행을 어떻게 보완하거나 대신하는지 살펴봅니다. 코드로 해결하기 어려운 분쟁과 위험까지 다루려면 거버넌스와 법적 제도가 필요하다고 봅니다.</p>
-              <p class="arc-item__cite">Werbach, Kevin. “Trust, but Verify: Why the Blockchain Needs the Law.” <i>Berkeley Technology Law Journal</i> 33, no. 2 (2018): 487–550. https://doi.org/10.15779/Z38H41JM9N.</p>
-            </div>
-          </article>
-          <article class="arc-item is-curated" data-topic="law" data-url="https://doi.org/10.1145/2504730.2504747" data-year="2013" data-related-topics="protocol" hidden>
-            <span class="arc-item__year">2013</span>
-            <div class="arc-item__body">
-              <div class="arc-item__labels"><span class="arc-item__topic">핵심 문헌 · 법·규제·범죄</span><a class="arc-item__tag" href="?topic=protocol" data-arc-topic-link="protocol">프로토콜·보안</a></div>
-              <h3 class="arc-item__title"><a href="https://doi.org/10.1145/2504730.2504747" target="_blank" rel="noopener">A Fistful of Bitcoins: Characterizing Payments Among Men with No Names</a></h3>
-              <p class="arc-item__desc">공개 장부에 가명으로 기록된 비트코인 거래에서 거래 주체를 어디까지 알아낼 수 있는지 살펴봅니다. 같은 주체가 통제하는 것으로 추정되는 주소를 묶고 연구진이 직접 수행한 거래와 대조해, 일부 주소 묶음을 거래소 등 실제 서비스와 연결할 수 있음을 보입니다.</p>
-              <p class="arc-item__cite">Meiklejohn, Sarah, Marjori Pomarole, Grant Jordan, Kirill Levchenko, Damon McCoy, Geoffrey M. Voelker, and Stefan Savage. “A Fistful of Bitcoins: Characterizing Payments Among Men with No Names.” In <i>Proceedings of the 2013 Conference on Internet Measurement Conference</i>, 127–40. Association for Computing Machinery, 2013. https://doi.org/10.1145/2504730.2504747.</p>
-            </div>
-          </article>
-            </div>
-          </div>
-          <section class="arc-related" data-arc-related hidden>
-            <h2 class="arc-related__title">관련 핵심 문헌</h2>
-            <div class="arc-list" data-arc-related-list></div>
-          </section>
-          <details class="arc-indexed" data-arc-indexed hidden>
-            <summary class="arc-indexed__toggle">OpenAlex에서 더 찾아보기 <span class="arc-indexed__count" data-arc-indexed-count>색인 0편</span></summary>
-            <div class="arc-indexed__controls">
-              <label class="arc-find__opt"><span>정렬</span><select data-arc-indexed-sort><option value="cites">인용 많은 순</option><option value="date">최신순</option></select></label>
-              <span class="arc-find__note">출처: OpenAlex · 매주 업데이트 · 최근 업데이트 2026년 12월 28일</span>
-            </div>
-            <p class="arc-indexed__status" data-arc-indexed-status role="status"></p>
-            <div class="arc-list" data-arc-indexed-list></div>
-            <nav class="crypto-news-list-pagination" data-arc-indexed-pager aria-label="OpenAlex 색인 결과 페이지" hidden></nav>
-          </details>
-        </div>
-      </div>
-      <div class="container" data-arc-results-view hidden>
-        <div class="arc-head">
-          <h2 class="arc-head__title" data-arc-status aria-live="polite"></h2>
-          <div class="arc-results__controls">
-            <label class="arc-find__check"><input type="checkbox" data-arc-curated /><span>핵심 문헌만</span></label>
-            <a class="arc-return" href="?topic=foundations" data-arc-return>주제 둘러보기</a>
-          </div>
-        </div>
-        <div class="arc-list" data-arc-results></div>
-        <p class="arc-empty" data-arc-empty hidden>검색 결과가 없습니다.</p>
-        <nav class="crypto-news-list-pagination" data-arc-pagination aria-label="아카이브 페이지" hidden></nav>
-      </div>
-    </section>
+  <main id="main-content" class="arc-b" tabindex="-1" data-archive data-arc-total="34335" data-arc-curated-count="58" data-arc-indexed-count="34277">
+    <div class="bound root">
+      <div class="topline"><h1><span>아카이브</span></h1><p>연구진이 고른 문헌을 읽거나, 더 넓은 학술 자료를 검색하세요.</p></div>
+      <p class="by">메타노미아 선정 문헌 58 · OpenAlex 색인 34,277 · <time datetime="2026-12-28">2026-12-28</time></p>
+      <noscript><p>검색하려면 자바스크립트를 켜 주세요. 아래에서 선정 문헌 전체를 읽을 수 있습니다.</p></noscript>
+      <section id="list"><div class="resultTop"><h2>메타노미아 선정 문헌</h2></div>
+        <article class="entry chosen" data-topic="foundations">
+          <div class="rowMeta"><span class="label">기원</span><span>1982</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1145/357172.357176" target="_blank" rel="noopener noreferrer">The Byzantine Generals Problem ↗</a></h3><p class="by">Lamport, Leslie, Robert Shostak, and Marshall Pease. “The Byzantine Generals Problem.” <i>ACM Transactions on Programming Languages and Systems</i> 4, no. 3 (1982): 382–401. https://doi.org/10.1145/357172.357176.</p></div>
+          <div class="detail"><p>일부 구성원이 거짓 정보를 퍼뜨릴 때 나머지가 어떻게 하나의 결정에 합의할 수 있는지를 장군들의 비유로 정식화합니다. 구두 메시지만 쓰면 충성스러운 장군이 3분의 2를 넘어야 합의가 가능하고, 위조할 수 없는 서명 메시지를 쓰면 배신자 수와 관계없이 합의가 가능함을 보입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="foundations">
+          <div class="rowMeta"><span class="label">기원</span><span>1983</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1007/978-1-4757-0602-4_18" target="_blank" rel="noopener noreferrer">Blind Signatures for Untraceable Payments ↗</a></h3><p class="by">Chaum, David. “Blind Signatures for Untraceable Payments.” In <i>Advances in Cryptology: Proceedings of Crypto 82</i>, edited by David Chaum, Ronald L. Rivest, and Alan T. Sherman, 199–203. Springer, 1983. https://doi.org/10.1007/978-1-4757-0602-4_18.</p></div>
+          <div class="detail"><p>제3자가 누가 언제 얼마를 지급했는지 알 수 없으면서도 지급 사실은 증명할 수 있는 전자 지급 체계를 위해 은닉 서명이라는 새로운 암호 기법을 제안합니다. 사생활 보호와 범죄 악용 방지라는 상충하는 요구를 함께 다룹니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="foundations">
+          <div class="rowMeta"><span class="label">기원</span><span>1988</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1007/3-540-48184-2_32" target="_blank" rel="noopener noreferrer">A Digital Signature Based on a Conventional Encryption Function ↗</a></h3><p class="by">Merkle, Ralph C. “A Digital Signature Based on a Conventional Encryption Function.” In <i>Advances in Cryptology: CRYPTO ’87</i>, edited by Carl Pomerance, 369–78. Lecture Notes in Computer Science 293. Springer, 1988. https://doi.org/10.1007/3-540-48184-2_32.</p></div>
+          <div class="detail"><p>소인수분해의 어려움에 기대지 않고 일반 암호 함수만으로 만든 전자서명을 제시합니다. 서명할 메시지 수에 제한이 없고 서명 크기는 로그 수준으로만 늘어나며, 이를 위해 쓰인 트리 구조는 머클 트리로 불립니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="foundations">
+          <div class="rowMeta"><span class="label">기원</span><span>1991</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1007/BF00196791" target="_blank" rel="noopener noreferrer">How to Time-Stamp a Digital Document ↗</a></h3><p class="by">Haber, Stuart, and W. Scott Stornetta. “How to Time-Stamp a Digital Document.” <i>Journal of Cryptology</i> 3, no. 2 (1991): 99–111. https://doi.org/10.1007/BF00196791.</p></div>
+          <div class="detail"><p>디지털 문서가 언제 만들어지고 마지막으로 바뀌었는지를 증명하는 방법을 다룹니다. 시점 인증 기관과 결탁하더라도 날짜를 앞당기거나 늦출 수 없는 절차를 제안하며, 문서 내용은 공개되지 않고 기관은 기록을 보관할 필요가 없습니다. 비트코인 백서가 인용한 문헌입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="foundations">
+          <div class="rowMeta"><span class="label">기원</span><span>1993</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1007/3-540-48071-4_10" target="_blank" rel="noopener noreferrer">Pricing via Processing or Combatting Junk Mail ↗</a></h3><p class="by">Dwork, Cynthia, and Moni Naor. “Pricing via Processing or Combatting Junk Mail.” In <i>Advances in Cryptology: CRYPTO ’92</i>, edited by Ernest F. Brickell, 139–47. Lecture Notes in Computer Science 740. Springer, 1993. https://doi.org/10.1007/3-540-48071-4_10.</p></div>
+          <div class="detail"><p>스팸 메일을 막고 공유 자원에 대한 접근을 통제하기 위해, 사용자가 어렵지만 풀 수는 있는 계산을 해야만 자원을 쓸 수 있게 하는 기법을 제안합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="foundations">
+          <div class="rowMeta"><span class="label">기원</span><span>1997</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.5210/fm.v2i9.548" target="_blank" rel="noopener noreferrer">Formalizing and Securing Relationships on Public Networks ↗</a></h3><p class="by">Szabo, Nick. “Formalizing and Securing Relationships on Public Networks.” <i>First Monday</i> 2, no. 9 (1997). https://doi.org/10.5210/fm.v2i9.548.</p></div>
+          <div class="detail"><p>프로토콜과 사용자 인터페이스를 결합해 네트워크 위의 거래 관계를 정식화하고 보호하는 스마트 계약 개념을 소개합니다. 법 원리, 경제 이론, 보안 프로토콜 이론에서 설계 원칙을 끌어내고 신용, 콘텐츠 권리, 지급 체계 등에 적용하는 방법을 논의합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="foundations">
+          <div class="rowMeta"><span class="label">기원</span><span>1998</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://www.weidai.com/bmoney.txt" target="_blank" rel="noopener noreferrer">b-money ↗</a></h3><p class="by">Dai, Wei. “b-money.” 1998. https://www.weidai.com/bmoney.txt.</p></div>
+          <div class="detail"><p>디지털 가명으로만 식별되는 익명의 참여자들이 정부 기관에 기대지 않고 화폐와 계약 이행 수단을 스스로 제공하는 프로토콜을 구상합니다. 비트코인 백서가 인용한 문헌입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="foundations">
+          <div class="rowMeta"><span class="label">기원</span><span>2002</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="http://www.hashcash.org/papers/hashcash.pdf" target="_blank" rel="noopener noreferrer">Hashcash: A Denial of Service Counter-Measure ↗</a></h3><p class="by">Back, Adam. “Hashcash: A Denial of Service Counter-Measure.” August 1, 2002. http://www.hashcash.org/papers/hashcash.pdf.</p></div>
+          <div class="detail"><p>이메일처럼 비용 없이 쓰는 인터넷 자원의 남용을 막으려고 1997년 제안된 해시캐시의 5년간 응용과 개선을 정리합니다. 연산 비용을 치러야 만들 수 있는 토큰을 작업증명으로 씁니다. 비트코인 백서가 인용한 문헌입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="foundations">
+          <div class="rowMeta"><span class="label">기원</span><span>2008</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://bitcoin.org/bitcoin.pdf" target="_blank" rel="noopener noreferrer">Bitcoin: A Peer-to-Peer Electronic Cash System ↗</a></h3><p class="by">Nakamoto, Satoshi. “Bitcoin: A Peer-to-Peer Electronic Cash System.” 2008. https://bitcoin.org/bitcoin.pdf.</p></div>
+          <div class="detail"><p>금융기관을 거치지 않고 당사자끼리 직접 온라인 지급을 주고받기 위해, P2P 네트워크로 이중 지불 문제를 푸는 방법을 제안합니다. 거래는 해시 기반 작업증명의 사슬에 시점이 기록되며, 작업을 다시 하지 않고는 이 기록을 바꿀 수 없습니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="protocol">
+          <div class="rowMeta"><span class="label">프로토콜·보안</span><span>2014</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://ethereum.org/en/whitepaper/" target="_blank" rel="noopener noreferrer">Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform ↗</a></h3><p class="by">Buterin, Vitalik. “Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform.” 2014. https://ethereum.org/en/whitepaper/.</p></div>
+          <div class="detail"><p>비트코인의 핵심을 화폐보다 분산 합의 도구로서의 블록체인에서 찾고, 튜링 완전한 프로그래밍 언어를 내장해 누구나 임의의 규칙을 계약으로 작성할 수 있는 블록체인을 제안합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="protocol">
+          <div class="rowMeta"><span class="label">프로토콜·보안</span><span>2014</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://ethereum.github.io/yellowpaper/paper.pdf" target="_blank" rel="noopener noreferrer">Ethereum: A Secure Decentralised Generalised Transaction Ledger ↗</a></h3><p class="by">Wood, Gavin. “Ethereum: A Secure Decentralised Generalised Transaction Ledger.” Shanghai version efc5f9a, February 4, 2025. https://ethereum.github.io/yellowpaper/paper.pdf.</p></div>
+          <div class="detail"><p>이더리움을 상태를 공유하는 범용 거래 기계로 정의하고 그 설계와 구현을 수식으로 명세한 문서로, 옐로페이퍼로 불립니다. 2014년 처음 나온 뒤 네트워크 업그레이드마다 개정되고 있습니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="protocol">
+          <div class="rowMeta"><span class="label">프로토콜·보안</span><span>2016</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://lightning.network/lightning-network-paper.pdf" target="_blank" rel="noopener noreferrer">The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments ↗</a></h3><p class="by">Poon, Joseph, and Thaddeus Dryja. “The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments.” Draft version 0.5.9.2, January 14, 2016. https://lightning.network/lightning-network-paper.pdf.</p></div>
+          <div class="detail"><p>가치 이전이 블록체인 밖에서 일어나는 소액 결제 채널의 네트워크를 제안합니다. 서로 믿지 않는 당사자 사이의 계약은 단계적으로 줄어드는 타임락을 통해 비트코인 블록체인에서 집행할 수 있게 남겨 둡니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="defi">
+          <div class="rowMeta"><span class="label">디파이·토큰화</span><span>2020</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://makerdao.com/whitepaper/White%20Paper%20-The%20Maker%20Protocol_%20MakerDAO%E2%80%99s%20Multi-Collateral%20Dai%20%28MCD%29%20System-FINAL-%20021720.pdf" target="_blank" rel="noopener noreferrer">The Maker Protocol: MakerDAO’s Multi-Collateral Dai (MCD) System ↗</a></h3><p class="by">MakerDAO. “The Maker Protocol: MakerDAO’s Multi-Collateral Dai (MCD) System.” 2020. https://makerdao.com/whitepaper/White%20Paper%20-The%20Maker%20Protocol_%20MakerDAO%E2%80%99s%20Multi-Collateral%20Dai%20%28MCD%29%20System-FINAL-%20021720.pdf.</p></div>
+          <div class="detail"><p>사용자가 메이커 거버넌스가 승인한 담보 자산을 맡기고 미국 달러에 느슨하게 연동된 담보형 암호화폐 다이(Dai)를 발행하는 구조를 설명합니다. MKR 보유자들이 투표로 프로토콜과 위험을 관리하는 방식도 함께 다룹니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="defi">
+          <div class="rowMeta"><span class="label">디파이·토큰화</span><span>2021</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://uniswap.org/whitepaper-v3.pdf" target="_blank" rel="noopener noreferrer">Uniswap v3 Core ↗</a></h3><p class="by">Adams, Hayden, Noah Zinsmeister, Moody Salem, River Keefer, and Dan Robinson. “Uniswap v3 Core.” March 2021. https://uniswap.org/whitepaper-v3.pdf.</p></div>
+          <div class="detail"><p>유동성 공급자가 자기 자본이 쓰일 가격 구간을 직접 정할 수 있게 한 자동화 마켓 메이커 유니스왑 v3를 소개합니다. 집중 유동성, 유연한 수수료 구조, 개선된 가격 오라클이 핵심입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="protocol">
+          <div class="rowMeta"><span class="label">프로토콜·보안</span><span>2014</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1109/SP.2014.36" target="_blank" rel="noopener noreferrer">Zerocash: Decentralized Anonymous Payments from Bitcoin ↗</a></h3><p class="by">Ben-Sasson, Eli, Alessandro Chiesa, Christina Garman, et al. “Zerocash: Decentralized Anonymous Payments from Bitcoin.” In <i>2014 IEEE Symposium on Security and Privacy</i>, 459–74. IEEE, 2014. https://doi.org/10.1109/SP.2014.36.</p></div>
+          <div class="detail"><p>공개 장부에 거래가 기록되는 비트코인은 강한 사생활 보호를 제공하지 못합니다. 이 논문은 영지식 증명(zk-SNARK)을 이용해 송금인, 수취인, 금액을 모두 감추는 장부 기반 디지털 화폐를 설계합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="protocol">
+          <div class="rowMeta"><span class="label">프로토콜·보안</span><span>2015</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1007/978-3-662-46803-6_10" target="_blank" rel="noopener noreferrer">The Bitcoin Backbone Protocol: Analysis and Applications ↗</a></h3><p class="by">Garay, Juan, Aggelos Kiayias, and Nikos Leonardos. “The Bitcoin Backbone Protocol: Analysis and Applications.” In <i>Advances in Cryptology: EUROCRYPT 2015</i>, edited by Elisabeth Oswald and Marc Fischlin, 281–310. Lecture Notes in Computer Science 9057. Springer, 2015. https://doi.org/10.1007/978-3-662-46803-6_10.</p></div>
+          <div class="detail"><p>비트코인 프로토콜의 핵심 골격을 추려 내고, 공격자의 해시파워와 네트워크 동기화 정도에 대한 가정 아래에서 공통 접두부와 체인 품질이라는 두 가지 기본 성질을 수학적으로 증명합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="protocol">
+          <div class="rowMeta"><span class="label">프로토콜·보안</span><span>2015</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1109/SP.2015.14" target="_blank" rel="noopener noreferrer">SoK: Research Perspectives and Challenges for Bitcoin and Cryptocurrencies ↗</a></h3><p class="by">Bonneau, Joseph, Andrew Miller, Jeremy Clark, Arvind Narayanan, Joshua A. Kroll, and Edward W. Felten. “SoK: Research Perspectives and Challenges for Bitcoin and Cryptocurrencies.” In <i>2015 IEEE Symposium on Security and Privacy</i>, 104–21. IEEE, 2015. https://doi.org/10.1109/SP.2015.14.</p></div>
+          <div class="detail"><p>흩어져 있던 연구를 모아 비트코인과 여러 알트코인을 처음으로 체계적으로 정리합니다. 비트코인 설계를 서로 분리할 수 있는 세 요소로 나누고, 그동안 제안된 수정안들이 어디에 놓이는지 지도를 그립니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="protocol">
+          <div class="rowMeta"><span class="label">프로토콜·보안</span><span>2017</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1007/978-3-319-63688-7_12" target="_blank" rel="noopener noreferrer">Ouroboros: A Provably Secure Proof-of-Stake Blockchain Protocol ↗</a></h3><p class="by">Kiayias, Aggelos, Alexander Russell, Bernardo David, and Roman Oliynykov. “Ouroboros: A Provably Secure Proof-of-Stake Blockchain Protocol.” In <i>Advances in Cryptology: CRYPTO 2017</i>, edited by Jonathan Katz and Hovav Shacham, 357–88. Lecture Notes in Computer Science 10401. Springer, 2017. https://doi.org/10.1007/978-3-319-63688-7_12.</p></div>
+          <div class="detail"><p>비트코인에 견줄 만한 엄밀한 보안 보장을 갖춘 첫 지분증명 블록체인 프로토콜을 제시합니다. 정직하게 행동하는 것이 근사적 내시 균형이 되도록 하는 보상 구조도 함께 설계합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="foundations">
+          <div class="rowMeta"><span class="label">기원</span><span>2017</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1145/3132259" target="_blank" rel="noopener noreferrer">Bitcoin’s Academic Pedigree ↗</a></h3><p class="by">Narayanan, Arvind, and Jeremy Clark. “Bitcoin’s Academic Pedigree.” <i>Communications of the ACM</i> 60, no. 12 (2017): 36–45. https://doi.org/10.1145/3132259.</p></div>
+          <div class="detail"><p>암호화폐라는 개념이 학계에서 잊혀 있던 아이디어들로 지어졌음을 보여 주며, 비트코인이 한데 엮은 구성 요소 각각의 학문적 기원을 추적합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="protocol">
+          <div class="rowMeta"><span class="label">프로토콜·보안</span><span>2014</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1007/978-3-662-45472-5_28" target="_blank" rel="noopener noreferrer">Majority Is Not Enough: Bitcoin Mining Is Vulnerable ↗</a></h3><p class="by">Eyal, Ittay, and Emin Gün Sirer. “Majority Is Not Enough: Bitcoin Mining Is Vulnerable.” In <i>Financial Cryptography and Data Security: FC 2014</i>, edited by Nicolas Christin and Reihaneh Safavi-Naini, 436–54. Lecture Notes in Computer Science 8437. Springer, 2014. https://doi.org/10.1007/978-3-662-45472-5_28. <i>Communications of the ACM</i> 61권 7호(2018)에 재게재.</p></div>
+          <div class="detail"><p>비트코인 채굴 프로토콜이 유인 양립적이지 않다는 것을 보입니다. 담합한 채굴자들은 이기적 채굴로 몫보다 많은 수익을 얻을 수 있고, 합리적인 채굴자들이 여기에 합류하면서 담합 집단이 과반에 이를 수 있습니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="protocol">
+          <div class="rowMeta"><span class="label">프로토콜·보안</span><span>2020</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1109/SP40000.2020.00040" target="_blank" rel="noopener noreferrer">Flash Boys 2.0: Frontrunning in Decentralized Exchanges, Miner Extractable Value, and Consensus Instability ↗</a></h3><p class="by">Daian, Philip, Steven Goldfeder, Tyler Kell, et al. “Flash Boys 2.0: Frontrunning in Decentralized Exchanges, Miner Extractable Value, and Consensus Instability.” In <i>2020 IEEE Symposium on Security and Privacy</i>, 910–27. IEEE, 2020. https://doi.org/10.1109/SP40000.2020.00040.</p></div>
+          <div class="detail"><p>탈중앙화 거래소에서 고빈도 매매자처럼 높은 수수료를 내고 일반 사용자의 거래를 앞질러 가는 차익거래 봇이 늘고 있음을 기록하고 측정합니다. 채굴자 추출 가능 가치(MEV) 개념과 그것이 합의 안정성에 주는 위험을 제시합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="economics">
+          <div class="rowMeta"><span class="label">블록체인 경제학</span><span>2015</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1257/jep.29.2.213" target="_blank" rel="noopener noreferrer">Bitcoin: Economics, Technology, and Governance ↗</a></h3><p class="by">Böhme, Rainer, Nicolas Christin, Benjamin Edelman, and Tyler Moore. “Bitcoin: Economics, Technology, and Governance.” <i>Journal of Economic Perspectives</i> 29, no. 2 (2015): 213–38. https://doi.org/10.1257/jep.29.2.213.</p></div>
+          <div class="detail"><p>법률가나 규제 당국의 영향 없이 엔지니어들이 설계한 비트코인의 규칙이 되돌릴 수 없는 거래, 미리 정해진 통화 발행 경로, 공개 거래 기록을 낳는 과정을 경제학자를 위해 풀어 설명하고, 그것이 규제에 갖는 의미를 짚습니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="economics">
+          <div class="rowMeta"><span class="label">블록체인 경제학</span><span>2019</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1093/rfs/hhy095" target="_blank" rel="noopener noreferrer">The Blockchain Folk Theorem ↗</a></h3><p class="by">Biais, Bruno, Christophe Bisière, Matthieu Bouvard, and Catherine Casamatta. “The Blockchain Folk Theorem.” <i>Review of Financial Studies</i> 32, no. 5 (2019): 1662–715. https://doi.org/10.1093/rfs/hhy095.</p></div>
+          <div class="detail"><p>작업증명 채굴을 확률 게임으로 모형화합니다. 가장 긴 체인을 채굴하는 것은 균형이지만 프로토콜은 여러 균형을 가진 조정 게임이어서 체인이 계속 갈라지는 균형도 존재하며, 균형에서의 연산 설비 투자는 과도하다는 것을 보입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="economics">
+          <div class="rowMeta"><span class="label">블록체인 경제학</span><span>2019</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1093/rfs/hhz007" target="_blank" rel="noopener noreferrer">Blockchain Disruption and Smart Contracts ↗</a></h3><p class="by">Cong, Lin William, and Zhiguo He. “Blockchain Disruption and Smart Contracts.” <i>Review of Financial Studies</i> 32, no. 5 (2019): 1754–97. https://doi.org/10.1093/rfs/hhz007.</p></div>
+          <div class="detail"><p>스마트 계약은 정보 비대칭을 줄이고 진입과 경쟁을 늘려 후생을 높일 수 있지만, 탈중앙 합의를 위해 정보를 퍼뜨리는 과정이 오히려 담합을 쉽게 만들 수 있음을 분석합니다. 블록체인 응용에 대한 반독점 정책의 시사점도 논의합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="economics">
+          <div class="rowMeta"><span class="label">블록체인 경제학</span><span>2020</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1145/3359552" target="_blank" rel="noopener noreferrer">Some Simple Economics of the Blockchain ↗</a></h3><p class="by">Catalini, Christian, and Joshua S. Gans. “Some Simple Economics of the Blockchain.” <i>Communications of the ACM</i> 63, no. 7 (2020): 80–90. https://doi.org/10.1145/3359552.</p></div>
+          <div class="detail"><p>블록체인이 어떤 조건에서 디지털 플랫폼의 혁신과 경쟁을 바꿀 수 있는지 묻습니다. 거래 속성을 검증하는 비용과, 믿을 만한 중개자 없이 네트워크를 꾸리는 비용이라는 두 비용을 낮춘다는 점을 중심으로 분석합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="economics">
+          <div class="rowMeta"><span class="label">블록체인 경제학</span><span>2021</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1093/restud/rdab014" target="_blank" rel="noopener noreferrer">Monopoly without a Monopolist: An Economic Analysis of the Bitcoin Payment System ↗</a></h3><p class="by">Huberman, Gur, Jacob D. Leshno, and Ciamac Moallemi. “Monopoly without a Monopolist: An Economic Analysis of the Bitcoin Payment System.” <i>Review of Economic Studies</i> 88, no. 6 (2021): 3011–40. https://doi.org/10.1093/restud/rdab014.</p></div>
+          <div class="detail"><p>비트코인 지급 체계의 경제 구조를 모형화합니다. 탈중앙 설계 덕분에 어떤 주체도 수수료를 마음대로 정해 이익을 볼 수 없고, 수수료는 처리 우선순위를 사려는 이용자들의 시장에서 정해진다는 것을 보입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="economics">
+          <div class="rowMeta"><span class="label">블록체인 경제학</span><span>2021</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1093/rfs/hhaa089" target="_blank" rel="noopener noreferrer">Tokenomics: Dynamic Adoption and Valuation ↗</a></h3><p class="by">Cong, Lin William, Ye Li, and Neng Wang. “Tokenomics: Dynamic Adoption and Valuation.” <i>Review of Financial Studies</i> 34, no. 3 (2021): 1105–55. https://doi.org/10.1093/rfs/hhaa089.</p></div>
+          <div class="detail"><p>토큰 가격이 현금흐름 할인이 아니라 플랫폼 이용자들의 거래 수요를 모아 정해지는 동태적 자산가격 모형을 제시합니다. 토큰은 이용자가 플랫폼 성장의 과실을 미리 나눠 갖게 해 채택을 앞당긴다는 것을 보입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="economics">
+          <div class="rowMeta"><span class="label">블록체인 경제학</span><span>2022</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1257/jel.20201593" target="_blank" rel="noopener noreferrer">The Microeconomics of Cryptocurrencies ↗</a></h3><p class="by">Halaburda, Hanna, Guillaume Haeringer, Joshua Gans, and Neil Gandal. “The Microeconomics of Cryptocurrencies.” <i>Journal of Economic Literature</i> 60, no. 3 (2022): 971–1013. https://doi.org/10.1257/jel.20201593.</p></div>
+          <div class="detail"><p>지난 10년간 쌓인 학술 연구를 바탕으로 암호화폐의 공급, 수요, 거래 가격, 암호화폐 사이의 경쟁을 결정하는 요인을 정리한 서베이 논문입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="economics">
+          <div class="rowMeta"><span class="label">블록체인 경제학</span><span>2025</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1093/qje/qjae033" target="_blank" rel="noopener noreferrer">Trust at Scale: The Economic Limits of Cryptocurrencies and Blockchains ↗</a></h3><p class="by">Budish, Eric. “Trust at Scale: The Economic Limits of Cryptocurrencies and Blockchains.” <i>Quarterly Journal of Economics</i> 140, no. 1 (2025): 1–62. https://doi.org/10.1093/qje/qjae033.</p></div>
+          <div class="detail"><p>나카모토가 만든 새로운 형태의 신뢰는 독창적이지만 경제적으로 깊은 한계를 가진다고 주장합니다. 블록체인을 지키는 데 드는 비용이 공격으로 얻을 이익보다 언제나 커야 하므로, 기존의 신뢰 수단에 비해 지극히 비싸다는 것입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="law">
+          <div class="rowMeta"><span class="label">법·규제·범죄</span><span>2018</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1016/j.jmoneco.2017.12.004" target="_blank" rel="noopener noreferrer">Price Manipulation in the Bitcoin Ecosystem ↗</a></h3><p class="by">Gandal, Neil, JT Hamrick, Tyler Moore, and Tali Oberman. “Price Manipulation in the Bitcoin Ecosystem.” <i>Journal of Monetary Economics</i> 95 (2018): 86–96. https://doi.org/10.1016/j.jmoneco.2017.12.004.</p></div>
+          <div class="detail"><p>약 60만 비트코인이 부정하게 취득된 마운트곡스 거래소의 의심 거래를 분석해, 2013년 말 비트코인 가격이 두 달 만에 150달러 안팎에서 1,000달러 이상으로 뛴 원인이 이 거래였을 가능성이 높음을 보입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="law">
+          <div class="rowMeta"><span class="label">법·규제·범죄</span><span>2019</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1093/rfs/hhz015" target="_blank" rel="noopener noreferrer">Sex, Drugs, and Bitcoin: How Much Illegal Activity Is Financed through Cryptocurrencies? ↗</a></h3><p class="by">Foley, Sean, Jonathan R. Karlsen, and Tālis J. Putniņš. “Sex, Drugs, and Bitcoin: How Much Illegal Activity Is Financed through Cryptocurrencies?” <i>Review of Financial Studies</i> 32, no. 5 (2019): 1798–853. https://doi.org/10.1093/rfs/hhz015.</p></div>
+          <div class="detail"><p>비트코인 이용자의 약 4분의 1이 불법 활동에 관여했고 그 규모가 연간 약 760억 달러에 이른다고 추정합니다. 비트코인에 대한 대중의 관심이 커지고 더 불투명한 암호화폐가 등장하면서 그 비중은 줄어든다는 것도 보입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="markets">
+          <div class="rowMeta"><span class="label">시장·금융</span><span>2020</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1016/j.jfineco.2019.07.001" target="_blank" rel="noopener noreferrer">Trading and Arbitrage in Cryptocurrency Markets ↗</a></h3><p class="by">Makarov, Igor, and Antoinette Schoar. “Trading and Arbitrage in Cryptocurrency Markets.” <i>Journal of Financial Economics</i> 135, no. 2 (2020): 293–319. https://doi.org/10.1016/j.jfineco.2019.07.001.</p></div>
+          <div class="detail"><p>거래소 사이에 큰 차익거래 기회가 반복적으로 나타나며 그 격차가 한 나라 안보다 나라 사이에서 훨씬 크다는 것을 기록합니다. 차익거래 자본의 이동을 막는 자본 통제가 중요한 원인임을 보여 줍니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="markets">
+          <div class="rowMeta"><span class="label">시장·금융</span><span>2020</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1111/jofi.12903" target="_blank" rel="noopener noreferrer">Is Bitcoin Really Untethered? ↗</a></h3><p class="by">Griffin, John M., and Amin Shams. “Is Bitcoin Really Untethered?” <i>Journal of Finance</i> 75, no. 4 (2020): 1913–64. https://doi.org/10.1111/jofi.12903.</p></div>
+          <div class="detail"><p>2017년 상승장에서 테더가 비트코인 가격에 영향을 주었는지 블록체인 데이터로 추적합니다. 한 주체에게서 나온 테더 매수가 하락장 직후에 집중되고 그 뒤 가격이 크게 올랐다는 점에서, 준비금 없는 디지털 화폐가 가격을 부풀렸다는 가설에 가장 부합한다고 결론짓습니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="markets">
+          <div class="rowMeta"><span class="label">시장·금융</span><span>2021</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1093/rfs/hhaa113" target="_blank" rel="noopener noreferrer">Risks and Returns of Cryptocurrency ↗</a></h3><p class="by">Liu, Yukun, and Aleh Tsyvinski. “Risks and Returns of Cryptocurrency.” <i>Review of Financial Studies</i> 34, no. 6 (2021): 2689–727. https://doi.org/10.1093/rfs/hhaa113.</p></div>
+          <div class="detail"><p>암호화폐 수익률은 암호화폐 시장 고유의 요인으로 움직이고 예측할 수 있음을 보입니다. 이용자 채택을 나타내는 네트워크 요인에는 노출되지만 생산 비용 요인에는 노출되지 않으며, 강한 모멘텀과 투자자 관심의 영향이 나타납니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="markets">
+          <div class="rowMeta"><span class="label">시장·금융</span><span>2026</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1287/mnsc.2024.05069" target="_blank" rel="noopener noreferrer">Crypto Carry ↗</a></h3><p class="by">Schmeling, Maik, Andreas Schrimpf, and Karamfil Todorov. “Crypto Carry.” <i>Management Science</i>, published online May 6, 2026. https://doi.org/10.1287/mnsc.2024.05069.</p></div>
+          <div class="detail"><p>암호화폐 선물과 현물의 가격 차이(캐리)가 연 40%를 넘을 만큼 커지고 크게 출렁인다는 것을 기록합니다. 레버리지를 원하는 추세 추종형 소액 투자자의 수요와, 규제와 증거금 부담으로 묶인 차익거래 자본이 맞물린 결과로 설명합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="defi">
+          <div class="rowMeta"><span class="label">디파이·토큰화</span><span>2021</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.20955/r.103.153-74" target="_blank" rel="noopener noreferrer">Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets ↗</a></h3><p class="by">Schär, Fabian. “Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets.” <i>Federal Reserve Bank of St. Louis Review</i> 103, no. 2 (2021): 153–74. https://doi.org/10.20955/r.103.153-74.</p></div>
+          <div class="detail"><p>이더리움 위에 세워진 대안 금융 인프라로서 디파이를 설명하고, 토큰 표준, 탈중앙화 거래소, 대출 시장, 파생상품, 자산운용 프로토콜까지 구성 요소를 층위별로 분석하는 틀을 제시합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="monetary">
+          <div class="rowMeta"><span class="label">화폐·통화제도</span><span>1998</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1006/jeth.1997.2357" target="_blank" rel="noopener noreferrer">Money Is Memory ↗</a></h3><p class="by">Kocherlakota, Narayana R. “Money Is Memory.” <i>Journal of Economic Theory</i> 81, no. 2 (1998): 232–51. https://doi.org/10.1006/jeth.1997.2357.</p></div>
+          <div class="detail"><p>미래의 약속을 강제할 수 없는 경제에서 과거 행동 기록이 화폐의 역할을 대신할 수 있는지 살펴봅니다. 참가자들이 직간접적으로 관계를 맺은 사람들의 과거 행동 기록을 이용할 수 있다면, 화폐로 가능한 자원 배분을 모두 화폐 없이도 실현할 수 있습니다. 환경에 따라 이 기록을 이용하면 화폐만으로는 실현할 수 없는 배분도 가능합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="monetary">
+          <div class="rowMeta"><span class="label">화폐·통화제도</span><span>2022</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://www.bis.org/publ/arpdf/ar2022e3.htm" target="_blank" rel="noopener noreferrer">The Future Monetary System ↗</a></h3><p class="by">Bank for International Settlements. “The Future Monetary System.” Chap. 3 in <i>Annual Economic Report 2022</i>. Bank for International Settlements, 2022. https://www.bis.org/publ/arpdf/ar2022e3.htm.</p></div>
+          <div class="detail"><p>안정적인 명목 기준이 없고 확장성에 한계가 있다는 구조적 결함 때문에 크립토는 통화제도의 기반이 되기 어렵다고 보고, 중앙은행 화폐에 기반한 체계가 혁신의 더 튼튼한 토대라고 주장하는 국제결제은행의 보고서입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="monetary">
+          <div class="rowMeta"><span class="label">화폐·통화제도</span><span>2023</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://www.bis.org/publ/arpdf/ar2023e3.htm" target="_blank" rel="noopener noreferrer">Blueprint for the Future Monetary System: Improving the Old, Enabling the New ↗</a></h3><p class="by">Bank for International Settlements. “Blueprint for the Future Monetary System: Improving the Old, Enabling the New.” Chap. 3 in <i>Annual Economic Report 2023</i>. Bank for International Settlements, 2023. https://www.bis.org/publ/arpdf/ar2023e3.htm.</p></div>
+          <div class="detail"><p>중앙은행 화폐, 토큰화된 예금, 토큰화된 자산을 하나의 프로그래밍 가능한 플랫폼에 올리는 통합 원장이라는 새로운 금융시장 인프라를 제안하는 국제결제은행의 보고서입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="monetary">
+          <div class="rowMeta"><span class="label">화폐·통화제도</span><span>2023</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://lawreview.uchicago.edu/print-archive/taming-wildcat-stablecoins" target="_blank" rel="noopener noreferrer">Taming Wildcat Stablecoins ↗</a></h3><p class="by">Gorton, Gary B., and Jeffery Y. Zhang. “Taming Wildcat Stablecoins.” <i>University of Chicago Law Review</i> 90, no. 3 (2023): 909–71. https://lawreview.uchicago.edu/print-archive/taming-wildcat-stablecoins.</p></div>
+          <div class="detail"><p>스테이블코인은 19세기에 유통되던 민간 은행권을 되살린 것이고 그 발행자는 규제받지 않는 은행이라고 주장합니다. 은행을 통한 발행, 안전자산 일대일 보유, 국가 디지털 화폐 도입 등 금융 안정 위험을 줄이는 선택지의 장단점을 검토합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="defi">
+          <div class="rowMeta"><span class="label">디파이·토큰화</span><span>2025</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1111/jofi.13405" target="_blank" rel="noopener noreferrer">Decentralized Exchange: The Uniswap Automated Market Maker ↗</a></h3><p class="by">Lehar, Alfred, and Christine Parlour. “Decentralized Exchange: The Uniswap Automated Market Maker.” <i>Journal of Finance</i> 80, no. 1 (2025): 321–74. https://doi.org/10.1111/jofi.13405.</p></div>
+          <div class="detail"><p>유니스왑 유동성 풀의 균형을 분석하고, 9,580만 건에 이르는 유니스왑 거래 전체를 중앙화된 지정가 주문장과 비교해 자동화 마켓 메이커가 우위에 서는 조건을 밝힙니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="defi">
+          <div class="rowMeta"><span class="label">디파이·토큰화</span><span>2026</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1016/j.jfineco.2026.104359" target="_blank" rel="noopener noreferrer">Anatomy of a Run: The Terra Luna Crash ↗</a></h3><p class="by">Liu, Jiageng, Igor Makarov, and Antoinette Schoar. “Anatomy of a Run: The Terra Luna Crash.” <i>Journal of Financial Economics</i> 184 (2026): 104359. https://doi.org/10.1016/j.jfineco.2026.104359.</p></div>
+          <div class="detail"><p>2022년 5월 사흘 만에 500억 달러가 사라진 테라 붕괴를 앵커 프로토콜에서 일어난 뱅크런으로 분석합니다. 외부의 시세 조작보다 체계의 지속 가능성에 대한 우려가 원인이었고, 부유하고 정보가 많은 투자자가 먼저 빠져나가 손실이 적었습니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="monetary">
+          <div class="rowMeta"><span class="label">화폐·통화제도</span><span>1989</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1086/261634" target="_blank" rel="noopener noreferrer">On Money as a Medium of Exchange ↗</a></h3><p class="by">Kiyotaki, Nobuhiro, and Randall Wright. “On Money as a Medium of Exchange.” <i>Journal of Political Economy</i> 97, no. 4 (1989): 927–54. https://doi.org/10.1086/261634.</p></div>
+          <div class="detail"><p>교환 상대를 우연히 만나는 경제에서 어떤 재화가 교환수단이 되는지 분석합니다. 재화의 특성과 다른 사람도 받아들일 것이라는 기대에 따라 상품화폐가 등장하며, 조건에 따라 불환화폐를 도입하면 후생이 높아질 수 있음을 보입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="monetary">
+          <div class="rowMeta"><span class="label">화폐·통화제도</span><span>2019</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1016/j.jmoneco.2019.07.003" target="_blank" rel="noopener noreferrer">Can Currency Competition Work? ↗</a></h3><p class="by">Fernández-Villaverde, Jesús, and Daniel Sanches. “Can Currency Competition Work?” <i>Journal of Monetary Economics</i> 106 (2019): 1–15. https://doi.org/10.1016/j.jmoneco.2019.07.003.</p></div>
+          <div class="detail"><p>민간이 발행한 불환화폐가 서로 경쟁하는 상황을 모형으로 분석합니다. 기술적 조건에 따라 물가가 안정될 수 있지만, 민간 발행만으로 사회적으로 효율적인 통화 공급이 이루어지지는 않는다고 봅니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="monetary">
+          <div class="rowMeta"><span class="label">화폐·통화제도</span><span>2021</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1093/ej/ueaa073" target="_blank" rel="noopener noreferrer">Assessing the Impact of Central Bank Digital Currency on Private Banks ↗</a></h3><p class="by">Andolfatto, David. “Assessing the Impact of Central Bank Digital Currency on Private Banks.” <i>The Economic Journal</i> 131, no. 634 (2021): 525–40. https://doi.org/10.1093/ej/ueaa073.</p></div>
+          <div class="detail"><p>시장 지배력이 있는 은행과 이자를 지급하는 중앙은행 디지털화폐(CBDC)가 예금을 두고 경쟁하는 상황을 분석합니다. 경쟁으로 예금금리가 오를 수 있고, 대출에 미치는 효과는 은행의 자금 조달 수단과 유동성 제약에 따라 달라집니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="monetary">
+          <div class="rowMeta"><span class="label">화폐·통화제도</span><span>2026</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1093/rfs/hhag072" target="_blank" rel="noopener noreferrer">Stablecoin Runs and the Centralization of Arbitrage ↗</a></h3><p class="by">Ma, Yiming, Yao Zeng, and Anthony Lee Zhang. “Stablecoin Runs and the Centralization of Arbitrage.” <i>The Review of Financial Studies</i>, advance online publication, September 3, 2026. https://doi.org/10.1093/rfs/hhag072.</p></div>
+          <div class="detail"><p>차익거래가 원활하면 스테이블코인의 유통가격은 1달러에 가까워집니다. 동시에 매도에 따른 가격 하락폭이 줄어 투자자가 먼저 팔 유인이 커지고, 대량 상환 위험도 높아질 수 있습니다. 논문은 발행사가 직접 상환을 요청할 수 있는 차익거래자 수를 제한하는 이유를 가격 안정과 대량 상환 위험 사이의 절충으로 설명합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="law">
+          <div class="rowMeta"><span class="label">법·규제·범죄</span><span>2018</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.15779/Z38H41JM9N" target="_blank" rel="noopener noreferrer">Trust, but Verify: Why the Blockchain Needs the Law ↗</a></h3><p class="by">Werbach, Kevin. “Trust, but Verify: Why the Blockchain Needs the Law.” <i>Berkeley Technology Law Journal</i> 33, no. 2 (2018): 487–550. https://doi.org/10.15779/Z38H41JM9N.</p></div>
+          <div class="detail"><p>블록체인의 규칙이 계약 이행과 거래 검증에서 법적 집행을 어떻게 보완하거나 대신하는지 살펴봅니다. 코드로 해결하기 어려운 분쟁과 위험까지 다루려면 거버넌스와 법적 제도가 필요하다고 봅니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="law">
+          <div class="rowMeta"><span class="label">법·규제·범죄</span><span>2023</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://eur-lex.europa.eu/eli/reg/2023/1114/oj" target="_blank" rel="noopener noreferrer">Regulation (EU) 2023/1114 on Markets in Crypto-assets (MiCA) ↗</a></h3><p class="by">European Parliament and Council of the European Union. Regulation (EU) 2023/1114 of 31 May 2023 on Markets in Crypto-assets. <i>Official Journal of the European Union</i> L 150 (June 9, 2023): 40–205. https://eur-lex.europa.eu/eli/reg/2023/1114/oj.</p></div>
+          <div class="detail"><p>유럽연합의 가상자산시장규정(MiCA) 원문입니다. 가상자산의 공개 모집과 거래소 상장, 자산준거토큰·전자화폐토큰 발행, 가상자산사업자 인가, 시장 남용 방지에 관한 규칙을 정합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="law">
+          <div class="rowMeta"><span class="label">법·규제·범죄</span><span>2024</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.17251/legal.2024.36.3.297" target="_blank" rel="noopener noreferrer">가상자산 이용자 보호법의 한계와 새로운 가상자산기본법 제정 방안 ↗</a></h3><p class="by">남유선·이대훈. “가상자산 이용자 보호법의 한계와 새로운 가상자산기본법 제정 방안.” <i>법학논총</i> 36, 제3호 (2024): 297–365. https://doi.org/10.17251/legal.2024.36.3.297.</p></div>
+          <div class="detail"><p>국내 자본시장법과 EU의 MiCA를 바탕으로 가상자산 이용자 보호법의 한계를 검토합니다. 가상자산 유형과 발행·공시 기준, 이해상충 관리 등 사업자의 이용자 보호 의무를 담은 기본법의 방향을 제안합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="law">
+          <div class="rowMeta"><span class="label">법·규제·범죄</span><span>2013</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1145/2504730.2504747" target="_blank" rel="noopener noreferrer">A Fistful of Bitcoins: Characterizing Payments Among Men with No Names ↗</a></h3><p class="by">Meiklejohn, Sarah, Marjori Pomarole, Grant Jordan, Kirill Levchenko, Damon McCoy, Geoffrey M. Voelker, and Stefan Savage. “A Fistful of Bitcoins: Characterizing Payments Among Men with No Names.” In <i>Proceedings of the 2013 Conference on Internet Measurement Conference</i>, 127–40. Association for Computing Machinery, 2013. https://doi.org/10.1145/2504730.2504747.</p></div>
+          <div class="detail"><p>공개 장부에 가명으로 기록된 비트코인 거래에서 거래 주체를 어디까지 알아낼 수 있는지 살펴봅니다. 같은 주체가 통제하는 것으로 추정되는 주소를 묶고 연구진이 직접 수행한 거래와 대조해, 일부 주소 묶음을 거래소 등 실제 서비스와 연결할 수 있음을 보입니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="markets">
+          <div class="rowMeta"><span class="label">시장·금융</span><span>2016</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1080/00036846.2015.1109038" target="_blank" rel="noopener noreferrer">The Economics of BitCoin Price Formation ↗</a></h3><p class="by">Ciaian, Pavel, Miroslava Rajcaniova, and d’Artis Kancs. “The Economics of BitCoin Price Formation.” <i>Applied Economics</i> 48, no. 19 (2016): 1799–1815. https://doi.org/10.1080/00036846.2015.1109038.</p></div>
+          <div class="detail"><p>5년간의 일별 자료를 이용해 비트코인 가격이 시장의 수급과 투자자·이용자의 관심에 어떻게 반응하는지 살핍니다. 각 요인이 가격에 미치는 영향은 시기에 따라 달라졌습니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="markets">
+          <div class="rowMeta"><span class="label">시장·금융</span><span>2020</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1016/j.jfs.2020.100776" target="_blank" rel="noopener noreferrer">Price Discovery in Bitcoin: The Impact of Unregulated Markets ↗</a></h3><p class="by">Alexander, Carol, and Daniel F. Heck. “Price Discovery in Bitcoin: The Impact of Unregulated Markets.” <i>Journal of Financial Stability</i> 50 (2020): 100776. https://doi.org/10.1016/j.jfs.2020.100776.</p></div>
+          <div class="detail"><p>비트코인 현물·선물·무기한계약의 분 단위 가격을 비교해 새 정보가 어느 시장에 먼저 반영되는지 살핍니다. 분석 표본에서는 비규제 거래소의 파생상품 가격이 다른 시장보다 먼저 움직였습니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="markets">
+          <div class="rowMeta"><span class="label">시장·금융</span><span>2022</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1111/jofi.13119" target="_blank" rel="noopener noreferrer">Common Risk Factors in Cryptocurrency ↗</a></h3><p class="by">Liu, Yukun, Aleh Tsyvinski, and Xi Wu. “Common Risk Factors in Cryptocurrency.” <i>Journal of Finance</i> 77, no. 2 (2022): 1133–1177. https://doi.org/10.1111/jofi.13119.</p></div>
+          <div class="detail"><p>시장 전체의 수익률, 자산 규모, 모멘텀이 암호화폐 종목별 기대수익률의 차이를 설명하는지 검증합니다. 이 세 요인이 다양한 종목 특성을 바탕으로 구성한 투자전략의 수익률도 설명한다고 보고합니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="markets">
+          <div class="rowMeta"><span class="label">시장·금융</span><span>2023</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1287/mnsc.2021.02709" target="_blank" rel="noopener noreferrer">Crypto Wash Trading ↗</a></h3><p class="by">Cong, Lin William, Xi Li, Ke Tang, and Yang Yang. “Crypto Wash Trading.” <i>Management Science</i> 69, no. 11 (2023): 6427–6454. https://doi.org/10.1287/mnsc.2021.02709.</p></div>
+          <div class="detail"><p>중앙화 가상자산 거래소 29곳의 거래 자료를 바탕으로 자전거래 규모를 추정합니다. 허위 거래가 공시 거래량을 부풀리고 거래소 간 비교를 왜곡할 수 있음을 보여 줍니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="defi">
+          <div class="rowMeta"><span class="label">디파이·토큰화</span><span>2023</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1145/3570639" target="_blank" rel="noopener noreferrer">SoK: Decentralized Exchanges (DEX) with Automated Market Maker (AMM) Protocols ↗</a></h3><p class="by">Xu, Jiahua, Krzysztof Paruch, Simon Cousaert, and Yebo Feng. “SoK: Decentralized Exchanges (DEX) with Automated Market Maker (AMM) Protocols.” <i>ACM Computing Surveys</i> 55, no. 11 (2023), article 238. https://doi.org/10.1145/3570639.</p></div>
+          <div class="detail"><p>자동화 시장조성자를 쓰는 여러 탈중앙화 거래소를 살펴보고, 설계에 따라 교환 가격이 결정되고 거래가 체결되는 방식이 어떻게 달라지는지 비교합니다. 거래자와 유동성 공급자가 각 구조에서 겪는 비용과 위험도 다룹니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="defi">
+          <div class="rowMeta"><span class="label">디파이·토큰화</span><span>2025</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1016/j.jfi.2025.101166" target="_blank" rel="noopener noreferrer">Why DeFi Lending? Evidence from Aave V2 ↗</a></h3><p class="by">Cornelli, Giulio, Leonardo Gambacorta, Rodney Garratt, and Alessio Reghezza. “Why DeFi Lending? Evidence from Aave V2.” <i>Journal of Financial Intermediation</i> 63 (2025): 101166. https://doi.org/10.1016/j.jfi.2025.101166.</p></div>
+          <div class="detail"><p>아베(Aave) V2의 거래별 데이터를 이용해 이용자가 자산을 예치하는 이유와 대출을 받는 이유를 비교합니다. 예치는 주로 이자 수익과 연관됐고, 차입에는 투자 목적과 일부 대형 이용자의 거버넌스 영향력 확보 동기가 나타났습니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="defi">
+          <div class="rowMeta"><span class="label">디파이·토큰화</span><span>2021</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1007/978-3-662-64331-0_24" target="_blank" rel="noopener noreferrer">Liquidations: DeFi on a Knife-Edge ↗</a></h3><p class="by">Perez, Daniel, Sam M. Werner, Jiahua Xu, and Benjamin Livshits. “Liquidations: DeFi on a Knife-Edge.” In <i>Financial Cryptography and Data Security</i>, 457–476. Lecture Notes in Computer Science 12675. Springer, 2021. https://doi.org/10.1007/978-3-662-64331-0_24.</p></div>
+          <div class="detail"><p>컴파운드(Compound)의 실제 거래 기록으로 담보 가격 변화와 보상 설계가 청산 위험에 미치는 영향을 분석합니다. 청산 조건에 해당하는 대출이 얼마나 빠르게 정리되는지도 살핍니다.</p></div>
+        </article>
+        <article class="entry chosen" data-topic="defi">
+          <div class="rowMeta"><span class="label">디파이·토큰화</span><span>2023</span></div>
+          <div class="bodyText"><h3><a class="firstTitle" href="https://doi.org/10.1186/s40854-022-00427-5" target="_blank" rel="noopener noreferrer">Empirical Evidence on the Ownership and Liquidity of Real Estate Tokens ↗</a></h3><p class="by">Swinkels, Laurens. “Empirical Evidence on the Ownership and Liquidity of Real Estate Tokens.” <i>Financial Innovation</i> 9, no. 1 (2023), article 45. https://doi.org/10.1186/s40854-022-00427-5.</p></div>
+          <div class="detail"><p>미국 임대주택 58곳의 토큰화 사례에서 주택 소유권을 나눈 토큰이 투자자 사이에 어떻게 분포하는지 조사합니다. 이 토큰이 실제로 얼마나 자주 거래되는지도 살핍니다.</p></div>
+        </article>
+      </section>
+    </div>
   </main>
+  <script type="application/json" id="arc-config">{"total":34335,"curated":58,"indexed":34277,"updated":"2026-12-28","topics":[{"id":"foundations","en":"Origins","ko":"기원"},{"id":"monetary","en":"Money & Monetary Systems","ko":"화폐·통화제도"},{"id":"protocol","en":"Protocol & Security","ko":"프로토콜·보안"},{"id":"economics","en":"Blockchain Economics","ko":"블록체인 경제학"},{"id":"markets","en":"Markets & Finance","ko":"시장·금융"},{"id":"defi","en":"DeFi & Tokenization","ko":"디파이·토큰화"},{"id":"law","en":"Law, Regulation & Crime","ko":"법·규제·범죄"}],"topicCounts":{"defi":9,"economics":2852,"law":4797,"markets":9537,"monetary":5412,"other":838,"protocol":10832},"years":[2027,2026,2025,2024,2023,2022,2021,2020,2019,2018,2017,2016,2015,2014,2013,2012,2011,2010,2009,2008,2002,1998,1997,1993,1991,1989,1988,1983,1982],"languages":["af","ar","az","bg","ca","cs","da","de","el","en","es","et","eu","fa","fi","fr","hi","hr","hu","id","is","it","ja","ka","kk","ko","lt","lv","mk","mn","ms","nl","no","pl","pt","ro","ru","sh","sk","sl","sq","sr","sv","th","tl","tr","uk","ur","uz","vi","xx","zh"],"listedLanguages":["ar","de","en","es","fr","id","ko","pt","ru","tr","uk"],"papers":[{"topic":"foundations","year":"1982","title":"The Byzantine Generals Problem","url":"https://doi.org/10.1145/357172.357176","cite":"Lamport, Leslie, Robert Shostak, and Marshall Pease. “The Byzantine Generals Problem.” \u003ci>ACM Transactions on Programming Languages and Systems\u003c/i> 4, no. 3 (1982): 382–401. https://doi.org/10.1145/357172.357176.","en":"Frames reliable computing as generals who must agree on a battle plan while some of them are traitors. With oral messages, agreement is possible only if more than two-thirds of the generals are loyal; with unforgeable written messages, it is possible for any number of traitors.","ko":"일부 구성원이 거짓 정보를 퍼뜨릴 때 나머지가 어떻게 하나의 결정에 합의할 수 있는지를 장군들의 비유로 정식화합니다. 구두 메시지만 쓰면 충성스러운 장군이 3분의 2를 넘어야 합의가 가능하고, 위조할 수 없는 서명 메시지를 쓰면 배신자 수와 관계없이 합의가 가능함을 보입니다.","relatedTopics":["protocol"],"keywords":["Byzantine fault tolerance","distributed consensus","Byzantine agreement","signed messages","faulty processes"]},{"topic":"foundations","year":"1983","title":"Blind Signatures for Untraceable Payments","url":"https://doi.org/10.1007/978-1-4757-0602-4_18","cite":"Chaum, David. “Blind Signatures for Untraceable Payments.” In \u003ci>Advances in Cryptology: Proceedings of Crypto 82\u003c/i>, edited by David Chaum, Ronald L. Rivest, and Alan T. Sherman, 199–203. Springer, 1983. https://doi.org/10.1007/978-1-4757-0602-4_18.","en":"Proposes blind signatures, a new kind of cryptography for automated payments. Third parties cannot see the payee, time or amount of a payment, while individuals can still prove payment and the system can still guard against misuse.","ko":"제3자가 누가 언제 얼마를 지급했는지 알 수 없으면서도 지급 사실은 증명할 수 있는 전자 지급 체계를 위해 은닉 서명이라는 새로운 암호 기법을 제안합니다. 사생활 보호와 범죄 악용 방지라는 상충하는 요구를 함께 다룹니다.","keywords":["blind signatures","anonymous payments","digital cash","payment privacy","untraceability"]},{"topic":"foundations","year":"1988","title":"A Digital Signature Based on a Conventional Encryption Function","url":"https://doi.org/10.1007/3-540-48184-2_32","cite":"Merkle, Ralph C. “A Digital Signature Based on a Conventional Encryption Function.” In \u003ci>Advances in Cryptology: CRYPTO ’87\u003c/i>, edited by Carl Pomerance, 369–78. Lecture Notes in Computer Science 293. Springer, 1988. https://doi.org/10.1007/3-540-48184-2_32.","en":"Describes a digital signature built only on a conventional encryption function, as secure as that function and independent of the difficulty of factoring. It can sign an unlimited number of messages while signature size grows only logarithmically, using a tree structure now known as the Merkle tree.","ko":"소인수분해의 어려움에 기대지 않고 일반 암호 함수만으로 만든 전자서명을 제시합니다. 서명할 메시지 수에 제한이 없고 서명 크기는 로그 수준으로만 늘어나며, 이를 위해 쓰인 트리 구조는 머클 트리로 불립니다.","keywords":["Merkle tree","digital signatures","hash-based signatures","one-time signatures","cryptographic authentication"]},{"topic":"foundations","year":"1991","title":"How to Time-Stamp a Digital Document","url":"https://doi.org/10.1007/BF00196791","cite":"Haber, Stuart, and W. Scott Stornetta. “How to Time-Stamp a Digital Document.” \u003ci>Journal of Cryptology\u003c/i> 3, no. 2 (1991): 99–111. https://doi.org/10.1007/BF00196791.","en":"Asks how to certify when a digital document was created or last changed, and proposes practical procedures that make it infeasible to back-date or forward-date a document, even with the collusion of the time-stamping service. Cited in the Bitcoin whitepaper.","ko":"디지털 문서가 언제 만들어지고 마지막으로 바뀌었는지를 증명하는 방법을 다룹니다. 시점 인증 기관과 결탁하더라도 날짜를 앞당기거나 늦출 수 없는 절차를 제안하며, 문서 내용은 공개되지 않고 기관은 기록을 보관할 필요가 없습니다. 비트코인 백서가 인용한 문헌입니다.","keywords":["digital timestamping","document authentication","hash chaining","time-stamping","Bitcoin whitepaper"]},{"topic":"foundations","year":"1993","title":"Pricing via Processing or Combatting Junk Mail","url":"https://doi.org/10.1007/3-540-48071-4_10","cite":"Dwork, Cynthia, and Moni Naor. “Pricing via Processing or Combatting Junk Mail.” In \u003ci>Advances in Cryptology: CRYPTO ’92\u003c/i>, edited by Ernest F. Brickell, 139–47. Lecture Notes in Computer Science 740. Springer, 1993. https://doi.org/10.1007/3-540-48071-4_10.","en":"Presents a computational technique for combatting junk mail and, more generally, for controlling access to a shared resource: users must compute a moderately hard, but not intractable, function to gain access, which prevents frivolous use.","ko":"스팸 메일을 막고 공유 자원에 대한 접근을 통제하기 위해, 사용자가 어렵지만 풀 수는 있는 계산을 해야만 자원을 쓸 수 있게 하는 기법을 제안합니다.","keywords":["proof of work","computational pricing","spam prevention","resource access","cost functions"]},{"topic":"foundations","year":"1997","title":"Formalizing and Securing Relationships on Public Networks","url":"https://doi.org/10.5210/fm.v2i9.548","cite":"Szabo, Nick. “Formalizing and Securing Relationships on Public Networks.” \u003ci>First Monday\u003c/i> 2, no. 9 (1997). https://doi.org/10.5210/fm.v2i9.548.","en":"Introduces smart contracts, which combine protocols with user interfaces to formalize and secure relationships over computer networks. Draws design principles from law, economic theory and secure protocols, and discusses applications in credit, content rights, payment systems and more.","ko":"프로토콜과 사용자 인터페이스를 결합해 네트워크 위의 거래 관계를 정식화하고 보호하는 스마트 계약 개념을 소개합니다. 법 원리, 경제 이론, 보안 프로토콜 이론에서 설계 원칙을 끌어내고 신용, 콘텐츠 권리, 지급 체계 등에 적용하는 방법을 논의합니다.","keywords":["smart contracts","secure protocols","contract enforcement","digital rights","electronic payments"]},{"topic":"foundations","year":"1998","title":"b-money","url":"https://www.weidai.com/bmoney.txt","cite":"Dai, Wei. “b-money.” 1998. https://www.weidai.com/bmoney.txt.","en":"Describes a protocol through which money and contract enforcement can be provided to and by untraceable entities identified only by digital pseudonyms, in a community that does not rely on government institutions. Cited in the Bitcoin whitepaper.","ko":"디지털 가명으로만 식별되는 익명의 참여자들이 정부 기관에 기대지 않고 화폐와 계약 이행 수단을 스스로 제공하는 프로토콜을 구상합니다. 비트코인 백서가 인용한 문헌입니다.","keywords":["digital cash","b-money","pseudonyms","decentralized money","contract enforcement"]},{"topic":"foundations","year":"2002","title":"Hashcash: A Denial of Service Counter-Measure","url":"http://www.hashcash.org/papers/hashcash.pdf","cite":"Back, Adam. “Hashcash: A Denial of Service Counter-Measure.” August 1, 2002. http://www.hashcash.org/papers/hashcash.pdf.","en":"Collects five years of applications, improvements and related work on hashcash, first proposed in 1997 to throttle abuse of un-metered internet resources such as email. Its CPU cost-function computes a token that can be used as a proof-of-work. Cited in the Bitcoin whitepaper.","ko":"이메일처럼 비용 없이 쓰는 인터넷 자원의 남용을 막으려고 1997년 제안된 해시캐시의 5년간 응용과 개선을 정리합니다. 연산 비용을 치러야 만들 수 있는 토큰을 작업증명으로 씁니다. 비트코인 백서가 인용한 문헌입니다.","keywords":["Hashcash","proof of work","proof-of-work","denial of service","spam prevention"]},{"topic":"foundations","year":"2008","title":"Bitcoin: A Peer-to-Peer Electronic Cash System","url":"https://bitcoin.org/bitcoin.pdf","cite":"Nakamoto, Satoshi. “Bitcoin: A Peer-to-Peer Electronic Cash System.” 2008. https://bitcoin.org/bitcoin.pdf.","en":"Proposes a solution to the double-spending problem using a peer-to-peer network, so that online payments can be sent directly between parties without a financial institution. Transactions are time-stamped into a chain of hash-based proof-of-work that cannot be changed without redoing the work.","ko":"금융기관을 거치지 않고 당사자끼리 직접 온라인 지급을 주고받기 위해, P2P 네트워크로 이중 지불 문제를 푸는 방법을 제안합니다. 거래는 해시 기반 작업증명의 사슬에 시점이 기록되며, 작업을 다시 하지 않고는 이 기록을 바꿀 수 없습니다.","type":"whitepaper","searchAliases":["비트코인 백서","Bitcoin whitepaper","Bitcoin white paper"],"keywords":["Bitcoin whitepaper","digital cash","double spending","proof of work","peer-to-peer payments","Nakamoto consensus"]},{"topic":"protocol","year":"2014","title":"Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform","url":"https://ethereum.org/en/whitepaper/","cite":"Buterin, Vitalik. “Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform.” 2014. https://ethereum.org/en/whitepaper/.","en":"Argues that the blockchain behind Bitcoin matters as a tool of distributed consensus, and proposes a blockchain with a built-in Turing-complete programming language for writing contracts that encode arbitrary state transition functions.","ko":"비트코인의 핵심을 화폐보다 분산 합의 도구로서의 블록체인에서 찾고, 튜링 완전한 프로그래밍 언어를 내장해 누구나 임의의 규칙을 계약으로 작성할 수 있는 블록체인을 제안합니다.","relatedTopics":["defi"],"type":"whitepaper","keywords":["Ethereum whitepaper","smart contracts","Turing completeness","decentralized applications","state transitions","distributed consensus"]},{"topic":"protocol","year":"2014","title":"Ethereum: A Secure Decentralised Generalised Transaction Ledger","url":"https://ethereum.github.io/yellowpaper/paper.pdf","cite":"Wood, Gavin. “Ethereum: A Secure Decentralised Generalised Transaction Ledger.” Shanghai version efc5f9a, February 4, 2025. https://ethereum.github.io/yellowpaper/paper.pdf.","en":"The formal specification of Ethereum, known as the Yellow Paper. It describes Ethereum as a generalised transactional singleton machine with shared state and sets out its design and implementation. First published in 2014 and revised with each network upgrade.","ko":"이더리움을 상태를 공유하는 범용 거래 기계로 정의하고 그 설계와 구현을 수식으로 명세한 문서로, 옐로페이퍼로 불립니다. 2014년 처음 나온 뒤 네트워크 업그레이드마다 개정되고 있습니다.","type":"whitepaper","keywords":["Ethereum Yellow Paper","Ethereum Virtual Machine","EVM","state transitions","formal specification","transaction execution"]},{"topic":"protocol","year":"2016","title":"The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments","url":"https://lightning.network/lightning-network-paper.pdf","cite":"Poon, Joseph, and Thaddeus Dryja. “The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments.” Draft version 0.5.9.2, January 14, 2016. https://lightning.network/lightning-network-paper.pdf.","en":"Proposes a network of micropayment channels whose transfers of value occur off the blockchain. Contracts between untrusted parties remain enforceable on the Bitcoin blockchain through a series of decrementing timelocks.","ko":"가치 이전이 블록체인 밖에서 일어나는 소액 결제 채널의 네트워크를 제안합니다. 서로 믿지 않는 당사자 사이의 계약은 단계적으로 줄어드는 타임락을 통해 비트코인 블록체인에서 집행할 수 있게 남겨 둡니다.","type":"whitepaper","keywords":["Lightning Network","payment channels","off-chain payments","Bitcoin scaling","timelocks","layer 2"]},{"topic":"defi","year":"2020","title":"The Maker Protocol: MakerDAO’s Multi-Collateral Dai (MCD) System","url":"https://makerdao.com/whitepaper/White%20Paper%20-The%20Maker%20Protocol_%20MakerDAO%E2%80%99s%20Multi-Collateral%20Dai%20%28MCD%29%20System-FINAL-%20021720.pdf","cite":"MakerDAO. “The Maker Protocol: MakerDAO’s Multi-Collateral Dai (MCD) System.” 2020. https://makerdao.com/whitepaper/White%20Paper%20-The%20Maker%20Protocol_%20MakerDAO%E2%80%99s%20Multi-Collateral%20Dai%20%28MCD%29%20System-FINAL-%20021720.pdf.","en":"Describes how users generate Dai, a collateral-backed cryptocurrency soft-pegged to the US dollar, by leveraging collateral assets approved by Maker Governance, the community process through which MKR holders manage the protocol.","ko":"사용자가 메이커 거버넌스가 승인한 담보 자산을 맡기고 미국 달러에 느슨하게 연동된 담보형 암호화폐 다이(Dai)를 발행하는 구조를 설명합니다. MKR 보유자들이 투표로 프로토콜과 위험을 관리하는 방식도 함께 다룹니다.","relatedTopics":["monetary"],"type":"whitepaper","keywords":["MakerDAO","DAI","stablecoin","collateralized debt","Maker Governance","MKR"]},{"topic":"defi","year":"2021","title":"Uniswap v3 Core","url":"https://uniswap.org/whitepaper-v3.pdf","cite":"Adams, Hayden, Noah Zinsmeister, Moody Salem, River Keefer, and Dan Robinson. “Uniswap v3 Core.” March 2021. https://uniswap.org/whitepaper-v3.pdf.","en":"Presents Uniswap v3, an automated market maker that gives liquidity providers more control over the price ranges in which their capital is used, along with flexible fees and an improved price oracle.","ko":"유동성 공급자가 자기 자본이 쓰일 가격 구간을 직접 정할 수 있게 한 자동화 마켓 메이커 유니스왑 v3를 소개합니다. 집중 유동성, 유연한 수수료 구조, 개선된 가격 오라클이 핵심입니다.","type":"whitepaper","keywords":["Uniswap","concentrated liquidity","automated market maker","AMM","liquidity providers","price oracle"]},{"topic":"protocol","year":"2014","title":"Zerocash: Decentralized Anonymous Payments from Bitcoin","url":"https://doi.org/10.1109/SP.2014.36","cite":"Ben-Sasson, Eli, Alessandro Chiesa, Christina Garman, et al. “Zerocash: Decentralized Anonymous Payments from Bitcoin.” In \u003ci>2014 IEEE Symposium on Security and Privacy\u003c/i>, 459–74. IEEE, 2014. https://doi.org/10.1109/SP.2014.36.","en":"Bitcoin records payments on a public ledger and cannot offer strong privacy. Using zk-SNARKs, this paper constructs a ledger-based digital currency with strong privacy guarantees that hides a payment’s origin, destination and amount.","ko":"공개 장부에 거래가 기록되는 비트코인은 강한 사생활 보호를 제공하지 못합니다. 이 논문은 영지식 증명(zk-SNARK)을 이용해 송금인, 수취인, 금액을 모두 감추는 장부 기반 디지털 화폐를 설계합니다.","keywords":["Zerocash","zero-knowledge proofs","zero knowledge proof","zk-SNARKs","anonymous payments","transaction privacy"]},{"topic":"protocol","year":"2015","title":"The Bitcoin Backbone Protocol: Analysis and Applications","url":"https://doi.org/10.1007/978-3-662-46803-6_10","cite":"Garay, Juan, Aggelos Kiayias, and Nikos Leonardos. “The Bitcoin Backbone Protocol: Analysis and Applications.” In \u003ci>Advances in Cryptology: EUROCRYPT 2015\u003c/i>, edited by Elisabeth Oswald and Marc Fischlin, 281–310. Lecture Notes in Computer Science 9057. Springer, 2015. https://doi.org/10.1007/978-3-662-46803-6_10.","en":"Extracts the core of the Bitcoin protocol, the backbone, and proves two of its fundamental properties, common prefix and chain quality, under assumptions on the adversary’s hashing power relative to network synchronicity.","ko":"비트코인 프로토콜의 핵심 골격을 추려 내고, 공격자의 해시파워와 네트워크 동기화 정도에 대한 가정 아래에서 공통 접두부와 체인 품질이라는 두 가지 기본 성질을 수학적으로 증명합니다.","keywords":["Bitcoin Backbone","proof of work","common prefix","chain quality","Nakamoto consensus","blockchain security"]},{"topic":"protocol","year":"2015","title":"SoK: Research Perspectives and Challenges for Bitcoin and Cryptocurrencies","url":"https://doi.org/10.1109/SP.2015.14","cite":"Bonneau, Joseph, Andrew Miller, Jeremy Clark, Arvind Narayanan, Joshua A. Kroll, and Edward W. Felten. “SoK: Research Perspectives and Challenges for Bitcoin and Cryptocurrencies.” In \u003ci>2015 IEEE Symposium on Security and Privacy\u003c/i>, 104–21. IEEE, 2015. https://doi.org/10.1109/SP.2015.14.","en":"The first systematic exposition of Bitcoin and the many related altcoins. Drawing on a scattered body of knowledge, it identifies three components of Bitcoin’s design that can be decoupled and maps the design space for proposed modifications.","ko":"흩어져 있던 연구를 모아 비트코인과 여러 알트코인을 처음으로 체계적으로 정리합니다. 비트코인 설계를 서로 분리할 수 있는 세 요소로 나누고, 그동안 제안된 수정안들이 어디에 놓이는지 지도를 그립니다.","keywords":["Bitcoin research","systematization of knowledge","altcoins","cryptocurrency design","consensus protocols"]},{"topic":"protocol","year":"2017","title":"Ouroboros: A Provably Secure Proof-of-Stake Blockchain Protocol","url":"https://doi.org/10.1007/978-3-319-63688-7_12","cite":"Kiayias, Aggelos, Alexander Russell, Bernardo David, and Roman Oliynykov. “Ouroboros: A Provably Secure Proof-of-Stake Blockchain Protocol.” In \u003ci>Advances in Cryptology: CRYPTO 2017\u003c/i>, edited by Jonathan Katz and Hovav Shacham, 357–88. Lecture Notes in Computer Science 10401. Springer, 2017. https://doi.org/10.1007/978-3-319-63688-7_12.","en":"Presents the first proof-of-stake blockchain protocol with rigorous security guarantees comparable to those of Bitcoin, along with a reward mechanism under which honest behavior is an approximate Nash equilibrium.","ko":"비트코인에 견줄 만한 엄밀한 보안 보장을 갖춘 첫 지분증명 블록체인 프로토콜을 제시합니다. 정직하게 행동하는 것이 근사적 내시 균형이 되도록 하는 보상 구조도 함께 설계합니다.","keywords":["Ouroboros","proof of stake","proof-of-stake","blockchain security","staking incentives","Nash equilibrium"]},{"topic":"foundations","year":"2017","title":"Bitcoin’s Academic Pedigree","url":"https://doi.org/10.1145/3132259","cite":"Narayanan, Arvind, and Jeremy Clark. “Bitcoin’s Academic Pedigree.” \u003ci>Communications of the ACM\u003c/i> 60, no. 12 (2017): 36–45. https://doi.org/10.1145/3132259.","en":"Shows that the concept of cryptocurrencies is built from forgotten ideas in the research literature, tracing the academic origins of the components that Bitcoin brought together.","ko":"암호화폐라는 개념이 학계에서 잊혀 있던 아이디어들로 지어졌음을 보여 주며, 비트코인이 한데 엮은 구성 요소 각각의 학문적 기원을 추적합니다.","relatedTopics":["protocol"],"keywords":["Bitcoin history","cryptocurrency origins","digital cash","proof of work","Bitcoin whitepaper"]},{"topic":"protocol","year":"2014","title":"Majority Is Not Enough: Bitcoin Mining Is Vulnerable","url":"https://doi.org/10.1007/978-3-662-45472-5_28","cite":"Eyal, Ittay, and Emin Gün Sirer. “Majority Is Not Enough: Bitcoin Mining Is Vulnerable.” In \u003ci>Financial Cryptography and Data Security: FC 2014\u003c/i>, edited by Nicolas Christin and Reihaneh Safavi-Naini, 436–54. Lecture Notes in Computer Science 8437. Springer, 2014. https://doi.org/10.1007/978-3-662-45472-5_28.","en":"Shows that the Bitcoin mining protocol is not incentive-compatible: colluding miners can earn more than their fair share through selfish mining, and rational miners would join them until the group becomes a majority.","ko":"비트코인 채굴 프로토콜이 유인 양립적이지 않다는 것을 보입니다. 담합한 채굴자들은 이기적 채굴로 몫보다 많은 수익을 얻을 수 있고, 합리적인 채굴자들이 여기에 합류하면서 담합 집단이 과반에 이를 수 있습니다.","reprint":{"en":"Republished in \u003ci>Communications of the ACM\u003c/i> 61, no. 7 (2018).","ko":"\u003ci>Communications of the ACM\u003c/i> 61권 7호(2018)에 재게재."},"keywords":["selfish mining","mining pool","incentive compatibility","proof of work"]},{"topic":"protocol","year":"2020","title":"Flash Boys 2.0: Frontrunning in Decentralized Exchanges, Miner Extractable Value, and Consensus Instability","url":"https://doi.org/10.1109/SP40000.2020.00040","cite":"Daian, Philip, Steven Goldfeder, Tyler Kell, et al. “Flash Boys 2.0: Frontrunning in Decentralized Exchanges, Miner Extractable Value, and Consensus Instability.” In \u003ci>2020 IEEE Symposium on Security and Privacy\u003c/i>, 910–27. IEEE, 2020. https://doi.org/10.1109/SP40000.2020.00040.","en":"Documents and quantifies the rise of arbitrage bots in decentralized exchanges that, like high-frequency traders, pay high fees to frontrun ordinary users’ trades. Introduces miner extractable value and its risks to consensus stability.","ko":"탈중앙화 거래소에서 고빈도 매매자처럼 높은 수수료를 내고 일반 사용자의 거래를 앞질러 가는 차익거래 봇이 늘고 있음을 기록하고 측정합니다. 채굴자 추출 가능 가치(MEV) 개념과 그것이 합의 안정성에 주는 위험을 제시합니다.","relatedTopics":["defi"],"keywords":["MEV","miner extractable value","front-running","DEX","priority gas auction","decentralized exchange"]},{"topic":"economics","year":"2015","title":"Bitcoin: Economics, Technology, and Governance","url":"https://doi.org/10.1257/jep.29.2.213","cite":"Böhme, Rainer, Nicolas Christin, Benjamin Edelman, and Tyler Moore. “Bitcoin: Economics, Technology, and Governance.” \u003ci>Journal of Economic Perspectives\u003c/i> 29, no. 2 (2015): 213–38. https://doi.org/10.1257/jep.29.2.213.","en":"Explains for economists how Bitcoin’s rules, designed by engineers without apparent influence from lawyers or regulators, produce irreversible transactions, a prescribed path of money creation and a public transaction history, and what that means for regulation.","ko":"법률가나 규제 당국의 영향 없이 엔지니어들이 설계한 비트코인의 규칙이 되돌릴 수 없는 거래, 미리 정해진 통화 발행 경로, 공개 거래 기록을 낳는 과정을 경제학자를 위해 풀어 설명하고, 그것이 규제에 갖는 의미를 짚습니다.","keywords":["Bitcoin economics","Bitcoin governance","irreversible payments","money supply","Bitcoin regulation","transaction history"]},{"topic":"economics","year":"2019","title":"The Blockchain Folk Theorem","url":"https://doi.org/10.1093/rfs/hhy095","cite":"Biais, Bruno, Christophe Bisière, Matthieu Bouvard, and Catherine Casamatta. “The Blockchain Folk Theorem.” \u003ci>Review of Financial Studies\u003c/i> 32, no. 5 (2019): 1662–715. https://doi.org/10.1093/rfs/hhy095.","en":"Models proof-of-work mining as a stochastic game. Mining the longest chain is an equilibrium, but the protocol is a coordination game with multiple equilibria, including ones with persistent forks, and equilibrium investment in computing capacity is excessive.","ko":"작업증명 채굴을 확률 게임으로 모형화합니다. 가장 긴 체인을 채굴하는 것은 균형이지만 프로토콜은 여러 균형을 가진 조정 게임이어서 체인이 계속 갈라지는 균형도 존재하며, 균형에서의 연산 설비 투자는 과도하다는 것을 보입니다.","keywords":["proof of work","stochastic games","longest chain","coordination equilibria","blockchain forks","mining investment"]},{"topic":"economics","year":"2019","title":"Blockchain Disruption and Smart Contracts","url":"https://doi.org/10.1093/rfs/hhz007","cite":"Cong, Lin William, and Zhiguo He. “Blockchain Disruption and Smart Contracts.” \u003ci>Review of Financial Studies\u003c/i> 32, no. 5 (2019): 1754–97. https://doi.org/10.1093/rfs/hhz007.","en":"Smart contracts can mitigate information asymmetry and improve welfare through entry and competition, yet the information distributed to reach decentralized consensus may encourage greater collusion. Discusses implications for antitrust policy.","ko":"스마트 계약은 정보 비대칭을 줄이고 진입과 경쟁을 늘려 후생을 높일 수 있지만, 탈중앙 합의를 위해 정보를 퍼뜨리는 과정이 오히려 담합을 쉽게 만들 수 있음을 분석합니다. 블록체인 응용에 대한 반독점 정책의 시사점도 논의합니다.","keywords":["smart contracts","information asymmetry","market entry","collusion","antitrust","decentralized consensus"]},{"topic":"economics","year":"2020","title":"Some Simple Economics of the Blockchain","url":"https://doi.org/10.1145/3359552","cite":"Catalini, Christian, and Joshua S. Gans. “Some Simple Economics of the Blockchain.” \u003ci>Communications of the ACM\u003c/i> 63, no. 7 (2020): 80–90. https://doi.org/10.1145/3359552.","en":"Asks under what conditions blockchain technology can shape innovation and competition in digital platforms, focusing on how it lowers two costs: the cost of verifying transaction attributes and the cost of networking without a trusted intermediary.","ko":"블록체인이 어떤 조건에서 디지털 플랫폼의 혁신과 경쟁을 바꿀 수 있는지 묻습니다. 거래 속성을 검증하는 비용과, 믿을 만한 중개자 없이 네트워크를 꾸리는 비용이라는 두 비용을 낮춘다는 점을 중심으로 분석합니다.","keywords":["blockchain economics","verification costs","networking costs","digital platforms","platform competition"]},{"topic":"economics","year":"2021","title":"Monopoly without a Monopolist: An Economic Analysis of the Bitcoin Payment System","url":"https://doi.org/10.1093/restud/rdab014","cite":"Huberman, Gur, Jacob D. Leshno, and Ciamac Moallemi. “Monopoly without a Monopolist: An Economic Analysis of the Bitcoin Payment System.” \u003ci>Review of Economic Studies\u003c/i> 88, no. 6 (2021): 3011–40. https://doi.org/10.1093/restud/rdab014.","en":"Models the economic structure of Bitcoin’s payment system. Its decentralized design protects users from monopoly pricing: no entity can profitably set fees, which are instead determined by a market for transaction priority.","ko":"비트코인 지급 체계의 경제 구조를 모형화합니다. 탈중앙 설계 덕분에 어떤 주체도 수수료를 마음대로 정해 이익을 볼 수 없고, 수수료는 처리 우선순위를 사려는 이용자들의 시장에서 정해진다는 것을 보입니다.","keywords":["Bitcoin transaction fees","transaction priority","mining competition","payment systems","monopoly pricing"]},{"topic":"economics","year":"2021","title":"Tokenomics: Dynamic Adoption and Valuation","url":"https://doi.org/10.1093/rfs/hhaa089","cite":"Cong, Lin William, Ye Li, and Neng Wang. “Tokenomics: Dynamic Adoption and Valuation.” \u003ci>Review of Financial Studies\u003c/i> 34, no. 3 (2021): 1105–55. https://doi.org/10.1093/rfs/hhaa089.","en":"Develops a dynamic asset pricing model in which a token’s price is set by aggregating users’ transactional demand rather than by discounting cash flows. Tokens let users capitalize on platform growth, which accelerates adoption.","ko":"토큰 가격이 현금흐름 할인이 아니라 플랫폼 이용자들의 거래 수요를 모아 정해지는 동태적 자산가격 모형을 제시합니다. 토큰은 이용자가 플랫폼 성장의 과실을 미리 나눠 갖게 해 채택을 앞당긴다는 것을 보입니다.","keywords":["tokenomics","token valuation","user adoption","platform growth","asset pricing","transactional demand"]},{"topic":"economics","year":"2022","title":"The Microeconomics of Cryptocurrencies","url":"https://doi.org/10.1257/jel.20201593","cite":"Halaburda, Hanna, Guillaume Haeringer, Joshua Gans, and Neil Gandal. “The Microeconomics of Cryptocurrencies.” \u003ci>Journal of Economic Literature\u003c/i> 60, no. 3 (2022): 971–1013. https://doi.org/10.1257/jel.20201593.","en":"Surveys a decade of academic research on what drives the supply, demand, trading price and competition of cryptocurrencies, to establish a base for future research.","ko":"지난 10년간 쌓인 학술 연구를 바탕으로 암호화폐의 공급, 수요, 거래 가격, 암호화폐 사이의 경쟁을 결정하는 요인을 정리한 서베이 논문입니다.","keywords":["cryptocurrency economics","crypto supply and demand","cryptocurrency prices","market competition","cryptocurrency adoption"]},{"topic":"economics","year":"2025","title":"Trust at Scale: The Economic Limits of Cryptocurrencies and Blockchains","url":"https://doi.org/10.1093/qje/qjae033","cite":"Budish, Eric. “Trust at Scale: The Economic Limits of Cryptocurrencies and Blockchains.” \u003ci>Quarterly Journal of Economics\u003c/i> 140, no. 1 (2025): 1–62. https://doi.org/10.1093/qje/qjae033.","en":"Argues that Nakamoto’s novel form of trust, while ingenious, is deeply economically limited: the flow cost of securing a blockchain must always be large relative to the benefits of attacking it, which is extremely expensive compared with traditional trust.","ko":"나카모토가 만든 새로운 형태의 신뢰는 독창적이지만 경제적으로 깊은 한계를 가진다고 주장합니다. 블록체인을 지키는 데 드는 비용이 공격으로 얻을 이익보다 언제나 커야 하므로, 기존의 신뢰 수단에 비해 지극히 비싸다는 것입니다.","keywords":["blockchain security economics","attack incentives","cost of trust","Nakamoto consensus","security spending"]},{"topic":"law","year":"2018","title":"Price Manipulation in the Bitcoin Ecosystem","url":"https://doi.org/10.1016/j.jmoneco.2017.12.004","cite":"Gandal, Neil, JT Hamrick, Tyler Moore, and Tali Oberman. “Price Manipulation in the Bitcoin Ecosystem.” \u003ci>Journal of Monetary Economics\u003c/i> 95 (2018): 86–96. https://doi.org/10.1016/j.jmoneco.2017.12.004.","en":"Analyzes suspicious trading on the Mt. Gox exchange, where about 600,000 bitcoins were fraudulently acquired, and shows it likely caused the spike in the USD-BTC exchange rate in late 2013 from about $150 to over $1,000.","ko":"약 60만 비트코인이 부정하게 취득된 마운트곡스 거래소의 의심 거래를 분석해, 2013년 말 비트코인 가격이 두 달 만에 150달러 안팎에서 1,000달러 이상으로 뛴 원인이 이 거래였을 가능성이 높음을 보입니다.","relatedTopics":["markets"],"keywords":["Mt. Gox","price manipulation","suspicious trades","Bitcoin price","cryptocurrency exchanges"]},{"topic":"law","year":"2019","title":"Sex, Drugs, and Bitcoin: How Much Illegal Activity Is Financed through Cryptocurrencies?","url":"https://doi.org/10.1093/rfs/hhz015","cite":"Foley, Sean, Jonathan R. Karlsen, and Tālis J. Putniņš. “Sex, Drugs, and Bitcoin: How Much Illegal Activity Is Financed through Cryptocurrencies?” \u003ci>Review of Financial Studies\u003c/i> 32, no. 5 (2019): 1798–853. https://doi.org/10.1093/rfs/hhz015.","en":"Estimates that about a quarter of bitcoin users were involved in illegal activity, around $76 billion a year, and that this share declines with mainstream interest in bitcoin and the emergence of more opaque cryptocurrencies.","ko":"비트코인 이용자의 약 4분의 1이 불법 활동에 관여했고 그 규모가 연간 약 760억 달러에 이른다고 추정합니다. 비트코인에 대한 대중의 관심이 커지고 더 불투명한 암호화폐가 등장하면서 그 비중은 줄어든다는 것도 보입니다.","relatedTopics":["markets"],"keywords":["illicit activity","Bitcoin crime","darknet markets","transaction networks","cryptocurrency payments"]},{"topic":"markets","year":"2020","title":"Trading and Arbitrage in Cryptocurrency Markets","url":"https://doi.org/10.1016/j.jfineco.2019.07.001","cite":"Makarov, Igor, and Antoinette Schoar. “Trading and Arbitrage in Cryptocurrency Markets.” \u003ci>Journal of Financial Economics\u003c/i> 135, no. 2 (2020): 293–319. https://doi.org/10.1016/j.jfineco.2019.07.001.","en":"Documents large, recurrent arbitrage opportunities across exchanges that are much larger across countries than within them, highlighting the importance of capital controls for the movement of arbitrage capital.","ko":"거래소 사이에 큰 차익거래 기회가 반복적으로 나타나며 그 격차가 한 나라 안보다 나라 사이에서 훨씬 크다는 것을 기록합니다. 차익거래 자본의 이동을 막는 자본 통제가 중요한 원인임을 보여 줍니다.","keywords":["arbitrage","crypto exchanges","capital controls","market segmentation","cross-border price differences"]},{"topic":"markets","year":"2020","title":"Is Bitcoin Really Untethered?","url":"https://doi.org/10.1111/jofi.12903","cite":"Griffin, John M., and Amin Shams. “Is Bitcoin Really Untethered?” \u003ci>Journal of Finance\u003c/i> 75, no. 4 (2020): 1913–64. https://doi.org/10.1111/jofi.12903.","en":"Investigates whether Tether influenced Bitcoin prices during the 2017 boom. Tether purchases timed after market downturns, attributable to one entity, were followed by sizable price increases, consistent with unbacked digital money inflating prices.","ko":"2017년 상승장에서 테더가 비트코인 가격에 영향을 주었는지 블록체인 데이터로 추적합니다. 한 주체에게서 나온 테더 매수가 하락장 직후에 집중되고 그 뒤 가격이 크게 올랐다는 점에서, 준비금 없는 디지털 화폐가 가격을 부풀렸다는 가설에 가장 부합한다고 결론짓습니다.","relatedTopics":["law"],"keywords":["Tether","USDT","stablecoin","price manipulation","bitcoin price"]},{"topic":"markets","year":"2021","title":"Risks and Returns of Cryptocurrency","url":"https://doi.org/10.1093/rfs/hhaa113","cite":"Liu, Yukun, and Aleh Tsyvinski. “Risks and Returns of Cryptocurrency.” \u003ci>Review of Financial Studies\u003c/i> 34, no. 6 (2021): 2689–727. https://doi.org/10.1093/rfs/hhaa113.","en":"Establishes that cryptocurrency returns are driven by factors specific to crypto markets: they are exposed to network factors capturing user adoption but not to production cost factors, and show strong momentum and sensitivity to investor attention.","ko":"암호화폐 수익률은 암호화폐 시장 고유의 요인으로 움직이고 예측할 수 있음을 보입니다. 이용자 채택을 나타내는 네트워크 요인에는 노출되지만 생산 비용 요인에는 노출되지 않으며, 강한 모멘텀과 투자자 관심의 영향이 나타납니다.","keywords":["cryptocurrency returns","momentum","investor attention","network adoption","asset pricing","cryptocurrency risk"]},{"topic":"markets","year":"2026","title":"Crypto Carry","url":"https://doi.org/10.1287/mnsc.2024.05069","cite":"Schmeling, Maik, Andreas Schrimpf, and Karamfil Todorov. “Crypto Carry.” \u003ci>Management Science\u003c/i>, published online May 6, 2026. https://doi.org/10.1287/mnsc.2024.05069.","en":"Shows that the gap between crypto futures and spot prices can exceed 40% a year and varies widely, and traces it to demand from smaller trend-chasing investors seeking leverage combined with limited arbitrage capital due to regulatory and margin frictions.","ko":"암호화폐 선물과 현물의 가격 차이(캐리)가 연 40%를 넘을 만큼 커지고 크게 출렁인다는 것을 기록합니다. 레버리지를 원하는 추세 추종형 소액 투자자의 수요와, 규제와 증거금 부담으로 묶인 차익거래 자본이 맞물린 결과로 설명합니다.","keywords":["futures basis","cash-and-carry arbitrage","Bitcoin futures","futures leverage","limits to arbitrage","margin frictions"]},{"topic":"defi","year":"2021","title":"Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets","url":"https://doi.org/10.20955/r.103.153-74","cite":"Schär, Fabian. “Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets.” \u003ci>Federal Reserve Bank of St. Louis Review\u003c/i> 103, no. 2 (2021): 153–74. https://doi.org/10.20955/r.103.153-74.","en":"Describes decentralized finance as an alternative financial infrastructure built on Ethereum and proposes a multi-layered framework for analyzing its building blocks, from token standards and decentralized exchanges to lending, derivatives and asset management.","ko":"이더리움 위에 세워진 대안 금융 인프라로서 디파이를 설명하고, 토큰 표준, 탈중앙화 거래소, 대출 시장, 파생상품, 자산운용 프로토콜까지 구성 요소를 층위별로 분석하는 틀을 제시합니다.","keywords":["DeFi","decentralized finance","Ethereum","decentralized exchanges","lending protocols","token standards"]},{"topic":"monetary","year":"1998","title":"Money Is Memory","url":"https://doi.org/10.1006/jeth.1997.2357","cite":"Kocherlakota, Narayana R. “Money Is Memory.” \u003ci>Journal of Economic Theory\u003c/i> 81, no. 2 (1998): 232–51. https://doi.org/10.1006/jeth.1997.2357.","en":"Examines whether records of past behavior can take the place of money in an economy where promises cannot be enforced. When participants can access the histories of people they have interacted with directly or indirectly, they can achieve every allocation feasible with money, and in some settings they can achieve allocations that money alone cannot support.","ko":"미래의 약속을 강제할 수 없는 경제에서 과거 행동 기록이 화폐의 역할을 대신할 수 있는지 살펴봅니다. 참가자들이 직간접적으로 관계를 맺은 사람들의 과거 행동 기록을 이용할 수 있다면, 화폐로 가능한 자원 배분을 모두 화폐 없이도 실현할 수 있습니다. 환경에 따라 이 기록을 이용하면 화폐만으로는 실현할 수 없는 배분도 가능합니다.","keywords":["monetary theory","memory","commitment","resource allocation"]},{"topic":"monetary","year":"2022","title":"The Future Monetary System","url":"https://www.bis.org/publ/arpdf/ar2022e3.htm","cite":"Bank for International Settlements. “The Future Monetary System.” Chap. 3 in \u003ci>Annual Economic Report 2022\u003c/i>. Bank for International Settlements, 2022. https://www.bis.org/publ/arpdf/ar2022e3.htm.","en":"Argues that structural flaws, the lack of a stable nominal anchor and limits to scalability, make crypto unsuitable as the basis for a monetary system, and that a system grounded in central bank money offers a sounder basis for innovation.","ko":"안정적인 명목 기준이 없고 확장성에 한계가 있다는 구조적 결함 때문에 크립토는 통화제도의 기반이 되기 어렵다고 보고, 중앙은행 화폐에 기반한 체계가 혁신의 더 튼튼한 토대라고 주장하는 국제결제은행의 보고서입니다.","type":"report","keywords":["monetary system","central bank money","CBDC","nominal anchor","monetary architecture","BIS"]},{"topic":"monetary","year":"2023","title":"Blueprint for the Future Monetary System: Improving the Old, Enabling the New","url":"https://www.bis.org/publ/arpdf/ar2023e3.htm","cite":"Bank for International Settlements. “Blueprint for the Future Monetary System: Improving the Old, Enabling the New.” Chap. 3 in \u003ci>Annual Economic Report 2023\u003c/i>. Bank for International Settlements, 2023. https://www.bis.org/publ/arpdf/ar2023e3.htm.","en":"Proposes a unified ledger, a new type of financial market infrastructure that combines central bank money, tokenised deposits and tokenised assets on a programmable platform.","ko":"중앙은행 화폐, 토큰화된 예금, 토큰화된 자산을 하나의 프로그래밍 가능한 플랫폼에 올리는 통합 원장이라는 새로운 금융시장 인프라를 제안하는 국제결제은행의 보고서입니다.","type":"report","keywords":["unified ledger","tokenized deposits","tokenization","central bank money","programmable platforms","BIS"]},{"topic":"monetary","year":"2023","title":"Taming Wildcat Stablecoins","url":"https://lawreview.uchicago.edu/print-archive/taming-wildcat-stablecoins","cite":"Gorton, Gary B., and Jeffery Y. Zhang. “Taming Wildcat Stablecoins.” \u003ci>University of Chicago Law Review\u003c/i> 90, no. 3 (2023): 909–71. https://lawreview.uchicago.edu/print-archive/taming-wildcat-stablecoins.","en":"Argues that stablecoins recreate the circulating private banknotes of the nineteenth century, making their issuers unregulated banks, and examines regulatory options such as bank issuance, one-for-one safe-asset backing and sovereign digital money.","ko":"스테이블코인은 19세기에 유통되던 민간 은행권을 되살린 것이고 그 발행자는 규제받지 않는 은행이라고 주장합니다. 은행을 통한 발행, 안전자산 일대일 보유, 국가 디지털 화폐 도입 등 금융 안정 위험을 줄이는 선택지의 장단점을 검토합니다.","relatedTopics":["law"],"keywords":["stablecoin regulation","private banknotes","wildcat banking","stablecoins","reserve backing","sovereign digital money"]},{"topic":"defi","year":"2025","title":"Decentralized Exchange: The Uniswap Automated Market Maker","url":"https://doi.org/10.1111/jofi.13405","cite":"Lehar, Alfred, and Christine Parlour. “Decentralized Exchange: The Uniswap Automated Market Maker.” \u003ci>Journal of Finance\u003c/i> 80, no. 1 (2025): 321–74. https://doi.org/10.1111/jofi.13405.","en":"Characterizes equilibrium in Uniswap’s liquidity pools and compares this automated market maker with a centralized limit order book using all 95.8 million Uniswap interactions, showing when the AMM dominates.","ko":"유니스왑 유동성 풀의 균형을 분석하고, 9,580만 건에 이르는 유니스왑 거래 전체를 중앙화된 지정가 주문장과 비교해 자동화 마켓 메이커가 우위에 서는 조건을 밝힙니다.","relatedTopics":["markets"],"keywords":["Uniswap","automated market maker","AMM","decentralized exchange","liquidity pools","limit order book"]},{"topic":"defi","year":"2026","title":"Anatomy of a Run: The Terra Luna Crash","url":"https://doi.org/10.1016/j.jfineco.2026.104359","cite":"Liu, Jiageng, Igor Makarov, and Antoinette Schoar. “Anatomy of a Run: The Terra Luna Crash.” \u003ci>Journal of Financial Economics\u003c/i> 184 (2026): 104359. https://doi.org/10.1016/j.jfineco.2026.104359.","en":"Traces the three-day collapse of Terra in May 2022 to a run on the Anchor protocol, precipitated by concerns about sustainability rather than third-party manipulation. Wealthier, more sophisticated investors ran first and lost less.","ko":"2022년 5월 사흘 만에 500억 달러가 사라진 테라 붕괴를 앵커 프로토콜에서 일어난 뱅크런으로 분석합니다. 외부의 시세 조작보다 체계의 지속 가능성에 대한 우려가 원인이었고, 부유하고 정보가 많은 투자자가 먼저 빠져나가 손실이 적었습니다.","relatedTopics":["monetary"],"keywords":["Terra Luna","TerraUSD","UST","Anchor protocol","stablecoin run","bank run"]},{"topic":"monetary","year":"1989","title":"On Money as a Medium of Exchange","url":"https://doi.org/10.1086/261634","cite":"Kiyotaki, Nobuhiro, and Randall Wright. “On Money as a Medium of Exchange.” \u003ci>Journal of Political Economy\u003c/i> 97, no. 4 (1989): 927–54. https://doi.org/10.1086/261634.","en":"Models the emergence of money in an economy where trading partners meet by chance. A good can become a medium of exchange through its own characteristics and the expectation that others will accept it, and introducing fiat money can improve welfare under some conditions.","ko":"교환 상대를 우연히 만나는 경제에서 어떤 재화가 교환수단이 되는지 분석합니다. 재화의 특성과 다른 사람도 받아들일 것이라는 기대에 따라 상품화폐가 등장하며, 조건에 따라 불환화폐를 도입하면 후생이 높아질 수 있음을 보입니다.","keywords":["commodity money","fiat money","medium of exchange","random matching","monetary search theory"]},{"topic":"monetary","year":"2019","title":"Can Currency Competition Work?","url":"https://doi.org/10.1016/j.jmoneco.2019.07.003","cite":"Fernández-Villaverde, Jesús, and Daniel Sanches. “Can Currency Competition Work?” \u003ci>Journal of Monetary Economics\u003c/i> 106 (2019): 1–15. https://doi.org/10.1016/j.jmoneco.2019.07.003.","en":"Models competition among privately issued fiat currencies. Prices can stabilize under certain technical conditions, while achieving an efficient allocation requires more than private issuance alone.","ko":"민간이 발행한 불환화폐가 서로 경쟁하는 상황을 모형으로 분석합니다. 기술적 조건에 따라 물가가 안정될 수 있지만, 민간 발행만으로 사회적으로 효율적인 통화 공급이 이루어지지는 않는다고 봅니다.","keywords":["currency competition","private money","monetary policy","supply cap","price stability","Hayek"]},{"topic":"monetary","year":"2021","title":"Assessing the Impact of Central Bank Digital Currency on Private Banks","url":"https://doi.org/10.1093/ej/ueaa073","cite":"Andolfatto, David. “Assessing the Impact of Central Bank Digital Currency on Private Banks.” \u003ci>The Economic Journal\u003c/i> 131, no. 634 (2021): 525–40. https://doi.org/10.1093/ej/ueaa073.","en":"Models what happens when interest-bearing central bank digital currency competes for deposits with a bank that has market power. Deposit rates can rise, while the effect on lending depends on the bank’s funding options and liquidity constraints.","ko":"시장 지배력이 있는 은행과 이자를 지급하는 중앙은행 디지털화폐(CBDC)가 예금을 두고 경쟁하는 상황을 분석합니다. 경쟁으로 예금금리가 오를 수 있고, 대출에 미치는 효과는 은행의 자금 조달 수단과 유동성 제약에 따라 달라집니다.","keywords":["CBDC","central bank digital currency","bank deposits","deposit competition","bank lending","bank market power"]},{"topic":"monetary","year":"2026","title":"Stablecoin Runs and the Centralization of Arbitrage","url":"https://doi.org/10.1093/rfs/hhag072","cite":"Ma, Yiming, Yao Zeng, and Anthony Lee Zhang. “Stablecoin Runs and the Centralization of Arbitrage.” \u003ci>The Review of Financial Studies\u003c/i>, advance online publication, September 3, 2026. https://doi.org/10.1093/rfs/hhag072.","en":"More efficient arbitrage keeps a stablecoin’s secondary-market price closer to one dollar. It also reduces the price impact of selling, which can give investors a greater incentive to sell early and raise the risk of a run. The paper explains why issuers restrict direct redemption to a limited set of arbitrageurs as a trade-off between price stability and run risk.","ko":"차익거래가 원활하면 스테이블코인의 유통가격은 1달러에 가까워집니다. 동시에 매도에 따른 가격 하락폭이 줄어 투자자가 먼저 팔 유인이 커지고, 대량 상환 위험도 높아질 수 있습니다. 논문은 발행사가 직접 상환을 요청할 수 있는 차익거래자 수를 제한하는 이유를 가격 안정과 대량 상환 위험 사이의 절충으로 설명합니다.","keywords":["stablecoin","redemption","arbitrage","run risk","dollar peg","Tether"],"relatedTopics":["markets"]},{"topic":"law","year":"2018","title":"Trust, but Verify: Why the Blockchain Needs the Law","url":"https://doi.org/10.15779/Z38H41JM9N","cite":"Werbach, Kevin. “Trust, but Verify: Why the Blockchain Needs the Law.” \u003ci>Berkeley Technology Law Journal\u003c/i> 33, no. 2 (2018): 487–550. https://doi.org/10.15779/Z38H41JM9N.","en":"Examines how blockchain systems can complement or sometimes replace legal enforcement. It argues that effective governance and legal institutions are needed to resolve disputes and manage risks that code leaves unaddressed.","ko":"블록체인의 규칙이 계약 이행과 거래 검증에서 법적 집행을 어떻게 보완하거나 대신하는지 살펴봅니다. 코드로 해결하기 어려운 분쟁과 위험까지 다루려면 거버넌스와 법적 제도가 필요하다고 봅니다.","keywords":["blockchain governance","legal enforcement","smart contracts","trust","dispute resolution","regulation"]},{"topic":"law","year":"2023","title":"Regulation (EU) 2023/1114 on Markets in Crypto-assets (MiCA)","url":"https://eur-lex.europa.eu/eli/reg/2023/1114/oj","cite":"European Parliament and Council of the European Union. Regulation (EU) 2023/1114 of 31 May 2023 on Markets in Crypto-assets. \u003ci>Official Journal of the European Union\u003c/i> L 150 (June 9, 2023): 40–205. https://eur-lex.europa.eu/eli/reg/2023/1114/oj.","en":"The European Union’s Markets in Crypto-assets Regulation (MiCA) sets rules for public offerings and admission to trading, including disclosure and requirements for asset-referenced and e-money tokens. It also governs the authorization of crypto-asset service providers and the prevention of market abuse.","ko":"유럽연합의 가상자산시장규정(MiCA) 원문입니다. 가상자산의 공개 모집과 거래소 상장, 자산준거토큰·전자화폐토큰 발행, 가상자산사업자 인가, 시장 남용 방지에 관한 규칙을 정합니다.","type":"legislation","keywords":["MiCA","European Union","crypto asset regulation","asset-referenced tokens","electronic money tokens","market abuse"],"relatedTopics":["monetary"],"searchAliases":["Regulation (EU) 2023/1114 of the European Parliament and of the Council of 31 May 2023 on markets in crypto-assets, and amending Regulations (EU) No 1093/2010 and (EU) No 1095/2010 and Directives 2013/36/EU and (EU) 2019/1937","MiCA","가상자산시장규정","미카"]},{"topic":"law","year":"2024","title":"가상자산 이용자 보호법의 한계와 새로운 가상자산기본법 제정 방안","titleEn":"Building Establishment of Regulatory Legislation to Ensure Transparency and Protect Users in the Virtual Asset Market","language":"ko","url":"https://doi.org/10.17251/legal.2024.36.3.297","cite":"남유선·이대훈. “가상자산 이용자 보호법의 한계와 새로운 가상자산기본법 제정 방안.” \u003ci>법학논총\u003c/i> 36, 제3호 (2024): 297–365. https://doi.org/10.17251/legal.2024.36.3.297.","en":"Examines gaps in Korea’s virtual asset user protection law by drawing on Korean capital markets law and the EU’s MiCA. It proposes how a comprehensive law could classify assets, regulate issuance and disclosure, and define service providers’ duties to users.","ko":"국내 자본시장법과 EU의 MiCA를 바탕으로 가상자산 이용자 보호법의 한계를 검토합니다. 가상자산 유형과 발행·공시 기준, 이해상충 관리 등 사업자의 이용자 보호 의무를 담은 기본법의 방향을 제안합니다.","keywords":["virtual asset user protection","Korea","crypto asset regulation","MiCA","token disclosure","conflicts of interest"]},{"topic":"law","year":"2013","title":"A Fistful of Bitcoins: Characterizing Payments Among Men with No Names","url":"https://doi.org/10.1145/2504730.2504747","cite":"Meiklejohn, Sarah, Marjori Pomarole, Grant Jordan, Kirill Levchenko, Damon McCoy, Geoffrey M. Voelker, and Stefan Savage. “A Fistful of Bitcoins: Characterizing Payments Among Men with No Names.” In \u003ci>Proceedings of the 2013 Conference on Internet Measurement Conference\u003c/i>, 127–40. Association for Computing Machinery, 2013. https://doi.org/10.1145/2504730.2504747.","en":"Examines how far researchers can identify participants in pseudonymous Bitcoin transactions. By grouping addresses likely controlled by the same entity and comparing them with transactions the researchers conducted, the study linked some address clusters to real services.","ko":"공개 장부에 가명으로 기록된 비트코인 거래에서 거래 주체를 어디까지 알아낼 수 있는지 살펴봅니다. 같은 주체가 통제하는 것으로 추정되는 주소를 묶고 연구진이 직접 수행한 거래와 대조해, 일부 주소 묶음을 거래소 등 실제 서비스와 연결할 수 있음을 보입니다.","keywords":["Bitcoin transaction tracing","address clustering","pseudonymity","on-chain analysis","transaction graph"],"relatedTopics":["protocol"]},{"topic":"markets","year":"2016","title":"The Economics of BitCoin Price Formation","url":"https://doi.org/10.1080/00036846.2015.1109038","cite":"Ciaian, Pavel, Miroslava Rajcaniova, and d’Artis Kancs. “The Economics of BitCoin Price Formation.” \u003ci>Applied Economics\u003c/i> 48, no. 19 (2016): 1799–1815. https://doi.org/10.1080/00036846.2015.1109038.","en":"Uses five years of daily data to estimate how market supply and demand, as well as investor and user interest in Bitcoin, contribute to its price. The strength of those relationships changes over time.","ko":"5년간의 일별 자료를 이용해 비트코인 가격이 시장의 수급과 투자자·이용자의 관심에 어떻게 반응하는지 살핍니다. 각 요인이 가격에 미치는 영향은 시기에 따라 달라졌습니다.","keywords":["bitcoin price formation","supply and demand","exchange rates","investor attention","time-series analysis"]},{"topic":"markets","year":"2020","title":"Price Discovery in Bitcoin: The Impact of Unregulated Markets","url":"https://doi.org/10.1016/j.jfs.2020.100776","cite":"Alexander, Carol, and Daniel F. Heck. “Price Discovery in Bitcoin: The Impact of Unregulated Markets.” \u003ci>Journal of Financial Stability\u003c/i> 50 (2020): 100776. https://doi.org/10.1016/j.jfs.2020.100776.","en":"Compares minute-by-minute prices across Bitcoin spot, futures, and perpetual swap markets to see where new information is reflected first. In the sample, derivatives traded on unregulated exchanges led the other markets.","ko":"비트코인 현물·선물·무기한계약의 분 단위 가격을 비교해 새 정보가 어느 시장에 먼저 반영되는지 살핍니다. 분석 표본에서는 비규제 거래소의 파생상품 가격이 다른 시장보다 먼저 움직였습니다.","keywords":["price discovery","bitcoin futures","perpetual swaps","spot markets","market microstructure"]},{"topic":"markets","year":"2022","title":"Common Risk Factors in Cryptocurrency","url":"https://doi.org/10.1111/jofi.13119","cite":"Liu, Yukun, Aleh Tsyvinski, and Xi Wu. “Common Risk Factors in Cryptocurrency.” \u003ci>Journal of Finance\u003c/i> 77, no. 2 (2022): 1133–1177. https://doi.org/10.1111/jofi.13119.","en":"Tests whether market-wide returns, size, and momentum explain differences in expected returns across cryptocurrencies. It finds that these three factors account for the returns of strategies based on a broader set of asset characteristics.","ko":"시장 전체의 수익률, 자산 규모, 모멘텀이 암호화폐 종목별 기대수익률의 차이를 설명하는지 검증합니다. 이 세 요인이 다양한 종목 특성을 바탕으로 구성한 투자전략의 수익률도 설명한다고 보고합니다.","keywords":["cryptocurrency asset pricing","risk factors","market factor","size factor","momentum","cross-sectional returns"]},{"topic":"markets","year":"2023","title":"Crypto Wash Trading","url":"https://doi.org/10.1287/mnsc.2021.02709","cite":"Cong, Lin William, Xi Li, Ke Tang, and Yang Yang. “Crypto Wash Trading.” \u003ci>Management Science\u003c/i> 69, no. 11 (2023): 6427–6454. https://doi.org/10.1287/mnsc.2021.02709.","en":"Estimates the scale of wash trading from transaction data across 29 centralized crypto exchanges. It shows how manufactured trades can inflate reported volume and distort comparisons between exchanges.","ko":"중앙화 가상자산 거래소 29곳의 거래 자료를 바탕으로 자전거래 규모를 추정합니다. 허위 거래가 공시 거래량을 부풀리고 거래소 간 비교를 왜곡할 수 있음을 보여 줍니다.","keywords":["wash trading","crypto exchanges","reported trading volume","market integrity","market manipulation"],"relatedTopics":["law"]},{"topic":"defi","year":"2023","title":"SoK: Decentralized Exchanges (DEX) with Automated Market Maker (AMM) Protocols","url":"https://doi.org/10.1145/3570639","cite":"Xu, Jiahua, Krzysztof Paruch, Simon Cousaert, and Yebo Feng. “SoK: Decentralized Exchanges (DEX) with Automated Market Maker (AMM) Protocols.” \u003ci>ACM Computing Surveys\u003c/i> 55, no. 11 (2023), article 238. https://doi.org/10.1145/3570639.","en":"Surveys decentralized exchanges that use automated market makers and compares how different designs set prices and execute swaps. It also explains the trade-offs that traders and liquidity providers face under those designs.","ko":"자동화 시장조성자를 쓰는 여러 탈중앙화 거래소를 살펴보고, 설계에 따라 교환 가격이 결정되고 거래가 체결되는 방식이 어떻게 달라지는지 비교합니다. 거래자와 유동성 공급자가 각 구조에서 겪는 비용과 위험도 다룹니다.","keywords":["decentralized exchange","DEX","automated market maker","AMM","liquidity provision","impermanent loss"],"relatedTopics":["markets"]},{"topic":"defi","year":"2025","title":"Why DeFi Lending? Evidence from Aave V2","url":"https://doi.org/10.1016/j.jfi.2025.101166","cite":"Cornelli, Giulio, Leonardo Gambacorta, Rodney Garratt, and Alessio Reghezza. “Why DeFi Lending? Evidence from Aave V2.” \u003ci>Journal of Financial Intermediation\u003c/i> 63 (2025): 101166. https://doi.org/10.1016/j.jfi.2025.101166.","en":"Uses individual transactions from Aave V2 to compare why users supply liquidity and why they borrow. Yield is the main motive for supplying liquidity, while borrowing is associated with speculation and, for some larger users, influence over governance.","ko":"아베(Aave) V2의 거래별 데이터를 이용해 이용자가 자산을 예치하는 이유와 대출을 받는 이유를 비교합니다. 예치는 주로 이자 수익과 연관됐고, 차입에는 투자 목적과 일부 대형 이용자의 거버넌스 영향력 확보 동기가 나타났습니다.","keywords":["Aave V2","DeFi lending","liquidity pools","collateralized borrowing","search for yield","protocol governance"]},{"topic":"defi","year":"2021","title":"Liquidations: DeFi on a Knife-Edge","url":"https://doi.org/10.1007/978-3-662-64331-0_24","cite":"Perez, Daniel, Sam M. Werner, Jiahua Xu, and Benjamin Livshits. “Liquidations: DeFi on a Knife-Edge.” In \u003ci>Financial Cryptography and Data Security\u003c/i>, 457–476. Lecture Notes in Computer Science 12675. Springer, 2021. https://doi.org/10.1007/978-3-662-64331-0_24.","en":"Analyzes Compound’s transaction history to show how collateral price changes and incentive design affect liquidation risk. It also examines how quickly eligible positions are liquidated.","ko":"컴파운드(Compound)의 실제 거래 기록으로 담보 가격 변화와 보상 설계가 청산 위험에 미치는 영향을 분석합니다. 청산 조건에 해당하는 대출이 얼마나 빠르게 정리되는지도 살핍니다.","keywords":["Compound","DeFi lending","liquidation","overcollateralization","collateral risk","liquidator incentives"]},{"topic":"defi","year":"2023","title":"Empirical Evidence on the Ownership and Liquidity of Real Estate Tokens","url":"https://doi.org/10.1186/s40854-022-00427-5","cite":"Swinkels, Laurens. “Empirical Evidence on the Ownership and Liquidity of Real Estate Tokens.” \u003ci>Financial Innovation\u003c/i> 9, no. 1 (2023), article 45. https://doi.org/10.1186/s40854-022-00427-5.","en":"Examines tokenized ownership of 58 residential rental properties in the United States. It documents how fractional holdings are distributed and how often the tokens change hands.","ko":"미국 임대주택 58곳의 토큰화 사례에서 주택 소유권을 나눈 토큰이 투자자 사이에 어떻게 분포하는지 조사합니다. 이 토큰이 실제로 얼마나 자주 거래되는지도 살핍니다.","keywords":["real estate tokenization","real-world assets","fractional ownership","liquidity","secondary markets"],"relatedTopics":["markets"]}],"synonyms":{"비트코인":["bitcoin"],"이더리움":["ethereum"],"블록체인":["blockchain"],"암호화폐":["cryptocurrency","crypto asset"],"가상자산":["cryptocurrency","crypto asset"],"가상화폐":["cryptocurrency","crypto asset"],"디지털자산":["cryptocurrency","crypto asset"],"디지털 자산":["cryptocurrency","crypto asset"],"스테이블코인":["stablecoin"],"테더":["Tether"],"디파이":["DeFi","decentralized finance"],"탈중앙화 금융":["DeFi","decentralized finance"],"탈중앙화 거래소":["decentralized exchange","DEX"],"자동화 마켓 메이커":["automated market maker","AMM"],"토큰화":["tokenization"],"실물자산":["real-world asset","RWA"],"실물 자산":["real-world asset","RWA"],"스마트 계약":["smart contract"],"스마트 컨트랙트":["smart contract"],"채굴":["mining"],"이기적 채굴":["selfish mining"],"작업증명":["proof of work"],"지분증명":["proof of stake"],"합의":["consensus"],"비잔틴 장군":["Byzantine generals"],"라이트닝":["Lightning Network"],"레이어2":["layer 2","rollup"],"레이어 2":["layer 2","rollup"],"영지식 증명":["zero-knowledge proof"],"중앙은행 디지털화폐":["CBDC","central bank digital currency"],"통화정책":["monetary policy"],"화폐":["money"],"차익거래":["arbitrage"],"가격 조작":["price manipulation"],"시세 조종":["price manipulation"],"자금세탁":["money laundering"],"규제":["regulation"],"뱅크런":["bank run"],"토크노믹스":["tokenomics"],"백서":["whitepaper"]}}</script>
 
-  <footer class="footer">
-    <div class="container">
-      <div class="footer__top">
-        <div class="footer__brand"><a class="brand" href="/ko"><img class="brand__logo" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" /></a><p class="footer__tagline">메타노미아는 화폐·금융 질서와<br />크립토 생태계의 변화를 탐구하고,<br />그 결과를 누구나 읽고 이해할 수 있는<br /><span class="footer__tagline-last">글로 풀어내는 연구 공동체입니다.</span></p></div>
-        <div class="footer__col"><h4>보고서 시리즈</h4><a href="/ko/series/outlook">OUTLOOK | 전망</a><a href="/ko/series/research">FINDINGS | 규명</a><a href="/ko/series/perspectives">PERSPECTIVES | 관점</a><a href="/ko/series/policy-strategy">POLICY &amp; STRATEGY | 정책 · 전략</a><a href="/ko/series/guide">GUIDE | 가이드</a></div>
-        <div class="footer__col"><h4>메타노미아</h4><a href="/ko/about">메타노미아 소개</a><a href="/ko/members">구성원</a><a href="/ko/contact">문의하기</a></div>
-        <div class="footer__col"><h4>콘텐츠</h4><a href="/ko/publications">연구·간행물</a><a href="/ko/papers">논문</a><a href="/ko/crypto-news">크립토 뉴스</a><a href="/ko/archive">아카이브</a></div><div class="footer__col"><h4>팔로우</h4><a href="https://www.instagram.com/metanomia2026/" target="_blank" rel="noopener">인스타그램</a><a href="https://www.threads.com/@metanomia2026" target="_blank" rel="noopener">스레드</a><a href="https://www.linkedin.com/company/metanomia/" target="_blank" rel="noopener">링크드인</a></div>
-      </div>
-      <div class="footer__bottom"><span>© 2026 Metanomia</span><div class="footer__legal"><a href="/ko/privacy">개인정보 처리방침</a><a href="/ko/terms">이용약관</a><a href="/ko/contact">문의하기</a></div></div>
-    </div>
-  </footer>
-  <script>(function(){var n=document.getElementById('siteNav'),t=document.getElementById('navToggle');if(!n||!t)return;t.addEventListener('click',function(){var o=n.classList.toggle('is-open');t.setAttribute('aria-expanded',o?'true':'false');});})();</script>
-  <script src="/js/archive.js?v=20261203-archive9" defer></script>
+  <footer class="c3-footer" id="events"><div class="wrap"><div class="footrow"><a href="/ko"><img class="logo" width="190" height="38" src="/images/brand/metanomia-lockup-meta-path-dark.svg" alt="Metanomia" loading="lazy" decoding="async"></a><div class="fmenu"><a href="/ko/about">소개</a><a href="/ko/publications">연구·간행물</a><a href="/ko/crypto-news">크립토 뉴스</a><a href="/ko/archive">아카이브</a><a href="/ko/members">구성원</a><a href="/ko/people/taemin-oh">원장 소개</a><a href="/ko/papers">학술 논문</a><a href="/ko/contact">강연·연구 문의</a></div></div>
+<div class="footlinks"><div class="fmenu"><b>보고서 시리즈</b><a href="/ko/series/outlook">전망</a><a href="/ko/series/research">규명</a><a href="/ko/series/perspectives">관점</a><a href="/ko/series/policy-strategy">정책·전략</a><a href="/ko/series/guide">가이드</a></div><div class="fmenu social"><a href="https://www.youtube.com/@metanomia_research" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/metanomia2026/" target="_blank" rel="noopener">Instagram</a><a href="https://www.threads.com/@metanomia2026" target="_blank" rel="noopener">Threads</a><a href="https://www.linkedin.com/company/metanomia/" target="_blank" rel="noopener">LinkedIn</a></div></div>
+<div class="legal"><span>© 2026 Metanomia</span><a href="/ko/privacy">개인정보 처리방침</a><a href="/ko/terms">이용약관</a></div></div></footer>
+
+  <script src="/js/archive.js?v=20261228b" defer></script>
   <script src="/js/search.js" defer></script>
+  <script src="/js/front-nav.js?v=20261228" defer></script>
+  <script type="module" src="/js/auth.js"></script>
 </body>
 </html>
