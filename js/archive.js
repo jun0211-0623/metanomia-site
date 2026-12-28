@@ -57,6 +57,7 @@
       u: p.url,
       k: [...(p.keywords || []), ...(p.searchAliases || [])].join(' '),
       h: p.type === 'whitepaper',
+      why: plain(p.why?.[lang]),
       ko: plain(p.ko),
       en: plain(p.en),
     }
@@ -75,10 +76,6 @@
         report: 'Traceable Money',
         reason: 'Bitcoin transactions are public. How can analysts tell who controls an address?',
       },
-      tip: [
-        '비트코인이 거래를 공개하면서도 사생활을 보호하려 한 방식은 백서 10절에서 확인할 수 있다.',
-        'Section 10 explains how Bitcoin seeks to protect privacy while publishing transactions.',
-      ],
       img: '/images/reports/jun2026-hero.webp',
     },
     {
@@ -93,10 +90,6 @@
         report: 'Where Is Ethereum Headed in 2026?',
         reason: 'How did a platform designed to let anyone write contracts become a hub for finance?',
       },
-      tip: [
-        '이더리움이 결제를 넘어 어떤 규칙까지 코드로 구현하려 했는지 보여 주는 초기 설계안이다.',
-        'This early proposal shows which rules Ethereum was designed to express beyond payments.',
-      ],
       img: '/images/reports/jul1-2026-hero.webp',
     },
     {
@@ -111,10 +104,6 @@
         report: 'Legibility, Exit, and Retention',
         reason: 'MKR holders set the rules for Dai collateral. What losses did they face in a crisis?',
       },
-      tip: [
-        '다이 발행에 필요한 담보와 위험을 누가 결정하는지 살펴볼 수 있다.',
-        'The protocol describes who sets the rules for collateral and risk when Dai is issued.',
-      ],
       img: '/images/reports/aug1-2026-hero.webp',
     },
     {
@@ -130,10 +119,6 @@
         reason:
           'Why did people in Argentina choose dollar stablecoins despite the control their issuers retained?',
       },
-      tip: [
-        '오늘날의 스테이블코인과 19세기 미국 민간 은행권을 비교해 발행사를 어떻게 규제할지 묻는다.',
-        'The authors compare stablecoins with nineteenth-century US banknotes to assess possible rules for issuers.',
-      ],
       img: '/images/reports/jul2-2026-hero.webp',
     },
     {
@@ -148,10 +133,6 @@
         report: 'The Ideal of P2P Payments, and the Reality of Crypto Cards',
         reason: 'Even with faster, cheaper payments, why do merchants still rely on card networks?',
       },
-      tip: [
-        '결제할 때마다 모든 거래를 블록체인에 기록하지 않아도 되는 원리를 설명한다.',
-        'The paper explains how a payment channel can work without recording every payment on the blockchain.',
-      ],
       img: '/images/reports/sep2-2026-hero.webp',
     },
     {
@@ -167,10 +148,6 @@
         reason:
           'If an apartment is split into tokens, can investors sell their shares at a fair price when they need to?',
       },
-      tip: [
-        '미국 임대주택 58곳의 사례를 통해 소유권을 쪼개는 일과 지분을 쉽게 사고파는 일이 어떻게 다른지 살펴볼 수 있다.',
-        'Data from 58 US rental properties help distinguish fractional ownership from the ability to trade a share easily.',
-      ],
       img: '/images/reports/apr2026-hero.webp',
     },
   ]
@@ -564,7 +541,7 @@
  <div class="tools">${link(r.u, r.u.includes('doi.org/') ? 'DOI' : /\.pdf(?:$|\?)/i.test(r.u) || r.h ? l('원문', 'Source') : l('출처', 'Source'), 'original')}<button class="op" data-show="${i}" aria-label="${esc(title)} ${l('상세', 'Details')}" aria-expanded="${open}" aria-controls="detail${i}">${icon(open ? 'up' : 'down', 21)}</button></div></div>
  <div class="detail" id="detail${i}" ${open ? '' : 'hidden'}>${
    open
-     ? `<div class="expandedText">${x ? `<h4>${l('왜 읽을까', 'Why read this?')}</h4><p>${x.tip[+!ko]}</p>` : ''}${core ? `<h4>${l('문헌 해설', 'Reading note')}</h4><p>${esc(r[lang])}</p>` : `<h4>${l('색인 정보', 'Index record')}</h4><p>${esc([r.v, r.l?.toUpperCase(), r.y, Number.isFinite(r.cites) ? l('인용 ', 'Citations ') + n(r.cites) : ''].filter(Boolean).join(' · '))}</p><p class="url">${esc(r.u)}</p>`}
+     ? `<div class="expandedText">${core && r.why ? `<h4>${l('왜 읽을까', 'Why read this?')}</h4><p>${esc(r.why)}</p>` : ''}${core ? `<h4>${l('문헌 해설', 'Reading note')}</h4><p>${esc(r[lang])}</p>` : `<h4>${l('색인 정보', 'Index record')}</h4><p>${esc([r.v, r.l?.toUpperCase(), r.y, Number.isFinite(r.cites) ? l('인용 ', 'Citations ') + n(r.cites) : ''].filter(Boolean).join(' · '))}</p><p class="url">${esc(r.u)}</p>`}
  <div class="cites">${r.o && r.o !== r.u ? link(r.o, l('공개 원문', 'Open access'), 'oa') : ''}<button data-copy="${i}">${icon('copy', 16)}${l('서지정보 복사', 'Copy reference')}</button>${r.a ? `<button data-author="${i}">${l('이 저자로 검색', 'Find by author')}</button>` : ''}${!core && r.o === r.u ? link(r.u, l('공개 원문', 'Open access'), 'oa') : ''}</div></div>
  ${x ? `<div class="pair"><span>${relation(x)}</span><button data-report="${byURL.get(r.u)}">${x[lang].report} ${icon('go', 19)}</button><p>${x[lang].reason}</p>${link(originReport(x), l('보고서 열기', 'Read report'))}</div>` : ''}`
      : ''

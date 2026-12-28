@@ -40,6 +40,12 @@ def config(root):
     seen = {p["url"] for p in papers}
     if not papers or len(seen) != len(papers):
         raise ValueError("Expected a nonempty archive with distinct selection URLs")
+    for paper in papers:
+        for lang in ("ko", "en"):
+            why = (paper.get("why") or {}).get(lang)
+            note = paper.get(lang)
+            if not all(isinstance(text, str) and text.strip() for text in (why, note)):
+                raise ValueError(f"Missing {lang} reading text for {paper['url']}")
     for url in seen:
         parts = urlsplit(url)
         if parts.scheme not in {"https", "http"} or not parts.netloc:
@@ -97,6 +103,8 @@ def main_html(data, lang):
     indexed = "OpenAlex 색인" if ko else "OpenAlex index"
     note = ("검색하려면 자바스크립트를 켜 주세요. 아래에서 선정 문헌 전체를 읽을 수 있습니다."
             if ko else "Enable JavaScript for search. All selections are available below.")
+    why_label = "왜 읽을까" if ko else "Why read this?"
+    summary_label = "문헌 해설" if ko else "Reading note"
     names = {topic["id"]: escape(topic[lang]) for topic in data["topics"]}
     rows = []
     for paper in data["papers"]:
@@ -112,7 +120,10 @@ def main_html(data, lang):
             f'<span>{int(paper["year"])}</span></div>\n'
             f'          <div class="bodyText"><h3><a class="firstTitle" href="{url}" target="_blank" '
             f'rel="noopener noreferrer">{escape(title)} ↗</a></h3><p class="by">{cite}</p></div>\n'
-            f'          <div class="detail"><p>{escape(paper[lang])}</p></div>\n'
+            f'          <div class="detail"><div class="expandedText">\n'
+            f'            <h4>{why_label}</h4><p>{escape(paper["why"][lang])}</p>\n'
+            f'            <h4>{summary_label}</h4><p>{escape(paper[lang])}</p>\n'
+            f'          </div></div>\n'
             '        </article>'
         )
     return (

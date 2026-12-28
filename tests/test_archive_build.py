@@ -32,6 +32,7 @@ class ArchiveBuildTests(unittest.TestCase):
         self.paper = {
             "year": "2008", "title": "Original: paper", "url": "https://example.org/paper",
             "topic": "foundations", "cite": "Author, <i>Title</i>",
+            "why": {"ko": "선정 이유", "en": "Test rationale <sample>"},
             "ko": "문헌 해설", "en": "Notes with a literal </script><b>text</b>",
         }
         archive = {"papers": [self.paper], "topics": [{"id": "foundations", "ko": "기원", "en": "Origins"}]}
@@ -61,6 +62,14 @@ class ArchiveBuildTests(unittest.TestCase):
         self.assertNotIn("<", match[1])
         return json.loads(match[1])
 
+    def test_missing_translation_preserves_existing_pages(self):
+        self.paper["why"]["en"] = "  "
+        (self.root / "data/archive.json").write_text(json.dumps({"papers": [self.paper]}), encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "Missing en reading text"):
+            self.build()
+        for page in self.outputs:
+            self.assertEqual(page.read_text(encoding="utf-8"), "previous version")
+
     def test_independent_bilingual_build_and_refresh(self):
         pages = self.build()
         self.assertEqual(pages, self.build())
@@ -72,6 +81,9 @@ class ArchiveBuildTests(unittest.TestCase):
             self.assertEqual(page.count('src="/js/search.js'), 1)
             self.assertNotIn("/js/papers-", page)
             self.assertNotIn("</script><b>", page)
+            why = "선정 이유" if lang == "ko" else "Test rationale &lt;sample&gt;"
+            self.assertIn(f"</h4><p>{why}</p>", page)
+            self.assertIn("<h4>문헌 해설</h4>" if lang == "ko" else "<h4>Reading note</h4>", page)
             config = self.load_config(page)
             self.assertEqual(config["papers"], [self.paper])
             self.assertEqual((config["total"], config["curated"], config["indexed"]), (2, 1, 1))

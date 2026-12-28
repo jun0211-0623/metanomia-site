@@ -36,7 +36,13 @@ for (const prefix of ["ko/", ""]) {
       assert.ok(!output.includes("getElementById('navToggle')"), path + " still has a legacy handler");
       const alerts = input.includes('id="newsletter"') ? "#newsletter" : "/" + prefix + "publications#newsletter";
       const header = output.match(/<header\b[^>]*id="siteNav"[^>]*>[\s\S]*?<\/header>/)[0];
-      assert.equal(header.split('href="' + alerts + '"').length - 1, 2, path);
+      assert.equal(header.split('href="' + alerts + '"').length - 1, 1, path);
+      const publicationLinks = header.match(/id="c3-drop1"[^>]*>([\s\S]*?)<\/div>/)[1];
+      const researchLinks = header.match(/aria-labelledby="c3-group1"[^>]*>([\s\S]*?)<\/section>/)[1];
+      for (const group of [publicationLinks, researchLinks]) {
+        assert.deepEqual([...group.matchAll(/href="([^"]+)"/g)].map(match => match[1]),
+          ["/" + prefix + "publications", "/" + prefix + "papers"], path);
+      }
       const body = html => html.slice(html.indexOf("</header>"), html.indexOf("<footer"));
       assert.ok(body(input) === body(output), path + " content changed");
     }

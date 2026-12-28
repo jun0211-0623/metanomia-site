@@ -43,8 +43,8 @@
       "title": "The Byzantine Generals Problem",
       "url": "https://doi.org/10.1145/357172.357176",
       "cite": "Lamport, Leslie, Robert Shostak, and Marshall Pease. “The Byzantine Generals Problem.” <i>ACM Transactions on Programming Languages and Systems</i> 4, no. 3 (1982): 382–401. https://doi.org/10.1145/357172.357176.",
-      "en": "Frames reliable computing as generals who must agree on a battle plan while some of them are traitors. With oral messages, agreement is possible only if more than two-thirds of the generals are loyal; with unforgeable written messages, it is possible for any number of traitors.",
-      "ko": "일부 구성원이 거짓 정보를 퍼뜨릴 때 나머지가 어떻게 하나의 결정에 합의할 수 있는지를 장군들의 비유로 정식화합니다. 구두 메시지만 쓰면 충성스러운 장군이 3분의 2를 넘어야 합의가 가능하고, 위조할 수 없는 서명 메시지를 쓰면 배신자 수와 관계없이 합의가 가능함을 보입니다.",
+      "en": "The authors ask how loyal generals can agree on a plan when traitors send conflicting orders. Under the paper’s communication assumptions, more than two thirds of the generals must be loyal if orders are passed orally. With verifiable signatures that cannot be forged, that particular threshold no longer applies.",
+      "ko": "저자들은 일부 장군이 상대에 따라 다른 명령을 전할 때 충성스러운 장군들이 같은 작전을 선택할 수 있는지 묻는다. 논문이 가정한 통신 환경에서 말로만 명령을 전하면 충성스러운 장군이 전체의 3분의 2를 넘어야 한다. 누구나 진위를 확인할 수 있고 위조할 수 없는 서명을 쓰면 이 비율의 제약이 사라진다.",
       "relatedTopics": [
         "protocol"
       ],
@@ -54,7 +54,11 @@
         "Byzantine agreement",
         "signed messages",
         "faulty processes"
-      ]
+      ],
+      "why": {
+        "ko": "여러 컴퓨터가 서로 다른 정보를 받더라도 같은 결정을 내리려면 어떤 조건이 필요한지 보여 준다.",
+        "en": "What must be true for computers to agree when they receive conflicting messages?"
+      }
     },
     {
       "topic": "foundations",
@@ -62,15 +66,19 @@
       "title": "Blind Signatures for Untraceable Payments",
       "url": "https://doi.org/10.1007/978-1-4757-0602-4_18",
       "cite": "Chaum, David. “Blind Signatures for Untraceable Payments.” In <i>Advances in Cryptology: Proceedings of Crypto 82</i>, edited by David Chaum, Ronald L. Rivest, and Alan T. Sherman, 199–203. Springer, 1983. https://doi.org/10.1007/978-1-4757-0602-4_18.",
-      "en": "Proposes blind signatures, a new kind of cryptography for automated payments. Third parties cannot see the payee, time or amount of a payment, while individuals can still prove payment and the system can still guard against misuse.",
-      "ko": "제3자가 누가 언제 얼마를 지급했는지 알 수 없으면서도 지급 사실은 증명할 수 있는 전자 지급 체계를 위해 은닉 서명이라는 새로운 암호 기법을 제안합니다. 사생활 보호와 범죄 악용 방지라는 상충하는 요구를 함께 다룹니다.",
+      "en": "David Chaum proposes blind signatures to prevent a bank from linking a spent electronic note to its withdrawal. The signer endorses a concealed document, and the holder can later show a valid signature on the revealed document. The design lets a payer decide when to present evidence of a payment.",
+      "ko": "데이비드 차움은 은행이 나중에 사용된 전자화폐를 보고도 누구에게 발행했는지 연결하기 어렵게 만드는 은닉 서명을 제안한다. 서명자는 내용을 가린 문서에 서명하고, 사용자는 가림을 벗긴 뒤에도 그 서명이 유효함을 보일 수 있다. 결제 내역을 누구에게 공개할지 사용자가 선택하는 것이 설계의 핵심이다.",
       "keywords": [
         "blind signatures",
         "anonymous payments",
         "digital cash",
         "payment privacy",
         "untraceability"
-      ]
+      ],
+      "why": {
+        "ko": "은행이 지급 수단의 진위를 보증하면서도 개인의 소비 내역을 일일이 알 필요가 없는 이유를 이해할 수 있다.",
+        "en": "Chaum shows how a bank could vouch for a payment instrument without keeping a record of each holder’s purchases."
+      }
     },
     {
       "topic": "foundations",
@@ -78,15 +86,19 @@
       "title": "A Digital Signature Based on a Conventional Encryption Function",
       "url": "https://doi.org/10.1007/3-540-48184-2_32",
       "cite": "Merkle, Ralph C. “A Digital Signature Based on a Conventional Encryption Function.” In <i>Advances in Cryptology: CRYPTO ’87</i>, edited by Carl Pomerance, 369–78. Lecture Notes in Computer Science 293. Springer, 1988. https://doi.org/10.1007/3-540-48184-2_32.",
-      "en": "Describes a digital signature built only on a conventional encryption function, as secure as that function and independent of the difficulty of factoring. It can sign an unlimited number of messages while signature size grows only logarithmically, using a tree structure now known as the Merkle tree.",
-      "ko": "소인수분해의 어려움에 기대지 않고 일반 암호 함수만으로 만든 전자서명을 제시합니다. 서명할 메시지 수에 제한이 없고 서명 크기는 로그 수준으로만 늘어나며, 이를 위해 쓰인 트리 구조는 머클 트리로 불립니다.",
+      "en": "Ralph Merkle arranges the verification data for many one-time keys in a tree. A verifier can use one value at the root to check that a particular signing key belongs to that tree. As the number of possible signatures increases, the amount of supporting information for each grows only logarithmically.",
+      "ko": "랠프 머클은 한 번씩 사용하는 여러 서명 키의 검증 정보를 나무 모양으로 묶는 방식을 제안한다. 검증자는 맨 위의 값 하나를 기준으로 개별 서명이 그 묶음에 속하는지 확인한다. 서명할 수 있는 문서 수가 늘어도 각 서명에 덧붙여야 하는 정보의 양은 완만하게 늘어난다.",
       "keywords": [
         "Merkle tree",
         "digital signatures",
         "hash-based signatures",
         "one-time signatures",
         "cryptographic authentication"
-      ]
+      ],
+      "why": {
+        "ko": "한 번만 쓸 수 있는 서명 수단을 여럿 묶어 많은 문서에 서명하는 발상을 보여 준다.",
+        "en": "The paper explains how many single-use signatures can share a single point of verification."
+      }
     },
     {
       "topic": "foundations",
@@ -94,15 +106,19 @@
       "title": "How to Time-Stamp a Digital Document",
       "url": "https://doi.org/10.1007/BF00196791",
       "cite": "Haber, Stuart, and W. Scott Stornetta. “How to Time-Stamp a Digital Document.” <i>Journal of Cryptology</i> 3, no. 2 (1991): 99–111. https://doi.org/10.1007/BF00196791.",
-      "en": "Asks how to certify when a digital document was created or last changed, and proposes practical procedures that make it infeasible to back-date or forward-date a document, even with the collusion of the time-stamping service. Cited in the Bitcoin whitepaper.",
-      "ko": "디지털 문서가 언제 만들어지고 마지막으로 바뀌었는지를 증명하는 방법을 다룹니다. 시점 인증 기관과 결탁하더라도 날짜를 앞당기거나 늦출 수 없는 절차를 제안하며, 문서 내용은 공개되지 않고 기관은 기록을 보관할 필요가 없습니다. 비트코인 백서가 인용한 문헌입니다.",
+      "en": "Haber and Stornetta propose ways to establish when a document existed in a particular form while keeping its contents private. One design links successive time stamps. Another distributes the task among witnesses, making it difficult for a single service to assign a false date.",
+      "ko": "헤이버와 스토네타는 문서 내용을 공개하지 않고도 특정 시점의 문서 상태를 증명하는 방법을 제시한다. 한 방식은 앞서 접수한 문서의 인증 기록을 다음 기록에 연결한다. 다른 방식은 여러 사람이 시점을 증언하게 해 한 기관이 임의로 날짜를 바꾸기 어렵게 한다.",
       "keywords": [
         "digital timestamping",
         "document authentication",
         "hash chaining",
         "time-stamping",
         "Bitcoin whitepaper"
-      ]
+      ],
+      "why": {
+        "ko": "쉽게 복사하고 고칠 수 있는 디지털 문서가 특정 시점에 이미 존재했다는 사실을 어떻게 입증할지 다룬다.",
+        "en": "How can someone show that a particular version of a digital document already existed by a given time?"
+      }
     },
     {
       "topic": "foundations",
@@ -110,15 +126,19 @@
       "title": "Pricing via Processing or Combatting Junk Mail",
       "url": "https://doi.org/10.1007/3-540-48071-4_10",
       "cite": "Dwork, Cynthia, and Moni Naor. “Pricing via Processing or Combatting Junk Mail.” In <i>Advances in Cryptology: CRYPTO ’92</i>, edited by Ernest F. Brickell, 139–47. Lecture Notes in Computer Science 740. Springer, 1993. https://doi.org/10.1007/3-540-48071-4_10.",
-      "en": "Presents a computational technique for combatting junk mail and, more generally, for controlling access to a shared resource: users must compute a moderately hard, but not intractable, function to gain access, which prevents frivolous use.",
-      "ko": "스팸 메일을 막고 공유 자원에 대한 접근을 통제하기 위해, 사용자가 어렵지만 풀 수는 있는 계산을 해야만 자원을 쓸 수 있게 하는 기법을 제안합니다.",
+      "en": "Dwork and Naor propose that a sender’s computer perform a small amount of work before an email is accepted. The recipient can check the work at low cost. The cost is modest for occasional messages but accumulates for a mass mailing.",
+      "ko": "드워크와 나오어는 이메일을 보내기 전에 발신자의 컴퓨터가 일정한 계산을 수행하게 하자고 제안한다. 받는 쪽에서는 그 작업을 적은 비용으로 확인할 수 있다. 한두 통에는 부담이 작지만 수많은 주소로 보낼 때는 계산 비용이 누적된다는 원리다.",
       "keywords": [
         "proof of work",
         "computational pricing",
         "spam prevention",
         "resource access",
         "cost functions"
-      ]
+      ],
+      "why": {
+        "ko": "이메일 한 통에 드는 작은 계산 비용이 대량 발송자에게는 왜 큰 부담이 되는지 보여 준다.",
+        "en": "The paper asks how a small computational cost might change the economics of sending bulk email."
+      }
     },
     {
       "topic": "foundations",
@@ -126,15 +146,19 @@
       "title": "Formalizing and Securing Relationships on Public Networks",
       "url": "https://doi.org/10.5210/fm.v2i9.548",
       "cite": "Szabo, Nick. “Formalizing and Securing Relationships on Public Networks.” <i>First Monday</i> 2, no. 9 (1997). https://doi.org/10.5210/fm.v2i9.548.",
-      "en": "Introduces smart contracts, which combine protocols with user interfaces to formalize and secure relationships over computer networks. Draws design principles from law, economic theory and secure protocols, and discusses applications in credit, content rights, payment systems and more.",
-      "ko": "프로토콜과 사용자 인터페이스를 결합해 네트워크 위의 거래 관계를 정식화하고 보호하는 스마트 계약 개념을 소개합니다. 법 원리, 경제 이론, 보안 프로토콜 이론에서 설계 원칙을 끌어내고 신용, 콘텐츠 권리, 지급 체계 등에 적용하는 방법을 논의합니다.",
+      "en": "Nick Szabo explores how network protocols and user interfaces can express contractual promises. Examples from credit and digital rights illustrate how parties might observe performance, present evidence to a third party in a dispute, and limit unnecessary disclosure.",
+      "ko": "닉 서보는 계약의 약속을 통신 규칙과 사용자 화면에 어떻게 담을 수 있는지 살펴본다. 당사자가 서로의 이행을 확인할 수 있는지, 분쟁이 생기면 제삼자에게 증거를 보일 수 있는지, 불필요한 정보 공개를 줄일 수 있는지를 신용 거래와 디지털 콘텐츠 등의 사례로 설명한다.",
       "keywords": [
         "smart contracts",
         "secure protocols",
         "contract enforcement",
         "digital rights",
         "electronic payments"
-      ]
+      ],
+      "why": {
+        "ko": "스마트 계약을 설계할 때 당사자가 이행 여부를 확인하고 분쟁을 입증할 수 있어야 하는 이유를 짚는다.",
+        "en": "The essay asks what contracting parties must be able to observe and prove when an agreement is carried out by software."
+      }
     },
     {
       "topic": "foundations",
@@ -142,15 +166,19 @@
       "title": "b-money",
       "url": "https://www.weidai.com/bmoney.txt",
       "cite": "Dai, Wei. “b-money.” 1998. https://www.weidai.com/bmoney.txt.",
-      "en": "Describes a protocol through which money and contract enforcement can be provided to and by untraceable entities identified only by digital pseudonyms, in a community that does not rely on government institutions. Cited in the Bitcoin whitepaper.",
-      "ko": "디지털 가명으로만 식별되는 익명의 참여자들이 정부 기관에 기대지 않고 화폐와 계약 이행 수단을 스스로 제공하는 프로토콜을 구상합니다. 비트코인 백서가 인용한 문헌입니다.",
+      "en": "Wei Dai describes rules for issuing money, transferring balances and posting deposits to back contracts. In the first proposal, every participant keeps an account for each pseudonym. In the second, a subset of servers keeps the accounts and participants check the records.",
+      "ko": "웨이 다이는 새 화폐를 발행하고 잔액을 옮기며 계약 위반에 대비해 보증금을 맡기는 규칙을 제시한다. 첫 번째 구상에서는 모든 참여자가 각 가명의 잔액을 기록한다. 두 번째 구상에서는 일부 서버가 장부를 관리하고 참여자가 그 기록을 점검한다.",
       "keywords": [
         "digital cash",
         "b-money",
         "pseudonyms",
         "decentralized money",
         "contract enforcement"
-      ]
+      ],
+      "why": {
+        "ko": "가명으로 거래하는 사람들이 누가 얼마를 소유하는지 기록하고 계약을 지킬 방법까지 함께 구상한 초기 전자화폐 제안이다.",
+        "en": "This early proposal tackles two questions together. How do people using pseudonyms keep track of money and hold one another to agreements?"
+      }
     },
     {
       "topic": "foundations",
@@ -158,15 +186,19 @@
       "title": "Hashcash: A Denial of Service Counter-Measure",
       "url": "http://www.hashcash.org/papers/hashcash.pdf",
       "cite": "Back, Adam. “Hashcash: A Denial of Service Counter-Measure.” August 1, 2002. http://www.hashcash.org/papers/hashcash.pdf.",
-      "en": "Collects five years of applications, improvements and related work on hashcash, first proposed in 1997 to throttle abuse of un-metered internet resources such as email. Its CPU cost-function computes a token that can be used as a proof-of-work. Cited in the Bitcoin whitepaper.",
-      "ko": "이메일처럼 비용 없이 쓰는 인터넷 자원의 남용을 막으려고 1997년 제안된 해시캐시의 5년간 응용과 개선을 정리합니다. 연산 비용을 치러야 만들 수 있는 토큰을 작업증명으로 씁니다. 비트코인 백서가 인용한 문헌입니다.",
+      "en": "Adam Back describes Hashcash, a token attached to a message as evidence that its sender has performed computational work. Producing the token has a cost, while checking it is quick. The paper compares designs for settings with and without advance interaction between sender and recipient.",
+      "ko": "애덤 백은 발신자가 계산을 수행했다는 증표를 메시지에 붙이는 해시캐시를 설명한다. 증표를 만들 때는 비용이 들고 받는 쪽은 이를 빠르게 확인할 수 있다. 발신자와 수신자가 미리 통신할 수 있는지에 따라 어떤 방식이 적합한지도 논의한다.",
       "keywords": [
         "Hashcash",
         "proof of work",
         "proof-of-work",
         "denial of service",
         "spam prevention"
-      ]
+      ],
+      "why": {
+        "ko": "작업증명이 대량 이메일처럼 인터넷 자원을 남용하는 문제에 어떻게 쓰였는지 보여 주는 초기 사례다.",
+        "en": "Hashcash illustrates why proof of work was proposed for services vulnerable to bulk use, such as email."
+      }
     },
     {
       "topic": "foundations",
@@ -174,8 +206,8 @@
       "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
       "url": "https://bitcoin.org/bitcoin.pdf",
       "cite": "Nakamoto, Satoshi. “Bitcoin: A Peer-to-Peer Electronic Cash System.” 2008. https://bitcoin.org/bitcoin.pdf.",
-      "en": "Proposes a solution to the double-spending problem using a peer-to-peer network, so that online payments can be sent directly between parties without a financial institution. Transactions are time-stamped into a chain of hash-based proof-of-work that cannot be changed without redoing the work.",
-      "ko": "금융기관을 거치지 않고 당사자끼리 직접 온라인 지급을 주고받기 위해, P2P 네트워크로 이중 지불 문제를 푸는 방법을 제안합니다. 거래는 해시 기반 작업증명의 사슬에 시점이 기록되며, 작업을 다시 하지 않고는 이 기록을 바꿀 수 없습니다.",
+      "en": "Satoshi Nakamoto proposes a shared transaction history to prevent double spending. Participants group transactions into linked blocks and follow the valid history with the most accumulated proof of work. Assuming honest participants control a majority of computing power, reversing an earlier payment becomes less likely as further blocks are added.",
+      "ko": "사토시 나카모토는 같은 돈을 두 번 쓰는 이중지불 문제를 해결하기 위해 거래 순서를 네트워크가 함께 기록하는 방식을 제안한다. 참여자들은 거래를 블록에 모아 연결하고, 유효한 기록이 여럿이면 누적 작업증명이 가장 큰 기록을 따른다. 정직한 참여자가 계산력의 과반을 유지한다는 가정에서 뒤에 블록이 쌓일수록 앞선 거래를 뒤집기 어려워진다.",
       "type": "whitepaper",
       "searchAliases": [
         "비트코인 백서",
@@ -189,7 +221,11 @@
         "proof of work",
         "peer-to-peer payments",
         "Nakamoto consensus"
-      ]
+      ],
+      "why": {
+        "ko": "디지털 화폐를 두 곳에 동시에 쓰려 할 때 중앙 결제기관 없이 어느 거래를 인정할지 정하는 원리를 설명한다.",
+        "en": "The whitepaper explains how a payment network can settle conflicting claims to the same digital funds without a central clearing house."
+      }
     },
     {
       "topic": "protocol",
@@ -197,8 +233,8 @@
       "title": "Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform",
       "url": "https://ethereum.org/en/whitepaper/",
       "cite": "Buterin, Vitalik. “Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform.” 2014. https://ethereum.org/en/whitepaper/.",
-      "en": "Argues that the blockchain behind Bitcoin matters as a tool of distributed consensus, and proposes a blockchain with a built-in Turing-complete programming language for writing contracts that encode arbitrary state transition functions.",
-      "ko": "비트코인의 핵심을 화폐보다 분산 합의 도구로서의 블록체인에서 찾고, 튜링 완전한 프로그래밍 언어를 내장해 누구나 임의의 규칙을 계약으로 작성할 수 있는 블록체인을 제안합니다.",
+      "en": "Vitalik Buterin proposes a blockchain where users can write programs that define transaction conditions and govern how assets move. Examples include issuing tokens, registering names and running decentralized organizations, all on the same underlying network.",
+      "ko": "비탈릭 부테린은 사용자가 거래 조건과 자산의 이동 규칙을 프로그램으로 작성해 블록체인에서 실행하는 방식을 제안한다. 자체 토큰 발행, 이름 등록, 탈중앙화 조직을 예로 들어 같은 기반 위에 서로 다른 기능을 구현하는 방법을 설명한다.",
       "relatedTopics": [
         "defi"
       ],
@@ -210,7 +246,11 @@
         "decentralized applications",
         "state transitions",
         "distributed consensus"
-      ]
+      ],
+      "why": {
+        "ko": "새로운 서비스마다 블록체인을 따로 만들지 않고 하나의 네트워크에서 여러 규칙을 실행하자는 이더리움의 출발점을 보여 준다.",
+        "en": "The whitepaper explains why Ethereum was conceived as a shared platform for applications with different rules."
+      }
     },
     {
       "topic": "protocol",
@@ -218,8 +258,8 @@
       "title": "Ethereum: A Secure Decentralised Generalised Transaction Ledger",
       "url": "https://ethereum.github.io/yellowpaper/paper.pdf",
       "cite": "Wood, Gavin. “Ethereum: A Secure Decentralised Generalised Transaction Ledger.” Shanghai version efc5f9a, February 4, 2025. https://ethereum.github.io/yellowpaper/paper.pdf.",
-      "en": "The formal specification of Ethereum, known as the Yellow Paper. It describes Ethereum as a generalised transactional singleton machine with shared state and sets out its design and implementation. First published in 2014 and revised with each network upgrade.",
-      "ko": "이더리움을 상태를 공유하는 범용 거래 기계로 정의하고 그 설계와 구현을 수식으로 명세한 문서로, 옐로페이퍼로 불립니다. 2014년 처음 나온 뒤 네트워크 업그레이드마다 개정되고 있습니다.",
+      "en": "Gavin Wood’s Yellow Paper formally defines how transactions change Ethereum account balances and stored data. It specifies the checks for a valid transaction, how the virtual machine executes instructions and how the cost of computation is measured in gas.",
+      "ko": "개빈 우드의 옐로페이퍼는 이더리움 거래를 처리하기 전과 후에 계정 잔액과 저장된 데이터가 어떻게 달라지는지 수식으로 정의한다. 거래가 유효한지 판단하는 조건, 가상머신이 명령을 실행하는 절차, 연산 비용을 가스로 계산하는 규칙을 명시한다.",
       "type": "whitepaper",
       "keywords": [
         "Ethereum Yellow Paper",
@@ -228,7 +268,11 @@
         "state transitions",
         "formal specification",
         "transaction execution"
-      ]
+      ],
+      "why": {
+        "ko": "서로 다른 프로그램이 같은 이더리움 거래를 처리해도 결과가 같도록 규칙을 어떻게 정하는지 보여 준다.",
+        "en": "This specification shows how independently built Ethereum clients can agree on the outcome of a transaction."
+      }
     },
     {
       "topic": "protocol",
@@ -236,8 +280,8 @@
       "title": "The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments",
       "url": "https://lightning.network/lightning-network-paper.pdf",
       "cite": "Poon, Joseph, and Thaddeus Dryja. “The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments.” Draft version 0.5.9.2, January 14, 2016. https://lightning.network/lightning-network-paper.pdf.",
-      "en": "Proposes a network of micropayment channels whose transfers of value occur off the blockchain. Contracts between untrusted parties remain enforceable on the Bitcoin blockchain through a series of decrementing timelocks.",
-      "ko": "가치 이전이 블록체인 밖에서 일어나는 소액 결제 채널의 네트워크를 제안합니다. 서로 믿지 않는 당사자 사이의 계약은 단계적으로 줄어드는 타임락을 통해 비트코인 블록체인에서 집행할 수 있게 남겨 둡니다.",
+      "en": "Poon and Dryja propose that two parties fund a payment channel and repeatedly update their balances within it. Linked channels can route a payment to someone with whom the sender has no direct channel. If a party stops cooperating, the design allows settlement on the Bitcoin blockchain.",
+      "ko": "푼과 드라이자는 두 사람이 자금을 묶어 결제 채널을 열고 그 안에서 서로의 잔액을 여러 번 갱신하는 방식을 제안한다. 여러 채널을 이어 직접 채널을 열지 않은 상대에게도 돈을 보낼 수 있다. 상대가 협조하지 않으면 비트코인 블록체인에서 정산할 수 있도록 설계했다.",
       "type": "whitepaper",
       "keywords": [
         "Lightning Network",
@@ -246,7 +290,11 @@
         "Bitcoin scaling",
         "timelocks",
         "layer 2"
-      ]
+      ],
+      "why": {
+        "ko": "소액 결제를 여러 번 하면서 비트코인 장부에 기록할 거래 수를 줄이는 방법을 설명한다.",
+        "en": "The design explains how frequent small payments could be made without writing each transfer to the Bitcoin blockchain."
+      }
     },
     {
       "topic": "defi",
@@ -254,8 +302,8 @@
       "title": "The Maker Protocol: MakerDAO’s Multi-Collateral Dai (MCD) System",
       "url": "https://makerdao.com/whitepaper/White%20Paper%20-The%20Maker%20Protocol_%20MakerDAO%E2%80%99s%20Multi-Collateral%20Dai%20%28MCD%29%20System-FINAL-%20021720.pdf",
       "cite": "MakerDAO. “The Maker Protocol: MakerDAO’s Multi-Collateral Dai (MCD) System.” 2020. https://makerdao.com/whitepaper/White%20Paper%20-The%20Maker%20Protocol_%20MakerDAO%E2%80%99s%20Multi-Collateral%20Dai%20%28MCD%29%20System-FINAL-%20021720.pdf.",
-      "en": "Describes how users generate Dai, a collateral-backed cryptocurrency soft-pegged to the US dollar, by leveraging collateral assets approved by Maker Governance, the community process through which MKR holders manage the protocol.",
-      "ko": "사용자가 메이커 거버넌스가 승인한 담보 자산을 맡기고 미국 달러에 느슨하게 연동된 담보형 암호화폐 다이(Dai)를 발행하는 구조를 설명합니다. MKR 보유자들이 투표로 프로토콜과 위험을 관리하는 방식도 함께 다룹니다.",
+      "en": "The Maker whitepaper describes how users deposit approved collateral to generate Dai, a currency designed to trade near one US dollar. When collateral falls below a required threshold, the system liquidates it to repay debt. MKR holders vote on eligible collateral and risk parameters.",
+      "ko": "메이커 프로토콜은 사용자가 승인된 자산을 담보로 맡기고 1달러에 가까운 가치를 목표로 하는 다이(Dai)를 발행하는 구조를 설명한다. 담보 가치가 정해진 기준 아래로 떨어지면 담보를 처분해 빚을 갚는다. MKR 보유자는 투표로 담보 종류와 위험 관리 기준을 정한다.",
       "relatedTopics": [
         "monetary"
       ],
@@ -267,7 +315,11 @@
         "collateralized debt",
         "Maker Governance",
         "MKR"
-      ]
+      ],
+      "why": {
+        "ko": "담보 가격이 흔들릴 때 달러 가치에 연동된 다이를 유지하기 위해 어떤 규칙이 필요한지 살펴볼 수 있다.",
+        "en": "The whitepaper shows why a currency backed by volatile collateral needs rules for managing risk to maintain its dollar peg."
+      }
     },
     {
       "topic": "defi",
@@ -275,8 +327,8 @@
       "title": "Uniswap v3 Core",
       "url": "https://uniswap.org/whitepaper-v3.pdf",
       "cite": "Adams, Hayden, Noah Zinsmeister, Moody Salem, River Keefer, and Dan Robinson. “Uniswap v3 Core.” March 2021. https://uniswap.org/whitepaper-v3.pdf.",
-      "en": "Presents Uniswap v3, an automated market maker that gives liquidity providers more control over the price ranges in which their capital is used, along with flexible fees and an improved price oracle.",
-      "ko": "유동성 공급자가 자기 자본이 쓰일 가격 구간을 직접 정할 수 있게 한 자동화 마켓 메이커 유니스왑 v3를 소개합니다. 집중 유동성, 유연한 수수료 구조, 개선된 가격 오라클이 핵심입니다.",
+      "en": "Uniswap v3 lets liquidity providers choose the price range in which their assets are available to traders. Only positions covering the current price supply active liquidity and earn fees. The whitepaper also describes how pools with different fee rates can coexist for the same pair of assets.",
+      "ko": "유니스왑 v3는 거래에 쓸 자산을 맡기는 사람이 자신의 자금이 사용될 가격 범위를 직접 정하게 한다. 현재 가격을 포함하는 구간에 맡긴 자금만 거래에 쓰이고 수수료를 받는다. 백서는 자산 쌍이 같아도 수수료율이 다른 거래 풀이 공존할 수 있는 구조도 설명한다.",
       "type": "whitepaper",
       "keywords": [
         "Uniswap",
@@ -285,7 +337,11 @@
         "AMM",
         "liquidity providers",
         "price oracle"
-      ]
+      ],
+      "why": {
+        "ko": "유동성을 좁은 가격 구간에 집중하면 같은 자금으로 더 많은 거래를 뒷받침할 수 있지만, 그 구간을 벗어나면 수수료 수입도 멈춘다.",
+        "en": "Concentrating liquidity can make capital more productive, but a position stops earning fees when the market moves outside its range."
+      }
     },
     {
       "topic": "protocol",
@@ -293,8 +349,8 @@
       "title": "Zerocash: Decentralized Anonymous Payments from Bitcoin",
       "url": "https://doi.org/10.1109/SP.2014.36",
       "cite": "Ben-Sasson, Eli, Alessandro Chiesa, Christina Garman, et al. “Zerocash: Decentralized Anonymous Payments from Bitcoin.” In <i>2014 IEEE Symposium on Security and Privacy</i>, 459–74. IEEE, 2014. https://doi.org/10.1109/SP.2014.36.",
-      "en": "Bitcoin records payments on a public ledger and cannot offer strong privacy. Using zk-SNARKs, this paper constructs a ledger-based digital currency with strong privacy guarantees that hides a payment’s origin, destination and amount.",
-      "ko": "공개 장부에 거래가 기록되는 비트코인은 강한 사생활 보호를 제공하지 못합니다. 이 논문은 영지식 증명(zk-SNARK)을 이용해 송금인, 수취인, 금액을 모두 감추는 장부 기반 디지털 화폐를 설계합니다.",
+      "en": "Bitcoin records amounts and flows even when names are absent. The authors built Zerocash, a system that uses zero-knowledge proofs to let others verify a payment while keeping its origin, destination and amount private.",
+      "ko": "비트코인 장부에는 실명이 없어도 거래 금액과 흐름이 남는다. 연구진은 영지식 증명을 이용해 누가 누구에게 얼마를 보냈는지 감춘 채 결제의 유효성을 확인할 수 있는 제로캐시를 설계하고 구현했다.",
       "keywords": [
         "Zerocash",
         "zero-knowledge proofs",
@@ -302,7 +358,11 @@
         "zk-SNARKs",
         "anonymous payments",
         "transaction privacy"
-      ]
+      ],
+      "why": {
+        "ko": "송금액을 공개하지 않고도 거래의 유효성을 확인하는 원리를 보여 준다.",
+        "en": "Zerocash shows how a payment can be verified without disclosing its amount."
+      }
     },
     {
       "topic": "protocol",
@@ -310,8 +370,8 @@
       "title": "The Bitcoin Backbone Protocol: Analysis and Applications",
       "url": "https://doi.org/10.1007/978-3-662-46803-6_10",
       "cite": "Garay, Juan, Aggelos Kiayias, and Nikos Leonardos. “The Bitcoin Backbone Protocol: Analysis and Applications.” In <i>Advances in Cryptology: EUROCRYPT 2015</i>, edited by Elisabeth Oswald and Marc Fischlin, 281–310. Lecture Notes in Computer Science 9057. Springer, 2015. https://doi.org/10.1007/978-3-662-46803-6_10.",
-      "en": "Extracts the core of the Bitcoin protocol, the backbone, and proves two of its fundamental properties, common prefix and chain quality, under assumptions on the adversary’s hashing power relative to network synchronicity.",
-      "ko": "비트코인 프로토콜의 핵심 골격을 추려 내고, 공격자의 해시파워와 네트워크 동기화 정도에 대한 가정 아래에서 공통 접두부와 체인 품질이라는 두 가지 기본 성질을 수학적으로 증명합니다.",
+      "en": "Miners may briefly disagree on the newest blocks because messages arrive at different times. In a model with a fixed number of participants, the authors specify conditions on communication delays and the distribution of mining power. Under those conditions, participants who follow the rules are very likely to agree on older blocks and contribute at least a minimum share of blocks in sufficiently long stretches.",
+      "ko": "채굴자들이 새 블록을 서로 다른 시점에 받으면 각자의 장부 끝부분이 잠시 달라질 수 있다. 연구진은 참여자 수가 고정된 모형에서 통신 속도와 채굴 능력의 분포에 일정한 조건을 뒀다. 이때 규칙을 따르는 참여자들의 장부는 최근 블록을 제외하면 높은 확률로 일치하며, 충분히 긴 구간에는 이들이 만든 블록이 일정 비율 이상 포함된다.",
       "keywords": [
         "Bitcoin Backbone",
         "proof of work",
@@ -319,7 +379,11 @@
         "chain quality",
         "Nakamoto consensus",
         "blockchain security"
-      ]
+      ],
+      "why": {
+        "ko": "비트코인을 받은 뒤 블록이 더 쌓이기를 기다리는 이유를 설명한다.",
+        "en": "The study explains why people wait for more blocks before treating a Bitcoin payment as settled."
+      }
     },
     {
       "topic": "protocol",
@@ -327,15 +391,19 @@
       "title": "SoK: Research Perspectives and Challenges for Bitcoin and Cryptocurrencies",
       "url": "https://doi.org/10.1109/SP.2015.14",
       "cite": "Bonneau, Joseph, Andrew Miller, Jeremy Clark, Arvind Narayanan, Joshua A. Kroll, and Edward W. Felten. “SoK: Research Perspectives and Challenges for Bitcoin and Cryptocurrencies.” In <i>2015 IEEE Symposium on Security and Privacy</i>, 104–21. IEEE, 2015. https://doi.org/10.1109/SP.2015.14.",
-      "en": "The first systematic exposition of Bitcoin and the many related altcoins. Drawing on a scattered body of knowledge, it identifies three components of Bitcoin’s design that can be decoupled and maps the design space for proposed modifications.",
-      "ko": "흩어져 있던 연구를 모아 비트코인과 여러 알트코인을 처음으로 체계적으로 정리합니다. 비트코인 설계를 서로 분리할 수 있는 세 요소로 나누고, 그동안 제안된 수정안들이 어디에 놓이는지 지도를 그립니다.",
+      "en": "The authors separate Bitcoin into rules for expressing and checking transactions, a procedure for agreeing on the ledger, and a network for exchanging information. They use these distinctions to compare the problems that alternative currencies and proposed revisions sought to solve and the trade-offs they introduced.",
+      "ko": "비트코인의 설계를 거래를 작성하고 검증하는 규칙, 장부에 합의하는 절차, 정보를 주고받는 통신망으로 나눈다. 이 구분을 바탕으로 당시의 대안 화폐와 개선안이 어떤 문제를 풀려 했고 무엇을 새로 고려해야 했는지 비교한다.",
       "keywords": [
         "Bitcoin research",
         "systematization of knowledge",
         "altcoins",
         "cryptocurrency design",
         "consensus protocols"
-      ]
+      ],
+      "why": {
+        "ko": "새 암호화폐가 비트코인의 어느 부분을 바꿨는지 비교할 기준을 제시한다.",
+        "en": "This survey gives readers a way to pinpoint what a new cryptocurrency changes in Bitcoin’s design."
+      }
     },
     {
       "topic": "protocol",
@@ -343,8 +411,8 @@
       "title": "Ouroboros: A Provably Secure Proof-of-Stake Blockchain Protocol",
       "url": "https://doi.org/10.1007/978-3-319-63688-7_12",
       "cite": "Kiayias, Aggelos, Alexander Russell, Bernardo David, and Roman Oliynykov. “Ouroboros: A Provably Secure Proof-of-Stake Blockchain Protocol.” In <i>Advances in Cryptology: CRYPTO 2017</i>, edited by Jonathan Katz and Hovav Shacham, 357–88. Lecture Notes in Computer Science 10401. Springer, 2017. https://doi.org/10.1007/978-3-319-63688-7_12.",
-      "en": "Presents the first proof-of-stake blockchain protocol with rigorous security guarantees comparable to those of Bitcoin, along with a reward mechanism under which honest behavior is an approximate Nash equilibrium.",
-      "ko": "비트코인에 견줄 만한 엄밀한 보안 보장을 갖춘 첫 지분증명 블록체인 프로토콜을 제시합니다. 정직하게 행동하는 것이 근사적 내시 균형이 되도록 하는 보상 구조도 함께 설계합니다.",
+      "en": "Ouroboros selects block producers according to their stake. The authors show that the ledger remains consistent and transactions keep being processed under assumptions that include bounded communication delays and regular participation by an honest majority of the stake. With the proposed rewards, a participant gains little by changing strategy alone if everyone else follows the rules.",
+      "ko": "우로보로스는 보유 지분을 기준으로 블록을 만들 참여자를 뽑는다. 연구진은 지분의 과반을 보유한 참여자들이 꾸준히 규칙을 따르고 통신 지연에 상한이 있다는 등의 조건에서 장부의 일관성과 거래 처리의 지속성을 증명했다. 제안한 보상 체계에서는 다른 참여자들이 규칙을 따를 때 혼자 전략을 바꿔 얻을 수 있는 추가 이익이 작다.",
       "keywords": [
         "Ouroboros",
         "proof of stake",
@@ -352,7 +420,11 @@
         "blockchain security",
         "staking incentives",
         "Nash equilibrium"
-      ]
+      ],
+      "why": {
+        "ko": "지분증명에서 보상을 어떻게 나눠야 참여자들이 규칙을 따를 유인이 생기는지 살펴본다.",
+        "en": "Ouroboros connects the design of staking rewards to the incentives participants have to follow the rules."
+      }
     },
     {
       "topic": "foundations",
@@ -360,8 +432,8 @@
       "title": "Bitcoin’s Academic Pedigree",
       "url": "https://doi.org/10.1145/3132259",
       "cite": "Narayanan, Arvind, and Jeremy Clark. “Bitcoin’s Academic Pedigree.” <i>Communications of the ACM</i> 60, no. 12 (2017): 36–45. https://doi.org/10.1145/3132259.",
-      "en": "Shows that the concept of cryptocurrencies is built from forgotten ideas in the research literature, tracing the academic origins of the components that Bitcoin brought together.",
-      "ko": "암호화폐라는 개념이 학계에서 잊혀 있던 아이디어들로 지어졌음을 보여 주며, 비트코인이 한데 엮은 구성 요소 각각의 학문적 기원을 추적합니다.",
+      "en": "The article traces Bitcoin’s roots in research on electronic cash, document timestamping and proof of work in the 1980s and 1990s. It highlights how Nakamoto brought tools developed for different purposes together so participants could agree on a transaction history without a central operator.",
+      "ko": "1980~1990년대의 전자화폐 연구와 문서가 언제 존재했는지 증명하는 기술, 작업증명의 역사를 따라간다. 저자들은 서로 다른 문제를 풀던 기술을 결합해 중앙 운영자 없이도 거래 기록에 합의할 수 있게 한 점에 주목한다.",
       "relatedTopics": [
         "protocol"
       ],
@@ -371,7 +443,11 @@
         "digital cash",
         "proof of work",
         "Bitcoin whitepaper"
-      ]
+      ],
+      "why": {
+        "ko": "비트코인의 어떤 아이디어가 수십 년 전부터 있었고 나카모토가 무엇을 새롭게 엮었는지 추적한다.",
+        "en": "The authors trace which ideas predated Bitcoin and what Nakamoto accomplished by bringing them together."
+      }
     },
     {
       "topic": "protocol",
@@ -379,8 +455,8 @@
       "title": "Majority Is Not Enough: Bitcoin Mining Is Vulnerable",
       "url": "https://doi.org/10.1007/978-3-662-45472-5_28",
       "cite": "Eyal, Ittay, and Emin Gün Sirer. “Majority Is Not Enough: Bitcoin Mining Is Vulnerable.” In <i>Financial Cryptography and Data Security: FC 2014</i>, edited by Nicolas Christin and Reihaneh Safavi-Naini, 436–54. Lecture Notes in Computer Science 8437. Springer, 2014. https://doi.org/10.1007/978-3-662-45472-5_28.",
-      "en": "Shows that the Bitcoin mining protocol is not incentive-compatible: colluding miners can earn more than their fair share through selfish mining, and rational miners would join them until the group becomes a majority.",
-      "ko": "비트코인 채굴 프로토콜이 유인 양립적이지 않다는 것을 보입니다. 담합한 채굴자들은 이기적 채굴로 몫보다 많은 수익을 얻을 수 있고, 합리적인 채굴자들이 여기에 합류하면서 담합 집단이 과반에 이를 수 있습니다.",
+      "en": "The authors model the revenue miners earn by following Bitcoin’s rules and compare it with the revenue from a coordinated alternative. Under certain conditions, a minority pool could collect a larger share of rewards than its share of mining power. The authors argue that the gap could encourage mining to concentrate in a few hands.",
+      "ko": "연구진은 비트코인 채굴자들이 규칙을 따를 때와 집단으로 다른 전략을 택할 때의 수입을 모형으로 비교했다. 일정한 조건에서는 과반에 못 미치는 채굴 집단도 전체 채굴 능력에서 차지하는 비중보다 더 큰 몫의 보상을 얻을 수 있었다. 저자들은 이런 보상 차이가 채굴의 집중으로 이어질 수 있다고 봤다.",
       "reprint": {
         "en": "Republished in <i>Communications of the ACM</i> 61, no. 7 (2018).",
         "ko": "<i>Communications of the ACM</i> 61권 7호(2018)에 재게재."
@@ -390,7 +466,11 @@
         "mining pool",
         "incentive compatibility",
         "proof of work"
-      ]
+      ],
+      "why": {
+        "ko": "채굴 보상의 배분 방식이 채굴자들을 큰 집단으로 끌어모을 수 있는 이유를 설명한다.",
+        "en": "The study shows how the way mining rewards are distributed can encourage miners to join a larger pool."
+      }
     },
     {
       "topic": "protocol",
@@ -398,8 +478,8 @@
       "title": "Flash Boys 2.0: Frontrunning in Decentralized Exchanges, Miner Extractable Value, and Consensus Instability",
       "url": "https://doi.org/10.1109/SP40000.2020.00040",
       "cite": "Daian, Philip, Steven Goldfeder, Tyler Kell, et al. “Flash Boys 2.0: Frontrunning in Decentralized Exchanges, Miner Extractable Value, and Consensus Instability.” In <i>2020 IEEE Symposium on Security and Privacy</i>, 910–27. IEEE, 2020. https://doi.org/10.1109/SP40000.2020.00040.",
-      "en": "Documents and quantifies the rise of arbitrage bots in decentralized exchanges that, like high-frequency traders, pay high fees to frontrun ordinary users’ trades. Introduces miner extractable value and its risks to consensus stability.",
-      "ko": "탈중앙화 거래소에서 고빈도 매매자처럼 높은 수수료를 내고 일반 사용자의 거래를 앞질러 가는 차익거래 봇이 늘고 있음을 기록하고 측정합니다. 채굴자 추출 가능 가치(MEV) 개념과 그것이 합의 안정성에 주는 위험을 제시합니다.",
+      "en": "The authors studied arbitrage trades with measurable proceeds on Ethereum’s decentralized exchanges and tracked how bots competed on fees for priority. They described the gains available to miners through control over transaction ordering as one source of miner extractable value (MEV). Large rewards could give miners an incentive to revisit an agreed transaction history.",
+      "ko": "연구진은 당시 이더리움의 탈중앙화 거래소에서 수익을 계산할 수 있는 차익거래를 골라 자동 거래 프로그램들이 먼저 거래하려고 벌인 수수료 경쟁을 측정했다. 거래 순서를 정하는 채굴자가 얻을 수 있는 이익을 채굴자 추출 가능 가치(MEV)로 설명하고, 그 규모가 커지면 이미 합의한 거래 기록을 바꿀 유인이 생길 수 있다고 지적했다.",
       "relatedTopics": [
         "defi"
       ],
@@ -410,7 +490,11 @@
         "DEX",
         "priority gas auction",
         "decentralized exchange"
-      ]
+      ],
+      "why": {
+        "ko": "거래소에서 주문이 처리되는 순서가 블록체인 전체의 안정성과 어떻게 연결되는지 보여 준다.",
+        "en": "The study links the order in which a decentralized exchange processes trades to the stability of the underlying blockchain."
+      }
     },
     {
       "topic": "economics",
@@ -418,8 +502,8 @@
       "title": "Bitcoin: Economics, Technology, and Governance",
       "url": "https://doi.org/10.1257/jep.29.2.213",
       "cite": "Böhme, Rainer, Nicolas Christin, Benjamin Edelman, and Tyler Moore. “Bitcoin: Economics, Technology, and Governance.” <i>Journal of Economic Perspectives</i> 29, no. 2 (2015): 213–38. https://doi.org/10.1257/jep.29.2.213.",
-      "en": "Explains for economists how Bitcoin’s rules, designed by engineers without apparent influence from lawyers or regulators, produce irreversible transactions, a prescribed path of money creation and a public transaction history, and what that means for regulation.",
-      "ko": "법률가나 규제 당국의 영향 없이 엔지니어들이 설계한 비트코인의 규칙이 되돌릴 수 없는 거래, 미리 정해진 통화 발행 경로, 공개 거래 기록을 낳는 과정을 경제학자를 위해 풀어 설명하고, 그것이 규제에 갖는 의미를 짚습니다.",
+      "en": "Bitcoin participants keep copies of the transaction history, and miners earn rewards for adding new transactions to the ledger. The authors explain why payments are hard to reverse and why public records do not readily reveal who made them. They identify exchanges that convert bitcoin into conventional currency as a point where regulators can intervene.",
+      "ko": "비트코인은 여러 참여자가 거래 기록을 나눠 보관하고 채굴자가 새 거래를 장부에 추가하면 보상을 지급한다. 저자들은 이 구조가 결제를 되돌리기 어렵게 만드는 이유와 거래 기록이 공개돼도 거래 당사자의 신원을 곧바로 알기 어려운 이유를 설명한다. 거래소에서 비트코인을 법정화폐로 바꾸는 과정은 규제 당국이 개입할 수 있는 접점으로 꼽는다.",
       "keywords": [
         "Bitcoin economics",
         "Bitcoin governance",
@@ -427,7 +511,11 @@
         "money supply",
         "Bitcoin regulation",
         "transaction history"
-      ]
+      ],
+      "why": {
+        "ko": "은행 없이 비트코인을 보낼 때 누가 거래를 기록하고 어떤 대가를 받는지 알 수 있다.",
+        "en": "The article explains who records bitcoin payments in the absence of a bank and how they are paid."
+      }
     },
     {
       "topic": "economics",
@@ -435,8 +523,8 @@
       "title": "The Blockchain Folk Theorem",
       "url": "https://doi.org/10.1093/rfs/hhy095",
       "cite": "Biais, Bruno, Christophe Bisière, Matthieu Bouvard, and Catherine Casamatta. “The Blockchain Folk Theorem.” <i>Review of Financial Studies</i> 32, no. 5 (2019): 1662–715. https://doi.org/10.1093/rfs/hhy095.",
-      "en": "Models proof-of-work mining as a stochastic game. Mining the longest chain is an equilibrium, but the protocol is a coordination game with multiple equilibria, including ones with persistent forks, and equilibrium investment in computing capacity is excessive.",
-      "ko": "작업증명 채굴을 확률 게임으로 모형화합니다. 가장 긴 체인을 채굴하는 것은 균형이지만 프로토콜은 여러 균형을 가진 조정 게임이어서 체인이 계속 갈라지는 균형도 존재하며, 균형에서의 연산 설비 투자는 과도하다는 것을 보입니다.",
+      "en": "The researchers model how profit-seeking miners choose which transaction history to extend. Their model admits an equilibrium in which everyone extends the longest chain and others in which competing chains persist. Miners can also overinvest in computing capacity when they ignore the costs their investments impose on others.",
+      "ko": "연구진은 각자 수익을 추구하는 채굴자가 어느 거래 기록에 다음 블록을 붙일지 선택하는 상황을 게임 이론으로 분석했다. 모두가 가장 긴 체인을 이어 가는 상태도, 여러 체인이 갈라진 채 유지되는 상태도 모형에서 균형을 이룰 수 있다. 채굴자가 자신의 투자로 다른 채굴자에게 생기는 비용을 고려하지 않으면 채굴 장비에 필요 이상으로 많은 돈이 몰릴 수도 있다.",
       "keywords": [
         "proof of work",
         "stochastic games",
@@ -444,7 +532,11 @@
         "coordination equilibria",
         "blockchain forks",
         "mining investment"
-      ]
+      ],
+      "why": {
+        "ko": "같은 보상 규칙 아래에서도 채굴자들이 서로 다른 거래 기록을 계속 이어 갈 수 있는 이유를 짚는다.",
+        "en": "The study explains why miners facing the same rewards might keep extending different transaction histories."
+      }
     },
     {
       "topic": "economics",
@@ -452,8 +544,8 @@
       "title": "Blockchain Disruption and Smart Contracts",
       "url": "https://doi.org/10.1093/rfs/hhz007",
       "cite": "Cong, Lin William, and Zhiguo He. “Blockchain Disruption and Smart Contracts.” <i>Review of Financial Studies</i> 32, no. 5 (2019): 1754–97. https://doi.org/10.1093/rfs/hhz007.",
-      "en": "Smart contracts can mitigate information asymmetry and improve welfare through entry and competition, yet the information distributed to reach decentralized consensus may encourage greater collusion. Discusses implications for antitrust policy.",
-      "ko": "스마트 계약은 정보 비대칭을 줄이고 진입과 경쟁을 늘려 후생을 높일 수 있지만, 탈중앙 합의를 위해 정보를 퍼뜨리는 과정이 오히려 담합을 쉽게 만들 수 있음을 분석합니다. 블록체인 응용에 대한 반독점 정책의 시사점도 논의합니다.",
+      "en": "Smart contracts that enforce agreed terms automatically can narrow information gaps between trading partners and help new firms enter a market. Information shared to validate transactions can also help rivals monitor each other and sustain collusion. The authors use an economic model to examine how these effects shape competition.",
+      "ko": "약속한 조건을 자동으로 집행하는 스마트 계약은 거래 당사자 사이의 정보 격차를 줄여 신규 기업의 시장 진입을 도울 수 있다. 반면 거래의 유효성을 함께 확인하려고 공유하는 정보는 경쟁사들이 서로의 행동을 살피고 담합을 유지하는 데 쓰일 수도 있다. 저자들은 두 효과가 시장 경쟁에 어떤 영향을 미치는지 이론 모형으로 분석한다.",
       "keywords": [
         "smart contracts",
         "information asymmetry",
@@ -461,7 +553,11 @@
         "collusion",
         "antitrust",
         "decentralized consensus"
-      ]
+      ],
+      "why": {
+        "ko": "스마트 계약에 필요한 정보 공유가 경쟁을 촉진하면서 동시에 담합을 돕는 이유를 짚는다.",
+        "en": "The same information sharing that helps smart contracts foster competition can also make collusion easier."
+      }
     },
     {
       "topic": "economics",
@@ -469,15 +565,19 @@
       "title": "Some Simple Economics of the Blockchain",
       "url": "https://doi.org/10.1145/3359552",
       "cite": "Catalini, Christian, and Joshua S. Gans. “Some Simple Economics of the Blockchain.” <i>Communications of the ACM</i> 63, no. 7 (2020): 80–90. https://doi.org/10.1145/3359552.",
-      "en": "Asks under what conditions blockchain technology can shape innovation and competition in digital platforms, focusing on how it lowers two costs: the cost of verifying transaction attributes and the cost of networking without a trusted intermediary.",
-      "ko": "블록체인이 어떤 조건에서 디지털 플랫폼의 혁신과 경쟁을 바꿀 수 있는지 묻습니다. 거래 속성을 검증하는 비용과, 믿을 만한 중개자 없이 네트워크를 꾸리는 비용이라는 두 비용을 낮춘다는 점을 중심으로 분석합니다.",
+      "en": "A shared ledger can lower the cost of verifying who owns an asset and the terms of past transactions. The authors explain how token rewards can also help attract participants and sustain a trading network without giving one operator control over the market.",
+      "ko": "공동 장부를 이용하면 누가 자산을 보유하는지, 과거에 어떤 조건으로 거래했는지 확인하는 비용을 낮출 수 있다. 저자들은 여기에 참여자에게 토큰으로 보상하는 방식이 더해지면 한 사업자에게 운영권을 맡기지 않고도 시장 참여자를 모으고 거래망을 유지하기 쉬워질 수 있다고 설명한다.",
       "keywords": [
         "blockchain economics",
         "verification costs",
         "networking costs",
         "digital platforms",
         "platform competition"
-      ]
+      ],
+      "why": {
+        "ko": "거래 사실을 확인하는 비용과 거래 시장 자체를 꾸리는 비용을 나눠 보면 블록체인의 쓰임이 더 선명해진다.",
+        "en": "Separating the cost of checking a transaction from the cost of running a marketplace clarifies where a blockchain may help."
+      }
     },
     {
       "topic": "economics",
@@ -485,15 +585,19 @@
       "title": "Monopoly without a Monopolist: An Economic Analysis of the Bitcoin Payment System",
       "url": "https://doi.org/10.1093/restud/rdab014",
       "cite": "Huberman, Gur, Jacob D. Leshno, and Ciamac Moallemi. “Monopoly without a Monopolist: An Economic Analysis of the Bitcoin Payment System.” <i>Review of Economic Studies</i> 88, no. 6 (2021): 3011–40. https://doi.org/10.1093/restud/rdab014.",
-      "en": "Models the economic structure of Bitcoin’s payment system. Its decentralized design protects users from monopoly pricing: no entity can profitably set fees, which are instead determined by a market for transaction priority.",
-      "ko": "비트코인 지급 체계의 경제 구조를 모형화합니다. 탈중앙 설계 덕분에 어떤 주체도 수수료를 마음대로 정해 이익을 볼 수 없고, 수수료는 처리 우선순위를 사려는 이용자들의 시장에서 정해진다는 것을 보입니다.",
+      "en": "The researchers compare a payment system run by one firm with Bitcoin, where miners compete to process transactions. In their model, when block space is scarce, users who stand to lose the most from waiting pay higher fees for priority. Competition and free entry keep any one miner from setting a monopoly price.",
+      "ko": "연구진은 한 기업이 운영하는 결제망과 여러 채굴자가 거래를 처리하는 비트코인 결제망을 비교했다. 모형에서 블록에 들어갈 자리가 부족해지면 결제가 늦어질수록 손해가 큰 이용자가 먼저 처리해 달라는 대가로 더 높은 수수료를 낸다. 채굴자는 자유롭게 시장에 진입해 경쟁하므로 한 채굴자가 독점 요금을 정하기 어렵다.",
       "keywords": [
         "Bitcoin transaction fees",
         "transaction priority",
         "mining competition",
         "payment systems",
         "monopoly pricing"
-      ]
+      ],
+      "why": {
+        "ko": "비트코인 결제에 정해진 요금표가 없는데도 거래가 몰리면 수수료가 오르는 이유를 설명한다.",
+        "en": "The study explains why bitcoin fees rise when demand surges even though no operator sets a fee schedule."
+      }
     },
     {
       "topic": "economics",
@@ -501,8 +605,8 @@
       "title": "Tokenomics: Dynamic Adoption and Valuation",
       "url": "https://doi.org/10.1093/rfs/hhaa089",
       "cite": "Cong, Lin William, Ye Li, and Neng Wang. “Tokenomics: Dynamic Adoption and Valuation.” <i>Review of Financial Studies</i> 34, no. 3 (2021): 1105–55. https://doi.org/10.1093/rfs/hhaa089.",
-      "en": "Develops a dynamic asset pricing model in which a token’s price is set by aggregating users’ transactional demand rather than by discounting cash flows. Tokens let users capitalize on platform growth, which accelerates adoption.",
-      "ko": "토큰 가격이 현금흐름 할인이 아니라 플랫폼 이용자들의 거래 수요를 모아 정해지는 동태적 자산가격 모형을 제시합니다. 토큰은 이용자가 플랫폼 성장의 과실을 미리 나눠 갖게 해 채택을 앞당긴다는 것을 보입니다.",
+      "en": "The researchers build a model in which demand for transactions on a platform determines the value of its token. As more users make the platform more useful, existing token holders benefit if the token rises in value. This prospect can speed up adoption and dampen fluctuations in the number of users.",
+      "ko": "연구진은 플랫폼에서 거래하려는 이용자들의 수요가 토큰 가치를 결정하는 모형을 세웠다. 이용자가 늘수록 플랫폼의 효용이 커지고 토큰 가치가 오르면 이미 토큰을 보유한 사람도 이득을 본다. 이 효과는 가입을 앞당기고 이용자 수의 변동 폭을 줄일 수 있다.",
       "keywords": [
         "tokenomics",
         "token valuation",
@@ -510,7 +614,11 @@
         "platform growth",
         "asset pricing",
         "transactional demand"
-      ]
+      ],
+      "why": {
+        "ko": "플랫폼의 초기 이용자가 나중에 다른 사람들이 가입하면서 생기는 이익을 어떻게 나눠 갖는지 보여 준다.",
+        "en": "The model shows how early users can share in the benefits that later arrivals bring to a platform."
+      }
     },
     {
       "topic": "economics",
@@ -518,15 +626,19 @@
       "title": "The Microeconomics of Cryptocurrencies",
       "url": "https://doi.org/10.1257/jel.20201593",
       "cite": "Halaburda, Hanna, Guillaume Haeringer, Joshua Gans, and Neil Gandal. “The Microeconomics of Cryptocurrencies.” <i>Journal of Economic Literature</i> 60, no. 3 (2022): 971–1013. https://doi.org/10.1257/jel.20201593.",
-      "en": "Surveys a decade of academic research on what drives the supply, demand, trading price and competition of cryptocurrencies, to establish a base for future research.",
-      "ko": "지난 10년간 쌓인 학술 연구를 바탕으로 암호화폐의 공급, 수요, 거래 가격, 암호화폐 사이의 경쟁을 결정하는 요인을 정리한 서베이 논문입니다.",
+      "en": "The authors review roughly the first decade of economic research on cryptocurrency supply, demand and pricing. They examine what motivates miners to record transactions, how users choose a payment method and how speculation and manipulation may affect price swings. They also consider what happens when multiple currencies compete for the same users.",
+      "ko": "저자들은 암호화폐의 공급과 수요, 가격 형성을 다룬 초기 10여 년의 경제학 연구를 정리했다. 채굴자가 거래를 기록할 유인과 이용자가 결제 수단을 고르는 기준을 살펴보고, 투기와 시세 조종이 가격 변동에 어떤 영향을 줄 수 있는지 검토한다. 여러 암호화폐가 같은 이용자를 두고 경쟁할 때 나타나는 효과도 다룬다.",
       "keywords": [
         "cryptocurrency economics",
         "crypto supply and demand",
         "cryptocurrency prices",
         "market competition",
         "cryptocurrency adoption"
-      ]
+      ],
+      "why": {
+        "ko": "결제에 쓰려고 사는 수요와 가격 상승을 기대하고 사는 수요가 암호화폐 시장에서 어떻게 맞물리는지 살펴볼 수 있다.",
+        "en": "This review connects demand for cryptocurrency as a means of payment with demand driven by expected price gains."
+      }
     },
     {
       "topic": "economics",
@@ -534,15 +646,19 @@
       "title": "Trust at Scale: The Economic Limits of Cryptocurrencies and Blockchains",
       "url": "https://doi.org/10.1093/qje/qjae033",
       "cite": "Budish, Eric. “Trust at Scale: The Economic Limits of Cryptocurrencies and Blockchains.” <i>Quarterly Journal of Economics</i> 140, no. 1 (2025): 1–62. https://doi.org/10.1093/qje/qjae033.",
-      "en": "Argues that Nakamoto’s novel form of trust, while ingenious, is deeply economically limited: the flow cost of securing a blockchain must always be large relative to the benefits of attacking it, which is extremely expensive compared with traditional trust.",
-      "ko": "나카모토가 만든 새로운 형태의 신뢰는 독창적이지만 경제적으로 깊은 한계를 가진다고 주장합니다. 블록체인을 지키는 데 드는 비용이 공격으로 얻을 이익보다 언제나 커야 하므로, 기존의 신뢰 수단에 비해 지극히 비싸다는 것입니다.",
+      "en": "Institutions can spread the fixed cost of building a legal framework and a reputation across more transactions as they grow. In the author’s model, a blockchain must keep rewarding participants for maintaining the ledger at a level commensurate with the potential gains from reversing transactions. The author argues that these recurring costs may limit the value blockchains can secure.",
+      "ko": "법적 제도를 마련하고 평판을 쌓는 데 든 고정비는 거래가 늘수록 더 많은 거래에 나눠 부담할 수 있다. 반면 저자의 경제 모형에서 블록체인은 거래 기록을 뒤집어 얻을 수 있는 이익이 커지면 기록을 지키는 참여자에게 그에 걸맞은 보상을 계속 지급해야 한다. 저자는 이 비용 구조가 블록체인으로 큰 가치를 거래할 때 제약이 될 수 있다고 본다.",
       "keywords": [
         "blockchain security economics",
         "attack incentives",
         "cost of trust",
         "Nakamoto consensus",
         "security spending"
-      ]
+      ],
+      "why": {
+        "ko": "거래 규모가 커질 때 법과 평판에 의존하는 제도와 블록체인의 신뢰 유지 비용이 어떻게 달라지는지 비교한다.",
+        "en": "The study compares how the cost of sustaining trust changes with scale for blockchains and institutions that rely on law and reputation."
+      }
     },
     {
       "topic": "law",
@@ -550,8 +666,8 @@
       "title": "Price Manipulation in the Bitcoin Ecosystem",
       "url": "https://doi.org/10.1016/j.jmoneco.2017.12.004",
       "cite": "Gandal, Neil, JT Hamrick, Tyler Moore, and Tali Oberman. “Price Manipulation in the Bitcoin Ecosystem.” <i>Journal of Monetary Economics</i> 95 (2018): 86–96. https://doi.org/10.1016/j.jmoneco.2017.12.004.",
-      "en": "Analyzes suspicious trading on the Mt. Gox exchange, where about 600,000 bitcoins were fraudulently acquired, and shows it likely caused the spike in the USD-BTC exchange rate in late 2013 from about $150 to over $1,000.",
-      "ko": "약 60만 비트코인이 부정하게 취득된 마운트곡스 거래소의 의심 거래를 분석해, 2013년 말 비트코인 가격이 두 달 만에 150달러 안팎에서 1,000달러 이상으로 뛴 원인이 이 거래였을 가능성이 높음을 보입니다.",
+      "en": "The researchers analyzed leaked trading records from the Mt. Gox bitcoin exchange. Bitcoin’s dollar price rose by an average of 4% on days with suspicious trading and edged down on other days. The authors conclude that these trades likely played a major role in the rise from about $150 to more than $1,000 over two months in late 2013.",
+      "ko": "연구진은 당시 비트코인 거래소 마운트곡스의 유출된 거래 기록을 분석했다. 의심스러운 거래가 있었던 날 비트코인의 달러 가격은 평균 4% 올랐고, 그런 거래가 없던 날에는 소폭 하락했다. 연구진은 이 거래들이 2013년 말 두 달 사이 가격이 약 150달러에서 1,000달러 이상으로 오르는 데 큰 역할을 했을 가능성이 높다고 본다.",
       "relatedTopics": [
         "markets"
       ],
@@ -561,7 +677,11 @@
         "suspicious trades",
         "Bitcoin price",
         "cryptocurrency exchanges"
-      ]
+      ],
+      "why": {
+        "ko": "2013년 비트코인 급등기에 한 거래소의 의심 거래가 가격에 얼마나 큰 영향을 줬는지 살펴볼 수 있다.",
+        "en": "The study traces how suspicious activity on one exchange may have shaped the 2013 bitcoin rally."
+      }
     },
     {
       "topic": "law",
@@ -569,8 +689,8 @@
       "title": "Sex, Drugs, and Bitcoin: How Much Illegal Activity Is Financed through Cryptocurrencies?",
       "url": "https://doi.org/10.1093/rfs/hhz015",
       "cite": "Foley, Sean, Jonathan R. Karlsen, and Tālis J. Putniņš. “Sex, Drugs, and Bitcoin: How Much Illegal Activity Is Financed through Cryptocurrencies?” <i>Review of Financial Studies</i> 32, no. 5 (2019): 1798–853. https://doi.org/10.1093/rfs/hhz015.",
-      "en": "Estimates that about a quarter of bitcoin users were involved in illegal activity, around $76 billion a year, and that this share declines with mainstream interest in bitcoin and the emergence of more opaque cryptocurrencies.",
-      "ko": "비트코인 이용자의 약 4분의 1이 불법 활동에 관여했고 그 규모가 연간 약 760억 달러에 이른다고 추정합니다. 비트코인에 대한 대중의 관심이 커지고 더 불투명한 암호화폐가 등장하면서 그 비중은 줄어든다는 것도 보입니다.",
+      "en": "The researchers analyzed Bitcoin transactions from 2009 through April 2017 alongside data on users known to be involved in illicit activity. They estimate that about a quarter of users in the sample were involved in such activity. Although its share had fallen by the end of the period, the April 2017 estimate still amounted to about $76 billion on an annualized basis.",
+      "ko": "연구진은 2009년부터 2017년 4월까지의 비트코인 거래망과 불법 활동이 확인된 이용자 자료를 분석해 전체 이용자의 약 4분의 1이 불법 활동에 관여했다고 추정했다. 표본 기간 말에는 불법 활동의 비중이 낮아졌지만, 2017년 4월 기준 관련 거래액 추정치는 연간으로 환산하면 약 760억 달러에 달했다.",
       "relatedTopics": [
         "markets"
       ],
@@ -580,7 +700,11 @@
         "darknet markets",
         "transaction networks",
         "cryptocurrency payments"
-      ]
+      ],
+      "why": {
+        "ko": "비트코인에서 불법 활동의 비중이 줄어도 관련 거래액은 여전히 클 수 있음을 보여 준다.",
+        "en": "A falling share of illicit activity can still leave a large dollar volume of bitcoin transactions tied to it."
+      }
     },
     {
       "topic": "markets",
@@ -588,15 +712,19 @@
       "title": "Trading and Arbitrage in Cryptocurrency Markets",
       "url": "https://doi.org/10.1016/j.jfineco.2019.07.001",
       "cite": "Makarov, Igor, and Antoinette Schoar. “Trading and Arbitrage in Cryptocurrency Markets.” <i>Journal of Financial Economics</i> 135, no. 2 (2020): 293–319. https://doi.org/10.1016/j.jfineco.2019.07.001.",
-      "en": "Documents large, recurrent arbitrage opportunities across exchanges that are much larger across countries than within them, highlighting the importance of capital controls for the movement of arbitrage capital.",
-      "ko": "거래소 사이에 큰 차익거래 기회가 반복적으로 나타나며 그 격차가 한 나라 안보다 나라 사이에서 훨씬 크다는 것을 기록합니다. 차익거래 자본의 이동을 막는 자본 통제가 중요한 원인임을 보여 줍니다.",
+      "en": "Comparing exchanges in different countries, the researchers found much larger price gaps across borders than within countries. The gaps widened during sharp bitcoin price increases. The authors suggest that capital controls can keep gaps open by restricting the movement of funds needed to buy in a cheaper market and sell in a more expensive one.",
+      "ko": "연구진이 여러 나라의 거래소 가격을 비교한 결과, 같은 나라 안에서보다 국가 간에 가격 차이가 훨씬 컸고 비트코인 가격이 급등할 때 그 격차가 더 벌어졌다. 저자들은 자본 이동 규제가 싼 곳에서 사서 비싼 곳에서 파는 데 필요한 자금의 이동을 제약해 가격 차이가 지속될 수 있다고 해석한다.",
       "keywords": [
         "arbitrage",
         "crypto exchanges",
         "capital controls",
         "market segmentation",
         "cross-border price differences"
-      ]
+      ],
+      "why": {
+        "ko": "같은 비트코인도 나라에 따라 가격이 크게 다르고 그 차이가 오래가는 이유를 짚는다.",
+        "en": "The study examines why gaps in bitcoin prices can prove harder to close across borders than within a country."
+      }
     },
     {
       "topic": "markets",
@@ -604,8 +732,8 @@
       "title": "Is Bitcoin Really Untethered?",
       "url": "https://doi.org/10.1111/jofi.12903",
       "cite": "Griffin, John M., and Amin Shams. “Is Bitcoin Really Untethered?” <i>Journal of Finance</i> 75, no. 4 (2020): 1913–64. https://doi.org/10.1111/jofi.12903.",
-      "en": "Investigates whether Tether influenced Bitcoin prices during the 2017 boom. Tether purchases timed after market downturns, attributable to one entity, were followed by sizable price increases, consistent with unbacked digital money inflating prices.",
-      "ko": "2017년 상승장에서 테더가 비트코인 가격에 영향을 주었는지 블록체인 데이터로 추적합니다. 한 주체에게서 나온 테더 매수가 하락장 직후에 집중되고 그 뒤 가격이 크게 올랐다는 점에서, 준비금 없는 디지털 화폐가 가격을 부풀렸다는 가설에 가장 부합한다고 결론짓습니다.",
+      "en": "The researchers traced blockchain records and found a pattern in which one entity used Tether to buy bitcoin after price declines, followed by large price increases. The authors found this pattern more consistent with purchases financed by newly issued, insufficiently backed Tether than with issuance driven by demand from investors depositing cash.",
+      "ko": "연구진은 블록체인 거래 기록을 추적해 가격이 하락한 뒤 한 주체가 테더로 비트코인을 집중 매수했고 이후 가격이 큰 폭으로 오르는 패턴을 발견했다. 저자들은 현금을 맡긴 투자자의 수요에 따라 테더가 발행됐다는 설명보다 충분한 준비금 없이 발행된 테더가 매수에 쓰였다는 가설에 관측 결과가 더 잘 들어맞는다고 해석한다.",
       "relatedTopics": [
         "law"
       ],
@@ -615,7 +743,11 @@
         "stablecoin",
         "price manipulation",
         "bitcoin price"
-      ]
+      ],
+      "why": {
+        "ko": "2017년 비트코인 상승장에서 테더를 이용한 매수세가 언제, 누구에게서 나왔는지 추적한다.",
+        "en": "This study tracks who used Tether to buy bitcoin during the 2017 rally and when those purchases occurred."
+      }
     },
     {
       "topic": "markets",
@@ -623,8 +755,8 @@
       "title": "Risks and Returns of Cryptocurrency",
       "url": "https://doi.org/10.1093/rfs/hhaa113",
       "cite": "Liu, Yukun, and Aleh Tsyvinski. “Risks and Returns of Cryptocurrency.” <i>Review of Financial Studies</i> 34, no. 6 (2021): 2689–727. https://doi.org/10.1093/rfs/hhaa113.",
-      "en": "Establishes that cryptocurrency returns are driven by factors specific to crypto markets: they are exposed to network factors capturing user adoption but not to production cost factors, and show strong momentum and sensitivity to investor attention.",
-      "ko": "암호화폐 수익률은 암호화폐 시장 고유의 요인으로 움직이고 예측할 수 있음을 보입니다. 이용자 채택을 나타내는 네트워크 요인에는 노출되지만 생산 비용 요인에는 노출되지 않으며, 강한 모멘텀과 투자자 관심의 영향이 나타납니다.",
+      "en": "The researchers compared cryptocurrency returns with indicators of adoption and production costs. In their sample, returns moved with adoption measures but showed no clear relationship with production costs. Recent return trends and measures of investor attention also helped predict subsequent returns.",
+      "ko": "연구진은 암호화폐 이용이 얼마나 확산됐는지 보여 주는 지표와 생산 비용을 나타내는 지표를 수익률과 비교했다. 분석 기간에 수익률은 이용 확산 지표와 함께 움직였지만 생산 비용 지표와는 뚜렷한 관계가 없었다. 최근 수익률의 추세와 투자자의 관심도 역시 이후 수익률을 예측하는 데 도움이 됐다.",
       "keywords": [
         "cryptocurrency returns",
         "momentum",
@@ -632,7 +764,11 @@
         "network adoption",
         "asset pricing",
         "cryptocurrency risk"
-      ]
+      ],
+      "why": {
+        "ko": "암호화폐 수익률을 설명할 때 이용 확산과 채굴 비용 중 어느 쪽이 더 유용했는지 비교한다.",
+        "en": "The study tests whether adoption or mining costs better explain cryptocurrency returns."
+      }
     },
     {
       "topic": "markets",
@@ -640,8 +776,8 @@
       "title": "Crypto Carry",
       "url": "https://doi.org/10.1287/mnsc.2024.05069",
       "cite": "Schmeling, Maik, Andreas Schrimpf, and Karamfil Todorov. “Crypto Carry.” <i>Management Science</i>, published online May 6, 2026. https://doi.org/10.1287/mnsc.2024.05069.",
-      "en": "Shows that the gap between crypto futures and spot prices can exceed 40% a year and varies widely, and traces it to demand from smaller trend-chasing investors seeking leverage combined with limited arbitrage capital due to regulatory and margin frictions.",
-      "ko": "암호화폐 선물과 현물의 가격 차이(캐리)가 연 40%를 넘을 만큼 커지고 크게 출렁인다는 것을 기록합니다. 레버리지를 원하는 추세 추종형 소액 투자자의 수요와, 규제와 증거금 부담으로 묶인 차익거래 자본이 맞물린 결과로 설명합니다.",
+      "en": "At times, the gap between crypto futures and spot prices exceeded 40% on an annualized basis. The authors link wide gaps to demand from smaller traders who chase rising prices and use futures to amplify their exposure. Regulatory constraints and margin requirements restrict the capital available for trades that would narrow the gap.",
+      "ko": "연구진이 관찰한 암호화폐 선물과 현물의 가격 차이는 연율로 환산하면 40%를 넘는 때도 있었다. 저자들은 상승세를 좇는 소액 투자자들이 적은 자금으로 더 큰 규모의 선물 계약을 사들이면서 격차가 커진다고 본다. 규제와 증거금 부담 탓에 가격 차이를 좁힐 차익 거래에는 충분한 자금이 유입되기 어렵다.",
       "keywords": [
         "futures basis",
         "cash-and-carry arbitrage",
@@ -649,7 +785,11 @@
         "futures leverage",
         "limits to arbitrage",
         "margin frictions"
-      ]
+      ],
+      "why": {
+        "ko": "암호화폐 선물 가격이 현물보다 훨씬 높아져도 그 격차가 금방 사라지지 않는 이유를 풀어낸다.",
+        "en": "The paper explains why crypto futures sometimes trade well above spot prices for extended periods."
+      }
     },
     {
       "topic": "defi",
@@ -657,8 +797,8 @@
       "title": "Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets",
       "url": "https://doi.org/10.20955/r.103.153-74",
       "cite": "Schär, Fabian. “Decentralized Finance: On Blockchain- and Smart Contract-Based Financial Markets.” <i>Federal Reserve Bank of St. Louis Review</i> 103, no. 2 (2021): 153–74. https://doi.org/10.20955/r.103.153-74.",
-      "en": "Describes decentralized finance as an alternative financial infrastructure built on Ethereum and proposes a multi-layered framework for analyzing its building blocks, from token standards and decentralized exchanges to lending, derivatives and asset management.",
-      "ko": "이더리움 위에 세워진 대안 금융 인프라로서 디파이를 설명하고, 토큰 표준, 탈중앙화 거래소, 대출 시장, 파생상품, 자산운용 프로토콜까지 구성 요소를 층위별로 분석하는 틀을 제시합니다.",
+      "en": "The author maps decentralized finance on Ethereum across five layers covering settlement, assets, protocols, applications and aggregation. Examples of asset exchanges and collateralized loans show how smart contracts work together across these layers. A problem in a lower layer can affect multiple services built on top of it.",
+      "ko": "저자는 이더리움의 탈중앙 금융을 결제, 자산, 프로토콜, 응용 서비스, 통합 서비스의 다섯 층으로 나눠 설명한다. 스마트 계약을 조합해 자산을 교환하거나 담보를 맡기고 대출받는 과정을 따라가며 각 층이 하는 일을 보여 준다. 아래층에서 문제가 생기면 그 위에 쌓은 여러 서비스가 함께 영향을 받을 수 있다.",
       "keywords": [
         "DeFi",
         "decentralized finance",
@@ -666,7 +806,11 @@
         "decentralized exchanges",
         "lending protocols",
         "token standards"
-      ]
+      ],
+      "why": {
+        "ko": "탈중앙 금융 앱 하나가 작동하려면 그 아래에서 어떤 서비스들이 함께 움직여야 하는지 보여 준다.",
+        "en": "The paper maps the services a decentralized finance app depends on behind the scenes."
+      }
     },
     {
       "topic": "monetary",
@@ -674,14 +818,18 @@
       "title": "Money Is Memory",
       "url": "https://doi.org/10.1006/jeth.1997.2357",
       "cite": "Kocherlakota, Narayana R. “Money Is Memory.” <i>Journal of Economic Theory</i> 81, no. 2 (1998): 232–51. https://doi.org/10.1006/jeth.1997.2357.",
-      "en": "Examines whether records of past behavior can take the place of money in an economy where promises cannot be enforced. When participants can access the histories of people they have interacted with directly or indirectly, they can achieve every allocation feasible with money, and in some settings they can achieve allocations that money alone cannot support.",
-      "ko": "미래의 약속을 강제할 수 없는 경제에서 과거 행동 기록이 화폐의 역할을 대신할 수 있는지 살펴봅니다. 참가자들이 직간접적으로 관계를 맺은 사람들의 과거 행동 기록을 이용할 수 있다면, 화폐로 가능한 자원 배분을 모두 화폐 없이도 실현할 수 있습니다. 환경에 따라 이 기록을 이용하면 화폐만으로는 실현할 수 없는 배분도 가능합니다.",
+      "en": "Kocherlakota compares money and memory in economies where people cannot commit to future actions. If everyone knows the full histories of those they have encountered directly or indirectly, memory alone can sustain every allocation feasible with money. Whether money can sustain every allocation feasible with memory depends on the setting.",
+      "ko": "코처라코타는 미래의 약속을 강제할 수 없는 경제에서 화폐와 기억의 역할을 비교한다. 각자가 직간접으로 접촉한 사람들의 과거 행동을 모두 안다면, 화폐로 실현할 수 있는 자원 배분을 기억만으로도 실현할 수 있다. 반대로 기억으로 가능한 배분을 화폐로도 모두 실현할 수 있는지는 경제 여건에 따라 달라진다.",
       "keywords": [
         "monetary theory",
         "memory",
         "commitment",
         "resource allocation"
-      ]
+      ],
+      "why": {
+        "ko": "돈을 주고받는 일이 과거 거래를 기록하는 일과 어떻게 닮았는지 보여 준다.",
+        "en": "The comparison shows what passing money from hand to hand has in common with keeping a record of past dealings."
+      }
     },
     {
       "topic": "monetary",
@@ -689,8 +837,8 @@
       "title": "The Future Monetary System",
       "url": "https://www.bis.org/publ/arpdf/ar2022e3.htm",
       "cite": "Bank for International Settlements. “The Future Monetary System.” Chap. 3 in <i>Annual Economic Report 2022</i>. Bank for International Settlements, 2022. https://www.bis.org/publ/arpdf/ar2022e3.htm.",
-      "en": "Argues that structural flaws, the lack of a stable nominal anchor and limits to scalability, make crypto unsuitable as the basis for a monetary system, and that a system grounded in central bank money offers a sounder basis for innovation.",
-      "ko": "안정적인 명목 기준이 없고 확장성에 한계가 있다는 구조적 결함 때문에 크립토는 통화제도의 기반이 되기 어렵다고 보고, 중앙은행 화폐에 기반한 체계가 혁신의 더 튼튼한 토대라고 주장하는 국제결제은행의 보고서입니다.",
+      "en": "In its 2022 Annual Economic Report, the Bank for International Settlements argues that crypto lacks a reliable anchor for value and that congestion and rising fees split activity across networks. It proposes a system in which central bank money underpins settlement and private firms develop new payment services.",
+      "ko": "국제결제은행(BIS)은 2022년 연차경제보고서에서 암호자산의 가치를 안정시킬 기준이 약하고, 거래가 몰리면 수수료가 올라 이용자가 여러 네트워크로 흩어진다고 진단한다. 중앙은행 화폐를 결제의 토대로 삼고 민간이 그 위에서 새로운 지급 서비스를 개발하는 방안을 제안한다.",
       "type": "report",
       "keywords": [
         "monetary system",
@@ -699,7 +847,11 @@
         "nominal anchor",
         "monetary architecture",
         "BIS"
-      ]
+      ],
+      "why": {
+        "ko": "암호자산으로 일상적인 결제를 하기 어려운 이유를 국제결제은행의 시각에서 짚는다.",
+        "en": "The Bank for International Settlements explains why crypto can be difficult to use for everyday payments."
+      }
     },
     {
       "topic": "monetary",
@@ -707,8 +859,8 @@
       "title": "Blueprint for the Future Monetary System: Improving the Old, Enabling the New",
       "url": "https://www.bis.org/publ/arpdf/ar2023e3.htm",
       "cite": "Bank for International Settlements. “Blueprint for the Future Monetary System: Improving the Old, Enabling the New.” Chap. 3 in <i>Annual Economic Report 2023</i>. Bank for International Settlements, 2023. https://www.bis.org/publ/arpdf/ar2023e3.htm.",
-      "en": "Proposes a unified ledger, a new type of financial market infrastructure that combines central bank money, tokenised deposits and tokenised assets on a programmable platform.",
-      "ko": "중앙은행 화폐, 토큰화된 예금, 토큰화된 자산을 하나의 프로그래밍 가능한 플랫폼에 올리는 통합 원장이라는 새로운 금융시장 인프라를 제안하는 국제결제은행의 보고서입니다.",
+      "en": "In 2023 the Bank for International Settlements proposed a unified ledger bringing central bank money, tokenised deposits and tokenised assets onto a common platform. Exchanging securities and payment simultaneously reduces the risk of one side delivering without receiving its due, but can require more liquidity at settlement. The proposal also allows for multiple interconnected ledgers serving different purposes.",
+      "ko": "국제결제은행(BIS)은 2023년 중앙은행 화폐와 토큰화한 예금·자산을 한 플랫폼에서 처리하는 통합 원장을 제안했다. 증권과 대금을 동시에 넘기면 한쪽만 거래를 이행할 위험이 줄지만, 결제 시점에 더 많은 유동성이 필요할 수 있다. 용도별로 여러 원장을 두고 서로 연결하는 방식도 제시한다.",
       "type": "report",
       "keywords": [
         "unified ledger",
@@ -717,7 +869,11 @@
         "central bank money",
         "programmable platforms",
         "BIS"
-      ]
+      ],
+      "why": {
+        "ko": "증권을 넘기는 일과 대금을 치르는 일을 한 번에 처리하면 어떤 위험이 줄어드는지 보여 준다.",
+        "en": "The securities example shows which risks fall when delivery and payment take place together."
+      }
     },
     {
       "topic": "monetary",
@@ -725,8 +881,8 @@
       "title": "Taming Wildcat Stablecoins",
       "url": "https://lawreview.uchicago.edu/print-archive/taming-wildcat-stablecoins",
       "cite": "Gorton, Gary B., and Jeffery Y. Zhang. “Taming Wildcat Stablecoins.” <i>University of Chicago Law Review</i> 90, no. 3 (2023): 909–71. https://lawreview.uchicago.edu/print-archive/taming-wildcat-stablecoins.",
-      "en": "Argues that stablecoins recreate the circulating private banknotes of the nineteenth century, making their issuers unregulated banks, and examines regulatory options such as bank issuance, one-for-one safe-asset backing and sovereign digital money.",
-      "ko": "스테이블코인은 19세기에 유통되던 민간 은행권을 되살린 것이고 그 발행자는 규제받지 않는 은행이라고 주장합니다. 은행을 통한 발행, 안전자산 일대일 보유, 국가 디지털 화폐 도입 등 금융 안정 위험을 줄이는 선택지의 장단점을 검토합니다.",
+      "en": "Gorton and Zhang compare stablecoins with notes issued by private banks in the nineteenth century. They argue that doubts about issuers can lead to discounts from face value and waves of redemptions. They weigh three responses, including issuance through banks, full backing with safe assets and a public digital currency.",
+      "ko": "두 저자는 스테이블코인을 19세기 민간 은행이 발행한 지폐와 비교한다. 발행사에 대한 신뢰가 흔들리면 액면가보다 싸게 거래되거나 상환 요구가 한꺼번에 몰릴 수 있다고 본다. 은행을 통한 발행, 발행액만큼의 안전자산 보유, 공공 디지털화폐 도입이라는 세 방안의 장단점을 검토한다.",
       "relatedTopics": [
         "law"
       ],
@@ -737,7 +893,11 @@
         "stablecoins",
         "reserve backing",
         "sovereign digital money"
-      ]
+      ],
+      "why": {
+        "ko": "19세기 민간 은행이 발행한 지폐의 역사를 통해 스테이블코인이 액면가대로 통용되려면 무엇이 필요한지 묻는다.",
+        "en": "The history of private banknotes in the nineteenth century raises a practical question about what it takes for stablecoins to trade at face value."
+      }
     },
     {
       "topic": "defi",
@@ -745,8 +905,8 @@
       "title": "Decentralized Exchange: The Uniswap Automated Market Maker",
       "url": "https://doi.org/10.1111/jofi.13405",
       "cite": "Lehar, Alfred, and Christine Parlour. “Decentralized Exchange: The Uniswap Automated Market Maker.” <i>Journal of Finance</i> 80, no. 1 (2025): 321–74. https://doi.org/10.1111/jofi.13405.",
-      "en": "Characterizes equilibrium in Uniswap’s liquidity pools and compares this automated market maker with a centralized limit order book using all 95.8 million Uniswap interactions, showing when the AMM dominates.",
-      "ko": "유니스왑 유동성 풀의 균형을 분석하고, 9,580만 건에 이르는 유니스왑 거래 전체를 중앙화된 지정가 주문장과 비교해 자동화 마켓 메이커가 우위에 서는 조건을 밝힙니다.",
+      "en": "Uniswap uses an automated market maker (AMM) to price trades against assets held in liquidity pools. The researchers model pool equilibrium and use 95.8 million Uniswap interactions to compare the AMM with a centralised limit order book. They find no persistent arbitrage opportunities in the data and identify conditions under which the AMM performs better.",
+      "ko": "유니스왑에서는 이용자가 유동성 풀에 맡긴 자산을 바탕으로 자동화된 시장조성자(AMM)가 거래 가격을 정한다. 연구진은 유동성 풀의 균형을 모형으로 분석하고 유니스왑 이용 기록 9,580만 건을 중앙화 거래소의 지정가 주문장과 비교했다. 분석한 자료에서는 차익거래 기회가 오래 지속되지 않았으며, 연구진은 어떤 조건에서 AMM이 주문장 방식보다 유리한지 제시한다.",
       "relatedTopics": [
         "markets"
       ],
@@ -757,7 +917,11 @@
         "decentralized exchange",
         "liquidity pools",
         "limit order book"
-      ]
+      ],
+      "why": {
+        "ko": "거래 주문을 모으는 방식과 자산을 모아 두는 방식의 차이를 유니스왑의 실제 이용 기록으로 비교할 수 있다.",
+        "en": "Uniswap data make it possible to compare a market built around pooled assets with one that matches buy and sell orders."
+      }
     },
     {
       "topic": "defi",
@@ -765,8 +929,8 @@
       "title": "Anatomy of a Run: The Terra Luna Crash",
       "url": "https://doi.org/10.1016/j.jfineco.2026.104359",
       "cite": "Liu, Jiageng, Igor Makarov, and Antoinette Schoar. “Anatomy of a Run: The Terra Luna Crash.” <i>Journal of Financial Economics</i> 184 (2026): 104359. https://doi.org/10.1016/j.jfineco.2026.104359.",
-      "en": "Traces the three-day collapse of Terra in May 2022 to a run on the Anchor protocol, precipitated by concerns about sustainability rather than third-party manipulation. Wealthier, more sophisticated investors ran first and lost less.",
-      "ko": "2022년 5월 사흘 만에 500억 달러가 사라진 테라 붕괴를 앵커 프로토콜에서 일어난 뱅크런으로 분석합니다. 외부의 시세 조작보다 체계의 지속 가능성에 대한 우려가 원인이었고, 부유하고 정보가 많은 투자자가 먼저 빠져나가 손실이 적었습니다.",
+      "en": "The authors trace investor movements during the May 2022 Terra collapse using blockchain records. Heavily subsidised deposit rates drew funds into the UST stablecoin, but investors made little use of other services on Terra. With holdings concentrated among a few participants, the visible exits of large investors helped set off a wider run.",
+      "ko": "연구진은 2022년 5월 테라가 붕괴할 때 투자자들이 어떻게 자금을 옮겼는지 블록체인 기록으로 추적했다. 보조금으로 높게 유지한 예치금 금리는 스테이블코인 UST에 자금을 끌어들였지만, 투자자들은 테라의 다른 서비스를 별로 이용하지 않았다. 보유량이 소수에게 집중된 상황에서 대형 투자자들이 먼저 빠져나가는 모습이 실시간으로 드러나자 인출이 확산됐다고 분석한다.",
       "relatedTopics": [
         "monetary"
       ],
@@ -777,7 +941,11 @@
         "Anchor protocol",
         "stablecoin run",
         "bank run"
-      ]
+      ],
+      "why": {
+        "ko": "다른 투자자의 자금 이동을 실시간으로 볼 수 있다는 점이 테라의 대규모 인출 사태에 어떤 영향을 미쳤는지 짚는다.",
+        "en": "The Terra collapse shows how watching other investors withdraw in real time can accelerate a run."
+      }
     },
     {
       "topic": "monetary",
@@ -785,15 +953,19 @@
       "title": "On Money as a Medium of Exchange",
       "url": "https://doi.org/10.1086/261634",
       "cite": "Kiyotaki, Nobuhiro, and Randall Wright. “On Money as a Medium of Exchange.” <i>Journal of Political Economy</i> 97, no. 4 (1989): 927–54. https://doi.org/10.1086/261634.",
-      "en": "Models the emergence of money in an economy where trading partners meet by chance. A good can become a medium of exchange through its own characteristics and the expectation that others will accept it, and introducing fiat money can improve welfare under some conditions.",
-      "ko": "교환 상대를 우연히 만나는 경제에서 어떤 재화가 교환수단이 되는지 분석합니다. 재화의 특성과 다른 사람도 받아들일 것이라는 기대에 따라 상품화폐가 등장하며, 조건에 따라 불환화폐를 도입하면 후생이 높아질 수 있음을 보입니다.",
+      "en": "Kiyotaki and Wright model an economy where people specialise in producing and consuming different goods and meet at random to trade. A good can become money because of its own characteristics and the expectation that others will accept it later. Introducing fiat money into such a commodity-money economy can improve welfare under certain conditions.",
+      "ko": "기요타키와 라이트는 서로 다른 재화를 생산하고 소비하는 사람들이 우연히 만나 물건을 맞바꾸는 경제를 모형화했다. 어떤 재화가 화폐로 쓰일지는 재화 자체의 특성과 다음 거래 상대도 받아줄 것이라는 기대에 달려 있다. 이런 상품화폐 경제에 불환화폐를 도입하면 조건에 따라 후생이 높아질 수 있다.",
       "keywords": [
         "commodity money",
         "fiat money",
         "medium of exchange",
         "random matching",
         "monetary search theory"
-      ]
+      ],
+      "why": {
+        "ko": "사람들이 직접 쓸 일도 없는 물건을 기꺼이 대가로 받는 이유를 설명한다.",
+        "en": "The model explains why someone would accept payment in a good they have no use for."
+      }
     },
     {
       "topic": "monetary",
@@ -801,8 +973,8 @@
       "title": "Can Currency Competition Work?",
       "url": "https://doi.org/10.1016/j.jmoneco.2019.07.003",
       "cite": "Fernández-Villaverde, Jesús, and Daniel Sanches. “Can Currency Competition Work?” <i>Journal of Monetary Economics</i> 106 (2019): 1–15. https://doi.org/10.1016/j.jmoneco.2019.07.003.",
-      "en": "Models competition among privately issued fiat currencies. Prices can stabilize under certain technical conditions, while achieving an efficient allocation requires more than private issuance alone.",
-      "ko": "민간이 발행한 불환화폐가 서로 경쟁하는 상황을 모형으로 분석합니다. 기술적 조건에 따라 물가가 안정될 수 있지만, 민간 발행만으로 사회적으로 효율적인 통화 공급이 이루어지지는 않는다고 봅니다.",
+      "en": "In a model of competing private issuers, the possibility of stable prices depends on how issuance costs vary with the quantity of money produced. Even when a stable-price equilibrium exists, the value of private currencies can also follow a path towards zero. Private issuance alone does not supply the socially optimal quantity of money in this model.",
+      "ko": "민간 발행자들이 각자 화폐를 공급하며 경쟁하는 모형에서 물가가 안정될 수 있는지는 화폐 발행 비용이 발행량에 따라 어떻게 변하는지에 달려 있다. 물가가 안정되는 조건에서도 화폐 가치가 계속 떨어져 결국 0에 가까워지는 경로가 존재한다. 이 모형에서 민간 발행만으로는 사회적으로 가장 바람직한 수준의 화폐 공급을 달성하지 못한다.",
       "keywords": [
         "currency competition",
         "private money",
@@ -810,7 +982,11 @@
         "supply cap",
         "price stability",
         "Hayek"
-      ]
+      ],
+      "why": {
+        "ko": "민간 화폐가 경쟁하면 물가가 안정되고 필요한 만큼의 화폐가 공급되는지 따로 따져 본다.",
+        "en": "The study asks whether rival private currencies can both stabilise prices and supply the amount of money society needs."
+      }
     },
     {
       "topic": "monetary",
@@ -818,8 +994,8 @@
       "title": "Assessing the Impact of Central Bank Digital Currency on Private Banks",
       "url": "https://doi.org/10.1093/ej/ueaa073",
       "cite": "Andolfatto, David. “Assessing the Impact of Central Bank Digital Currency on Private Banks.” <i>The Economic Journal</i> 131, no. 634 (2021): 525–40. https://doi.org/10.1093/ej/ueaa073.",
-      "en": "Models what happens when interest-bearing central bank digital currency competes for deposits with a bank that has market power. Deposit rates can rise, while the effect on lending depends on the bank’s funding options and liquidity constraints.",
-      "ko": "시장 지배력이 있는 은행과 이자를 지급하는 중앙은행 디지털화폐(CBDC)가 예금을 두고 경쟁하는 상황을 분석합니다. 경쟁으로 예금금리가 오를 수 있고, 대출에 미치는 효과는 은행의 자금 조달 수단과 유동성 제약에 따라 달라집니다.",
+      "en": "Andolfatto studies an interest-bearing central bank digital currency (CBDC) in a market where a monopoly bank can set deposit rates. In the model, competition pushes the bank to pay higher rates, reducing profits but drawing in new depositors and encouraging saving. Bank lending does not decline and can expand in some circumstances.",
+      "ko": "예금금리를 정할 힘을 가진 독점 은행이 이자를 주는 중앙은행 디지털화폐(CBDC)와 경쟁하는 상황을 분석한다. 모형에서 은행은 예금금리를 높여 이익이 줄지만, 은행을 이용하는 사람이 늘고 저축 수요가 커지면서 예금은 증가한다. 은행 대출은 줄지 않으며 조건에 따라 늘어날 수도 있다.",
       "keywords": [
         "CBDC",
         "central bank digital currency",
@@ -827,7 +1003,11 @@
         "deposit competition",
         "bank lending",
         "bank market power"
-      ]
+      ],
+      "why": {
+        "ko": "중앙은행 디지털화폐가 예금과 경쟁할 때 오히려 은행 예금이 늘어날 수 있는 이유를 보여 준다.",
+        "en": "The analysis explains how competition from a central bank digital currency could leave banks with more deposits."
+      }
     },
     {
       "topic": "monetary",
@@ -835,8 +1015,8 @@
       "title": "Stablecoin Runs and the Centralization of Arbitrage",
       "url": "https://doi.org/10.1093/rfs/hhag072",
       "cite": "Ma, Yiming, Yao Zeng, and Anthony Lee Zhang. “Stablecoin Runs and the Centralization of Arbitrage.” <i>The Review of Financial Studies</i>, advance online publication, September 3, 2026. https://doi.org/10.1093/rfs/hhag072.",
-      "en": "More efficient arbitrage keeps a stablecoin’s secondary-market price closer to one dollar. It also reduces the price impact of selling, which can give investors a greater incentive to sell early and raise the risk of a run. The paper explains why issuers restrict direct redemption to a limited set of arbitrageurs as a trade-off between price stability and run risk.",
-      "ko": "차익거래가 원활하면 스테이블코인의 유통가격은 1달러에 가까워집니다. 동시에 매도에 따른 가격 하락폭이 줄어 투자자가 먼저 팔 유인이 커지고, 대량 상환 위험도 높아질 수 있습니다. 논문은 발행사가 직접 상환을 요청할 수 있는 차익거래자 수를 제한하는 이유를 가격 안정과 대량 상환 위험 사이의 절충으로 설명합니다.",
+      "en": "The researchers find that a small group of traders handles much of the direct redemption of stablecoins for cash. Efficient arbitrage keeps prices close to one dollar but also lets investors sell large amounts with less impact on the price, making an early exit more attractive. The authors argue that this tension between price stability and run risk helps explain why issuers restrict access to direct redemption.",
+      "ko": "연구진은 발행사에 스테이블코인을 직접 돌려주고 현금을 받는 차익거래가 소수의 거래자에게 집중된 현상에 주목한다. 차익거래가 원활하면 시장가격이 1달러에 가까워지지만, 투자자가 대량으로 팔 때도 가격이 덜 떨어져 먼저 매도할 유인이 커진다. 저자들은 대량 상환 위험을 낮추려는 발행사가 가격 안정을 일부 희생하면서도 직접 상환을 소수에게만 허용할 수 있다고 본다.",
       "keywords": [
         "stablecoin",
         "redemption",
@@ -847,7 +1027,11 @@
       ],
       "relatedTopics": [
         "markets"
-      ]
+      ],
+      "why": {
+        "ko": "스테이블코인 가격이 1달러에 가깝게 유지돼도 대량 상환 위험이 커질 수 있는 이유를 설명한다.",
+        "en": "The study explains why a stablecoin can trade closer to one dollar yet become more vulnerable to a run."
+      }
     },
     {
       "topic": "law",
@@ -855,8 +1039,8 @@
       "title": "Trust, but Verify: Why the Blockchain Needs the Law",
       "url": "https://doi.org/10.15779/Z38H41JM9N",
       "cite": "Werbach, Kevin. “Trust, but Verify: Why the Blockchain Needs the Law.” <i>Berkeley Technology Law Journal</i> 33, no. 2 (2018): 487–550. https://doi.org/10.15779/Z38H41JM9N.",
-      "en": "Examines how blockchain systems can complement or sometimes replace legal enforcement. It argues that effective governance and legal institutions are needed to resolve disputes and manage risks that code leaves unaddressed.",
-      "ko": "블록체인의 규칙이 계약 이행과 거래 검증에서 법적 집행을 어떻게 보완하거나 대신하는지 살펴봅니다. 코드로 해결하기 어려운 분쟁과 위험까지 다루려면 거버넌스와 법적 제도가 필요하다고 봅니다.",
+      "en": "Werbach examines the split in the Ethereum community over whether to reverse a withdrawal that The DAO’s code permitted. Blockchain rules can support or sometimes replace legal enforcement, but who decides disputes and by what process still matters. He also warns that imposing rigid legal obligations too early could hinder innovation.",
+      "ko": "워바흐는 더 다오에서 프로그램이 허용한 자금 인출을 되돌릴지를 놓고 이더리움 공동체가 갈라진 사례를 분석한다. 블록체인 규칙이 법적 집행을 보완하거나 일부 대신할 수 있지만, 분쟁이 생겼을 때 누가 어떤 절차로 결정할지는 여전히 중요하다고 본다. 법적 의무를 너무 일찍 경직된 형태로 부과하면 기술 혁신을 가로막을 수 있다는 점도 지적한다.",
       "keywords": [
         "blockchain governance",
         "legal enforcement",
@@ -864,7 +1048,11 @@
         "trust",
         "dispute resolution",
         "regulation"
-      ]
+      ],
+      "why": {
+        "ko": "코드가 허용한 거래를 참여자들이 도난으로 본 더 다오(The DAO) 사건에서 블록체인 규칙의 한계를 짚는다.",
+        "en": "The DAO dispute tests the limits of blockchain rules when participants regard a transfer permitted by code as theft."
+      }
     },
     {
       "topic": "law",
@@ -872,8 +1060,8 @@
       "title": "Regulation (EU) 2023/1114 on Markets in Crypto-assets (MiCA)",
       "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj",
       "cite": "European Parliament and Council of the European Union. Regulation (EU) 2023/1114 of 31 May 2023 on Markets in Crypto-assets. <i>Official Journal of the European Union</i> L 150 (June 9, 2023): 40–205. https://eur-lex.europa.eu/eli/reg/2023/1114/oj.",
-      "en": "The European Union’s Markets in Crypto-assets Regulation (MiCA) sets rules for public offerings and admission to trading, including disclosure and requirements for asset-referenced and e-money tokens. It also governs the authorization of crypto-asset service providers and the prevention of market abuse.",
-      "ko": "유럽연합의 가상자산시장규정(MiCA) 원문입니다. 가상자산의 공개 모집과 거래소 상장, 자산준거토큰·전자화폐토큰 발행, 가상자산사업자 인가, 시장 남용 방지에 관한 규칙을 정합니다.",
+      "en": "The EU’s 2023 Markets in Crypto-assets Regulation (MiCA) sets disclosure rules for issuance, public offers and admission to trading, distinguishing asset-referenced tokens, e-money tokens and other crypto-assets. It also covers service provider authorisation and supervision, client protection, insider dealing and market manipulation. As adopted, it set 30 June 2024 as the application date for Titles III and IV on the two named token categories, with 30 December 2024 as the general application date.",
+      "ko": "유럽연합이 2023년 제정한 가상자산시장규정(MiCA)은 자산준거토큰, 전자화폐토큰, 그 밖의 가상자산을 구분해 발행·공모·거래 허용에 관한 공시 요건을 정했다. 가상자산 서비스 제공자의 인가와 감독, 고객 보호, 내부자 거래와 시세 조종 방지도 다룬다. 제정본은 일반 적용일을 2024년 12월 30일로 정하고, 자산준거토큰과 전자화폐토큰을 다룬 제3편과 제4편은 같은 해 6월 30일부터 앞서 적용하도록 했다.",
       "type": "legislation",
       "keywords": [
         "MiCA",
@@ -891,7 +1079,11 @@
         "MiCA",
         "가상자산시장규정",
         "미카"
-      ]
+      ],
+      "why": {
+        "ko": "가상자산을 발행하는 곳과 거래를 중개하는 곳에 유럽연합이 어떤 책임을 각각 부여했는지 확인할 수 있다.",
+        "en": "The regulation distinguishes the responsibilities of crypto-asset issuers from those of firms that facilitate trading in the EU."
+      }
     },
     {
       "topic": "law",
@@ -901,8 +1093,8 @@
       "language": "ko",
       "url": "https://doi.org/10.17251/legal.2024.36.3.297",
       "cite": "남유선·이대훈. “가상자산 이용자 보호법의 한계와 새로운 가상자산기본법 제정 방안.” <i>법학논총</i> 36, 제3호 (2024): 297–365. https://doi.org/10.17251/legal.2024.36.3.297.",
-      "en": "Examines gaps in Korea’s virtual asset user protection law by drawing on Korean capital markets law and the EU’s MiCA. It proposes how a comprehensive law could classify assets, regulate issuance and disclosure, and define service providers’ duties to users.",
-      "ko": "국내 자본시장법과 EU의 MiCA를 바탕으로 가상자산 이용자 보호법의 한계를 검토합니다. 가상자산 유형과 발행·공시 기준, 이해상충 관리 등 사업자의 이용자 보호 의무를 담은 기본법의 방향을 제안합니다.",
+      "en": "In 2024, Nam and Lee drew on Korea’s Capital Markets Act and the EU’s MiCA to propose a framework law covering crypto-asset issuance and disclosure. They recommend strict issuer and disclosure requirements for tokens designed to hold a stable value and indirect oversight through exchanges for assets without a central issuer, such as bitcoin. They also propose duties for service providers to explain products and manage conflicts of interest.",
+      "ko": "남유선과 이대훈은 2024년 국내 자본시장법과 유럽연합의 가상자산시장규정(MiCA)을 비교해 가상자산의 발행과 공시를 포괄할 기본법을 제안했다. 가치안정형 가상자산에는 엄격한 발행인 자격과 공시 기준을 두고, 비트코인처럼 발행 주체가 없는 자산은 거래소를 통해 간접 규제하자는 구상이다. 사업자에게는 상품을 설명하고 이해상충을 관리할 의무를 부과하자고 제안했다.",
       "keywords": [
         "virtual asset user protection",
         "Korea",
@@ -910,7 +1102,11 @@
         "MiCA",
         "token disclosure",
         "conflicts of interest"
-      ]
+      ],
+      "why": {
+        "ko": "비트코인처럼 발행사가 없는 자산을 규제할 때 거래소가 왜 중요한지 보여 준다.",
+        "en": "The proposal shows why exchanges matter for the oversight of assets without a central issuer, such as bitcoin."
+      }
     },
     {
       "topic": "law",
@@ -918,8 +1114,8 @@
       "title": "A Fistful of Bitcoins: Characterizing Payments Among Men with No Names",
       "url": "https://doi.org/10.1145/2504730.2504747",
       "cite": "Meiklejohn, Sarah, Marjori Pomarole, Grant Jordan, Kirill Levchenko, Damon McCoy, Geoffrey M. Voelker, and Stefan Savage. “A Fistful of Bitcoins: Characterizing Payments Among Men with No Names.” In <i>Proceedings of the 2013 Conference on Internet Measurement Conference</i>, 127–40. Association for Computing Machinery, 2013. https://doi.org/10.1145/2504730.2504747.",
-      "en": "Examines how far researchers can identify participants in pseudonymous Bitcoin transactions. By grouping addresses likely controlled by the same entity and comparing them with transactions the researchers conducted, the study linked some address clusters to real services.",
-      "ko": "공개 장부에 가명으로 기록된 비트코인 거래에서 거래 주체를 어디까지 알아낼 수 있는지 살펴봅니다. 같은 주체가 통제하는 것으로 추정되는 주소를 묶고 연구진이 직접 수행한 거래와 대조해, 일부 주소 묶음을 거래소 등 실제 서비스와 연결할 수 있음을 보입니다.",
+      "en": "The authors grouped Bitcoin addresses likely to be under common control and compared them with services they had used in test transactions. They could trace some funds to specific exchanges. An exchange can hold funds for many customers, so its addresses alone do not identify the individual customer.",
+      "ko": "연구진은 한 주체가 관리하는 것으로 추정되는 비트코인 주소들을 묶고, 직접 거래해 확인한 서비스와 대조했다. 이를 통해 일부 자금이 어느 거래소로 흘러갔는지 파악할 수 있었다. 다만 여러 이용자의 자금을 한곳에서 관리하는 거래소의 주소만으로는 개인의 신원을 알기 어렵다.",
       "keywords": [
         "Bitcoin transaction tracing",
         "address clustering",
@@ -929,7 +1125,11 @@
       ],
       "relatedTopics": [
         "protocol"
-      ]
+      ],
+      "why": {
+        "ko": "비트코인 거래가 어느 거래소로 향했는지 알아도 이용자의 신원까지 밝히기 어려운 이유를 설명한다.",
+        "en": "The study shows why identifying an exchange in Bitcoin records is a different task from identifying its customers."
+      }
     },
     {
       "topic": "markets",
@@ -937,15 +1137,19 @@
       "title": "The Economics of BitCoin Price Formation",
       "url": "https://doi.org/10.1080/00036846.2015.1109038",
       "cite": "Ciaian, Pavel, Miroslava Rajcaniova, and d’Artis Kancs. “The Economics of BitCoin Price Formation.” <i>Applied Economics</i> 48, no. 19 (2016): 1799–1815. https://doi.org/10.1080/00036846.2015.1109038.",
-      "en": "Uses five years of daily data to estimate how market supply and demand, as well as investor and user interest in Bitcoin, contribute to its price. The strength of those relationships changes over time.",
-      "ko": "5년간의 일별 자료를 이용해 비트코인 가격이 시장의 수급과 투자자·이용자의 관심에 어떻게 반응하는지 살핍니다. 각 요인이 가격에 미치는 영향은 시기에 따라 달라졌습니다.",
+      "en": "The authors analyzed five years of daily data from Bitcoin’s early market. Investor and user interest, along with supply and demand, had a statistically significant relationship with price. The relationship changed over time.",
+      "ko": "초기 비트코인 시장의 일별 자료 5년 치를 이용해 가격 변동과 관련된 요인을 분석했다. 수요와 공급뿐 아니라 투자자와 이용자의 관심도 가격과 통계적으로 유의한 관계가 있었고, 그 관계는 시기에 따라 달라졌다.",
       "keywords": [
         "bitcoin price formation",
         "supply and demand",
         "exchange rates",
         "investor attention",
         "time-series analysis"
-      ]
+      ],
+      "why": {
+        "ko": "비트코인 초기에 사람들의 관심과 가격이 어떤 관계였는지 시기별로 비교할 수 있다.",
+        "en": "Readers can compare how public interest and Bitcoin prices moved together as the early market developed."
+      }
     },
     {
       "topic": "markets",
@@ -953,15 +1157,19 @@
       "title": "Price Discovery in Bitcoin: The Impact of Unregulated Markets",
       "url": "https://doi.org/10.1016/j.jfs.2020.100776",
       "cite": "Alexander, Carol, and Daniel F. Heck. “Price Discovery in Bitcoin: The Impact of Unregulated Markets.” <i>Journal of Financial Stability</i> 50 (2020): 100776. https://doi.org/10.1016/j.jfs.2020.100776.",
-      "en": "Compares minute-by-minute prices across Bitcoin spot, futures, and perpetual swap markets to see where new information is reflected first. In the sample, derivatives traded on unregulated exchanges led the other markets.",
-      "ko": "비트코인 현물·선물·무기한계약의 분 단위 가격을 비교해 새 정보가 어느 시장에 먼저 반영되는지 살핍니다. 분석 표본에서는 비규제 거래소의 파생상품 가격이 다른 시장보다 먼저 움직였습니다.",
+      "en": "The authors compared minute-by-minute prices across 21 Bitcoin markets, including spot, futures and perpetual contracts. Four derivatives on Huobi, OKEx and BitMEX, which the study classified as unregulated at the time, led price discovery in the sample. Chicago Mercantile Exchange futures and US spot markets generally followed.",
+      "ko": "연구진은 비트코인 현물과 선물, 만기가 없는 무기한 계약 등 21개 시장의 가격을 분 단위로 비교했다. 조사 기간에는 당시 비규제 시장으로 분류한 후오비·오케이엑스·비트멕스의 파생상품 네 종이 가격 변화를 주도했다. 시카고상업거래소의 선물과 미국 현물 시장은 대체로 그 뒤를 따랐다.",
       "keywords": [
         "price discovery",
         "bitcoin futures",
         "perpetual swaps",
         "spot markets",
         "market microstructure"
-      ]
+      ],
+      "why": {
+        "ko": "비트코인 가격에 새 정보가 가장 먼저 반영된 시장이 어디였는지 알 수 있다.",
+        "en": "The study identifies which Bitcoin markets were first to reflect new information in prices."
+      }
     },
     {
       "topic": "markets",
@@ -969,8 +1177,8 @@
       "title": "Common Risk Factors in Cryptocurrency",
       "url": "https://doi.org/10.1111/jofi.13119",
       "cite": "Liu, Yukun, Aleh Tsyvinski, and Xi Wu. “Common Risk Factors in Cryptocurrency.” <i>Journal of Finance</i> 77, no. 2 (2022): 1133–1177. https://doi.org/10.1111/jofi.13119.",
-      "en": "Tests whether market-wide returns, size, and momentum explain differences in expected returns across cryptocurrencies. It finds that these three factors account for the returns of strategies based on a broader set of asset characteristics.",
-      "ko": "시장 전체의 수익률, 자산 규모, 모멘텀이 암호화폐 종목별 기대수익률의 차이를 설명하는지 검증합니다. 이 세 요인이 다양한 종목 특성을 바탕으로 구성한 투자전략의 수익률도 설명한다고 보고합니다.",
+      "en": "The authors tested whether indicators used to study stock returns also apply to cryptocurrencies. Three factors accounted for differences in expected returns across cryptocurrencies in the sample. They were the market return, market capitalization and momentum, the tendency for recent relative performance to persist.",
+      "ko": "연구진은 주식 수익률을 설명하는 데 쓰이는 지표를 암호화폐 시장에 적용했다. 암호화폐별 기대수익률 차이는 시장 전체의 수익률, 개별 암호화폐의 시가총액, 모멘텀으로 설명할 수 있었다. 모멘텀은 최근 수익률이 다른 자산보다 높거나 낮았던 흐름이 이어지는 경향을 뜻한다.",
       "keywords": [
         "cryptocurrency asset pricing",
         "risk factors",
@@ -978,7 +1186,11 @@
         "size factor",
         "momentum",
         "cross-sectional returns"
-      ]
+      ],
+      "why": {
+        "ko": "여러 암호화폐의 수익률 차이를 설명하는 세 가지 공통 요인을 짚어 준다.",
+        "en": "The paper identifies three factors that help explain why expected returns differ across cryptocurrencies."
+      }
     },
     {
       "topic": "markets",
@@ -986,8 +1198,8 @@
       "title": "Crypto Wash Trading",
       "url": "https://doi.org/10.1287/mnsc.2021.02709",
       "cite": "Cong, Lin William, Xi Li, Ke Tang, and Yang Yang. “Crypto Wash Trading.” <i>Management Science</i> 69, no. 11 (2023): 6427–6454. https://doi.org/10.1287/mnsc.2021.02709.",
-      "en": "Estimates the scale of wash trading from transaction data across 29 centralized crypto exchanges. It shows how manufactured trades can inflate reported volume and distort comparisons between exchanges.",
-      "ko": "중앙화 가상자산 거래소 29곳의 거래 자료를 바탕으로 자전거래 규모를 추정합니다. 허위 거래가 공시 거래량을 부풀리고 거래소 간 비교를 왜곡할 수 있음을 보여 줍니다.",
+      "en": "The authors analyzed trade size distributions on 29 centralized exchanges to estimate how much volume came from wash trading, in which a party trades with itself. Among exchanges classified as unregulated in the sample, the estimated share of reported volume due to wash trading averaged over 70%.",
+      "ko": "연구진은 중앙화 거래소 29곳의 거래 규모 분포를 분석해 같은 주체가 사고팔며 거래량을 부풀리는 자전거래를 추정했다. 표본 중 비규제 거래소들이 발표한 거래량에서 자전거래가 차지한 비율은 평균 70%를 넘었다.",
       "keywords": [
         "wash trading",
         "crypto exchanges",
@@ -997,7 +1209,11 @@
       ],
       "relatedTopics": [
         "law"
-      ]
+      ],
+      "why": {
+        "ko": "거래소가 발표한 거래량만 보고 시장의 활기를 판단하면 왜 오해하기 쉬운지 보여 준다.",
+        "en": "The study shows why reported trading volume can give a misleading impression of market activity."
+      }
     },
     {
       "topic": "defi",
@@ -1005,8 +1221,8 @@
       "title": "SoK: Decentralized Exchanges (DEX) with Automated Market Maker (AMM) Protocols",
       "url": "https://doi.org/10.1145/3570639",
       "cite": "Xu, Jiahua, Krzysztof Paruch, Simon Cousaert, and Yebo Feng. “SoK: Decentralized Exchanges (DEX) with Automated Market Maker (AMM) Protocols.” <i>ACM Computing Surveys</i> 55, no. 11 (2023), article 238. https://doi.org/10.1145/3570639.",
-      "en": "Surveys decentralized exchanges that use automated market makers and compares how different designs set prices and execute swaps. It also explains the trade-offs that traders and liquidity providers face under those designs.",
-      "ko": "자동화 시장조성자를 쓰는 여러 탈중앙화 거래소를 살펴보고, 설계에 따라 교환 가격이 결정되고 거래가 체결되는 방식이 어떻게 달라지는지 비교합니다. 거래자와 유동성 공급자가 각 구조에서 겪는 비용과 위험도 다룹니다.",
+      "en": "On an exchange with an automated market maker (AMM), traders swap assets against a shared pool according to a pricing rule. The authors compare how different designs affect the gap between quoted and executed prices. They also examine when liquidity providers’ holdings, before fee income, may be worth less than if they had simply held the original assets.",
+      "ko": "자동화된 시장조성자(AMM)를 쓰는 거래소에서는 이용자들이 모아 둔 자산을 정해진 가격 규칙에 따라 교환한다. 연구진은 설계에 따라 거래자가 예상한 가격과 실제 체결 가격이 얼마나 달라지는지 비교했다. 또 수수료 수입을 제외할 때, 어떤 조건에서 거래소에 맡긴 자산의 가치가 그대로 보유했을 때보다 낮아지는지 살폈다.",
       "keywords": [
         "decentralized exchange",
         "DEX",
@@ -1017,7 +1233,11 @@
       ],
       "relatedTopics": [
         "markets"
-      ]
+      ],
+      "why": {
+        "ko": "탈중앙화 거래소의 가격 규칙이 거래자와 자산을 맡긴 사람에게 각각 어떤 영향을 미치는지 보여 준다.",
+        "en": "This survey compares what different pricing rules can cost traders and the people who supply assets to decentralized exchanges."
+      }
     },
     {
       "topic": "defi",
@@ -1025,8 +1245,8 @@
       "title": "Why DeFi Lending? Evidence from Aave V2",
       "url": "https://doi.org/10.1016/j.jfi.2025.101166",
       "cite": "Cornelli, Giulio, Leonardo Gambacorta, Rodney Garratt, and Alessio Reghezza. “Why DeFi Lending? Evidence from Aave V2.” <i>Journal of Financial Intermediation</i> 63 (2025): 101166. https://doi.org/10.1016/j.jfi.2025.101166.",
-      "en": "Uses individual transactions from Aave V2 to compare why users supply liquidity and why they borrow. Yield is the main motive for supplying liquidity, while borrowing is associated with speculation and, for some larger users, influence over governance.",
-      "ko": "아베(Aave) V2의 거래별 데이터를 이용해 이용자가 자산을 예치하는 이유와 대출을 받는 이유를 비교합니다. 예치는 주로 이자 수익과 연관됐고, 차입에는 투자 목적과 일부 대형 이용자의 거버넌스 영향력 확보 동기가 나타났습니다.",
+      "en": "The authors used transaction records from Aave V2 to infer why people supplied and borrowed assets. Earning interest was particularly important to smaller suppliers. Borrowers appeared mainly interested in profiting from price movements, although larger users were more likely than smaller ones to borrow to increase their voting power.",
+      "ko": "연구진은 아베(Aave) V2의 거래 기록에서 이용자가 자산을 맡기거나 빌리는 동기를 추정했다. 자산을 맡길 때는 특히 소액 이용자에게 이자 수익이 중요했다. 빌릴 때는 가격 변동을 이용해 수익을 얻으려는 동기가 두드러졌고, 대규모 이용자는 다른 이용자보다 투표권을 늘리려는 경향이 강했다.",
       "keywords": [
         "Aave V2",
         "DeFi lending",
@@ -1034,7 +1254,11 @@
         "collateralized borrowing",
         "search for yield",
         "protocol governance"
-      ]
+      ],
+      "why": {
+        "ko": "같은 대출 서비스에서 자산을 맡기는 사람과 빌리는 사람이 각각 무엇을 기대하는지 살펴본다.",
+        "en": "The study asks what attracts suppliers and borrowers to the same decentralized lending platform."
+      }
     },
     {
       "topic": "defi",
@@ -1042,8 +1266,8 @@
       "title": "Liquidations: DeFi on a Knife-Edge",
       "url": "https://doi.org/10.1007/978-3-662-64331-0_24",
       "cite": "Perez, Daniel, Sam M. Werner, Jiahua Xu, and Benjamin Livshits. “Liquidations: DeFi on a Knife-Edge.” In <i>Financial Cryptography and Data Security</i>, 457–476. Lecture Notes in Computer Science 12675. Springer, 2021. https://doi.org/10.1007/978-3-662-64331-0_24.",
-      "en": "Analyzes Compound’s transaction history to show how collateral price changes and incentive design affect liquidation risk. It also examines how quickly eligible positions are liquidated.",
-      "ko": "컴파운드(Compound)의 실제 거래 기록으로 담보 가격 변화와 보상 설계가 청산 위험에 미치는 영향을 분석합니다. 청산 조건에 해당하는 대출이 얼마나 빠르게 정리되는지도 살핍니다.",
+      "en": "Using data from May 2019 to September 2020, the authors compared when loans on Compound first fell below their collateral requirements with when liquidation took place. The share of liquidations executed in the very block in which the loan first became eligible rose from about 26% in 2019 to about 70% in 2020.",
+      "ko": "연구진은 2019년 5월부터 2020년 9월까지 탈중앙화 대출 서비스 컴파운드에서 담보 가치가 기준에 못 미치게 된 시점과 담보가 실제로 처분된 시점을 비교했다. 청산 조건을 충족한 첫 블록에서 곧바로 청산이 이뤄진 비율은 2019년 약 26%에서 2020년 약 70%로 높아졌다.",
       "keywords": [
         "Compound",
         "DeFi lending",
@@ -1051,7 +1275,11 @@
         "overcollateralization",
         "collateral risk",
         "liquidator incentives"
-      ]
+      ],
+      "why": {
+        "ko": "담보 가치가 기준 아래로 떨어진 뒤 실제 청산까지 얼마나 여유가 있었는지 보여 준다.",
+        "en": "The study measures how much time borrowers had before liquidation once their collateral fell below the required threshold."
+      }
     },
     {
       "topic": "defi",
@@ -1059,8 +1287,8 @@
       "title": "Empirical Evidence on the Ownership and Liquidity of Real Estate Tokens",
       "url": "https://doi.org/10.1186/s40854-022-00427-5",
       "cite": "Swinkels, Laurens. “Empirical Evidence on the Ownership and Liquidity of Real Estate Tokens.” <i>Financial Innovation</i> 9, no. 1 (2023), article 45. https://doi.org/10.1186/s40854-022-00427-5.",
-      "en": "Examines tokenized ownership of 58 residential rental properties in the United States. It documents how fractional holdings are distributed and how often the tokens change hands.",
-      "ko": "미국 임대주택 58곳의 토큰화 사례에서 주택 소유권을 나눈 토큰이 투자자 사이에 어떻게 분포하는지 조사합니다. 이 토큰이 실제로 얼마나 자주 거래되는지도 살핍니다.",
+      "en": "The study examined RealT tokens representing shares in 58 US rental properties. In March 2021, the median property had 254 token holders. Among properties with usable trading histories, average monthly token turnover fell from about 15% in the first half of the observation period to about 5% in the second.",
+      "ko": "미국 임대주택 58채의 지분을 나타내는 리얼티(RealT) 토큰을 분석했다. 2021년 3월 기준 주택 한 채당 토큰 보유자 수의 중앙값은 254명이었다. 거래 이력을 분석할 수 있는 주택에서 월평균 토큰 회전율은 관찰 기간 전반부 약 15%에서 후반부 약 5%로 낮아졌다.",
       "keywords": [
         "real estate tokenization",
         "real-world assets",
@@ -1070,7 +1298,11 @@
       ],
       "relatedTopics": [
         "markets"
-      ]
+      ],
+      "why": {
+        "ko": "한 채의 집을 여러 사람이 나눠 보유할 때 그 지분이 얼마나 자주 거래되는지 보여 준다.",
+        "en": "The study looks beyond the number of co-owners to ask how often tokenized shares in a home actually change hands."
+      }
     }
   ]
 }
