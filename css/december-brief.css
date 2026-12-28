@@ -250,3 +250,21 @@
   .rb-top,.rb-diagram,.rb-point,.rb-nextbox {break-inside:avoid}
   .rb-pdf,.rb-jump {display:none}
 }
+
+/* Three separate arguments with links to the corresponding edition. */
+.rb-views {margin:0; padding:0 0 0 1.45em; list-style:decimal}
+.rb-views li {padding-left:.16em}
+.rb-views li + li {margin-top:16px}
+.rb-views li::marker {font-weight:720; color:var(--ink); font-variant-numeric:tabular-nums}
+.rb-view-head {display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:2px}
+.rb-view-head strong {font-weight:690; line-height:1.38}
+.rb-pages {display:inline-flex; flex:none; gap:12px; font-size:14px; font-weight:520; letter-spacing:0; line-height:1.5}
+.rb-pages a {display:inline-flex; align-items:center; gap:2px; color:#45586a; white-space:nowrap; padding:6px 0; margin:-6px 0; text-decoration:underline; text-underline-offset:3px}
+.rb-pages a:hover {color:var(--ink); text-decoration-thickness:2px}
+@media(max-width:740px) {
+  .rb-views {padding-left:1.3em; margin-top:7px}
+  .rb-views li {padding-left:.08em}
+  .rb-view-head {gap:8px; margin-bottom:4px}
+  .rb-pages {font-size:13px}
+  .rb-pages a {padding:8px 0; margin:-8px 0}
+}
