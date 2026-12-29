@@ -2,6 +2,7 @@
 """Apply repeatable metadata, performance, and accessibility improvements to static pages."""
 from __future__ import annotations
 
+import argparse
 import html
 import json
 import re
@@ -116,9 +117,8 @@ def add_article_schema(text: str, path: Path, lang: str) -> str:
     return text.replace("</head>", script + "</head>", 1)
 
 
-def process(path: Path) -> bool:
-    text = path.read_text(encoding="utf-8")
-    original = text
+def prepare_html(path: Path, text: str) -> str:
+    """Compute the deployable source without writing during publication checks."""
     lang_match = re.search(r'<html[^>]+lang="([^"]+)"', text, re.I)
     lang = lang_match.group(1).lower() if lang_match else ("ko" if "ko" in path.relative_to(ROOT).parts else "en")
     is_home = path.name == "index.html" and path.parent in {ROOT, ROOT / "ko"}
@@ -179,20 +179,34 @@ def process(path: Path) -> bool:
     if path.parent in {ROOT / "articles", ROOT / "ko" / "articles"}:
         text = add_article_schema(text, path, lang)
 
-    if text != original:
-        path.write_text(text, encoding="utf-8", newline="\n")
-        return True
-    return False
+    return text
 
 
-def main() -> None:
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true",
+                        help="List pages needing preparation without modifying them. Exit 1 if any differ.")
+    args = parser.parse_args()
     changed = 0
     for path in sorted(ROOT.rglob("*.html")):
-        if any(part in {".git", "node_modules"} for part in path.parts):
+        relative = path.relative_to(ROOT)
+        if any(part in {".git", "node_modules"} for part in relative.parts):
             continue
-        changed += int(process(path))
+        original = path.read_text(encoding="utf-8")
+        prepared = prepare_html(path, original)
+        if prepared == original:
+            continue
+        changed += 1
+        if args.check:
+            print(f"Needs preparation: {relative.as_posix()}")
+        else:
+            path.write_text(prepared, encoding="utf-8", newline="\n")
+    if args.check:
+        print(f"{changed} HTML files need preparation")
+        return int(changed > 0)
     print(f"Prepared {changed} HTML files")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

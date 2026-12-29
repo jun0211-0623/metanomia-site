@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+import runpy
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
@@ -74,12 +75,18 @@ def serve(base: Path) -> Path:
 def main() -> int:
     errors: list[str] = []
     warnings: list[str] = []
+    # The publication commands already run this audit before staging files.
+    # Reuse the CI transform in memory so validation never rewrites unrelated pages.
+    prepare_html = runpy.run_path(str(ROOT / "scripts" / "prepare-site.py"))["prepare_html"]
     pages = sorted(ROOT.rglob("*.html"))
     for page in pages:
-        if any(part in {".git", "node_modules"} for part in page.parts):
+        if any(part in {".git", "node_modules"} for part in page.relative_to(ROOT).parts):
             continue
         relative = page.relative_to(ROOT).as_posix()
         source = page.read_text(encoding="utf-8")
+        if prepare_html(page, source) != source:
+            errors.append(f"{relative}: site preparation would change this page. "
+                          "Run python -B scripts/prepare-site.py and review the diff before committing.")
         parser = PageParser()
         try:
             parser.feed(source)
