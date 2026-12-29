@@ -21,8 +21,10 @@ test("Home links and the no-script news edition keep their language after the de
   for (const name of ["index.html", "ko/index.html", "about.html", "ko/about.html"]) {
     writeFileSync(join(dir, name), read(name));
   }
-  writeFileSync(join(dir, "absolute.html"), read("about.html").replace(
-    /class="cat-back" href="[^"]+"/, 'class="cat-back" href="https://metanomia.org/#newsletter"'));
+  for (const [file, href] of [["absolute.html", "https://metanomia.org/#newsletter"], ["relative.html", "/"]]) {
+    writeFileSync(join(dir, file), read("about.html").replace('<main id="main-content">',
+      '<main id="main-content"><a class="cat-back" href="' + href + '">Back to Home</a>'));
+  }
   mkdirSync(join(dir, "data"));
   const build = () => execFileSync(process.execPath,
     [fileURLToPath(new URL("scripts/prepare-home-routes.mjs", root))], { cwd: dir });
@@ -54,13 +56,24 @@ test("Home links and the no-script news edition keep their language after the de
   build();
   check("ko/index.html", "ko", ["new", "a"]);
   check("en.html", "en", ["new", "a"]);
-  for (const [name, target] of [["about.html", "/en"], ["ko/about.html", "/ko"], ["absolute.html", "/en#newsletter"]]) {
+  for (const [name, target] of [["about.html", "/en"], ["ko/about.html", "/ko"]]) {
+    const page = readFileSync(join(dir, name), "utf8");
+    assert.ok(page.includes('class="c3-brand" href="' + target + '"'), name);
+    assert.equal(page.split('id="fix"').length - 1, 1, name);
+    assert.ok(page.includes('href="mailto:libertas.hson@gmail.com?subject='), name);
+  }
+  for (const [name, target] of [["relative.html", "/en"], ["absolute.html", "/en#newsletter"]]) {
     assert.ok(readFileSync(join(dir, name), "utf8").includes('class="cat-back" href="' + target + '"'), name);
   }
 });
 
 for (const prefix of ["ko/", ""]) {
   const home = read(prefix + "index.html");
+  test("Report correction link points to the matching overview for /" + prefix, () => {
+    const links = home.match(footer)[0];
+    assert.equal(links.split('href="/' + prefix + 'about#fix"').length - 1, 1);
+    assert.ok(links.includes('href="mailto:libertas.hson@gmail.com"'));
+  });
   const pages = [
     "about.html", "members.html", "contact.html", "publications.html", "papers.html",
     "archive.html", "crypto-news.html", "crypto-news-detail.html",

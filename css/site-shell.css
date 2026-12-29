@@ -171,3 +171,21 @@ footer.c3-footer a:focus-visible {outline:2px solid var(--lime);outline-offset:3
   footer.c3-footer .legal>span {width:100%}
   footer.c3-footer .legal a {min-height:34px;display:flex;align-items:center;gap:3px}
 }
+
+/* Institutional contact and report corrections shared by public pages. */
+footer.c3-footer .newfoot {
+  border-top:1px solid #373a37; display:flex; flex-wrap:wrap; gap:7px 28px;
+  padding:22px 0; align-items:center; color:#ebede5; font-size:16px; font-weight:530;
+}
+footer.c3-footer .newfoot > .jump {
+  display:inline-flex; align-items:center; gap:12px; color:var(--lime);
+  font-size:15px; font-weight:645; min-height:44px; margin-left:auto;
+}
+footer.c3-footer .newfoot > .jump svg { transform:rotate(-90deg) }
+footer.c3-footer .newfoot > a[href^="mailto:"] {
+  text-decoration:underline; text-underline-offset:4px; letter-spacing:0;
+}
+@media (max-width:840px) {
+  footer.c3-footer .newfoot { align-items:flex-start; flex-direction:column; padding:20px 0 }
+  footer.c3-footer .newfoot > .jump { margin-left:0 }
+}

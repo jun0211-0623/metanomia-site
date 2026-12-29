@@ -1,0 +1,122 @@
+/* Institutional overview and report corrections. */
+html { scroll-padding-top:92px }
+html[lang=en] .institute { word-break:normal; letter-spacing:-.012em }
+html[lang=en] .institute :is(h1,h2,h3,.deck) { letter-spacing:-.035em; text-wrap:balance }
+.institute { --paper:#f4f5ef; --acid:#c8ff34; --key:#141714; --dust:#565d51; --edge:#d2d6ce; color:var(--key); letter-spacing:-.024em; word-break:keep-all; overflow-wrap:anywhere; font-weight:450; line-height:1.72; font-size:18px }
+.institute :is(section,h1,h2,h3,p,dl,dd,dt,ol,li,summary,details) { margin:0; padding:0; list-style:none; border:0 }
+.institute .bound { width:min(1280px,100% - clamp(20px,5.55vw,96px)*2); margin:auto }
+.institute h1 { font-size:clamp(44px,4.5vw,72px); letter-spacing:-.062em; font-weight:770; line-height:1.16; text-wrap:balance }
+.institute h2 { font-size:clamp(27px,2.35vw,38px); line-height:1.27; letter-spacing:-.046em; font-weight:710; text-wrap:balance }
+.institute h3 { font-size:22px; letter-spacing:-.033em; line-height:1.4; font-weight:685; margin-bottom:8px }
+.institute u { text-decoration:none; background:linear-gradient(transparent 80%,var(--acid) 80% 95%,transparent 95%) }
+.institute .mast { padding:74px 0 68px; background:white }
+.institute .mast>.bound { display:grid; grid-template-columns:42% 1fr; gap:5%; align-items:center }
+.institute .deck { font-size:clamp(22px,2.08vw,32px); font-weight:545; line-height:1.52; letter-spacing:-.037em; text-wrap:pretty }
+.institute .kicker { font-size:16px; line-height:1.4; font-weight:640; margin-bottom:24px; display:flex; align-items:center; gap:12px }
+.institute .kicker i, .institute .part h2 i { background:var(--acid); width:10px; height:1.2em; display:inline-block; transform:skewX(-17deg); margin-left:3px; flex:none }
+.institute .anchors, .institute .send { display:flex; align-items:center; flex-wrap:wrap; gap:4px 30px; margin:25px 0 0 }
+.institute .jump, .institute .email { display:inline-flex; align-items:center; min-height:44px; font-size:17px; gap:12px; font-weight:645; letter-spacing:-.019em; line-height:1.45 }
+.institute .go { display:inline-block; flex:none; vertical-align:middle }
+.institute .go.out { transform:rotate(-45deg) }
+.institute a:hover, .institute summary:hover { color:#496200 }
+.institute .text:hover .go { transform:translateX(4px) }
+.institute a:focus-visible, .institute summary:focus-visible { outline:3px solid #739d08; outline-offset:4px }
+.institute .jump.btnmain { padding:12px 21px; gap:24px; background:var(--key); color:white; min-height:53px }
+.institute .jump.btnmain:hover { background:var(--acid); color:#10120c }
+.institute .part>.bound { display:grid; grid-template-columns:29% 1fr; gap:7%; padding:62px 0; border-top:1px solid var(--edge) }
+.institute .part h2 { display:flex; gap:15px; align-items:baseline }
+.institute .part h2 i { width:11px; height:.84em; transform:skewX(-17deg) translateY(1px) }
+.institute .big { font-size:24px; line-height:1.57; font-weight:605; letter-spacing:-.038em }
+.institute p+p, .institute .answer>p { margin-top:15px }
+.institute .more { margin-top:28px; border-top:1px solid var(--edge); max-width:100% }
+.institute summary { cursor:pointer; font-weight:625; display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:54px; line-height:1.4 }
+.institute summary::-webkit-details-marker { display:none }
+.institute summary>span { display:grid; width:19px; height:19px; place-items:center; flex:none }
+.institute summary>span:before, .institute summary>span:after { content:""; grid-area:1/1; width:100%; height:1.7px; background:currentColor }
+.institute summary>span:after { transform:rotate(90deg) }
+.institute details[open]>summary>span:after { display:none }
+.institute .more p { font-size:17px; line-height:1.7; color:#383d36 }
+.institute .fact>div { display:grid; grid-template-columns:21% 1fr; gap:4%; padding:20px 0; border-top:1px solid var(--edge) }
+.institute .fact>div:first-child { border:none; padding-top:0 }
+.institute dt { font-weight:660 }
+.institute .steps li { display:grid; grid-template-columns:52px 1fr; gap:16px }
+.institute .steps li+li, .institute .beliefs>div+div { border-top:1px solid var(--edge); padding-top:23px; margin-top:23px }
+.institute .steps li>span, .institute .topics b { font-weight:570; font-feature-settings:"tnum"; font-size:17px; color:#4c5449; letter-spacing:.015em }
+.institute .opine { padding:17px 22px; border-left:4px solid var(--acid); margin-top:26px; font-size:16px; background:#f1f3ee; color:#333a30 }
+.institute .email { border-bottom:1px solid currentColor; min-height:32px; font-weight:520; letter-spacing:0 }
+.institute .topics li, .institute .streams a { display:flex; align-items:center; border-top:1px solid var(--edge); padding:21px 0; gap:24px; font-size:22px; font-weight:600; line-height:1.4 }
+.institute .streams a { display:grid; grid-template-columns:minmax(100px,21%) 1fr 22px; font-size:18px; font-weight:460; line-height:1.57; gap:2.9% }
+.institute .streams b { font-weight:675; font-size:20px }
+.institute .streams a:first-child, .institute .topics li:first-child { border:0; padding-top:0 }
+.institute .streams a:hover { background:#f8faef }
+.institute .part .bound { grid-template-columns:30% 1fr; gap:7%; padding:52px 0 }
+.institute .part h2 i { display:none }
+.institute .part h2:before { content:""; width:29px; height:7px; transform:translateY(-7px); background:var(--acid); flex:none }
+.institute .mast .deck { font-size:clamp(22px,1.9vw,29px) }
+.institute .mast .bound { grid-template-columns:37% 1fr; gap:0 }
+.institute h1 { font-size:clamp(40px,3.75vw,60px) }
+.institute #org>.bound { border-top:2px solid #141714 }
+.institute .fact>div:last-child { padding-bottom:0 }
+.institute .kicker { margin-bottom:15px }
+.institute #review, .institute #fix { background:#f6f6f2 }
+.institute #review .bound, .institute #fix .bound, .institute #policy .bound, .institute #areas .bound { border-top:0 }
+@media(max-width:1080px){
+.institute .bound { width:calc(100% - 80px) }
+.institute .part>.bound { grid-template-columns:26% 1fr; gap:5% }
+.institute .mast .bound { grid-template-columns:40% 55%; gap:5% }
+.institute .anchors { gap:8px 20px }
+.institute .anchors a { font-size:16px }
+}
+@media(max-width:840px){
+.institute .mast .bound, .institute .part>.bound { display:block }
+.institute .part>.bound { padding:42px 0 }
+.institute .part h2 { margin-bottom:26px }
+.institute .mast .deck { margin-top:17px }
+.institute .mast { padding:44px 0 }
+.institute .anchors { margin-top:18px }
+}
+@media(max-width:640px){
+html { scroll-padding-top:78px }
+.institute .bound { width:calc(100% - clamp(18px,5.2vw,26px)*2) }
+.institute { font-size:16.5px; line-height:1.68 }
+.institute h1 { font-size:clamp(35px,9.6vw,49px) }
+.institute h2 { font-size:26px }
+.institute .part h2 { margin-bottom:23px; gap:11px }
+.institute h3 { font-size:19px; margin-bottom:6px }
+.institute .kicker { font-size:14px; gap:10px; margin-bottom:14px }
+.institute .mast { padding:32px 0 28px }
+.institute .mast .deck { font-size:19px; line-height:1.58; letter-spacing:-.028em; margin-top:15px }
+.institute .part>.bound { padding:34px 0 }
+.institute .big { font-size:19px; letter-spacing:-.028em }
+.institute .anchors { gap:0 20px }
+.institute .anchors a { font-size:15px; gap:7px }
+.institute .jump.btnmain { min-height:46px; padding:10px 16px; gap:20px }
+.institute .send { gap:13px 15px; margin-top:19px }
+.institute .email { font-size:16px }
+.institute .go { width:17px }
+.institute .fact>div { grid-template-columns:25% 1fr; gap:5%; padding-block:14px; font-size:16px }
+.institute .fact>div:first-child { padding-top:0 }
+.institute .fact dt { font-size:15px }
+.institute .more { margin-top:21px }
+.institute .more p { font-size:16px }
+.institute .steps li { display:grid; grid-template-columns:23px 1fr; gap:12px }
+.institute .steps li+li { margin-top:17px; padding-top:17px }
+.institute .steps li>span { font-size:15px }
+.institute summary>span { width:16px; height:16px }
+.institute .topics li { font-size:18px; padding:14px 0; gap:15px }
+.institute .topics b { font-size:14px }
+.institute .streams a { grid-template-columns:1fr 22px; font-size:16px; gap:2px 14px; padding:16px 0 }
+.institute .streams b { font-size:18px }
+.institute .streams span { grid-column:1 }
+.institute .streams svg { grid-column:2; grid-row:1/3 }
+.institute .opine { font-size:15px }
+.institute .part h2 i { width:8px }
+.institute .opine { padding:14px }
+}
+@media(max-width:370px){
+.institute .anchors { gap:0 13px }
+.institute .anchors a { font-size:14.5px }
+.institute .mast .deck { font-size:18px }
+.institute .fact>div { display:block }
+.institute .fact dt { margin-bottom:4px }
+}

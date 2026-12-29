@@ -3,6 +3,7 @@
 .researcher-bio .content[id$="-research"] { padding-bottom: 30px }
 .researcher-bio .hero .channel-pair { order: 0 }
 .researcher-bio .hero .intro { order: -1 }
+.researcher-bio .hero .intro p + p { margin-top: .85em }
 .researcher-bio .director-public > section:first-child { margin-top: 0; border: 0 }
 .researcher-bio .director-press, .researcher-bio [id$="-research"],
 .researcher-bio [id$="-talks"], .researcher-bio [id$="-bio"] { scroll-margin-top: 104px }
