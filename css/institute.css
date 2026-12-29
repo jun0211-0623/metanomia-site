@@ -23,7 +23,7 @@ html[lang=en] .institute :is(h1,h2,h3,.deck) { letter-spacing:-.035em; text-wrap
 .institute a:focus-visible, .institute summary:focus-visible { outline:3px solid #739d08; outline-offset:4px }
 .institute .jump.btnmain { padding:12px 21px; gap:24px; background:var(--key); color:white; min-height:53px }
 .institute .jump.btnmain:hover { background:var(--acid); color:#10120c }
-.institute .part>.bound { display:grid; grid-template-columns:29% 1fr; gap:7%; padding:62px 0; border-top:1px solid var(--edge) }
+.institute .part>.bound { display:grid; grid-template-columns:25% minmax(0,1fr); column-gap:3%; padding:52px 0 }
 .institute .part h2 { display:flex; gap:15px; align-items:baseline }
 .institute .part h2 i { width:11px; height:.84em; transform:skewX(-17deg) translateY(1px) }
 .institute .big { font-size:24px; line-height:1.57; font-weight:605; letter-spacing:-.038em }
@@ -36,12 +36,13 @@ html[lang=en] .institute :is(h1,h2,h3,.deck) { letter-spacing:-.035em; text-wrap
 .institute summary>span:after { transform:rotate(90deg) }
 .institute details[open]>summary>span:after { display:none }
 .institute .more p { font-size:17px; line-height:1.7; color:#383d36 }
-.institute .fact>div { display:grid; grid-template-columns:21% 1fr; gap:4%; padding:20px 0; border-top:1px solid var(--edge) }
+.institute .fact>div { display:grid; grid-template-columns:minmax(145px,18%) minmax(0,1fr); gap:3%; padding:20px 0; border-top:1px solid var(--edge) }
 .institute .fact>div:first-child { border:none; padding-top:0 }
 .institute dt { font-weight:660 }
 .institute .steps li { display:grid; grid-template-columns:52px 1fr; gap:16px }
 .institute .steps li+li, .institute .beliefs>div+div { border-top:1px solid var(--edge); padding-top:23px; margin-top:23px }
 .institute .steps li>span, .institute .topics b { font-weight:570; font-feature-settings:"tnum"; font-size:17px; color:#4c5449; letter-spacing:.015em }
+.institute .topics b { flex:none; white-space:nowrap }
 .institute .opine { padding:17px 22px; border-left:4px solid var(--acid); margin-top:26px; font-size:16px; background:#f1f3ee; color:#333a30 }
 .institute .email { border-bottom:1px solid currentColor; min-height:32px; font-weight:520; letter-spacing:0 }
 .institute .topics li, .institute .streams a { display:flex; align-items:center; border-top:1px solid var(--edge); padding:21px 0; gap:24px; font-size:22px; font-weight:600; line-height:1.4 }
@@ -49,7 +50,6 @@ html[lang=en] .institute :is(h1,h2,h3,.deck) { letter-spacing:-.035em; text-wrap
 .institute .streams b { font-weight:675; font-size:20px }
 .institute .streams a:first-child, .institute .topics li:first-child { border:0; padding-top:0 }
 .institute .streams a:hover { background:#f8faef }
-.institute .part .bound { grid-template-columns:30% 1fr; gap:7%; padding:52px 0 }
 .institute .part h2 i { display:none }
 .institute .part h2:before { content:""; width:29px; height:7px; transform:translateY(-7px); background:var(--acid); flex:none }
 .institute .mast .deck { font-size:clamp(22px,1.9vw,29px) }
@@ -58,11 +58,10 @@ html[lang=en] .institute :is(h1,h2,h3,.deck) { letter-spacing:-.035em; text-wrap
 .institute #org>.bound { border-top:2px solid #141714 }
 .institute .fact>div:last-child { padding-bottom:0 }
 .institute .kicker { margin-bottom:15px }
-.institute #review, .institute #fix { background:#f6f6f2 }
-.institute #review .bound, .institute #fix .bound, .institute #policy .bound, .institute #areas .bound { border-top:0 }
+.institute .part:nth-of-type(even) { background:#f6f6f2 }
 @media(max-width:1080px){
 .institute .bound { width:calc(100% - 80px) }
-.institute .part>.bound { grid-template-columns:26% 1fr; gap:5% }
+.institute .part>.bound { grid-template-columns:26% minmax(0,1fr); column-gap:2.5% }
 .institute .mast .bound { grid-template-columns:40% 55%; gap:5% }
 .institute .anchors { gap:8px 20px }
 .institute .anchors a { font-size:16px }
@@ -70,7 +69,7 @@ html[lang=en] .institute :is(h1,h2,h3,.deck) { letter-spacing:-.035em; text-wrap
 @media(max-width:840px){
 .institute .mast .bound, .institute .part>.bound { display:block }
 .institute .part>.bound { padding:42px 0 }
-.institute .part h2 { margin-bottom:26px }
+.institute .part h2 { margin-bottom:20px }
 .institute .mast .deck { margin-top:17px }
 .institute .mast { padding:44px 0 }
 .institute .anchors { margin-top:18px }
@@ -81,7 +80,7 @@ html { scroll-padding-top:78px }
 .institute { font-size:16.5px; line-height:1.68 }
 .institute h1 { font-size:clamp(35px,9.6vw,49px) }
 .institute h2 { font-size:26px }
-.institute .part h2 { margin-bottom:23px; gap:11px }
+.institute .part h2 { margin-bottom:17px; gap:11px }
 .institute h3 { font-size:19px; margin-bottom:6px }
 .institute .kicker { font-size:14px; gap:10px; margin-bottom:14px }
 .institute .mast { padding:32px 0 28px }

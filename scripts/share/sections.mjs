@@ -1,10 +1,13 @@
 // Copy for section and profile cards. A vertical bar requests a line break
 // in the card only. Public page titles and headings remain unchanged.
+const koTagline = '비트코인·크립토 싱크탱크'
+const enTagline = 'Bitcoin & crypto think tank'
+
 const sections = {
   '/': [
     'home',
-    ['기관 소개', '화폐와 금융의 변화가|사회에 던지는 질문', '비트코인·디지털 자산 싱크탱크'],
-    ['About', 'How changes in money|and finance reshape|society', 'Bitcoin & digital asset think tank'],
+    ['기관 소개', '화폐와 금융의 변화가|사회에 던지는 질문', koTagline],
+    ['About', 'How changes in money|and finance reshape|society', enTagline],
   ],
   '/archive': [
     'archive',
@@ -28,8 +31,8 @@ const sections = {
   ],
   '/about': [
     'home',
-    ['기관 소개', '메타노미아는|무엇을 연구하는가', '비트코인과 디지털 자산'],
-    ['About', 'What does|Metanomia study?', 'Bitcoin and digital assets'],
+    ['기관 소개', '메타노미아는|무엇을 연구하는가', koTagline],
+    ['About', 'What does|Metanomia study?', enTagline],
   ],
   '/members': [
     'home',
