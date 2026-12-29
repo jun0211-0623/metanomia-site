@@ -8,3 +8,4 @@ npm install --prefix "$PAGEFIND_PREFIX" pagefind@1.6.0 @napi-rs/canvas@0.1.100 p
 node scripts/build-archive-index.mjs
 node scripts/prepare-home-routes.mjs
 node scripts/build-share-images.mjs
+node scripts/build-report-thumbs.mjs
