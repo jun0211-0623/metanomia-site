@@ -1165,6 +1165,39 @@ html[lang="ko"] .crypto-news-thought__body {
   color: var(--body);
   font-size: 15px;
 }
+.crypto-news-research { max-width: 760px; margin: 32px auto 0; }
+.crypto-news-research h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+.crypto-news-research h2::before {
+  content: "";
+  width: 8px;
+  height: 16px;
+  margin-left: 2px;
+  background: var(--accent);
+  transform: skew(-14deg);
+}
+.crypto-news-research a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 10px 0;
+  color: var(--ink);
+  font-size: clamp(19px, 2vw, 24px);
+  line-height: 1.4;
+  font-weight: 625;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+html[lang="ko"] .crypto-news-research a { word-break: keep-all; }
+.crypto-news-research a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 4px; }
+.crypto-news-research a span { flex: none; }
 .crypto-news-pagination {
   max-width: 900px;
   display: grid;

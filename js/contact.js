@@ -28,6 +28,31 @@
   for (const tab of tabs) tab.onclick = () => choose(tabs, all('[data-brief]'), tab)
   for (const mode of modes) mode.onclick = () => choose(modes, all('[data-fields]'), mode)
 
+  // Only the two links on the president's profile share a proposed guest.
+  // Never copy a visitor's name into a URL or prefill arbitrary query text.
+  const query = new URLSearchParams(location.search)
+  const target = query.get('kind')
+  const people = all('[name="talk_speaker"], [name="fbooking_2"], [name="finterview_3"]')
+  const director = t('오태민', 'Taemin Oh')
+  let invitation = ''
+  if (query.get('invite') === 'taemin-oh' && ['talk', 'media'].includes(target)) {
+    invitation = 'preset'
+    tabs.find(tab => tab.dataset.kind === target).click()
+    for (const field of people) field.value = director
+  }
+  for (const field of people) field.addEventListener('input', () => {
+    if (!invitation) return
+    invitation = 'custom'
+    for (const other of people) if (other !== field) other.value = field.value
+  })
+
+  const proposal = get('[name="fresearch_2"]')
+  get('#editProposal').onclick = () => {
+    dialog.close()
+    proposal.focus({ preventScroll: true })
+    proposal.scrollIntoView({ block: 'center', behavior: 'instant' })
+  }
+
   // Text pasted or cut at an input's maxlength may end with a single surrogate.
   function wellFormed(text) {
     if (text.toWellFormed) return text.toWellFormed()
@@ -108,6 +133,7 @@
     button.onclick = () => {
       const panel = button.closest('[data-brief]')
       const group = get('.fieldset:not([hidden])', panel)
+      get('#proposalTip').hidden = panel.dataset.kind !== 'research' || !!proposal.value.trim()
       generated = draftFor(group)
       key = document.documentElement.lang + '|' + (group.dataset.fields || panel.dataset.kind)
       previous = edits.get(key)
@@ -191,6 +217,7 @@
       expires: Date.now() + 60000,
       category: get('[data-tab][aria-pressed=true]').dataset.kind,
       mode: get('[data-mode][aria-pressed=true]').dataset.mode,
+      invitation,
       values: fields.filter(field => field.value).map(field => [field.name, field.value]),
       expanded: all('.extra').map(item => item.open),
       edits: Array.from(edits)
@@ -219,6 +246,9 @@
     modes.find(button => button.dataset.mode === state.mode)?.click()
     const values = new Map(state.values)
     for (const field of fields) field.value = values.get(field.name) || ''
+    // Translate the default only. Keep a manually replaced or cleared name.
+    invitation = state.invitation || ''
+    if (invitation === 'preset') for (const field of people) field.value = director
     all('.extra').forEach((item, i) => { item.open = !!state.expanded[i] })
     for (const [name, entry] of state.edits) {
       if ([entry?.pair, entry?.original].every(list =>

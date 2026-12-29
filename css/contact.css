@@ -194,8 +194,9 @@ body:has(.concept dialog[open]) { overflow: hidden; }
 :where(.concept) .additional label { font-weight: 630; display: grid; gap: 6px; min-width: 0px; }
 :where(.concept) .brief .fieldset .fields { margin-bottom: 15px; }
 :where(.concept) [data-kind="research"] .fields textarea { height: 88px; min-height: 76px; }
-.concept .version, :where(.concept) #limitNote { background: rgb(240, 244, 233); border-left: 3px solid rgb(139, 187, 22); margin-bottom: 12px; padding: 9px 12px; font-size: 14px; color: rgb(36, 42, 32); }
-:where(.concept) .version button { font-weight: 650; display: block; text-decoration: underline; text-underline-offset: 3px; padding: 5px 0px; }
+.concept .version, .concept #proposalTip, :where(.concept) #limitNote { background: rgb(240, 244, 233); border-left: 3px solid rgb(139, 187, 22); margin-bottom: 12px; padding: 9px 12px; font-size: 14px; color: rgb(36, 42, 32); }
+:where(.concept) .version button, .concept #editProposal { font-weight: 650; display: block; text-decoration: underline; text-underline-offset: 3px; padding: 5px 0px; }
+.concept #editProposal { min-height: 40px; }
 .concept #manual { height: 110px; min-height: 80px; }
 :where(.concept) .dual { align-items: stretch; }
 .concept dialog { padding: 0px; overscroll-behavior: contain; }

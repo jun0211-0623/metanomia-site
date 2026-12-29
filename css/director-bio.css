@@ -4,6 +4,12 @@
 .researcher-bio .hero .channel-pair { order: 0 }
 .researcher-bio .hero .intro { order: -1 }
 .researcher-bio .hero .intro p + p { margin-top: .85em }
+.researcher-bio .hero .act { row-gap: 10px }
+.researcher-bio .invite-actions, .researcher-bio .profile-actions { display:flex; align-items:center; gap:18px }
+.researcher-bio .invite-actions { gap:9px }
+.researcher-bio .invite-actions .button { gap:8px; padding-inline:16px }
+.researcher-bio .invite-actions .button + .button { background:var(--ink); color:white }
+.researcher-bio .invite-actions .button + .button:hover { color:var(--acid) }
 .researcher-bio .director-public > section:first-child { margin-top: 0; border: 0 }
 .researcher-bio .director-press, .researcher-bio [id$="-research"],
 .researcher-bio [id$="-talks"], .researcher-bio [id$="-bio"] { scroll-margin-top: 104px }
@@ -36,4 +42,8 @@
  .researcher-bio .director-themes { padding:14px; font-size:16px }
  .researcher-bio .hero .act { column-gap:17px; row-gap:10px }
  .researcher-bio .hero .act a { min-height:44px }
+}
+@media(max-width:480px) {
+ .researcher-bio .invite-actions { width:100% }
+ .researcher-bio .invite-actions .button { flex:auto; padding-inline:6px; gap:5px }
 }
