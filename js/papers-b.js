@@ -49,9 +49,15 @@
   const media = window.matchMedia('(max-width:850px)');
   const list = main.querySelector('[data-papers-index]');
   const controls = [...main.querySelectorAll('[data-filter]')];
-  const cards = [...list.querySelectorAll('[data-paper-type]')].map(article => ({
-    article, button: article.querySelector('.pick'), panel: article.querySelector('.readbox')
-  }));
+  const choices = list.querySelector('.choices');
+  const cards = [...choices.querySelectorAll('[data-paper-type]')].map(article => ({
+    article, button: article.querySelector('.pick'), panel: article.querySelector('.readbox'),
+    // Use the displayed issue month or conference date, which can differ from publication.
+    date: article.querySelector('.pick time[datetime]')?.dateTime || article.dataset.published || ''
+  })).sort((a, b) => b.date.localeCompare(a.date));
+  if (cards.some((card, i) => choices.children[i] !== card.article)) {
+    choices.append(...cards.map(card => card.article));
+  }
   const detail = list.querySelector('[data-go="detail"]');
   const detailPath = detail.pathname;
   let type, selected, collapsed;
