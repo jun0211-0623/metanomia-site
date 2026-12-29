@@ -1146,6 +1146,8 @@ html[lang="ko"] .crypto-news-thought__body {
 .crypto-news-sources__link {
   display: flex;
   justify-content: space-between;
+  word-break: normal;
+  overflow-wrap: anywhere;
   gap: 18px;
   padding: 16px 0;
   color: var(--ink);

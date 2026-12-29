@@ -1,7 +1,11 @@
 // Run with node --test tests/test_site_shell.mjs before a release or after a template change.
 import { test } from "node:test";
 import { strict as assert } from "node:assert";
-import { readFileSync, readdirSync } from "node:fs";
+import { readFileSync, readdirSync, mkdtempSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import { siteShell } from "../scripts/site-shell.mjs";
 
 const root = new URL("../", import.meta.url);
@@ -9,6 +13,21 @@ const read = name => readFileSync(new URL(name, root), "utf8");
 const render = siteShell(read("ko/index.html"), read("index.html"));
 const footer = /<footer\b[^>]*>[\s\S]*?<\/footer>/;
 const switcher = /class="nav__lang" href="([^"]+)"/;
+
+test("Home links in both About pages keep their language after the deployment build", t => {
+  const dir = mkdtempSync(join(tmpdir(), "metanomia-home-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  mkdirSync(join(dir, "ko"));
+  for (const name of ["index.html", "ko/index.html", "about.html", "ko/about.html"]) {
+    writeFileSync(join(dir, name), read(name));
+  }
+  writeFileSync(join(dir, "absolute.html"), read("about.html").replace(
+    /class="cat-back" href="[^"]+"/, 'class="cat-back" href="https://metanomia.org/#newsletter"'));
+  execFileSync(process.execPath, [fileURLToPath(new URL("scripts/prepare-home-routes.mjs", root))], { cwd: dir });
+  for (const [name, target] of [["about.html", "/en"], ["ko/about.html", "/ko"], ["absolute.html", "/en#newsletter"]]) {
+    assert.ok(readFileSync(join(dir, name), "utf8").includes('class="cat-back" href="' + target + '"'), name);
+  }
+});
 
 for (const prefix of ["ko/", ""]) {
   const home = read(prefix + "index.html");

@@ -1,3 +1,6 @@
+/* Leave the roster heading below the sticky navigation when skipping to the main landmark. */
+main#main-content { scroll-margin-top: 96px; }
+
 /* Companion section below the member roster on both language editions. */
 .ai-researchers {
   background: var(--white);

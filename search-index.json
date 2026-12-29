@@ -86,6 +86,16 @@
   },
   {
     "lang": "en",
+    "type": "Paper",
+    "title": "Structural Power and Hegemonic Exhaustion in the Crypto Era",
+    "sub": "Reassessing Susan Strange’s Theory of Structural Power through the Lens of Raymond Aron",
+    "meta": "Taemin Oh · Conference paper · 2026-10-24",
+    "url": "/papers/structural-power-and-the-exhaustion-of-hegemony",
+    "published": "2026-10-24",
+    "keywords": "2026 International Conference · Bitcoinology Lab"
+  },
+  {
+    "lang": "en",
     "type": "People",
     "title": "Boyoung Park",
     "sub": "",
@@ -210,7 +220,8 @@
     "title": "Mingu Gordon Park",
     "sub": "",
     "meta": "Researcher · Metanomia",
-    "url": "/people/mingu-park"
+    "url": "/people/mingu-park",
+    "keywords": "Mingu Park"
   },
   {
     "lang": "en",
@@ -476,8 +487,9 @@
     "meta": "Mingu Park · September 2026",
     "url": "/articles/p2p-payments-and-crypto-cards",
     "intro": "Overseas-issued crypto cards connect on-chain assets to everyday spending through existing card networks while transaction and income data remain fragmented across borders. This report examines the market structure, tax-information gaps, and policy responses Korea should consider before virtual-asset taxation begins in 2027. A Metanomia POLICY & STRATEGY report by Mingu Park on how overseas-issued crypto cards create information gaps in border-based tax systems and what Korea should address before virtual-asset taxation begins in 2027. Despite Bitcoin's ideal of decentralized peer-to-peer payments, crypto-based P2P payment has not become part of everyday consumption. Beyond settlement speed and volatility, it has struggled to replace the institutional foundations accumulated by existing payment systems, including consumer protection, tax treatment, and merchant acceptance infrastructure. Crypto cards are taking a different route. Instead of building a new payment network, they use the existing Visa and Mastercard rails. Users spend on-chain assets while merchants settle in local fiat currency, with full-stack issuance infrastructure and stablecoin-based on-chain settlement supporting rapid growth. This convenient bridge creates a new information gap between borderless on-chain capital and financial and tax systems organized by national borders. Overseas-issued cards and collateralized borrowing models can make it difficult to identify who spent which assets and income, raising questions about the effectiveness and fairness of Korea's virtual-asset taxation scheduled for 2027. The report examines the crypto-card market, issuance and settlement infrastructure, and the cases of RedotPay and ether.fi. It then proposes clearer stage-by-stage tax rules, links between cross-border reporting and domestic payment data, and controlled trials through the regulatory sandbox.",
-    "keywords": "POLICY & STRATEGY 크립토 카드 과세 P2P crypto cards taxation",
-    "published": "2026-09-25"
+    "keywords": "POLICY & STRATEGY Mingu Gordon Park 크립토 카드 과세 P2P crypto cards taxation",
+    "published": "2026-09-25",
+    "profileName": "Mingu Gordon Park"
   },
   {
     "lang": "en",
@@ -593,6 +605,16 @@
     "url": "/ko/papers?type=journal#paper-ART003359209",
     "published": "2026-06",
     "keywords": "학술지 게재논문"
+  },
+  {
+    "lang": "ko",
+    "type": "논문",
+    "title": "크립토 시대의 구조적 권력과 패권의 소진",
+    "sub": "레이몽 아롱의 시각에서 본 수잔 스트레인지 구조적 권력론의 재검토",
+    "meta": "오태민 · 학술대회 발표 · 2026-10-24",
+    "url": "/ko/papers/structural-power-and-the-exhaustion-of-hegemony",
+    "published": "2026-10-24",
+    "keywords": "2026 비트코인화폐철학과 국제학술대회"
   },
   {
     "lang": "ko",

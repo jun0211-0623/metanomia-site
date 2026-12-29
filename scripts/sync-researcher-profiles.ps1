@@ -186,7 +186,7 @@ $detailsBody          </dl>
 
 $taeminCards = @{
   ko = @"
-        <article class="person" id="main-content">
+        <article class="person">
           <div class="person__photo"><img src="/images/people/oh-taemin.webp" alt="오태민" loading="lazy" decoding="async"></div>
           <h2 class="person__name">오태민</h2>
           <p class="person__role">연구책임자 · 원장</p>
@@ -194,7 +194,7 @@ $taeminCards = @{
         </article>
 "@
   en = @"
-        <article class="person" id="main-content">
+        <article class="person">
           <div class="person__photo"><img src="/images/people/oh-taemin.webp" alt="Taemin Oh" loading="lazy" decoding="async"></div>
           <h2 class="person__name">Taemin Oh</h2>
           <p class="person__role">Research Director &amp; President</p>

@@ -4,6 +4,7 @@ import { siteShell } from "./site-shell.mjs";
 
 const site = "https://metanomia.org";
 const home = { ko: site + "/ko", en: site + "/en", "x-default": site + "/ko" };
+const englishHomePath = new URL(home.en).pathname;
 const root = process.cwd();
 const ignored = new Set(["node_modules", "pagefind", "tmp"]);
 
@@ -17,7 +18,9 @@ async function* htmlFiles(directory) {
 }
 
 function englishHomeLinks(html) {
-  return html.replace(/(<a\b[^>]*?\s+href=["'])\/(?=["'#?])/gi, "$1/en");
+  // Match both forms of this site's root without changing other paths or dropping fragments.
+  return html.replace(/(<a\b[^>]*?\s+href=["'])([^"'?#]+)(?=["'#?])/gi,
+    (match, prefix, href) => ["/", site, site + "/"].includes(href) ? prefix + englishHomePath : match);
 }
 
 function homeMetadata(html, language) {
@@ -49,7 +52,7 @@ const korean = await readFile(koreanPage, "utf8");
 const enHome = homeMetadata(englishHomeLinks(english), "en");
 const koHome = homeMetadata(englishHomeLinks(korean), "ko");
 const applyShell = siteShell(koHome, enHome);
-await writeFile(englishPage, applyShell(enHome, "/en"));
+await writeFile(englishPage, applyShell(enHome, englishHomePath));
 await writeFile(koreanPage, applyShell(koHome, "/ko"));
 
 for await (const path of htmlFiles(root)) {

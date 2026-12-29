@@ -178,6 +178,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia.org/ko"/>
   </url>
   <url>
+    <loc>https://metanomia.org/papers</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia.org/ko/papers"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia.org/papers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia.org/papers"/>
+  </url>
+  <url>
+    <loc>https://metanomia.org/ko/papers</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia.org/ko/papers"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia.org/papers"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia.org/papers"/>
+  </url>
+  <url>
+    <loc>https://metanomia.org/papers/structural-power-and-the-exhaustion-of-hegemony</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia.org/ko/papers/structural-power-and-the-exhaustion-of-hegemony"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia.org/papers/structural-power-and-the-exhaustion-of-hegemony"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia.org/papers/structural-power-and-the-exhaustion-of-hegemony"/>
+  </url>
+  <url>
+    <loc>https://metanomia.org/ko/papers/structural-power-and-the-exhaustion-of-hegemony</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://metanomia.org/ko/papers/structural-power-and-the-exhaustion-of-hegemony"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://metanomia.org/papers/structural-power-and-the-exhaustion-of-hegemony"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://metanomia.org/papers/structural-power-and-the-exhaustion-of-hegemony"/>
+  </url>
+  <url>
     <loc>https://metanomia.org/people/boyoung-park</loc>
     <lastmod>2026-08-04</lastmod>
     <priority>0.6</priority>

@@ -91,10 +91,27 @@ REPORT_TOPICS = {
 }
 
 
-def journal_entries():
+def paper_entries():
     for lang, path in (('ko', 'ko/papers.html'), ('en', 'papers.html')):
         for tag, body in re.findall(r'<article\b([^>]+)>(.*?)</article>', read(path), re.S):
             attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', tag))
+            if attrs.get('data-paper-type') == 'conference':
+                detail = grab(body, r'<a\b[^>]*\bhref="(/(?:ko/)?papers/[^"]+)"')
+                title = grab(body, r'class="pickTitle">(.*?)</span>')
+                subtitle = grab(body, r'class="sub">(.*?)</span>')
+                author = grab(body, r'class="by">(.*?)</span>')
+                # The event date is displayed in <time>; data-published may differ.
+                date = grab(body, r'<time\b[^>]*datetime="([^"]+)"')
+                prefix = '/ko/papers/' if lang == 'ko' else '/papers/'
+                if not (title and author and date and detail.startswith(prefix)
+                        and os.path.isfile(os.path.join(ROOT, to_file(detail)))):
+                    raise ValueError(f'Incomplete conference entry in {path}: {attrs.get("id")}')
+                kind = '학술대회 발표' if lang == 'ko' else 'Conference paper'
+                paper = entry('paper', lang, title, subtitle, ' · '.join((author, kind, date)), to_file(detail))
+                paper['published'] = date
+                paper['keywords'] = grab(body, r'class="bookinfo"><strong>(.*?)</strong>')
+                yield paper
+                continue
             if attrs.get('data-paper-type') != 'journal':
                 continue
             author = clean(attrs['data-author'])
@@ -150,21 +167,27 @@ def report_catalog(path):
 def build():
     index = []
     catalog = {'en': report_catalog('publications.html'), 'ko': report_catalog('ko/publications.html')}
+    by_profile = {}
 
     # Reports, newest first, mirroring the catalog order.
     for lang, source in (('en', 'publications.html'), ('ko', 'ko/publications.html')):
         for href, (authors, date, block) in catalog[lang].items():
             report = to_file(href)
             html = read(report)
-            index.append(report_search_fields(entry(
+            row = report_search_fields(entry(
                 'report', lang,
                 grab(html, r'class="article__title[^"]*"[^>]*>(.*?)</h1>') or grab(html, r'<h1[^>]*>(.*?)</h1>'),
                 grab(html, r'class="article__sub"[^>]*>(.*?)</p>'),
                 ' · '.join(part for part in (authors, date) if part),
                 report,
-            ), html, block))
+            ), html, block)
+            index.append(row)
+            # Bind a solo byline to its linked author, never the corresponding author.
+            profile = grab(html, r'class="article__author-name">\s*<a\b[^>]*href="([^"]+)"[^>]*>[^<]+</a>\s*</div>')
+            if profile and authors and ',' not in authors:
+                by_profile.setdefault(profile, []).append((authors, row))
 
-    index.extend(journal_entries())
+    index.extend(paper_entries())
 
     # Member profiles, alphabetical by file name.
     for name in sorted(os.listdir(os.path.join(ROOT, 'people'))):
@@ -175,13 +198,23 @@ def build():
             html = read(target)
             org = 'Metanomia' if lang == 'en' else '메타노미아'
             role = grab(html, r'class="profile__role"[^>]*>(.*?)</p>')
-            index.append(entry(
+            person = entry(
                 'people', lang,
                 grab(html, r'class="profile__name"[^>]*>(.*?)</h1>'),
                 '',
                 ' · '.join(part for part in (role, org) if part),
                 target,
-            ))
+            )
+            aliases = set()
+            for byline, report in by_profile.get(person['url'], []):
+                if person['title'] and byline != person['title']:
+                    aliases.add(byline)
+                    report['profileName'] = person['title']
+                    if person['title'] not in report['keywords']:
+                        report['keywords'] = (report['keywords'] + ' ' + person['title']).strip()
+            if aliases:
+                person['keywords'] = ' '.join(sorted(aliases))
+            index.append(person)
 
     # Standalone pages.
     for path in PAGES:
