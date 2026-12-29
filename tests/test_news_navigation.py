@@ -22,7 +22,7 @@ def ordered_items(manifest_path: Path) -> list[dict]:
         for item in items
         if clean(item.get("slug")) and clean(item.get("title")) and clean(item.get("content"))
     ]
-    items.sort(key=lambda item: clean(item.get("slug")))
+    items.sort(key=lambda item: clean(item.get("slug")) if item["date_kst"] < "2026-12-29" else "")
     items.sort(key=lambda item: clean(item.get("date_kst")), reverse=True)
     return items
 

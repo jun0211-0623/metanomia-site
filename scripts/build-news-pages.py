@@ -197,10 +197,9 @@ def build_language(lang: str) -> list[tuple[str, str]]:
     template = ROOT / ("ko/crypto-news-detail.html" if is_ko else "crypto-news-detail.html")
     items = json.loads(manifest.read_text(encoding="utf-8")).get("items", [])
     items = [item for item in items if clean(item.get("slug")) and clean(item.get("title")) and clean(item.get("content"))]
-    # Match the news-list ordering in js/crypto-news.js exactly: newest date
-    # first, then slug ascending within the same date. Stable sorting lets the
-    # two fields use different directions without encoding a fragile key.
-    items.sort(key=lambda item: clean(item.get("slug")))
+    # Same as js/crypto-news.js. Keep pre-cutover navigation intact. A stable
+    # date sort preserves the publisher's order for every newer edition.
+    items.sort(key=lambda item: clean(item.get("slug")) if item["date_kst"] < "2026-12-29" else "")
     items.sort(key=lambda item: clean(item.get("date_kst")), reverse=True)
     other_items = json.loads((ROOT / ("data/crypto-news.en.json" if is_ko else "data/crypto-news.json")).read_text(encoding="utf-8")).get("items", [])
     counterpart_by_slug = {clean(item.get("slug")): item for item in other_items}

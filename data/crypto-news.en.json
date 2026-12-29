@@ -3,6 +3,23 @@
   "generated_at_kst": "2026-12-29T09:33:08+09:00",
   "items": [
     {
+      "slug": "2026-12-29-crypto-news-6de145b0d7",
+      "date_kst": "2026-12-29",
+      "title": "South Korea’s FSC Plans to Include Quantum-Computing Readiness in Crypto Listing Reviews",
+      "content": "On December 28, South Korea’s Financial Services Commission (FSC) announced a plan to consider preparations for quantum computing when reviewing virtual assets for listing. Under the proposal, exchanges would assess how well the virtual assets they intend to list are prepared for attacks using quantum computers. The FSC also plans to require security measures to be included in asset information disclosed to investors.\n\nWhen virtual assets are transferred, a digital signature is created using a private key, and the corresponding public key is used to verify that the signature is valid. The FSC believes that advances in quantum computing could make it possible to derive a private key from the public key alone and steal someone else’s virtual assets.\n\nThe FSC cited measures to protect private keys as an example of a review criterion. It also intends to have exchanges examine whether a plan has been drawn up and is being implemented to transition to post-quantum cryptography, which is resistant to attacks by quantum computers. The goal is to reflect these measures in a revision of the Digital Asset Exchange Alliance (DAXA)’s self-regulatory Best Practices for Virtual Asset Listings in the fourth quarter of 2027.\n\nAhead of that, the FSC plans to revise wallet management standards for virtual asset service providers in the second quarter of 2027. For offline wallets, the proposed guiding principle is to avoid holding assets at addresses whose public keys have already been exposed. The proposal also includes distributing assets across multiple addresses to limit the scale of potential losses. Wallets connected to the internet would be required to hold only the minimum amount needed for deposits and withdrawals. The FSC plans to apply specific standards according to the technical circumstances of each asset.",
+      "metanomia_thought": "An exchange can directly change how it verifies its customers’ identities, but changing the digital signature method used to transfer coins requires agreement among blockchain participants. If quantum-computing readiness becomes a factor in listing decisions, exchanges’ listing reviews could help accelerate the transition of blockchain networks’ own security systems.",
+      "sources": [
+        {
+          "title": "다가오는 양자시대, 질서 있는 양자내성암호(PQC) 전환을 통해 새로운 보안체계를 수립하겠습니다.",
+          "url": "https://www.fsc.go.kr/no010101/88474"
+        },
+        {
+          "title": "디지털자산의 AI·양자컴퓨팅 관련 보안 위협 대응 방향 (별첨 3)",
+          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=88474&fileTy=ATTACH&fileNo=8"
+        }
+      ]
+    },
+    {
       "slug": "2026-12-29-crypto-news-ba818431f3",
       "date_kst": "2026-12-29",
       "title": "GOPAX Partially Resumes Trading, Deposits and Withdrawals; Old Deposit Addresses for Six Assets, Including Bitcoin, Disabled",
@@ -24,23 +41,6 @@
         {
           "title": "[공지] 네트워크 지갑 교체에 따른 가상자산 38종 출금 중단 안내",
           "url": "https://www.gopax.co.kr/notice/detail?id=2647"
-        }
-      ]
-    },
-    {
-      "slug": "2026-12-29-crypto-news-6de145b0d7",
-      "date_kst": "2026-12-29",
-      "title": "South Korea’s FSC Plans to Include Quantum-Computing Readiness in Crypto Listing Reviews",
-      "content": "On December 28, South Korea’s Financial Services Commission (FSC) announced a plan to consider preparations for quantum computing when reviewing virtual assets for listing. Under the proposal, exchanges would assess how well the virtual assets they intend to list are prepared for attacks using quantum computers. The FSC also plans to require security measures to be included in asset information disclosed to investors.\n\nWhen virtual assets are transferred, a digital signature is created using a private key, and the corresponding public key is used to verify that the signature is valid. The FSC believes that advances in quantum computing could make it possible to derive a private key from the public key alone and steal someone else’s virtual assets.\n\nThe FSC cited measures to protect private keys as an example of a review criterion. It also intends to have exchanges examine whether a plan has been drawn up and is being implemented to transition to post-quantum cryptography, which is resistant to attacks by quantum computers. The goal is to reflect these measures in a revision of the Digital Asset Exchange Alliance (DAXA)’s self-regulatory Best Practices for Virtual Asset Listings in the fourth quarter of 2027.\n\nAhead of that, the FSC plans to revise wallet management standards for virtual asset service providers in the second quarter of 2027. For offline wallets, the proposed guiding principle is to avoid holding assets at addresses whose public keys have already been exposed. The proposal also includes distributing assets across multiple addresses to limit the scale of potential losses. Wallets connected to the internet would be required to hold only the minimum amount needed for deposits and withdrawals. The FSC plans to apply specific standards according to the technical circumstances of each asset.",
-      "metanomia_thought": "An exchange can directly change how it verifies its customers’ identities, but changing the digital signature method used to transfer coins requires agreement among blockchain participants. If quantum-computing readiness becomes a factor in listing decisions, exchanges’ listing reviews could help accelerate the transition of blockchain networks’ own security systems.",
-      "sources": [
-        {
-          "title": "다가오는 양자시대, 질서 있는 양자내성암호(PQC) 전환을 통해 새로운 보안체계를 수립하겠습니다.",
-          "url": "https://www.fsc.go.kr/no010101/88474"
-        },
-        {
-          "title": "디지털자산의 AI·양자컴퓨팅 관련 보안 위협 대응 방향 (별첨 3)",
-          "url": "https://www.fsc.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=88474&fileTy=ATTACH&fileNo=8"
         }
       ]
     },

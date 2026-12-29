@@ -36,18 +36,28 @@ test(
       })
     }
     await cp(join(dir, 'images/share/network.webp'), join(dir, 'images/reports/new.webp'))
-    const slug = 'crypto-news-2030-05-07-demo.html'
+    const key = '2030-05-07-crypto-news-1234567890'
+    const slug = 'crypto-news-' + key + '.html'
+    const art = {src: '/images/news/' + key + '.webp', ko: '송금 시범 사업', en: 'Transfer pilot'}
+    await mkdir(join(dir, 'images/news'))
+    await mkdir(join(dir, 'data'))
+    const registry = JSON.parse(await readFile(new URL('../data/news-art.json', import.meta.url), 'utf8'))
+    await cp(new URL('..' + Object.values(registry)[0].src, import.meta.url), join(dir, art.src))
+    await writeFile(join(dir, 'data/news-art.json'), JSON.stringify({[key]: art}))
     const titles = [
       '은행 간 해외 송금 시범 사업 확대…6월부터 적용',
       'Banks expand their cross-border pilot in June',
     ]
     for (const [i, file] of ['ko/' + slug, slug].entries()) {
+      const feed = i === 0 ? 'crypto-news.json' : 'crypto-news.en.json'
+      await writeFile(join(dir, 'data', feed), JSON.stringify({items: [{slug: key, title: titles[i]}]}))
       const head =
         '<meta property="og:title" content="' +
         titles[i] +
         '"/><meta property="og:image" content="old"/>' +
         '<script type="application/ld+json">{"@type":"NewsArticle","image":"old"}</script>'
-      await writeFile(join(dir, file), '<html><head>' + head + '</head><body>Original</body></html>')
+      await writeFile(join(dir, file), '<html><head>' + head +
+        '</head><body><header class="crypto-news-article__header">Original</header></body></html>')
     }
     const report =
       '<h1>연구 제목</h1><span class="article__meta">2030년 5월</span>' +
@@ -61,6 +71,7 @@ test(
     assert.equal(new Set(rows.map((x) => x.filename)).size, 3)
     const stories = rows.filter((x) => !x.report)
     assert.equal(stories[0].art, stories[1].art)
+    assert.equal(stories[0].art, art.src)
     assert.equal(stories[0].date, '2030.05.07')
     const paper = rows.find((x) => x.report)
     assert.deepEqual(
@@ -74,7 +85,12 @@ test(
       assert.equal(jpg.readUInt16BE(0), 0xffd8)
       assert.equal(html.match(/property="og:image"/g).length, 1)
       assert.equal(html.split(row.filename).length - 1, row.report ? 2 : 3)
-      assert.ok(html.includes('<body>' + (row.report ? report : 'Original') + '</body>'))
+      if (row.report) assert.ok(html.includes('<body>' + report + '</body>'))
+      else {
+        assert.ok(html.includes('Original</header>'))
+        assert.equal(html.split('class="mn-news-art"').length - 1, 1)
+        assert.ok(html.includes('src="' + art.src + '" alt="' + art[row.lang] + '"'))
+      }
       snapshots.push(html)
     }
     await build(dir)

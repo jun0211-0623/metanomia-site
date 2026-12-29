@@ -14,7 +14,7 @@ const render = siteShell(read("ko/index.html"), read("index.html"));
 const footer = /<footer\b[^>]*>[\s\S]*?<\/footer>/;
 const switcher = /class="nav__lang" href="([^"]+)"/;
 
-test("Home links in both About pages keep their language after the deployment build", t => {
+test("Home links and the no-script news edition keep their language after the deployment build", t => {
   const dir = mkdtempSync(join(tmpdir(), "metanomia-home-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));
   mkdirSync(join(dir, "ko"));
@@ -23,7 +23,37 @@ test("Home links in both About pages keep their language after the deployment bu
   }
   writeFileSync(join(dir, "absolute.html"), read("about.html").replace(
     /class="cat-back" href="[^"]+"/, 'class="cat-back" href="https://metanomia.org/#newsletter"'));
-  execFileSync(process.execPath, [fileURLToPath(new URL("scripts/prepare-home-routes.mjs", root))], { cwd: dir });
+  mkdirSync(join(dir, "data"));
+  const build = () => execFileSync(process.execPath,
+    [fileURLToPath(new URL("scripts/prepare-home-routes.mjs", root))], { cwd: dir });
+  const feeds = (dates) => {
+    for (const lang of ["en", "ko"]) {
+      const items = dates.map(([date_kst, slug]) => ({
+        date_kst, slug, title: lang + " <" + slug + "> $&", metanomia_thought: lang + " 3.1 units. Next."
+      }));
+      writeFileSync(join(dir, "data", lang === "ko" ? "crypto-news.json" : "crypto-news.en.json"),
+        JSON.stringify({ items }));
+    }
+  };
+  const check = (name, lang, slugs) => {
+    const grid = readFileSync(join(dir, name), "utf8").match(/<div class="newsgrid"[\s\S]*?<\/aside>/)[0];
+    const prefix = lang === "ko" ? "/ko/crypto-news-" : "/crypto-news-";
+    assert.deepEqual([...grid.matchAll(/href="([^"]+)"/g)].map(match => match[1]),
+      [...slugs, slugs[0]].map(slug => prefix + slug));
+    assert.ok(grid.includes("<small>" + lang + " &lt;" + slugs[0] + "&gt; $&amp;</small>"));
+    assert.ok(grid.includes("<p>" + lang + " 3.1 units.</p>"));
+    return grid;
+  };
+  feeds([["2026-12-28", "older"], ["2026-12-29", "z"], ["2026-12-29", "a"]]);
+  build();
+  const first = check("ko/index.html", "ko", ["z", "a"]);
+  check("en.html", "en", ["z", "a"]);
+  build();
+  assert.equal(check("ko/index.html", "ko", ["z", "a"]), first);
+  feeds([["2026-12-28", "z"], ["2026-12-28", "a"], ["2026-12-30", "new"]]);
+  build();
+  check("ko/index.html", "ko", ["new", "a"]);
+  check("en.html", "en", ["new", "a"]);
   for (const [name, target] of [["about.html", "/en"], ["ko/about.html", "/ko"], ["absolute.html", "/en#newsletter"]]) {
     assert.ok(readFileSync(join(dir, name), "utf8").includes('class="cat-back" href="' + target + '"'), name);
   }

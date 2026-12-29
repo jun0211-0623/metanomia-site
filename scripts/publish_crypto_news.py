@@ -29,6 +29,7 @@ from urllib.parse import parse_qsl, urlencode, urlsplit
 KST = timezone(timedelta(hours=9), name="KST")
 PAYLOAD_SCHEMA_VERSION = "1.0"
 MANIFEST_SCHEMA_VERSION = "1.0"
+SHEET_ORDER_FROM = "2026-12-29"
 TARGET_BRANCH = "main"
 MAX_RAW_PAYLOAD_BYTES = 750_000
 MAX_COMPRESSED_PAYLOAD_BYTES = 45_000
@@ -432,7 +433,9 @@ def public_record(report_date: str, item: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def upsert_manifest(payload: Any, current_manifest: Any) -> tuple[dict[str, Any], dict[str, Any]]:
+def upsert_manifest(
+    payload: Any, current_manifest: Any, *, lead_source_item_id: str | None = None
+) -> tuple[dict[str, Any], dict[str, Any]]:
     """Upsert reviewed approvals without treating a partial Sheet as a full-day replacement."""
     data = validate_payload(payload)
     current = validate_manifest(current_manifest)
@@ -508,6 +511,19 @@ def upsert_manifest(payload: Any, current_manifest: Any) -> tuple[dict[str, Any]
                 f"Existing public article {existing['id']} is now rejected; automatic deletion is forbidden."
             )
 
+    lead_id = None
+    if lead_source_item_id is not None:
+        if report_date < SHEET_ORDER_FROM:
+            raise PublishValidationError("Cannot promote an archived article.")
+        for public_id, (row, _) in candidates.items():
+            if row["source_item_id"] == lead_source_item_id and row["decision"] == "approved":
+                lead_id = public_id
+                break
+        if lead_id is None:
+            raise PublishValidationError("The lead must be an approved source_item_id in this batch.")
+
+    # Dict updates keep existing slots. New approvals append in the original
+    # worksheet order, even when the batch omits articles already published.
     next_by_id = dict(existing_by_id)
     approved_count = 0
     added_count = 0
@@ -540,17 +556,19 @@ def upsert_manifest(payload: Any, current_manifest: Any) -> tuple[dict[str, Any]
     manifest = {
         "schema_version": MANIFEST_SCHEMA_VERSION,
         "generated_at_kst": generated_at,
-        "items": sorted(
-            next_by_id.values(),
-            key=lambda entry: (entry["date_kst"], entry["id"]),
-            reverse=True,
-        ),
+        # A stable sort retains editorial order, with only the requested lead
+        # promoted within its own date. Keep historical feed order unchanged.
+        "items": sorted(next_by_id.values(), key=lambda entry: (
+            entry["date_kst"], entry["id"] == lead_id,
+            entry["id"] if entry["date_kst"] < SHEET_ORDER_FROM else "",
+        ), reverse=True),
     }
     validate_manifest(manifest)
     metadata = {
         "publish_id": data["publish_id"],
         "date_kst": report_date,
         "approved_count": approved_count,
+        "lead_source_item_id": lead_source_item_id,
         "added_count": added_count,
         "updated_count": updated_count,
         "changed_slugs": changed_slugs,
@@ -763,7 +781,9 @@ def command_decode(args: argparse.Namespace) -> None:
 def command_prepare(args: argparse.Namespace) -> None:
     payload = load_json(args.payload, "payload")
     manifest = load_json(args.manifest, "current manifest")
-    next_manifest, metadata = upsert_manifest(payload, manifest)
+    next_manifest, metadata = upsert_manifest(
+        payload, manifest, lead_source_item_id=args.lead_source_item_id
+    )
     atomic_write_json(args.output, next_manifest)
     if args.metadata_output:
         atomic_write_json(args.metadata_output, metadata)
@@ -878,6 +898,7 @@ def build_parser() -> argparse.ArgumentParser:
     prepare.add_argument("--manifest", type=Path, required=True)
     prepare.add_argument("--output", type=Path, required=True)
     prepare.add_argument("--metadata-output", type=Path)
+    prepare.add_argument("--lead-source-item-id", help="Promote one exact approved Sheet ID for this date.")
     prepare.add_argument("--github-output", type=Path)
     prepare.set_defaults(func=command_prepare)
 

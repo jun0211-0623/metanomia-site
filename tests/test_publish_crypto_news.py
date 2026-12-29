@@ -129,6 +129,46 @@ def same_day_supplement() -> tuple[dict[str, object], dict[str, object]]:
 
 
 class PublishCryptoNewsTests(unittest.TestCase):
+    def test_sheet_order_and_lead_survive_corrections_and_late_approvals(self) -> None:
+        def batch(*names, day="2026-12-29"):
+            articles = [
+                {**item(name, url="https://example.org/" + name), "date_kst": day,
+                 "title": name, "decision": "rejected" if name == "skip" else "approved"}
+                for name in names
+            ]
+            result = payload(articles)
+            result["sheet_name"] = result["date_kst"] = day
+            result["publish_id"] = publisher.expected_publish_id(result)
+            return result
+
+        def titles(feed):
+            return [article["title"] for article in feed["items"]]
+
+        reviewed = batch("skip", "third", "first", "second")
+        initial, meta = publisher.upsert_manifest(reviewed, manifest())
+        self.assertEqual(titles(initial), ["third", "first", "second"])
+        self.assertIsNone(meta["lead_source_item_id"])
+        promoted, meta = publisher.upsert_manifest(reviewed, initial, lead_source_item_id="second")
+        self.assertEqual(titles(promoted), ["second", "third", "first"])
+        self.assertEqual(meta["lead_source_item_id"], "second")
+        self.assertEqual(meta["changed_slugs"], [])
+        repeated, _ = publisher.upsert_manifest(reviewed, promoted)
+        self.assertEqual(repeated, promoted)
+
+        amendment = batch("late", "first")
+        amendment["items"][1]["title"] = "corrected"
+        amendment["publish_id"] = publisher.expected_publish_id(amendment)
+        revised, _ = publisher.upsert_manifest(amendment, promoted)
+        self.assertEqual(titles(revised), ["second", "third", "corrected", "late"])
+        newer, _ = publisher.upsert_manifest(batch("newer", day="2026-12-30"), revised)
+        revised, _ = publisher.upsert_manifest(amendment, newer, lead_source_item_id="late")
+        self.assertEqual(titles(revised), ["newer", "late", "second", "third", "corrected"])
+        for invalid in ("skip", "missing", "newer"):
+            with self.assertRaises(publisher.PublishValidationError):
+                publisher.upsert_manifest(reviewed, newer, lead_source_item_id=invalid)
+        with self.assertRaises(publisher.PublishValidationError):
+            publisher.upsert_manifest(batch("past", day="2026-12-28"), manifest(), lead_source_item_id="past")
+
     def test_upsert_adds_approved_item_and_keeps_publisher_private(self) -> None:
         old = publisher.public_record(
             "2026-09-04",

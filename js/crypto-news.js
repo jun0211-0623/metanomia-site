@@ -110,7 +110,9 @@
       return item && itemKey(item) && text(item.title) && text(item.content);
     }).sort(function (a, b) {
       var dateOrder = text(b.date_kst).localeCompare(text(a.date_kst));
-      return dateOrder || itemKey(a).localeCompare(itemKey(b));
+      // The publisher stores same-day editorial order in both feeds. Only
+      // archived editions keep the old slug ordering and detail links.
+      return dateOrder || (text(a.date_kst) < '2026-12-29' ? itemKey(a).localeCompare(itemKey(b)) : 0);
     });
   }
 
