@@ -6,7 +6,7 @@ const languageLink = /(<a\b[^>]*\bclass="nav__lang"[^>]*\bhref=")([^"]+)"/i;
 const searchScript = /<script src="\/js\/search\.js(?:\?[^"]*)?" defer><\/script>/;
 const navScript = '<script src="/js/front-nav.js?v=20261228" defer></script>';
 const authScript = '<script type="module" src="/js/auth.js"></script>';
-const stylesheet = '<link rel="stylesheet" href="/css/site-shell.css?v=20261228">';
+const stylesheet = '<link rel="stylesheet" href="/css/site-shell.css?v=20261229-prose">';
 const englishTitles = '<link rel="stylesheet" href="/css/english-report-titles.css?v=20261229">';
 
 function template(html) {
@@ -50,6 +50,7 @@ export function siteShell(koHome, enHome) {
       .replaceAll('href="' + route + '"', 'href="' + route + '" aria-current="page"');
 
     let result = html
+      .replace(/<link rel="stylesheet" href="\/css\/site-shell\.css(?:\?[^"]*)?">/, stylesheet)
       .replace(header, () => pageNav)
       .replace(footer, () => foot)
       .replace(/<script>([\s\S]*?)<\/script>/gi, removeOldToggle)

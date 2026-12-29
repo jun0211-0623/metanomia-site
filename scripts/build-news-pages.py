@@ -11,11 +11,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://metanomia.org"
 
-# Editor-selected news slug -> report slug. Never infer a match from keywords.
-RELATED_REPORTS = {
-    "2026-12-29-crypto-news-6de145b0d7": "bitcoin-quantum-computing",
-}
-
 
 def clean(value: object) -> str:
     return str(value or "").strip()
@@ -75,26 +70,6 @@ def source_rows(item: dict, lang: str) -> str:
     return '            <li class="crypto-news-sources__empty">' + fallback + "</li>"
 
 
-def related_research(item: dict, lang: str) -> str:
-    report = RELATED_REPORTS.get(clean(item["slug"]))
-    if not report:
-        return ""
-    prefix = "/ko" if lang == "ko" else ""
-    url = f"{prefix}/articles/{report}"
-    # Reuse the localized display title, including the English editorial short title.
-    page = (ROOT / (url.lstrip("/") + ".html")).read_text(encoding="utf-8")
-    heading = re.search(r'<h1\b[^>]*\bclass="article__title"[^>]*>(.*?)</h1>', page, re.S)
-    if not heading:
-        raise ValueError(f"Missing report title at {url}")
-    title = " ".join(html.unescape(re.sub(r"<[^>]*>", "", heading[1])).split())
-    label = "함께 읽을 연구" if lang == "ko" else "Related research"
-    return f'''
-        <section class="crypto-news-research" aria-labelledby="newsResearch">
-          <h2 id="newsResearch">{label}</h2>
-          <a href="{url}">{html.escape(title)}<span aria-hidden="true">→</span></a>
-        </section>'''
-
-
 def navigation(items: list[dict], index: int, lang: str) -> str:
     previous = items[index + 1] if index + 1 < len(items) else None
     following = items[index - 1] if index > 0 else None
@@ -149,7 +124,7 @@ def detail_main(item: dict, items: list[dict], index: int, lang: str) -> str:
           <ul class="crypto-news-sources__list">
 {source_rows(item, lang)}
           </ul>
-        </section>{related_research(item, lang)}
+        </section>
 {navigation(items, index, lang)}
       </article>
     </div>

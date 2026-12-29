@@ -189,3 +189,27 @@ footer.c3-footer .newfoot > a[href^="mailto:"] {
   footer.c3-footer .newfoot { align-items:flex-start; flex-direction:column; padding:20px 0 }
   footer.c3-footer .newfoot > .jump { margin-left:0 }
 }
+
+/* Justify running text, leaving headings, names, controls, metadata, and
+   the final line of each paragraph at their natural spacing. */
+#main-content :where(
+  p:not(.by, .url, .rb-sub, .sub, .rb-credit, .rb-note, .report-citation__entry,
+        .person__role, .profile__role, .profile__empty, .legal__meta,
+        .cta__lead, .arc-wait, .signup__status, [role="status"],
+        .noresults *, .follow *, .cta *, .formAction *, .movie *, button *),
+  .institute .fact dd, .institute .streams a span,
+  .legal__body li, .rb-self > span, .crypto-news-card__excerpt,
+  .lead__excerpt, .card__excerpt, .cat-featured__excerpt, #proposalTip > span
+),
+dialog#report .rBody p {
+  text-align: justify;
+  text-align-last: start;
+  text-justify: auto;
+  word-break: normal;
+  line-break: auto;
+  overflow-wrap: anywhere;
+  text-wrap: wrap;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  hyphenate-limit-chars: 7 3 3;
+}
