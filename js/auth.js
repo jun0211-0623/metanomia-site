@@ -1,5 +1,5 @@
 /* Google sign-in for the Metanomia site (Supabase Auth).
-   Adds a sign-in button (or the account menu) to the right side of the nav.
+   The public header only offers sign-out for existing sessions. The test store owns its sign-in UI.
    The publishable key is meant to be public; table access is limited by RLS. */
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 
@@ -11,9 +11,7 @@ export const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, {
 });
 
 const ko = document.documentElement.lang === 'ko';
-const T = ko
-  ? { signIn: '로그인', signOut: '로그아웃', purchases: '구매 내역' }
-  : { signIn: 'Sign in', signOut: 'Sign out', purchases: 'Purchases' };
+const signOutLabel = ko ? '로그아웃' : 'Sign out';
 
 export function signInWithGoogle() {
   const next = location.pathname + location.search;
@@ -27,22 +25,16 @@ function render(user) {
   const right = document.querySelector('.nav__right');
   if (!right) return;
   let slot = right.querySelector('.nav__account');
+  if (!user) {
+    slot?.remove();
+    return;
+  }
   if (!slot) {
     slot = document.createElement('div');
     slot.className = 'nav__account';
     right.insertBefore(slot, right.querySelector('.nav__search'));
   }
   slot.innerHTML = '';
-
-  if (!user) {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'nav__signin';
-    btn.textContent = T.signIn;
-    btn.addEventListener('click', signInWithGoogle);
-    slot.appendChild(btn);
-    return;
-  }
 
   const name = (user.user_metadata && (user.user_metadata.full_name || user.user_metadata.name)) || user.email || '';
   const toggle = document.createElement('button');
@@ -58,14 +50,11 @@ function render(user) {
   const who = document.createElement('p');
   who.className = 'nav__account-email';
   who.textContent = user.email || name;
-  const link = document.createElement('a');
-  link.href = '/store-test';
-  link.textContent = T.purchases;
   const out = document.createElement('button');
   out.type = 'button';
-  out.textContent = T.signOut;
+  out.textContent = signOutLabel;
   out.addEventListener('click', async () => { await supabase.auth.signOut(); location.reload(); });
-  menu.append(who, link, out);
+  menu.append(who, out);
 
   toggle.addEventListener('click', (e) => {
     e.stopPropagation();

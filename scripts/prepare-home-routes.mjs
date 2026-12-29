@@ -1,5 +1,6 @@
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { join, relative, sep } from "node:path";
+import { addReportCitation } from "./report-citation.mjs";
 import { siteShell } from "./site-shell.mjs";
 
 const site = "https://metanomia.org";
@@ -90,6 +91,6 @@ for await (const path of htmlFiles(root)) {
   const html = await readFile(path, "utf8");
   const route = "/" + relative(root, path).split(sep).join("/").slice(0, -5);
   const normalized = /<html\b[^>]*\blang="en(?:-[\w]+)?"/i.test(html) ? englishHomeLinks(html) : html;
-  const updated = applyShell(normalized, route);
+  const updated = addReportCitation(applyShell(normalized, route), route);
   if (updated !== html) await writeFile(path, updated);
 }

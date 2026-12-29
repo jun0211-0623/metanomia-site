@@ -1,0 +1,121 @@
+/* Keep the research team and staff portraits at their original sizes. */
+.people--members .directory-title {
+  font-size: clamp(24px, 2.3vw, 32px);
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: -.035em;
+  margin-bottom: 24px;
+  scroll-margin-top: 96px;
+}
+.people--members .directory-title:not(:first-child) {
+  margin-top: clamp(40px, 5.2vw, 72px);
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+}
+.people--members .directory-title::before {
+  content: "";
+  display: inline-block;
+  width: .32em;
+  height: .82em;
+  margin-inline: .09em .47em;
+  background: var(--accent);
+  transform: skew(-16deg);
+}
+.directory-members {
+  --portrait: 64px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0 clamp(20px, 2.3vw, 32px);
+}
+.directory-members .person {
+  display: grid;
+  position: relative;
+  grid-template-columns: var(--portrait) minmax(0, 1fr) 28px;
+  align-items: center;
+  gap: 12px;
+  padding-block: 14px;
+  border-bottom: 1px solid var(--line);
+}
+.directory-members .person__photo {
+  width: var(--portrait);
+  margin-bottom: 0;
+}
+.directory-members .person__photo--empty::after {
+  content: "M";
+  font-size: 1.15rem;
+  color: var(--muted);
+}
+.directory-members .person__name {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.28;
+  letter-spacing: -.02em;
+  overflow-wrap: anywhere;
+}
+.directory-members .person__role {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.directory-members .person__profile {
+  align-self: center;
+  display: grid;
+  place-items: center;
+  height: 28px;
+  padding: 0;
+  margin: 0;
+  font-size: 0;
+  letter-spacing: normal;
+  background: transparent;
+  color: var(--ink);
+}
+.directory-members .person__profile::before {
+  content: "↗";
+  font-size: 20px;
+  line-height: 1;
+  font-weight: 400;
+}
+/* The link covers the entire row, including its image and name. */
+.directory-members .person__profile::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.directory-members .person__profile:is(:hover, :focus-visible) {
+  background: var(--accent);
+}
+.directory-members .person__profile:focus-visible {
+  outline: none;
+}
+.directory-members .person__profile:focus-visible::after {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+@media (max-width: 1150px) {
+  .directory-members { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 880px) {
+  .directory-members { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .directory-members {
+    --portrait: 48px;
+    column-gap: 16px;
+  }
+  .directory-members .person {
+    gap: 8px;
+    padding-block: 10px;
+    grid-template-columns: var(--portrait) minmax(0, 1fr) 22px;
+  }
+  .directory-members .person__name { font-size: 16px; }
+  .directory-members .person__profile::before { font-size: 18px; }
+  .people--members .directory-title { margin-bottom: 16px; }
+}
+@media (max-width: 514px) {
+  :lang(en).directory-members { grid-template-columns: 1fr; }
+}
+@media (max-width: 359px) {
+  .directory-members { grid-template-columns: 1fr; }
+}

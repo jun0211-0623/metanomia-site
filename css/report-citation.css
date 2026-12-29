@@ -1,0 +1,24 @@
+/* A small disclosure following the lower PDF link. */
+.dec-brief .report-citation {border-block:1px solid var(--line);margin-top:24px;break-inside:avoid}
+.dec-brief .report-citation summary {display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:10px 2px;font:650 17px/1.45 var(--sans);letter-spacing:inherit;cursor:pointer;color:var(--ink);list-style:none}
+.report-citation summary::-webkit-details-marker {display:none}
+.report-citation summary::after {content:"";display:block;box-sizing:border-box;flex:none;width:10px;height:10px;margin:0 8px 4px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.report-citation[open] summary::after {margin:5px 8px 0;transform:rotate(225deg)}
+.report-citation__body {background:#f5f6f2;color:#20251e;padding:clamp(16px,2vw,28px);margin-bottom:22px;font:450 17px/1.6 var(--sans)}
+.report-citation__format {font-weight:610;color:#4a5747;font-size:14px}
+.dec-brief .report-citation__entry {font:inherit;margin:10px 0 0;overflow-wrap:anywhere;word-break:normal;max-width:76ch;letter-spacing:-.01em}
+.report-citation__entry cite {font-style:italic}
+.report-citation__entry:lang(ko) {word-break:keep-all}
+.report-citation__entry span {word-break:normal;overflow-wrap:anywhere}
+.report-citation__actions {display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;color:#38512f;font-size:15px}
+.report-citation__actions:has(button:not([hidden])) {margin-top:16px}
+.report-citation__actions button {font:650 15px/1.4 var(--sans);padding:9px 16px;min-height:44px;color:white;background:#191d18;border:0;cursor:pointer}
+.report-citation__actions button[hidden] {display:none}
+.report-citation__actions button:hover {background:var(--lime);color:var(--ink)}
+.report-citation__actions span:empty {display:none}
+@media(max-width:580px){
+  .dec-brief .report-citation {margin-top:18px}
+  .dec-brief .report-citation summary {min-height:50px;font-size:16px}
+  .report-citation__body {font-size:16px}
+}
+@media print {.report-citation__actions {display:none}}
