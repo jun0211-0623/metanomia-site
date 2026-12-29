@@ -1,6 +1,18 @@
 /* Leave the roster heading below the sticky navigation when skipping to the main landmark. */
 main#main-content { scroll-margin-top: 96px; }
 
+/* Square roster crops only. The two white backgrounds allow a little more room. */
+.person__photo img[src="/images/people/kim-simin.webp"],
+.person__photo img[src="/images/people/park-seonhyeop.webp"] { object-position: 50% 0; }
+.person__photo img[src="/images/people/no-sungjun.webp"] { object-position: 50% 4%; }
+.person__photo img[src="/images/people/shin-taeyoung.webp"] { object-position: 50% 20%; }
+.person__photo img[src="/images/people/no-sungjun.webp"],
+.person__photo img[src="/images/people/park-seonhyeop.webp"] {
+  box-sizing: border-box;
+  background: #fff;
+  padding-inline: 5%;
+}
+
 /* Companion section below the member roster on both language editions. */
 .ai-researchers {
   background: var(--white);

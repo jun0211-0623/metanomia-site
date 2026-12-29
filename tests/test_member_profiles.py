@@ -21,6 +21,22 @@ PHONE_PATTERN = re.compile(
 
 
 class MemberProfileTests(unittest.TestCase):
+    def test_report_links_never_appear_with_a_no_reports_notice(self):
+        for folder in (ROOT / "people", ROOT / "ko" / "people"):
+            for page in folder.glob("*.html"):
+                html = page.read_text(encoding="utf-8")
+                if re.search(r'class="profile__item" href="/(?:ko/)?articles/', html):
+                    self.assertNotIn('class="profile__empty"', html, page)
+
+    def test_coauthors_link_to_the_report_in_their_language(self):
+        for prefix, heading in (("ko/", "함께 쓴 보고서"), ("", "Co-authored reports")):
+            for slug in ("daehan-seok", "minguk-seok"):
+                page = ROOT / prefix / "people" / f"{slug}.html"
+                html = page.read_text(encoding="utf-8")
+                self.assertIn(f'<h2 class="profile__h">{heading}</h2>', html, page)
+                link = f'href="/{prefix}articles/commuting-into-online-games"'
+                self.assertEqual(html.count(link), 1, page)
+
     def test_new_profiles_exist_in_both_languages(self):
         for slug in NEW_PROFILE_SLUGS:
             self.assertTrue((ROOT / "people" / f"{slug}.html").is_file(), slug)

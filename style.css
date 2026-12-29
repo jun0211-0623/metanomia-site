@@ -1804,6 +1804,15 @@ html[lang="ko"] .cat-tabs + .cat-hero--compact .cat-intro__body {
   box-shadow: 18px 18px 0 var(--accent);
 }
 .profile__photo img { object-fit: cover; }
+/* Keep the portrait slot available for roster sync, without reserving a column. */
+.profile__photo--empty { display: none; }
+.profile > .container:has(.profile__photo--empty) {
+  max-width: calc(760px + 2 * var(--gutter));
+}
+.profile__photo--empty + div {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
 .profile__grid > div:last-child {
   padding: clamp(30px, 4vw, 56px);
   background: #fff;
