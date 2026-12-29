@@ -7,6 +7,7 @@ const searchScript = /<script src="\/js\/search\.js(?:\?[^"]*)?" defer><\/script
 const navScript = '<script src="/js/front-nav.js?v=20261228" defer></script>';
 const authScript = '<script type="module" src="/js/auth.js"></script>';
 const stylesheet = '<link rel="stylesheet" href="/css/site-shell.css?v=20261228">';
+const englishTitles = '<link rel="stylesheet" href="/css/english-report-titles.css?v=20261229">';
 
 function template(html) {
   const nav = html.match(header)?.[0];
@@ -54,6 +55,10 @@ export function siteShell(koHome, enHome) {
       .replace(/<script>([\s\S]*?)<\/script>/gi, removeOldToggle)
       .replace('src="/js/researcher-profile.js?v=3-covers"', 'src="/js/researcher-profile.js?v=20261228"');
     if (!result.includes(stylesheet)) result = result.replace("</head>", "  " + stylesheet + "\n</head>");
+    if (lang === "en" && /^\/(?:en$|publications$|(?:articles|people|series)\/)/.test(route)
+        && !result.includes(englishTitles)) {
+      result = result.replace("</head>", "  " + englishTitles + "\n</head>");
+    }
     if (!result.includes(navScript)) result = result.replace(searchScript, "$&\n  " + navScript);
     if (!result.includes(authScript)) result = result.replace("</body>", "  " + authScript + "\n</body>");
     return result;

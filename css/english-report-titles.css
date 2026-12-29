@@ -1,0 +1,67 @@
+/* The full catalogue title stays available to readers, links and search. */
+:is(.librarygrid, .prevset) :is(.tile, .cat-card) :is(h2, h3),
+.rb-catalog .rb-mast .rb-sub,
+.cat-featured__title {
+  text-wrap: balance;
+}
+
+/* Balancing this card can separate "P2P" from "Payments". */
+:is(.librarygrid, .prevset) a[href$="/p2p-payments-and-crypto-cards"] :is(h2, h3) {
+  text-wrap: pretty;
+}
+
+/* Keep related words together when they fit, but allow reflow on narrow screens. */
+.rb-mast .rb-term {
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: baseline;
+}
+.rb-mast h1.article__title[data-topic-question] {
+  font-size: clamp(31px, 3.35vw, 49px);
+}
+.rb-mast h1[data-topic-question] .rb-question {
+  display: block;
+  margin-top: .42em;
+  font-size: .68em;
+  font-weight: 580;
+  line-height: 1.18;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+  color: #303a40;
+}
+
+@media (min-width: 961px) {
+  .cat-featured__link {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+  }
+  .cat-featured__title {
+    max-width: none;
+    font-size: clamp(30px, 3vw, 42px);
+  }
+}
+@media (max-width: 960px) {
+  .rb-mast h1.article__title[data-topic-question] {
+    font-size: clamp(30px, 5.4vw, 43px);
+  }
+}
+@media (max-width: 640px) {
+  .itemgrid:is(.librarygrid, .prevset) :is(.tile, .cat-card) {
+    grid-template-columns: 32% minmax(0, 1fr);
+    gap: 12px;
+  }
+  .rb-mast h1.article__title[data-topic-question] {
+    font-size: clamp(23px, 7.35vw, 42px);
+  }
+  .rb-mast h1[data-topic-question] .rb-question {
+    font-size: clamp(18px, 5.35vw, 26px);
+  }
+  .profile__item[href^="/articles/"] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+  }
+}
+@media (max-width: 365px) {
+  .itemgrid:is(.librarygrid, .prevset) :is(.tile, .cat-card) {
+    gap: 10px;
+  }
+}

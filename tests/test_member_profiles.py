@@ -1,3 +1,4 @@
+import html
 import re
 import unittest
 from pathlib import Path
@@ -21,6 +22,32 @@ PHONE_PATTERN = re.compile(
 
 
 class MemberProfileTests(unittest.TestCase):
+    def test_english_report_titles_agree_on_cards_profiles_and_detail(self):
+        def plain(markup):
+            return " ".join(html.unescape(re.sub(r"<[^>]+>", "", markup)).split())
+
+        titles = {}
+        for page in (ROOT / "articles").glob("*.html"):
+            heading = re.search(r'<h1\b[^>]*class="article__title"[^>]*>(.*?)</h1>',
+                                page.read_text(encoding="utf-8"), re.S)
+            if heading:
+                titles[page.stem] = plain(heading.group(1))
+        self.assertTrue(titles)
+        for page in [ROOT / "publications.html", *(ROOT / "people").glob("*.html")]:
+            listed = set()
+            for slug, body in re.findall(
+                r'<a class="(?:cat-card|profile__item)"[^>]*href="/articles/([^"]+)"[^>]*>(.*?)</a>',
+                page.read_text(encoding="utf-8"), re.S
+            ):
+                label = re.search(r'<(h2|span) class="(?:cat-card__title|profile__item-title)">(.*?)</\1>',
+                                  body, re.S)
+                self.assertIsNotNone(label, (page, slug))
+                self.assertIn(slug, titles, page)
+                self.assertEqual(plain(label.group(2)), titles[slug], (page, slug))
+                listed.add(slug)
+            if page.name == "publications.html":
+                self.assertEqual(listed, set(titles))
+
     def test_report_links_never_appear_with_a_no_reports_notice(self):
         for folder in (ROOT / "people", ROOT / "ko" / "people"):
             for page in folder.glob("*.html"):
