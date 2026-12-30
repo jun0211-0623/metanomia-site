@@ -1,7 +1,74 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-29T09:33:08+09:00",
+  "generated_at_kst": "2026-12-30T09:50:35+09:00",
   "items": [
+    {
+      "slug": "2026-12-30-crypto-news-7848d7d1b1",
+      "date_kst": "2026-12-30",
+      "title": "FSC Plans Network Separation Exemptions for Financial Firms’ Blockchain Trials; Stablecoins Excluded",
+      "content": "In a press release issued on December 29, South Korea’s Financial Services Commission (FSC) announced that it would introduce exemptions from network separation rules to allow financial firms to trial the use of blockchain for money transfers and payments, among other services. The exemptions would apply only to services designated by the FSC as innovative financial services.\n\nUnder the current Regulation on Supervision of Electronic Financial Transactions, financial firms are generally required to physically separate the information processing systems in their data centers from external communications networks, including the internet. This has made it difficult to connect their internal systems to blockchains, on which multiple participants share and verify transaction information.\n\nFinancial firms granted an exemption would be able to record transaction information on a blockchain through dedicated systems equipped with security safeguards. However, they would be prohibited from directly connecting their internal business networks or transaction ledgers to a blockchain. The information recorded would be limited to the minimum necessary for business operations, and unique identifying information and personal credit information could not be recorded directly on a blockchain, even if encrypted or pseudonymized.\n\nServices that issue stablecoins or use them for money transfers or payments, among other purposes, are excluded from these exemptions. The FSC plans to consider separately whether to grant exemptions to such services in light of relevant legislative developments.\n\nThe FSC plans to begin implementing the designation process for innovative financial services in earnest in January 2027. The review will consider the innovativeness of each service, external access controls, and consumer protection measures. Financial firms must have procedures in place to notify users and compensate them for losses in the event of an incident, and the Financial Security Institute plans to inspect the actual operating environment immediately before the launch of each service.",
+      "metanomia_thought": "Blockchain becomes more useful when multiple participants share and verify the same information. However, even with these exemptions, financial firms cannot record their customers’ personal credit information directly on a blockchain. The key question for these trials is how little information multiple financial firms can share while still jointly verifying the accuracy of transactions.",
+      "sources": [
+        {
+          "title": "금융권에서 다양한 혁신금융서비스 개발에 블록체인 활용이 가능해집니다.",
+          "url": "https://www.fsc.go.kr/no010101/88484"
+        },
+        {
+          "title": "전자금융감독규정 제15조 제1항 제5호",
+          "url": "https://www.law.go.kr/행정규칙/전자금융감독규정/제15조"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-30-crypto-news-f0e4321bfe",
+      "date_kst": "2026-12-30",
+      "title": "U.S. Court Stays Approvals of Single-Stock Perpetual Futures Listings, Raising Questions Over CFTC Authority",
+      "content": "On December 29, the U.S. District Court for the Southern District of New York granted a motion for preliminary injunctive relief by the Capital Markets Alliance Association (CMAA), a securities industry group, and temporarily stayed the approvals allowing three exchanges to list single-stock perpetual futures.\n\nSingle-stock perpetual futures are derivatives that allow investors to gain or lose money based on a stock’s price without owning the stock. They have no expiration date, and buyers and sellers periodically exchange funding payments to keep the contract price aligned with the stock price.\n\nKalshi, Bitnomial, and Coinbase Derivatives classified the products as security futures and submitted them to the U.S. Commodity Futures Trading Commission (CFTC) for listing. Because the CFTC did not issue a notice of disapproval within 45 days, the listings were deemed approved on November 3, and all three exchanges began trading them.\n\nSecurity futures are jointly regulated by the CFTC and the U.S. Securities and Exchange Commission (SEC), while security-based swaps are regulated exclusively by the SEC. The court found that the plaintiff was likely to succeed in arguing that the products are security-based swaps because they impose no obligation to deliver shares or settle in cash on a specified date. If so classified, the CFTC would have no authority to approve their listings. The court also noted that the CFTC, which had previously treated perpetual derivatives as swaps, had not explained why it was treating these products as security futures.\n\nThe CFTC and its chair must stop taking further action pursuant to the approvals and comply with the order within seven days. Unless the court modifies or lifts the order, the stay will remain in place until judgment on the merits. CFTC Chair Michael Selig said he intends to appeal to the U.S. Court of Appeals for the Second Circuit.",
+      "metanomia_thought": "Investors may choose perpetual futures because they do not have to worry about expiration dates. In this lawsuit, however, that very feature—the absence of an obligation to deliver shares or settle in cash on a specified date—has become an obstacle to recognizing these products as futures under the law.",
+      "sources": [
+        {
+          "title": "Opinion & Order, Capital Markets Alliance Association v. CFTC, No. 26 Civ. 9608 (LGS) (ECF 110)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf"
+        },
+        {
+          "title": "Capital Markets Alliance Association v. Commodity Futures Trading Commission, 1:26-cv-09608 (사건 기록)",
+          "url": "https://www.courtlistener.com/docket/75062269/capital-markets-alliance-association-v-commodity-futures-trading/"
+        },
+        {
+          "title": "Stock Perps Are Now Live in the US",
+          "url": "https://www.coinbase.com/blog/stock-perps-are-now-live-in-the-us"
+        },
+        {
+          "title": "My statement on the Southern District of New York's decision on single stock perpetual futures",
+          "url": "https://x.com/ChairmanSelig/status/2138000228645318965"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-30-crypto-news-9424c076cf",
+      "date_kst": "2026-12-30",
+      "title": "Initia Shuts Down Its Own Blockchain, Plans 1:1 Distribution of INIT on Ethereum",
+      "content": "Blockchain project Initia announced on December 29 that it had shut down its own blockchain. After halting operations following a hack on December 16, the project decided against restarting the chain, citing the costs and risks of maintaining its security. It plans to allow existing INIT token holders to claim the same number of new INIT tokens on Ethereum.\n\nInitia is verifying balances for each wallet address as of the final blocks of its own blockchain and six connected networks. Once it obtains approval to disburse funds and secures the necessary resources, the Initia Foundation plans to cover the confirmed amount of asset shortfalls resulting from the hack.\n\nUsers will be able to claim their staked INIT, INIT for which unstaking has been requested, and unclaimed staking rewards in full once claims open. Tokens subject to separate distribution schedules will follow their original schedules. Eligible stablecoins will be distributed in the same quantity in USDC, while ether (ETH) will be distributed as WETH.\n\nInitia said it aims to open claims in late January 2027, following security audits, balance verification, integration with exchanges, and other preparations. Users who hold INIT on exchanges were advised to check their respective exchanges’ subsequent announcements.\n\nEarlier, on December 24, Upbit, Bithumb, and Coinone announced that they would end trading support for INIT at 3 p.m. on January 25, 2027. Withdrawals were suspended at all three exchanges at the time, and each said it planned to support withdrawals for 30 days once the network resumed normal operations. Initia announced the shutdown of its existing network five days later.",
+      "metanomia_thought": "Although the Initia blockchain is shutting down, INIT, which was used on that chain, can live on Ethereum. Whether a token previously used to participate in the operation of a blockchain and earn rewards will have a useful role in its new environment is a separate question.",
+      "sources": [
+        {
+          "title": "Sunset to Sunrise: Migrating to Ethereum",
+          "url": "https://x.com/initia/status/2137924680757755935"
+        },
+        {
+          "title": "이니시아(INIT) 거래지원 종료 안내 (1/25 15:00)",
+          "url": "https://upbit.com/service_center/notice?id=5e23777e-cb15-4667-a549-c11dded243b2"
+        },
+        {
+          "title": "사이버(CYBER) 거래유의종목 지정 해제 및 이니시아(INIT) 거래지원 종료",
+          "url": "https://feed.bithumb.com/notice/1656396"
+        },
+        {
+          "title": "거래지원 종료 안내: 이니시아(INIT)",
+          "url": "https://coinone.co.kr/info/notice/6082"
+        }
+      ]
+    },
     {
       "slug": "2026-12-29-crypto-news-6de145b0d7",
       "date_kst": "2026-12-29",
