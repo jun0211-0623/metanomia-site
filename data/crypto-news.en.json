@@ -1,7 +1,78 @@
 {
   "schema_version": "1.0",
-  "generated_at_kst": "2026-12-30T09:50:35+09:00",
+  "generated_at_kst": "2026-12-31T10:01:20+09:00",
   "items": [
+    {
+      "slug": "2026-12-31-crypto-news-61e7c0a6d9",
+      "date_kst": "2026-12-31",
+      "title": "South Korea’s FTC Blocks Naver Financial’s Acquisition of Dunamu Amid Concerns Over Won Stablecoin Concentration",
+      "content": "On December 30, the Korea Fair Trade Commission (KFTC) blocked a business combination in which Naver Financial would acquire all shares of Dunamu, the operator of Upbit. The KFTC concluded that the combination was highly likely to substantially restrict competition in eight markets, including South Korea’s online easy payment services and digital asset exchanges.\n\nThe two companies had pursued the acquisition through a share exchange in which Dunamu shareholders would receive approximately 2.54 shares of Naver Financial for each Dunamu share. The KFTC focused on the ability of Naver Pay, the leading easy payment service, and Upbit, the leading digital asset exchange, to attract users to each other’s services. For example, if Upbit users were able to spend or earn Naver Pay points when trading, competing exchanges could find it more difficult to attract users.\n\nThe KFTC also considered a future scenario in which the issuance of won-denominated stablecoins is permitted. If the two companies were to become major shareholders in an issuing consortium and gain considerable influence, the entire process—from coin issuance to distribution through Upbit and payments via Naver Pay—could become concentrated within a single business group. The KFTC was also concerned that Upbit might refuse to list competitors’ coins or connect wallets exclusively to Naver Pay.\n\nThe companies submitted proposed remedies during the review. However, the KFTC concluded that even with conditions prohibiting discrimination, it would be difficult to identify in a timely manner preferential treatment of the companies’ own services or discrimination against competitors. It explained, however, that the decision does not preclude the two companies from forming a partnership or participating in future won-denominated stablecoin issuance. Naver, Naver Financial, and Dunamu expressed regret over the decision and said they would develop follow-up measures, but did not say whether they would challenge it.",
+      "metanomia_thought": "Suppose users can buy ten kinds of won-denominated stablecoins on Upbit, but only one can be used directly for payments via Naver Pay. People who intend to pay with Naver Pay will seek out that coin from the outset. Which coins a payment app accepts can ultimately determine which coins are traded on exchanges.",
+      "sources": [
+        {
+          "title": "공정위, 네이버파이낸셜-두나무 기업결합 불허",
+          "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?key=12&bordCd=3&nttSn=48423"
+        },
+        {
+          "title": "네이버-두나무 기업결합 건 심사 결과 발표",
+          "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156796088"
+        },
+        {
+          "title": "네이버·두나무, 공정위 불허에 “깊은 유감…후속 조치 마련”",
+          "url": "https://www.yna.co.kr/view/AKR20261230097000017"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-31-crypto-news-6b57712cae",
+      "date_kst": "2026-12-31",
+      "title": "New York State Finalizes Stablecoin Regulations Ahead of GENIUS Act Implementation",
+      "content": "On December 30, the New York State Department of Financial Services (NYDFS) adopted regulations for payment stablecoins so that it can continue supervising stablecoin issuers after the federal GENIUS Act takes effect. The new regulations will take effect on January 18, 2027, alongside the GENIUS Act.\n\nEnacted in July 2025, the GENIUS Act allows eligible issuers with no more than $10 billion in outstanding issuance on a consolidated basis to opt for state-level supervision, provided that the state’s regulatory regime is substantially similar to the federal framework. New York State plans to submit the required certification for review once the federal Stablecoin Certification Review Committee begins accepting applications.\n\nThe new regulations retain the principle of redemption within two business days established by New York State’s 2022 guidance. When a holder who has completed customer verification and other required procedures requests redemption, the issuer must generally return the funds within two business days starting the day after the request is received. When the funds are sent to an external account, redemption is deemed complete once the issuer has processed the transfer and initiated the payment.\n\nHowever, if redemption requests for a particular stablecoin exceed 10% of its outstanding issuance over a 24-hour period, the issuer must notify the Superintendent of Financial Services within 24 hours. In such circumstances, the redemption deadline may be extended with the Superintendent’s approval.\n\nIssuers must manage the risk of reserve assets being concentrated at particular financial institutions and demonstrate that they can raise the necessary funds in time to meet redemption requests, even in a crisis. Existing issuers will be given a one-year transition period to bring their operations into compliance with the new regulations.",
+      "metanomia_thought": "If a rush of redemption requests prompts a stablecoin issuer to ask for one more day, that day buys the issuer time to raise funds and adds to the time holders must wait for their money. The supervisory authority New York State seeks to continue exercising after the GENIUS Act takes effect includes deciding whether to grant that extra day.",
+      "sources": [
+        {
+          "title": "New York State Department of Financial Services Adopts Regulations Building on Nation-Leading Stablecoin Regulatory Framework",
+          "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20261230"
+        },
+        {
+          "title": "23 NYCRR Part 202 — Authorized Payment Stablecoin Issuers (advance copy)",
+          "url": "https://www.dfs.ny.gov/system/files/documents/2026/12/23-NYCRR-Part-202.pdf"
+        },
+        {
+          "title": "GENIUS Act, Public Law 119-27, § 4(c)",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm"
+        },
+        {
+          "title": "GENIUS Act Final Rule, 12 CFR §§ 15.11–15.12 (91 FR 67000)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/html/2026-21706.htm"
+        }
+      ]
+    },
+    {
+      "slug": "2026-12-31-crypto-news-4fe3bdde43",
+      "date_kst": "2026-12-31",
+      "title": "Trump Signs Law Banning the Listing and Clearing of War- and Death-Related Prediction Market Contracts",
+      "content": "The White House announced that U.S. President Donald Trump signed the DEATH BETS Act (S. 4035) on December 28. The law prohibits the listing and clearing of prediction market contracts that allow people to bet on events such as war or an individual’s death.\n\nPrediction markets allow people to trade contracts whose payouts depend on whether particular events occur. Existing rules of the U.S. Commodity Futures Trading Commission (CFTC) already contained provisions prohibiting contracts related to war, terrorism, and assassination. In practice, however, the CFTC had determined whether individual contracts were contrary to the public interest.\n\nUnder the new law, CFTC-registered exchanges, clearinghouses, and other entities may not list or clear contracts that explicitly reference war, terrorism, assassination, or military operations of the U.S. armed forces. The CFTC no longer needs to make a separate determination of whether these contracts are contrary to the public interest. It may also expand the prohibition by rule to include similar activities.\n\nA different standard applies to contracts related to the death of an individual. Even if a contract does not explicitly mention death, it is prohibited if, at the time of listing, the death or survival of a particular individual could reasonably be expected to be the primary factor determining the contract’s outcome.\n\nSenator Adam Schiff, a co-sponsor of the bill, said the law does not affect whether contracts related to sporting events are permissible or the litigation concerning them. The law specifies neither a separate effective date nor how contracts already listed should be handled.",
+      "metanomia_thought": "Suppose a contract asks, “Will the CEO of this company change before the end of the year?” and the CEO unexpectedly dies in an accident after the contract is listed. That alone does not make the contract a bet on a person’s death. What matters is whether there were grounds, at the time of listing, to regard the CEO’s death or survival as the primary factor determining the outcome.",
+      "sources": [
+        {
+          "title": "On Monday, December 28, 2026, President Donald J. Trump signed into law… (S. 4035)",
+          "url": "https://x.com/RapidResponse47/status/2138076408723214419"
+        },
+        {
+          "title": "DEATH BETS Act, S.4035 — Enrolled Bill, §§ 2–3",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4035enr/pdf/BILLS-119s4035enr.pdf"
+        },
+        {
+          "title": "Prediction Markets; Public Interest Determinations (91 FR 80646)",
+          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-25000/prediction-markets-public-interest-determinations"
+        },
+        {
+          "title": "NEWS: President Trump Signs Schiff-Curtis Legislation to Explicitly Ban Death and War Prediction Contracts into Law",
+          "url": "https://www.schiff.senate.gov/news/press-releases/news-president-trump-signs-schiff-curtis-legislation-to-explicitly-ban-death-and-war-prediction-contracts-into-law/"
+        }
+      ]
+    },
     {
       "slug": "2026-12-30-crypto-news-7848d7d1b1",
       "date_kst": "2026-12-30",
